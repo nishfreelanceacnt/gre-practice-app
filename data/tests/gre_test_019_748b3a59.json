@@ -1,0 +1,524 @@
+{
+  "exam": "GRE",
+  "version_id": "b2581662-3469-48df-a8af-c255ec2133d5",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic",
+      "arithmetic",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent studies, researchers have identified that mental resilience is a key factor distinguishing individuals who thrive under stress from those who don't. This capacity often involves a combination of self-belief, social support, and adaptive coping strategies, which can be nurtured through various interventions.",
+          "question": "According to the passage, what is most likely the reason some individuals thrive under stress?",
+          "options": [
+            "A. A lack of external stressors",
+            "B. High general intelligence",
+            "C. Strong mental resilience supported by self-belief, social support, and adaptive coping",
+            "D. Access to greater financial resources",
+            "E. Avoidance of challenging situations"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage identifies mental resilience—comprised of self-belief, social support, and adaptive coping—as the key factor for thriving under stress."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The history of technology demonstrates that innovation often stretches existing structures to their limits, facilitating societal transformation. The industrial revolution, for example, necessitated new modes of transportation and commerce, thus reshaping economic and social landscapes.",
+          "question": "What can be inferred from the passage about the relationship between innovation and societal change?",
+          "options": [
+            "A. Innovation often drives societal transformation by pushing existing structures to adapt.",
+            "B. Societal change occurs only in the absence of technological innovation.",
+            "C. Innovation typically follows social change rather than precedes it.",
+            "D. Innovation has little effect on transportation and commerce.",
+            "E. Innovation always preserves existing structures unchanged."
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage uses the industrial revolution to illustrate that innovation pushes structures to adapt, reshaping society."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Sustainable agriculture not only preserves the environment but also ensures food security and economic viability. Practices such as crop rotation, reduced chemical use, and diversification are pivotal to this approach.",
+          "question": "Which of the following is NOT mentioned as a practice related to sustainable agriculture in the passage?",
+          "options": [
+            "A. Crop rotation",
+            "B. Reduced chemical use",
+            "C. Diversification",
+            "D. Vertical farming"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The passage lists crop rotation, reduced chemical use, and diversification; vertical farming is not mentioned."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The term 'paradigm shift' describes a fundamental change in the basic concepts and experimental practices of a scientific discipline. Such shifts may not only lead to the replacement of an older paradigm but also to the reconceptualization of data.",
+          "question": "What is a possible consequence of a paradigm shift, according to the passage?",
+          "options": [
+            "A. An automatic increase in research funding",
+            "B. Interpreting existing data in a new way",
+            "C. A decrease in the number of scientists in the field",
+            "D. Faster experimental procedures"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Paradigm shifts can cause data to be reconceptualized—interpreted anew under the new framework."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "While both classical and operant conditioning provide behavior modification frameworks, they differ significantly. Classical conditioning modifies involuntary responses by associating them with stimuli, whereas operant conditioning alters voluntary behavior through reinforcement and punishment.",
+          "question": "How does operant conditioning primarily differ from classical conditioning according to the passage?",
+          "options": [
+            "A. It changes voluntary behavior using reinforcement and punishment.",
+            "B. It pairs neutral stimuli with involuntary responses.",
+            "C. It relies exclusively on observation without reinforcement.",
+            "D. It eliminates the use of punishment altogether."
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Operant conditioning targets voluntary behavior via reinforcement/punishment; classical targets involuntary responses via association."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The director's most recent film is about three hours long and for most people is too __________ to sit through without a break.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A. engaging",
+            "B. tedious",
+            "C. enlightening",
+            "D. harmless",
+            "E. concise"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "A very long film is often hard to endure—'tedious' fits."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Given the complexity of quantum mechanics, it is __________ that students are initially perplexed by its concepts.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A. predictable",
+            "B. reassuring",
+            "C. unusual",
+            "D. questionable",
+            "E. spontaneous"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "Because the subject is complex, students’ initial perplexity is to be expected—i.e., 'predictable'."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite the late hour, the room was filled with a __________ excitement, as the team anticipated the results of the experiment.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A. palpable",
+            "B. indifferent",
+            "C. muted",
+            "D. retrospective",
+            "E. lethargic"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Palpable' (tangible, intense) matches the build-up of anticipation."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The analyst was __________ in her practice; she consistently reviewed her conclusions for accuracy before publishing.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A. hasty",
+            "B. diligent",
+            "C. erratic",
+            "D. negligent",
+            "E. disorganized"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "Consistent review for accuracy signals diligence."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "While the two employees displayed similar levels of expertise, their __________ were markedly different; one was methodical and the other impulsive.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A. aspirations",
+            "B. punctuality",
+            "C. demeanors",
+            "D. priorities",
+            "E. temperaments"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The contrast 'methodical vs. impulsive' points to differing temperaments."
+        },
+        {
+          "id": "v11",
+          "type": "single",
+          "stimulus": "The scientist's theory, once considered __________, is now accepted as a foundational principle in the field.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. revolutionary",
+            "B. inconsequential",
+            "C. preposterous",
+            "D. visionary",
+            "E. imperative"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "'Revolutionary' then 'foundational' is a natural progression of acceptance."
+        },
+        {
+          "id": "v12",
+          "type": "single",
+          "stimulus": "The researcher's approach was praised for being both __________ and innovative.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. methodical",
+            "B. unorthodox",
+            "C. rigorous",
+            "D. conventional",
+            "E. meticulous"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "'Methodical' pairs naturally with 'innovative' to describe a praised approach."
+        },
+        {
+          "id": "v13",
+          "type": "single",
+          "stimulus": "Her arguments were so well-articulated and __________ that even her staunchest opponents were compelled to consider her point of view.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. perplexing",
+            "B. cogent",
+            "C. eloquent",
+            "D. indecipherable",
+            "E. persuasive"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "'Cogent' captures compelling, well-reasoned arguments."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Though typically high on rhetoric, the speech was surprisingly __________, providing facts that audiences found both new and insightful.",
+          "question": "Select two words that complete the sentence and produce equivalent statements.",
+          "options": [
+            "A. informative",
+            "B. grandiloquent",
+            "C. factual",
+            "D. verbose",
+            "E. enlightening"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'informative' and 'enlightening' indicate substantive, insight-providing content."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite their financial instability, the couple maintained a __________ taste in interior design that gave their home an air of elegance.",
+          "question": "Select two words that complete the sentence and produce equivalent statements.",
+          "options": [
+            "A. constrained",
+            "B. refined",
+            "C. lavish",
+            "D. tasteful",
+            "E. economical"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Refined' and 'tasteful' both suggest elegant, discerning style."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If a rectangle has a perimeter of 24 units and the length is twice the width, what is the length?",
+          "question": "Select the correct answer.",
+          "options": [
+            "A. 4",
+            "B. 6",
+            "C. 8",
+            "D. 9",
+            "E. 12"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let width = x, length = 2x. 2(x + 2x) = 24 ⇒ 6x = 24 ⇒ x = 4 ⇒ length = 8."
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "stimulus": "Consider the equation 3x + 2y = 12.",
+          "question": "Which of the following (x, y) pairs satisfy this equation? Select all that apply.",
+          "options": [
+            "A. (2,3)",
+            "B. (0,6)",
+            "C. (4,0)",
+            "D. (3,3)",
+            "E. (1,1)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "(2,3): 6+6=12 ✓; (0,6): 0+12=12 ✓; (4,0): 12+0=12 ✓; (3,3): 9+6=15 ✗; (1,1): 3+2=5 ✗."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A car travels 150 miles in 3 hours and then 200 miles in 4 hours. What is the average speed of the car for the entire journey?",
+          "question": "Select the correct answer.",
+          "options": [
+            "A. 45 mph",
+            "B. 50 mph",
+            "C. 55 mph",
+            "D. 60 mph",
+            "E. 65 mph"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Total distance 350 miles, total time 7 hours → average speed 350/7 = 50 mph."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "The equation x^2 - 4x = 8 is given.",
+          "question": "Which values of x satisfy the equation? Select all that apply.",
+          "options": [
+            "A. -2",
+            "B. 2",
+            "C. 4",
+            "D. 6",
+            "E. 8"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "Rewriting: x^2 - 4x - 8 = 0 → x = 2 ± 2√3 ≈ -1.464, 5.464, none of which match A–E."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "A bag contains 3 red balls, 4 green balls, and 5 blue balls.",
+          "question": "If two balls are drawn at random without replacement, what are the possible combinations for the colors of these balls? Select all that apply.",
+          "options": [
+            "A. Both red",
+            "B. One red and one green",
+            "C. Both blue",
+            "D. One green and one blue",
+            "E. One red and one blue"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "All listed color pairs can occur (RR, RG, RB, GB, BB). 'GG' is also possible but not listed."
+        },
+        {
+          "id": "q6",
+          "type": "quant_compare",
+          "stimulus": "Let x be a positive number.",
+          "question": "Quantity A: x/3 + 1. Quantity B: 1/x + 3.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Set 1/x + 3 = x/3 + 1 ⇒ 1/x + 2 = x/3. Multiply by 3x: 3 + 6x = x^2 ⇒ x = 3 ± 2√3 (take +). For 0 < x < 3+2√3, B > A; for larger x, A > B. Relationship cannot be determined."
+        },
+        {
+          "id": "q7",
+          "type": "numeric",
+          "stimulus": "A triangle has sides of lengths 7, 24, and 25. Verify if this is a right triangle and determine its area.",
+          "question": "Enter the area of the triangle.",
+          "correct": 84,
+          "difficulty": "medium",
+          "explanation": "7^2 + 24^2 = 25^2 → right triangle. Area = (1/2)·7·24 = 84."
+        },
+        {
+          "id": "q8",
+          "type": "quant_compare",
+          "stimulus": "Let z be an integer such that z is even and greater than 4.",
+          "question": "Quantity A: z + 3. Quantity B: 2z.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "For any even z > 4, 2z − (z + 3) = z − 3 > 1, so Quantity B > Quantity A."
+        },
+        {
+          "id": "q9",
+          "type": "single",
+          "stimulus": "The population of a town increased by 30% to 78,000 in 2020. What was the population in 2019?",
+          "question": "Select the correct answer.",
+          "options": [
+            "A. 60,000",
+            "B. 65,000",
+            "C. 70,000",
+            "D. 72,000",
+            "E. 75,000"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "x × 1.3 = 78,000 ⇒ x = 60,000."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Solve for x: x^2 - 5x + 6 = 0. Choose all values that satisfy the equation.",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 1",
+            "B. 2",
+            "C. 3",
+            "D. 4",
+            "E. 6"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "(x − 2)(x − 3) = 0 ⇒ x = 2 or x = 3."
+        },
+        {
+          "id": "q11",
+          "type": "numeric",
+          "stimulus": "A cylinder has a radius of 3 and a height of 4. What is its volume? (Use π ≈ 3.14.)",
+          "question": "Enter the volume of the cylinder.",
+          "correct": 113.04,
+          "difficulty": "medium",
+          "explanation": "V = πr^2h = 3.14 × 9 × 4 = 113.04."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: (2^3)^2. Quantity B: 2^(3*2).",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "(a^m)^n = a^{mn} ⇒ both quantities equal 2^6."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "The expression 3x^2 - 3(x-1)^2 is given.",
+          "question": "Simplify the expression and find its value when x = 2.",
+          "correct": 9,
+          "difficulty": "hard",
+          "explanation": "3x^2 - 3(x^2 - 2x + 1) = 3x^2 - 3x^2 + 6x - 3 = 6x - 3 ⇒ at x=2 gives 9."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "An investment of $500 grows to $615 over three years. What was the average annual percentage increase?",
+          "question": "Enter the average annual percentage increase.",
+          "correct": 7.2,
+          "difficulty": "hard",
+          "explanation": "615/500 = 1.23. Solve (1 + r)^3 = 1.23 ⇒ r ≈ 1.23^(1/3) − 1 ≈ 0.072 = 7.2%."
+        },
+        {
+          "id": "q15",
+          "type": "multi",
+          "stimulus": "Consider the quadratic equation x^2 + 2px + q = 0, where p and q are constants.",
+          "question": "When the roots of the equation are equal, which of the following are true? Select all that apply.",
+          "options": [
+            "A. p^2 = q",
+            "B. Discriminant = 0",
+            "C. Sum of roots = -2p",
+            "D. q = p^2",
+            "E. Roots are 0"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Equal roots ⇒ Δ = (2p)^2 − 4q = 0 ⇒ q = p^2. Sum of roots = −(2p)/1 = −2p. The double root is −p, not necessarily 0."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "To what extent should individuals follow public opinions when making important personal decisions?"
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a newsletter for a major consumer electronics company: 'The introduction of our new line of smart home devices was followed by a decline in the profits from our traditional electronic products. To improve overall profits, we should discontinue our current line of smart home devices.' Discuss how well reasoned you find this argument. Identify some of the considerations that could strengthen or weaken the argument."
+        }
+      ]
+    }
+  }
+}

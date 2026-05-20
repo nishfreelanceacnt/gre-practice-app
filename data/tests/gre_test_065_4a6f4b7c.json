@@ -1,0 +1,545 @@
+{
+  "exam": "GRE",
+  "version_id": "8d0bfd95-913a-4be8-9bb6-d7eeccf25c53",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "arithmetic",
+      "data interpretation",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 3
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In the field of cognitive psychology, researchers have been increasingly interested in the role of emotion in shaping our decision-making processes. Some studies have suggested that emotions like fear and happiness can directly influence the choices we make by affecting the way we evaluate potential outcomes.",
+          "question": "What does the passage primarily discuss?",
+          "options": [
+            "A. The influence of emotions on decision-making processes",
+            "B. Methods cognitive psychologists use to measure intelligence",
+            "C. The biological mechanisms that generate fear and happiness",
+            "D. Why emotions should be removed from all evaluations"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage focuses on how emotions affect how we evaluate outcomes and thus the choices we make."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The introduction of invasive species to a new habitat can drastically alter the ecosystem. In many cases, these species outcompete native species for resources, leading to a decline or extinction of native species.",
+          "question": "Which of the following can be inferred from the passage?",
+          "options": [
+            "A. Invasive species usually fail to establish in new habitats.",
+            "B. By outcompeting natives for resources, invasive species can cause native declines or extinctions.",
+            "C. Native species quickly adapt and always recover from competition.",
+            "D. Predators typically prevent invasive species from spreading."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly links outcompetition by invasive species to native decline or extinction."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Historians have long debated the primary reasons for the collapse of ancient civilizations. Some argue that environmental changes played a crucial role, while others point to economic factors or military conflict.",
+          "question": "What is the main focus of the debate mentioned in the passage?",
+          "options": [
+            "A. Preferred archaeological excavation techniques",
+            "B. The exact timeline for the rise of ancient civilizations",
+            "C. The primary causes of the collapse of ancient civilizations",
+            "D. The impact of modern warfare on ancient ruins"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The debate is about which factors—environmental, economic, or military—primarily caused collapses."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Quantum computing is still in its infancy, but its potential applications could revolutionize fields ranging from cryptography to artificial intelligence.",
+          "question": "According to the passage, how could quantum computing affect the future?",
+          "options": [
+            "A. It will make classical computers obsolete next year.",
+            "B. It will have no practical impact beyond physics labs.",
+            "C. It will only improve weather forecasting.",
+            "D. It could revolutionize fields such as cryptography and artificial intelligence."
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage states that quantum computing could revolutionize multiple fields."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Despite numerous efforts to reduce greenhouse gas emissions, global temperatures continue to rise, prompting scientists to explore geoengineering as a possible solution to combat climate change.",
+          "question": "What is the primary concern addressed in the passage?",
+          "options": [
+            "A. Ongoing temperature rises despite emissions-reduction efforts and consideration of geoengineering as a response",
+            "B. The health effects of urban air pollution on children",
+            "C. The cost-effectiveness of solar panels compared to wind turbines",
+            "D. The political challenges of international climate treaties"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "The passage centers on rising temperatures and the exploration of geoengineering to address them."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the memoir was praised for its eloquence, some critics found its content to be decidedly ______, lacking the depth and insight of the author's earlier works.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) banal",
+            "B) profound",
+            "C) intriguing",
+            "D) nonchalant",
+            "E) convoluted"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Banal' means trite or unoriginal, fitting the contrast with eloquent style but shallow content."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite his reputation as an honest man, the politician's recent actions were considered ______ by both his colleagues and the public.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) commendable",
+            "B) dubious",
+            "C) laudable",
+            "D) trustworthy",
+            "E) ingenuous"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Dubious' captures the skepticism about his recent actions."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist's groundbreaking research was both innovative and highly ______, setting a new standard in the field.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) controversial",
+            "B) derivative",
+            "C) influential",
+            "D) negligible",
+            "E) archaic"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "If it set a new standard, it was influential."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "In fostering a culture of ______, the startup encouraged employees to propose ideas without fear of criticism or reprisal.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) innovation",
+            "B) conformity",
+            "C) stagnation",
+            "D) hierarchy",
+            "E) secrecy"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "An idea-friendly culture is one of innovation."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The novel's protagonist is nothing if not ______; she continuously grapples with complex issues as she seeks enlightenment.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) superficial",
+            "B) thoughtful",
+            "C) oblivious",
+            "D) apathetic",
+            "E) naive"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Grappling with complex issues indicates thoughtfulness."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the job candidate was _______, his lack of previous experience made him a risky hire.",
+          "question": "Select the two words that complete the sentence to give similar meanings.",
+          "options": [
+            "A) adept",
+            "B) unproven",
+            "C) inexperienced",
+            "D) qualified",
+            "E) impressive"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'unproven' and 'inexperienced' communicate limited experience; the sentence remains coherent (if tautological) with either."
+        },
+        {
+          "id": "v12",
+          "type": "single",
+          "stimulus": "The author wrote with an ______ style, allowing readers to become deeply engrossed in the narrative's unfolding.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) engaging",
+            "B) disengaged",
+            "C) captivating",
+            "D) tedious",
+            "E) monotonous"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The article 'an' requires a vowel sound; 'engaging' also matches the meaning of drawing readers in. ('Captivating' would fit semantically but not grammatically: 'an captivating' is incorrect.)"
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Her art was as ______ as it was groundbreaking, challenging her audience to reconsider their perceptions.",
+          "question": "Select the two words that complete the sentence to give similar meanings.",
+          "options": [
+            "A) disruptive",
+            "B) conventional",
+            "C) provocative",
+            "D) unremarkable",
+            "E) inciting"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Provocative' and 'inciting' both convey stirring or challenging the audience."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The ______ theory proposed by the scientist was eventually accepted due to compelling evidence.",
+          "question": "Select the two words that complete the sentence to give similar meanings.",
+          "options": [
+            "A) radical",
+            "B) conventional",
+            "C) orthodox",
+            "D) innovative",
+            "E) groundbreaking"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Radical' and 'groundbreaking' both indicate a theory that departs from the norm."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "His decision to forego a conventional career path was viewed as both ______ and innovative by his peers.",
+          "question": "Select the two words that complete the sentence to give similar meanings.",
+          "options": [
+            "A) traditional",
+            "B) unorthodox",
+            "C) standard",
+            "D) risky",
+            "E) radical"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Unorthodox' and 'radical' both suggest deviation from the norm."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "Peter has $120. He spent 30% of it on a gift. How much money does Peter have left?",
+          "question": "What is the amount of money left with Peter?",
+          "options": [
+            "A) $36",
+            "B) $42",
+            "C) $84",
+            "D) $96",
+            "E) $108"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "He spent 0.30 × 120 = 36; remaining: 120 − 36 = 84."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 8 units and a width of 3 units.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "A) 11",
+            "B) 24",
+            "C) 26",
+            "D) 32",
+            "E) 48"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Area = 8 × 3 = 24."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The average of five consecutive integers is 16.",
+          "question": "What is the largest of these integers?",
+          "options": [
+            "A) 16",
+            "B) 17",
+            "C) 18",
+            "D) 19",
+            "E) 20"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let them be x−2, x−1, x, x+1, x+2 ⇒ x = 16 ⇒ largest x+2 = 18."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A tank is 3/4 full and holds 600 gallons of water when full.",
+          "question": "How much water is in the tank?",
+          "options": [
+            "A) 150 gallons",
+            "B) 300 gallons",
+            "C) 450 gallons",
+            "D) 500 gallons",
+            "E) 600 gallons"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "3/4 × 600 = 450."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A car travels 60 miles in 1.5 hours.",
+          "question": "What is the average speed of the car in miles per hour?",
+          "options": [
+            "A) 30",
+            "B) 40",
+            "C) 45",
+            "D) 50",
+            "E) 60"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Speed = 60 ÷ 1.5 = 40 mph."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "If the sequence is defined by a₁ = 2 and aₙ = aₙ₋₁ + 3 for n > 1.",
+          "question": "Which of the following values are in the sequence?",
+          "options": [
+            "A) 5",
+            "B) 8",
+            "C) 14",
+            "D) 20",
+            "E) 22"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Sequence: 2, 5, 8, 11, 14, 17, 20, … ⇒ 5, 8, 14, 20 are in; 22 is not."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Consider the function f(x) = x² - 4x + 3.",
+          "question": "For which values of x does f(x) = 0?",
+          "options": [
+            "A) 1",
+            "B) 2",
+            "C) 3",
+            "D) 4",
+            "E) 5"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Factor: (x − 1)(x − 3) = 0 ⇒ x = 1 or x = 3."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A spinner is divided into 8 equal sections, numbered consecutively from 1 to 8.",
+          "question": "What are the possible outcomes if the spinner lands on a prime number?",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 7"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Primes in {1,…,8} are 2, 3, 5, 7."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Consider a pentagon with sides measuring 3, 4, 5, 6, and x.",
+          "question": "Which are possible values of x given the polygon inequality?",
+          "options": [
+            "A) 2",
+            "B) 7",
+            "C) 8",
+            "D) 9",
+            "E) 10"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Longest side must be < sum of other four: x < 3+4+5+6 = 18. All listed positive values satisfy x < 18."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "The sum of the interior angles of a polygon is 1260 degrees.",
+          "question": "Which can be the number of sides of the polygon?",
+          "options": [
+            "A) 8",
+            "B) 9",
+            "C) 10",
+            "D) 11",
+            "E) 12"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "(n − 2) × 180 = 1260 ⇒ n − 2 = 7 ⇒ n = 9."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 8 raised to the power 3 \nQuantity B: 2 raised to the power 9",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "8^3 = 512; 2^9 = 512 ⇒ equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 3x - 4, when x = 5 \nQuantity B: 2x + 1, when x = 5",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "A = 3(5) − 4 = 11; B = 2(5) + 1 = 11 ⇒ equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The perimeter of a square with sides of length 4 \nQuantity B: The circumference of a circle with radius 2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Perimeter = 16; circumference = 4π ≈ 12.57 ⇒ A > B."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Solve the inequality 5x - 3 < 2x + 6.",
+          "question": "What is the maximum integer solution for x?",
+          "correct": 2,
+          "difficulty": "medium",
+          "explanation": "5x − 3 < 2x + 6 ⇒ 3x < 9 ⇒ x < 3. Largest integer satisfying this is 2."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A bag contains 3 white balls and 7 black balls.",
+          "question": "If a ball is randomly selected, what is the probability that it is black?",
+          "correct": 0.7,
+          "difficulty": "easy",
+          "explanation": "P(black) = 7/(3+7) = 7/10 = 0.7."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In some societies, students are encouraged to question everything, especially their own beliefs and values. Discuss the extent to which you agree or disagree with this practice, ensuring to consider the potential benefits and drawbacks."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the CEO of XYZ Corporation: 'After reviewing the recent customer satisfaction surveys, it is clear that our clients are increasingly dissatisfied with our customer service. To rectify this situation, we should reduce our service response time by 50%. Doing so will undoubtedly increase customer satisfaction levels.' Discuss how well-reasoned you find this plan. In your discussion, be sure to analyze the line of reasoning and use of evidence in the argument."
+        }
+      ]
+    }
+  }
+}

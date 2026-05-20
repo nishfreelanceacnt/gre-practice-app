@@ -1,0 +1,535 @@
+{
+  "exam": "GRE",
+  "version_id": "58121655-b4ad-48c8-a8b8-98d0f97650b6",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "text completion",
+      "sentence equivalence",
+      "writing"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, the rapid development of technology has led to significant changes in the way people communicate. Various online platforms have emerged, allowing for real-time communication across the globe. However, these advancements have also raised concerns about privacy and data security. While some argue that these platforms enhance connectivity, others believe they pose serious risks to personal information.",
+          "question": "What is the main issue discussed in the passage?",
+          "options": [
+            "A) The benefits of real-time communication",
+            "B) Privacy and data security concerns",
+            "C) The global impact of technology",
+            "D) The development of online platforms"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage primarily discusses the concerns about privacy and data security that have arisen due to the advancement of communication technologies."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The biodiversity of the Amazon rainforest is unparalleled, housing roughly 10% of the world's known species. This rich diversity is due, in part, to the forest's vast area and its range of microclimates, which create numerous habitats. Unfortunately, deforestation poses a significant threat to this unique ecosystem. Efforts to curb deforestation, such as sustainable logging and reforestation, are critical to preserving biodiversity.",
+          "question": "Which of the following is a proposed method to address deforestation in the Amazon?",
+          "options": [
+            "A) Expanding agricultural lands",
+            "B) Reforestation",
+            "C) Urban development",
+            "D) Genetic modification"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage mentions reforestation as a method to address deforestation, emphasizing sustainable practices to preserve biodiversity."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Economic inequality has been growing in several parts of the world, with the gap between the wealthy and the poor widening considerably. Policymakers argue that economic policies must shift focus toward equitable distribution of resources to ensure long-term stability. While tax incentives for the wealthy are often criticized for exacerbating inequality, investment in education and healthcare is seen as a potential solution.",
+          "question": "Based on the passage, which action is viewed as a potential solution to economic inequality?",
+          "options": [
+            "A) Tax incentives for the wealthy",
+            "B) Investment in education and healthcare",
+            "C) Increasing fiscal debt",
+            "D) Promoting consumer spending"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that investment in education and healthcare could help address economic inequality, unlike tax incentives for the wealthy, which are criticized."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The practice of mindfulness meditation has gained popularity in recent years as a tool for improving mental health. Research indicates that regular meditation can lead to reduced anxiety, decreased depression, and improved attention span. These benefits are thought to result from meditation's ability to promote relaxation and increase awareness of present experiences, which can alter neural pathways and improve brain function.",
+          "question": "What is one benefit of mindfulness meditation mentioned in the passage?",
+          "options": [
+            "A) Increased wealth",
+            "B) Improved attention span",
+            "C) Enhanced physical strength",
+            "D) Higher IQ"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage mentions improved attention span as one of the benefits of mindfulness meditation, alongside reduced anxiety and depression."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The discovery of antibiotics revolutionized modern medicine, dramatically reducing deaths from bacterial infections. However, the overuse of antibiotics has led to the emergence of resistant strains of bacteria. Scientists emphasize the importance of developing new antibiotics and adopting more controlled use to combat this growing threat.",
+          "question": "What problem is associated with the overuse of antibiotics?",
+          "options": [
+            "A) Increased costs of healthcare",
+            "B) Emergence of resistant bacteria",
+            "C) Reduced effectiveness of vaccines",
+            "D) Rise in viral infections"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage highlights the emergence of resistant strains of bacteria as a direct problem arising from the overuse of antibiotics."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite its vast resources and diverse environments, the country's — of infrastructure has hindered its development, leaving many areas (i) — and exacerbating economic disparities.",
+          "question": "Complete the sentence.",
+          "options": [
+            "A) proliferation",
+            "B) dearth",
+            "C) excess",
+            "D) stagnant",
+            "E) flourishing"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "First blank: 'dearth' (B) fits 'the country's dearth of infrastructure'. Second blank: 'stagnant' (D) yields 'leaving many areas stagnant and exacerbating economic disparities'."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The politician’s speech was filled with —, leaving many in the audience unsure of what policies were actually being proposed.",
+          "question": "Complete the sentence.",
+          "options": [
+            "A) ambiguity",
+            "B) clarity",
+            "C) precision",
+            "D) conviction",
+            "E) confidence"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "Ambiguity is the appropriate choice as it aligns with the audience being unsure of what policies were proposed."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The novel's protagonist is initially a — character, driven by self-interest; however, as the story progresses, his motivations become more altruistic.",
+          "question": "Complete the sentence.",
+          "options": [
+            "A) benevolent",
+            "B) enigmatic",
+            "C) selfish",
+            "D) charitable",
+            "E) influential"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The phrase “driven by self-interest” indicates that “selfish” is the correct choice as the protagonist's initial trait."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Although the new policy was intended to — tensions, it actually increased animosity between the groups.",
+          "question": "Complete the sentence.",
+          "options": [
+            "A) exacerbate",
+            "B) mollify",
+            "C) mislead",
+            "D) clarify",
+            "E) abolish"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The policy was intended to ease tensions; 'mollify' means to soothe or placate. However, it actually increased animosity, which creates the intended contrast with 'although'."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The artist's work is often described as — because it challenges traditional notions of beauty and form.",
+          "question": "Complete the sentence.",
+          "options": [
+            "A) conventional",
+            "B) avant-garde",
+            "C) mundane",
+            "D) pastoral",
+            "E) conservative"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Avant-garde describes art that challenges traditional notions, fitting the description given."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The renovations to the old town hall were —, transforming a deteriorating structure into a modern landmark.",
+          "question": "Select the two choices that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) superficial",
+            "B) substantial",
+            "C) negligible",
+            "D) significant",
+            "E) colorful"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Substantial and significant both convey the transformative nature of the renovations, fitting the context given."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist’s hypothesis, once dismissed as —, is now considered revolutionary after recent experiments confirmed its validity.",
+          "question": "Select the two choices that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) groundbreaking",
+            "B) preposterous",
+            "C) implausible",
+            "D) rudimentary",
+            "E) visionary"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Preposterous and implausible both mean unlikely or not to be believed, which aligns with the hypothesis initially being dismissed."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The new chief executive officer's approach was so — that it completely altered the trajectory of the once-failing company.",
+          "question": "Select the two choices that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) transformative",
+            "B) innovative",
+            "C) cumbersome",
+            "D) archaic",
+            "E) indifferent"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Transformative and innovative both imply a significant change, fitting the context of altering the company's trajectory."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Once known for his — character, Geoff surprised everyone when he spoke out against the injustice, revealing a previously unseen boldness.",
+          "question": "Select the two choices that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) shy",
+            "B) timid",
+            "C) brash",
+            "D) fearless",
+            "E) assertive"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'shy' and 'timid' describe a reserved character, so his public stand was surprising."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The gourmet meal was not only —, but also aesthetically pleasing, delighting all the senses.",
+          "question": "Select the two choices that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) edible",
+            "B) savory",
+            "C) delectable",
+            "D) tasteless",
+            "E) gourmet"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Savory and delectable both imply a highly enjoyable taste experience, which matches the description of the gourmet meal."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "Solve for x.",
+          "question": "If 2x + 3 = 11, what is the value of x?",
+          "options": [
+            "A) 4",
+            "B) 5",
+            "C) 6",
+            "D) 7",
+            "E) 8"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Subtract 3 from both sides to get 2x = 8. Divide both sides by 2 to find x = 4."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "Consider the quadratic equation.",
+          "question": "What is the product of the roots of the equation x^2 - 4x - 5 = 0?",
+          "options": [
+            "A) -5",
+            "B) 5",
+            "C) -9",
+            "D) 4",
+            "E) -4"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "For a quadratic equation in the form ax^2 + bx + c = 0, the product of the roots is c/a. Here, it is -5/1 = -5."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "Look at the following arithmetic sequence.",
+          "question": "What is the 5th term in the arithmetic sequence where the first term is 3 and the common difference is 4?",
+          "options": [
+            "A) 11",
+            "B) 15",
+            "C) 19",
+            "D) 23",
+            "E) 27"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The nth term of an arithmetic sequence is given by a_n = a_1 + (n-1)d. For the 5th term: 3 + (5-1)4 = 3 + 16 = 19."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A standardized test report.",
+          "question": "In a class of 30 students, 12 students passed a test. What is the percentage of students who did not pass?",
+          "options": [
+            "A) 40%",
+            "B) 50%",
+            "C) 60%",
+            "D) 70%",
+            "E) 80%"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "18 students did not pass. Thus, the percentage of students who did not pass is (18/30)*100% = 60%."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A regular pentagon has side length 6.",
+          "question": "What is the perimeter of the pentagon?",
+          "options": [
+            "A) 12",
+            "B) 18",
+            "C) 24",
+            "D) 30",
+            "E) 36"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "A regular pentagon has 5 equal sides. Perimeter = 5 * side length = 5 * 6 = 30."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the set of numbers: {1, 2, 3, 4, 5, 6}.",
+          "question": "Which of the following sets include all even numbers from the given set?",
+          "options": [
+            "A) {1, 2, 3}",
+            "B) {2, 4}",
+            "C) {1, 3, 5}",
+            "D) {2, 4, 6}"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The even numbers from {1,2,3,4,5,6} are {2,4,6}. A correct selection must include all of these; only D does."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Quadrilateral ABCD",
+          "question": "Which of the following can describe the properties of a parallelogram?",
+          "options": [
+            "A) Opposite sides are equal",
+            "B) One pair of sides is parallel",
+            "C) Opposite angles are equal",
+            "D) Diagonals bisect each other"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "In a parallelogram, opposite sides are equal, opposite angles are equal, and diagonals bisect each other."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Analyze the function.",
+          "question": "Which of the following are properties of the function y = x^2 - 3x + 2?",
+          "options": [
+            "A) It has a minimum point",
+            "B) It opens upwards",
+            "C) The axis of symmetry is x = 1.5",
+            "D) It passes through the origin"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The parabola y = x^2 - 3x + 2 opens upwards, has a minimum point, and its axis of symmetry is x = 1.5; it does not pass through the origin."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "The polygon has internal angles.",
+          "question": "Which properties apply to the internal angles of a regular hexagon?",
+          "options": [
+            "A) Each angle is 60 degrees",
+            "B) The sum of angles is 720 degrees",
+            "C) Each angle is 120 degrees",
+            "D) The sum of angles is 540 degrees"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "A regular hexagon has internal angles of 120 degrees each and the sum of angles is 720 degrees (4*180)."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Consider the recent survey results.",
+          "question": "A survey was conducted for preferred cuisines. Which statements can be correct conclusions?",
+          "options": [
+            "A) 20% prefer Italian",
+            "B) Indian cuisine ranks first",
+            "C) Mexican is the least preferred",
+            "D) Chinese and Italian are equally preferred"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "Cannot determine correct conclusions from the given information; no data on preferences is provided."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "x is a positive number.",
+          "question": "Quantity A: 2x + 3\nQuantity B: 3x + 2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Difference (3x+2) - (2x+3) = x - 1. For 0 < x < 1, A > B; for x = 1, A = B; for x > 1, B > A. So the comparison cannot be determined from x > 0 alone."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "n is an even integer.",
+          "question": "Quantity A: n^2\nQuantity B: 2n",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "For n = 0 or n = 2, the quantities are equal. For every other even integer (including negatives), n^2 > 2n. Because the relationship varies between equality and A being greater, it cannot be determined."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Suppose x = y + 1.",
+          "question": "Quantity A: x^2\nQuantity B: y^2 + 2y + 1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Expanding (y+1)^2 results in y^2 + 2y + 1, showing both quantities are equal."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Calculate the following.",
+          "question": "If 5y - 4 = 16, what is the value of y?",
+          "correct": 4,
+          "difficulty": "easy",
+          "explanation": "Add 4 to both sides to get 5y = 20. Divide by 5 to solve y = 4."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Let p be an integer.",
+          "question": "If 3p + 6 = 21, find p.",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "Subtract 6 from both sides to obtain 3p = 15, then divide by 3 to solve p = 5."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to dissuade students from pursuing fields of study in which they are unlikely to succeed. Discuss the extent to which you agree or disagree with this statement. Provide reasons and examples to support your opinion."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the owner of a chain of restaurants: \"In cities where we have opened new branch locations, sales at existing locations have gone down. To remedy this, we should discontinue plans to open more branches and focus on improving service and marketing at our existing locations.\" Discuss how well reasoned you find this argument. Point out any questionable assumptions or logical flaws. Provide reasons and examples to support your opinion."
+        }
+      ]
+    }
+  }
+}

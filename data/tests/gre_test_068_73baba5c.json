@@ -1,0 +1,531 @@
+{
+  "exam": "GRE",
+  "version_id": "8353ab7a-0ab4-45a7-849b-552af6f3be87",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "text completion",
+      "sentence equivalence",
+      "data interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Researchers have long debated the origins of human language. While some argue that language developed as a tool for social interaction, others maintain it was primarily an instrument for survival. Recent discoveries in neuroscience support the latter view, indicating that the brain regions responsible for language also play roles in managing physical actions and responses.",
+          "question": "What is the main point of the passage?",
+          "options": [
+            "A) Language was developed primarily for social interaction.",
+            "B) Origins of human language are unresolved.",
+            "C) Recent studies suggest language is linked to physical survival.",
+            "D) Neuroscience proves social origins of language."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that recent discoveries in neuroscience support the notion that language was primarily an instrument for survival, as the brain regions for language manage physical actions."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In the competitive corporate world, professional qualifications alone do not guarantee success. Emotional intelligence and the ability to adapt rapidly to changing environments are increasingly valuable attributes. Indeed, many successful leaders attribute their achievements to their capacity to understand and manage the emotions of themselves and others.",
+          "question": "Which of the following can be inferred from the passage?",
+          "options": [
+            "A) Emotional intelligence is less important than professional qualifications.",
+            "B) Rapid environmental change requires more technical skills.",
+            "C) Leaders without emotional intelligence are often unsuccessful.",
+            "D) Success in corporate world relies solely on technical expertise."
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The passage emphasizes the importance of emotional intelligence in achieving success in the corporate world, implying leaders lacking this quality may find it challenging to succeed."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The industrial revolution brought about profound social changes, dramatically altering the way people lived and worked. Urbanization is one of its most significant impacts, leading to the growth of cities. However, this rapid city growth also resulted in various social challenges, such as overcrowding and poor sanitation.",
+          "question": "Which of the following best describes the purpose of the passage?",
+          "options": [
+            "A) To argue against urbanization.",
+            "B) To discuss the implications of the industrial revolution.",
+            "C) To highlight the benefits of city growth.",
+            "D) To detail technological advancements."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage discusses how the industrial revolution led to urbanization and its consequent challenges, rather than focusing solely on positive or negative aspects."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Traditional agriculture methods are heavily reliant on manual labor and typically yield low returns. Innovations in agricultural technology, such as genetically modified organisms and automated machinery, offer substantial improvements in efficiency and productivity, yet they also bring about ethical and environmental concerns that must be managed carefully.",
+          "question": "What concern does the passage raise about modern agricultural technologies?",
+          "options": [
+            "A) They completely replace traditional methods.",
+            "B) They are unethical and should be banned.",
+            "C) They present certain challenges that need careful management.",
+            "D) They are less efficient than thought."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "While acknowledging the improvements in efficiency brought by modern technologies, the passage highlights the importance of managing associated ethical and environmental issues."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "In literature, the concept of the antihero has become increasingly popular. Unlike traditional heroes, antiheroes possess flaws and have morally ambiguous characteristics. Yet, their complexity often makes them more relatable to audiences, reflecting real human experiences more accurately than idealized protagonists.",
+          "question": "The passage suggests that the rise of the antihero in literature is due to:",
+          "options": [
+            "A) A decline in moral values in society.",
+            "B) A need for more relatable and realistic characters.",
+            "C) Criticism of traditional hero narratives.",
+            "D) Increasing complexity in storytelling techniques."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that the relatable complexity of antiheroes makes them more appealing to audiences, as they reflect real human experiences more accurately."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite his reputation for ________, Edward was remarkably ________ when it came to administrative tasks, often neglecting to complete even the most necessary forms.",
+          "question": "Which words best complete the sentence?",
+          "options": [
+            "A) diligence...sloppy",
+            "B) laxity...meticulous",
+            "C) efficiency...inept",
+            "D) haste...effective",
+            "E) thoroughness...negligent"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Option E supplies both blanks: 'thoroughness...negligent', creating the needed contrast between reputation and behavior."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The scientist's ideas were considered revolutionary at the time because they ________ the widely accepted theories, proposing instead a framework that much better accounted for the recently discovered anomalies.",
+          "question": "Which word best completes the sentence?",
+          "options": [
+            "A) validated",
+            "B) refuted",
+            "C) discovered",
+            "D) capitulated",
+            "E) generalized"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence suggests that the scientist's ideas challenged and contradicted widely accepted theories, indicating 'refuted' as the correct choice."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Although initial reports of the political turmoil were somewhat ________, subsequent investigations revealed a situation far more dire and complex than originally depicted.",
+          "question": "Which word best completes the sentence?",
+          "options": [
+            "A) understated",
+            "B) unambiguous",
+            "C) inflammatory",
+            "D) comprehensive",
+            "E) exaggerated"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The term 'understated' fits as it contrasts with the more dire and complex reality found on deeper investigation."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Once known as a haven for the ________, the town has recently undergone a transformation, attracting a more affluent demographic and shedding its former identity.",
+          "question": "Which word best completes the sentence?",
+          "options": [
+            "A) sociable",
+            "B) indigent",
+            "C) privileged",
+            "D) affluent",
+            "E) adventurous"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence describes a shift in demographic from poorer to more affluent, making 'indigent', meaning poor, the best fit."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Much to the researchers' surprise, the new animal species demonstrated an unusual ________ to environmental changes, thriving in conditions that would typically prove fatal.",
+          "question": "Which word best completes the sentence?",
+          "options": [
+            "A) resistance",
+            "B) adaptation",
+            "C) susceptibility",
+            "D) adherence",
+            "E) obligation"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "Adaptation best completes the sentence; it conveys an ability to cope with environmental changes and thrive where others might fail."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The novel's protagonist is a ________ figure, at times charming and at other times insufferable, but always complex and engaging.",
+          "question": "Which two words best complete the sentence?",
+          "options": [
+            "A) polarizing",
+            "B) eclectic",
+            "C) enigmatic",
+            "D) divisive",
+            "E) consistent"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'polarizing' and 'divisive' indicate a figure that evokes strong, differing opinions, fitting the description of being complex and at times charming or insufferable."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite his humble beginnings, the artist's ________ talent was undeniable, eventually earning him widespread acclaim from critics and the public alike.",
+          "question": "Which two words best complete the sentence?",
+          "options": [
+            "A) prodigious",
+            "B) negligible",
+            "C) remarkable",
+            "D) moderate",
+            "E) obscure"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Prodigious' and 'remarkable' both convey the sense of an outstanding ability that would lead to widespread acclaim."
+        },
+        {
+          "id": "v13",
+          "type": "single",
+          "stimulus": "The professor’s lecture was so ________ that many students found themselves struggling to stay awake, lamenting the lack of engagement and stimulation.",
+          "question": "Which word best completes the sentence?",
+          "options": [
+            "A) energizing",
+            "B) tedious",
+            "C) exhilarating",
+            "D) somnolent",
+            "E) invigorating"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "With one blank, this is a single-answer item. 'Tedious' best completes the sentence, describing a boring lecture that leads students to struggle to stay awake."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "While the critic praised the film for its daring theme, she also noted its ________ nature, which could potentially alienate viewers expecting traditional storytelling.",
+          "question": "Which two words best complete the sentence?",
+          "options": [
+            "A) radical",
+            "B) conventional",
+            "C) avant-garde",
+            "D) pedestrian",
+            "E) innovative"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Radical' and 'avant-garde' both suggest an unconventional and groundbreaking approach that might be alienating for some audiences."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Jane was ________ in her decision-making process, deliberately weighing each option before reaching a conclusion.",
+          "question": "Which two words best complete the sentence?",
+          "options": [
+            "A) hasty",
+            "B) impulsive",
+            "C) deliberate",
+            "D) thoughtful",
+            "E) reckless"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'deliberate' and 'thoughtful' describe a careful and considered decision-making process, in contrast to being impulsive or hasty."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x + y = 10 and x - y = 4, what is the value of x?",
+          "question": "Select the correct value of x.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 6",
+            "D) 7",
+            "E) 8"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Adding equations gives 2x = 14 -> x = 7; thus the correct option is D."
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "stimulus": "A store sells packages of pens. A small package contains 5 pens, and a large package contains 12 pens. John buys a total of 37 pens. Which of the following combinations of small and large packages could John have bought?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 1 small, 3 large",
+            "B) 2 small, 2 large",
+            "C) 5 small, 1 large",
+            "D) 3 small, 3 large",
+            "E) 0 small, 5 large"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Solve 5s + 12l = 37 with nonnegative integers. The only solution is s = 5, l = 1 (option C)."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The manager orders 60 pens for the office. If each box contains 8 pens, what is the minimum number of boxes the manager needs to order to have enough pens?",
+          "question": "Select the minimum number of boxes.",
+          "options": [
+            "A) 6",
+            "B) 7",
+            "C) 8",
+            "D) 9",
+            "E) 10"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "60 ÷ 8 = 7.5, so at least 8 boxes are needed."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "A rectangle's length is twice its width. If its perimeter is 48 units, what could be the dimensions of the rectangle?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) Length = 12, Width = 6",
+            "B) Length = 16, Width = 8",
+            "C) Length = 14, Width = 7",
+            "D) Length = 10, Width = 5",
+            "E) Length = 8, Width = 4"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Let width = w and length = 2w. Perimeter = 2(2w + w) = 6w = 48, so w = 8 and length = 16. Only option B matches."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "If the sum of three consecutive even numbers is 54, what is the smallest of these numbers?",
+          "question": "Select the smallest number.",
+          "options": [
+            "A) 16",
+            "B) 17",
+            "C) 18",
+            "D) 20",
+            "E) 22"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Let the numbers be x, x+2, x+4. Then 3x + 6 = 54 → x = 16."
+        },
+        {
+          "id": "q6",
+          "type": "quant_compare",
+          "stimulus": "Rectangle W has a perimeter of 30 units. Rectangle X has a length that is twice its width. Both rectangles have the same area.",
+          "question": "Quantity A: Length of Rectangle W. Quantity B: Length of Rectangle X.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Let W have sides a and b with a + b = 15, so area ab. Let X have sides 2w and w, so area 2w^2. Setting ab = 2w^2, the lengths can compare either way. Example 1: W = 14×1 ⇒ area 14 ⇒ w = √7 ⇒ L_X = 2√7 ≈ 5.29, so L_W > L_X. Example 2: W = 7.5×7.5 ⇒ area 56.25 ⇒ w ≈ 5.303 ⇒ L_X ≈ 10.61, so L_X > L_W. Relationship cannot be determined."
+        },
+        {
+          "id": "q7",
+          "type": "numeric",
+          "stimulus": "Calculate the mean (average) of all odd numbers between 1 and 10.",
+          "question": "Enter the mean.",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "Odd numbers between 1 and 10 are 1, 3, 5, 7, 9. Mean = (1+3+5+7+9)/5 = 25/5 = 5."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are rational? Select all that apply.",
+          "question": "Select all that apply.",
+          "options": [
+            "A) √2",
+            "B) 0.5",
+            "C) π",
+            "D) 3/4",
+            "E) 0"
+          ],
+          "correct": [
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Rational numbers can be expressed as a/b with integers a and b≠0. 0.5 = 1/2, 3/4 is rational, and 0 = 0/1. √2 and π are irrational."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "Let x = 3.",
+          "question": "Quantity A: 3x. Quantity B: 10.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Quantity A = 3×3 = 9; Quantity B = 10; so B is greater."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "stimulus": "The volume of a cube is given by V = s³, where s is the side length. If the volume of a cube is 64 cubic units, what is the side length?",
+          "question": "Enter the side length.",
+          "correct": 4,
+          "difficulty": "easy",
+          "explanation": "s³ = 64 ⇒ s = 4."
+        },
+        {
+          "id": "q11",
+          "type": "multi",
+          "stimulus": "A basket contains 3 red, 4 blue, and 5 green balls. If two balls are chosen randomly without replacement, what are the possible colors of these balls?",
+          "question": "Select all that are possible.",
+          "options": [
+            "A) Red and Red",
+            "B) Blue and Green",
+            "C) Green and Red",
+            "D) Blue and Blue",
+            "E) Blue and Red"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Same-color pairs (RR, BB) and mixed pairs (RB/BR, RG/GR, BG/GB) can occur with the given counts; all listed pairs are possible."
+        },
+        {
+          "id": "q12",
+          "type": "single",
+          "stimulus": "If function f(x) is defined as f(x) = 2x + 3, find f(4).",
+          "question": "Select the correct value.",
+          "options": [
+            "A) 10",
+            "B) 11",
+            "C) 12",
+            "D) 13",
+            "E) 14"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "f(4) = 2(4) + 3 = 11."
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "stimulus": "A car travels 300 miles in 5 hours. What is the average speed of the car in miles per hour?",
+          "question": "Select the average speed.",
+          "options": [
+            "A) 50",
+            "B) 55",
+            "C) 60",
+            "D) 65",
+            "E) 70"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "300 ÷ 5 = 60 mph."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Find the greatest common divisor of 24 and 36.",
+          "question": "Enter the greatest common divisor.",
+          "correct": 12,
+          "difficulty": "medium",
+          "explanation": "Common divisors include 1,2,3,4,6,12; the greatest is 12."
+        },
+        {
+          "id": "q15",
+          "type": "quant_compare",
+          "stimulus": "Let a = 5⁴ and b = 2⁸.",
+          "question": "Quantity A: a. Quantity B: b.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "a = 625; b = 256; hence Quantity A is greater."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "To understand the most important characteristics of a society, one must study its major cities."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the director of a recreational facility: \"In order to increase attendance at our recreational facility, we should reduce admission fees during the summer months, when outdoor recreational opportunities are abundant.\" Discuss how well reasoned you find this argument."
+        }
+      ]
+    }
+  }
+}

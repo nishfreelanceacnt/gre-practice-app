@@ -1,0 +1,565 @@
+{
+  "exam": "GRE",
+  "version_id": "379fa424-cc5f-4e00-8524-7a7daa64ed7a",
+  "meta": {
+    "topic_mix": [
+      "reading",
+      "vocabulary",
+      "algebra",
+      "geometry",
+      "data interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In the heart of the forest, researchers have found a complex ecosystem that thrives under the dense canopy. The biodiversity here is rich, with numerous species of flora and fauna, some of which are uniquely adapted to the low-light conditions. The forest's soil, though not very fertile, supports this diverse range of species due to the presence of symbiotic fungi that assist plants in nutrient absorption.",
+          "question": "What is the primary reason that the forest supports a wide range of species despite its low soil fertility?",
+          "options": [
+            "A. High rainfall in the area",
+            "B. The dense canopy provides shelter",
+            "C. Symbiotic fungi aiding in nutrient absorption",
+            "D. Uniquely adapted plant species"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage specifically mentions that the presence of symbiotic fungi that assist plants in nutrient absorption is the reason why the forest can support a diverse range of species, despite the low fertility of the soil."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In the late 19th century, many artists began to reject traditional forms and conventions, instead opting for experimental and avant-garde approaches. This was a period of immense change characterized by a collective move towards modernism, where the focus shifted from representation to abstraction and the exploration of new forms of expression.",
+          "question": "What does the passage suggest about the late 19th century artists?",
+          "options": [
+            "A. They were committed to traditional forms.",
+            "B. They embraced experimental approaches.",
+            "C. They rejected all forms of abstraction.",
+            "D. They maintained a focus on representation."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly states that artists of the late 19th century began to reject traditional forms and embraced experimental and avant-garde approaches."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The introduction of technology in the classroom has had a significant impact on educational methods. Teachers now have access to a wide array of digital tools that can enhance learning experiences, facilitate collaboration, and provide real-time feedback to students. However, there is also concern about the potential distractions technology may bring, which could hinder students’ ability to focus.",
+          "question": "Which of the following best describes the author’s stance on technology in the classroom?",
+          "options": [
+            "A. Completely supportive",
+            "B. Entirely critical",
+            "C. Balanced recognition of both benefits and drawbacks",
+            "D. Indifferent"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage describes both the benefits of technology in enhancing educational methods and the concerns about distractions, indicating a balanced view."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Economic globalization has allowed for the swift exchange of goods, services, and capital across the globe. While this has led to increased market efficiency and consumer benefits, it has also heightened competition, leading to the downfall of several local businesses unable to keep pace with international firms.",
+          "question": "What is one negative consequence of economic globalization mentioned in the passage?",
+          "options": [
+            "A. Reduced consumer benefits",
+            "B. Increased market inefficiency",
+            "C. The downfall of local businesses",
+            "D. Decreased international capital flow"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage notes that economic globalization has led to heightened competition, resulting in the downfall of local businesses that cannot compete with international firms."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The role of public libraries in communities has shifted over the years. Originally intended as repositories of books, libraries have evolved into community hubs, providing access to technology, meeting spaces, educational programs, and even social services. This transformation reflects a greater need to serve diverse community needs in the digital age.",
+          "question": "According to the passage, how have public libraries changed over time?",
+          "options": [
+            "A. They only focus on providing books now.",
+            "B. They have become exclusively digital.",
+            "C. They have expanded services to meet diverse community needs.",
+            "D. They no longer play an important role in communities."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage describes how libraries have transformed from being just repositories of books to becoming community hubs providing diverse services to meet community needs in the digital age."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "While the initial data appeared promising, further analysis revealed several __________ that ultimately undermined the researchers’ conclusions.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. anomalies",
+            "B. certainties",
+            "C. consistencies",
+            "D. enhancements",
+            "E. validations"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence discusses how further analysis undermined conclusions; therefore, 'anomalies', which signal discrepancies, fits best."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite being a __________ supporter of the policy, the senator changed his stance when new evidence came to light.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. reluctant",
+            "B. fervent",
+            "C. occasional",
+            "D. tentative",
+            "E. apathetic"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence implies the senator was initially a strong supporter; thus, 'fervent', meaning intense, fits correctly."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The study was criticized for being too __________, as it included only a small sample size drawn from a single community.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. comprehensive",
+            "B. biased",
+            "C. narrow",
+            "D. exhaustive",
+            "E. impartial"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "A small sample size from a single community implies the study was too narrow."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The artist's most recent work is a __________ blend of traditional and modern techniques that appeals to various tastes.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. discordant",
+            "B. harmonious",
+            "C. chaotic",
+            "D. incompatible",
+            "E. awkward"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Harmonious' suggests a pleasing combination, which is supported by the appeal to various tastes."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The project, though completed, was widely considered a __________, failing to meet any of its intended goals.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. success",
+            "B. disaster",
+            "C. masterpiece",
+            "D. breakthrough",
+            "E. anomaly"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The project failed to meet its goals, so it is considered a 'disaster'."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "An artist with a __________ talent, she was able to capture the fleeting beauty of the natural world in her paintings.",
+          "question": "Select the two answer choices that fit the sentence in the same way.",
+          "options": [
+            "A. prodigious",
+            "B. negligible",
+            "C. remarkable",
+            "D. unremarkable",
+            "E. extraordinary"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Remarkable (C) also conveys a strong talent, so C, and E are all acceptable."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The executive was known for his __________ approach to handling delicate negotiations, often ensuring outcomes favorable to all parties.",
+          "question": "Select the two answer choices that fit the sentence in the same way.",
+          "options": [
+            "A. abrasive",
+            "B. tactful",
+            "C. diplomatic",
+            "D. careless",
+            "E. neglectful"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'tactful' and 'diplomatic' describe a careful and skilled approach in negotiations, fitting the sentence context."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Though small in size, the local bakery has gained a __________ reputation for its delectable pastries, drawing customers from neighboring towns.",
+          "question": "Select the two answer choices that fit the sentence in the same way.",
+          "options": [
+            "A. renowned",
+            "B. obscure",
+            "C. prestigious",
+            "D. infamous",
+            "E. celebrated"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Renowned' and 'celebrated' both suggest a positive reputation, which aligns with the bakery attracting customers."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her __________ tactics in chess made her a formidable opponent, as she could deftly anticipate and counter her rival's strategies.",
+          "question": "Select the two answer choices that fit the sentence in the same way.",
+          "options": [
+            "A. devious",
+            "B. cunning",
+            "C. naive",
+            "D. shrewd",
+            "E. clumsy"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'cunning' and 'shrewd' imply cleverness and strategic thinking, suitable for a formidable opponent in chess."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The novelist’s work was often described as __________, marked by lengthy digressions and minimal plot advancement.",
+          "question": "Select the two answer choices that fit the sentence in the same way.",
+          "options": [
+            "A. tedious",
+            "B. stimulating",
+            "C. monotonous",
+            "D. captivating",
+            "E. enthralling"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Tedious' and 'monotonous' both suggest a lack of variety and engagement, fitting the description of lengthy digressions and little plot."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 4 units.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "A. 14 square units",
+            "B. 40 square units",
+            "C. 28 square units",
+            "D. 80 square units",
+            "E. 20 square units"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The area of a rectangle is given by the formula: length × width. Here, 10 × 4 = 40 square units."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "An isosceles triangle has sides of 5 cm, 5 cm, and 8 cm",
+          "question": "What is the perimeter of the triangle?",
+          "options": [
+            "A. 18 cm",
+            "B. 15 cm",
+            "C. 20 cm",
+            "D. 8 cm",
+            "E. 25 cm"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The perimeter of a triangle is the sum of its sides. Therefore, 5 + 5 + 8 = 18 cm."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "Evaluate the expression 3x - 2(4 - x) when x = 3.",
+          "question": "What is the value of the expression?",
+          "options": [
+            "A. 6",
+            "B. 9",
+            "C. 15",
+            "D. 7",
+            "E. 4"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Substitute x = 3 into the expression: 3(3) - 2(4 - 3) = 9 - 2(1) = 9 - 2 = 7."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A car travels at a speed of 60 miles per hour. How far does it travel in 2.5 hours?",
+          "question": "Calculate the distance traveled.",
+          "options": [
+            "A. 120 miles",
+            "B. 180 miles",
+            "C. 150 miles",
+            "D. 130 miles",
+            "E. 170 miles"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Distance is calculated by the formula: speed × time. Here, 60 mph × 2.5 hours = 150 miles."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "Let f(x) = 2x^2 - 3x + 1. Find f(2).",
+          "question": "What is the value of f(2)?",
+          "options": [
+            "A. 3",
+            "B. 5",
+            "C. 7",
+            "D. 9",
+            "E. 11"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "f(2) = 2(2)^2 - 3(2) + 1 = 8 - 6 + 1 = 3; the correct choice is A (3)."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "An organization plans a seminar that will last 6 hours. Attendees can choose sessions that begin at the start of any hour. Available sessions are 1 hour, 2 hours, and 3 hours long.",
+          "question": "Which of the following combinations allow a participant to attend for exactly 5 hours?",
+          "options": [
+            "A. Two 2-hour sessions and one 1-hour session",
+            "B. Two 3-hour sessions",
+            "C. One 3-hour session and two 1-hour sessions",
+            "D. One 2-hour session and three 1-hour sessions",
+            "E. Five 1-hour sessions"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "In addition to A, C, and D, option E (five 1-hour sessions) also sums to 5 hours: 1+1+1+1+1=5."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "If 5x = 20 and 3y = 6, find the values of x and y.",
+          "question": "Select all possible true statements.",
+          "options": [
+            "A. x = 4",
+            "B. x = 5",
+            "C. y = 2",
+            "D. y = 4",
+            "E. x = y"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Solving the equations gives: 5x = 20, so x = 4. For 3y = 6, y = 2."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A set contains the numbers {3, 5, 7, 11, 13, 17}.",
+          "question": "Select all the prime numbers greater than 10 in the set.",
+          "options": [
+            "A. 3",
+            "B. 5",
+            "C. 11",
+            "D. 13",
+            "E. 17"
+          ],
+          "correct": [
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Prime numbers greater than 10 are 11, 13, and 17."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "In a sequence where each term is twice the previous minus 1, starting with 2, find the values for the sequence’s third and fourth terms.",
+          "question": "Choose all correct values.",
+          "options": [
+            "A. 3",
+            "B. 5",
+            "C. 7",
+            "D. 9",
+            "E. 11"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Let T1=2 and T(n+1)=2*Tn-1. Then T2=3, T3=5, T4=9. Third term is 5 (B); fourth term is 9 (D)."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Suppose a school has 3 math teachers, 4 science teachers, and 2 English teachers.",
+          "question": "Select statements that correctly describe the school's teachers.",
+          "options": [
+            "A. More science teachers than English teachers",
+            "B. Equal numbers of math and English teachers",
+            "C. The total is 9 teachers",
+            "D. Fewer math than science teachers",
+            "E. At least one subject has more than 3 teachers"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "The counts: 3 math, 4 science, 2 English. A, C, D, and E correctly describe the information."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Let x be a non-zero number. Compare Quantity A: (x²)/(x) and Quantity B: x.",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Simplifying (x²)/(x) gives x, which is equal to Quantity B."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 2(x + y) and Quantity B: 2x + 2y",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Both quantities simplify to the same expression, 2x + 2y, hence they are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Compare the following expressions for x = -3: Quantity A: x² and Quantity B: 9.",
+          "question": "Which is greater?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Substituting x = -3 in x² gives 9. So, both Quantity A and B are equal at 9."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "The simple interest on a $2000 investment at 5% per annum for 3 years is calculated.",
+          "question": "What is the total interest earned?",
+          "correct": 300,
+          "difficulty": "medium",
+          "explanation": "Simple Interest = Principal × Rate × Time = 2000 × 0.05 × 3 = $300."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A train travels at a speed of 80 kilometers per hour, covering a distance of 160 kilometers.",
+          "question": "How many hours does the journey take?",
+          "correct": 2,
+          "difficulty": "easy",
+          "explanation": "Time = Distance/Speed, so 160/80 = 2 hours."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In an increasingly connected world, some believe local cultures will become less distinct as they blend into a global culture. Discuss and evaluate this perspective, considering the potential impacts on cultural diversity and identity."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "A recent study claims that employees working 4-day weeks instead of 5-day weeks report higher productivity and job satisfaction. Write a response evaluating the evidence behind this claim, considering potential weaknesses or assumptions in the study's methodology."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 5,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T20:50:58.626537Z",
+    "notes": [
+      "v6: correct str->list for multi/SE/text_completion",
+      "v7: correct str->list for multi/SE/text_completion",
+      "v8: correct str->list for multi/SE/text_completion",
+      "v9: correct str->list for multi/SE/text_completion",
+      "v10: correct str->list for multi/SE/text_completion",
+      "v11: FIX -> The sentence equivalence item has three plausible options (A, C, E); the original key lists only two.",
+      "q2: FIX -> claimed_correct 'C' is incorrect; correct option is A (18 cm) because perimeter = 5+5+8 = 18.",
+      "q5: FIX -> Claimed_correct is B, but f(2) = 3, which is option A.",
+      "q6: FIX -> Answer key omits a valid option. Five 1-hour sessions also total 5 hours.",
+      "q9: FIX -> The claimed_correct letters do not correspond to the third and fourth terms of the sequence."
+    ]
+  }
+}

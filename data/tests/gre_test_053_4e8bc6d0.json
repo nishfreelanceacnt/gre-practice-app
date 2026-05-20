@@ -1,0 +1,545 @@
+{
+  "exam": "GRE",
+  "version_id": "3d7ed82e-65fa-478f-ac49-7793aff5ac06",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "data interpretation",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Although the economic indicators initially suggested a robust growth in the first quarter, subsequent analysis revealed several inconsistencies. Such discrepancies led to a significant revision of the projected figures, ultimately depicting a much more modest economic expansion than anticipated.",
+          "question": "What is the primary purpose of the passage?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage describes the initial economic growth projections and later reveals discrepancies, leading to revised projections. The primary purpose is to explain how initial beliefs about economic growth were found to be inaccurate."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The benefits of a multilingual education are manifold. Students not only acquire the ability to communicate in multiple languages but also develop cognitive flexibility. Research shows that students engaged in bilingual education outperform their monolingual peers in standard academic assessments.",
+          "question": "According to the passage, why is multilingual education beneficial?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that multilingual education improves communication abilities and cognitive flexibility, leading to better performance in academic assessments."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Despite the harsh conditions, the explorers continued their expedition, driven by an unwavering commitment to uncover the mysteries that lay beyond the uncharted territories.",
+          "question": "What quality of the explorers is emphasized in the passage?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage emphasizes the explorers' unwavering commitment despite harsh conditions, indicating their determination."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "In her groundbreaking work, Dr. Lin argues that resilience can be developed through intentional practices. Her research focuses on various methods, including mindfulness meditation and cognitive restructuring, demonstrating significant benefits for stress management.",
+          "question": "What is the main focus of Dr. Lin's research?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage states that Dr. Lin's research is focused on developing resilience through techniques like mindfulness and cognitive restructuring."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The novel's protagonist is portrayed as a complex character, navigating a world fraught with moral ambiguities. His choices often reveal the struggle between personal desire and ethical duty.",
+          "question": "What theme is predominantly explored in the novel as mentioned in the passage?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "The passage explores the theme of moral ambiguity and the protagonist's struggle between desire and duty, emphasizing the complexity of ethical decisions."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the scientist was initially met with _____, her groundbreaking discoveries eventually earned her widespread acclaim.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "Apathy",
+            "Skepticism",
+            "Approval",
+            "Disdain",
+            "Adoration"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence indicates a shift from initial doubt to eventual acclaim, making 'Skepticism' the most fitting choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "In contrast to his later _____ lifestyle, the artist's early years were marked by poverty and hardship.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "Affluent",
+            "Frugal",
+            "Monotonous",
+            "Spartan",
+            "Opulent"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The contrast is between poverty and wealth, making 'Affluent' the appropriate word to describe the later lifestyle."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite the initial setbacks, the project team remained _____, confident that their strategy would ultimately succeed.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "Defiant",
+            "Timid",
+            "Optimistic",
+            "Indifferent",
+            "Pessimistic"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The team's confidence in their strategy suggests an optimistic outlook."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The diplomat's remarks were so _____ that it was difficult to ascertain his true intentions.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "Ambiguous",
+            "Direct",
+            "Frank",
+            "Candid",
+            "Explicit"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The difficulty in understanding intentions indicates ambiguity in the diplomat's remarks."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Her latest research not only expands on her earlier findings but also offers an entirely new _____ on the subject.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "Perspective",
+            "Obstruction",
+            "Concession",
+            "Oversight",
+            "Negligence"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests that her research adds something new, making 'Perspective' the correct completion."
+        },
+        {
+          "id": "v11",
+          "type": "single",
+          "stimulus": "The manager's approach to resolving disputes was both innovative and _____, earning widespread praise for its effectiveness.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "Creative",
+            "Conventional",
+            "Pragmatic",
+            "Unorthodox",
+            "Routine"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "There is one blank; the best single-word completion is 'Pragmatic' (C)."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Although initially deemed as an unnecessary expense, the project proved to be highly _____, yielding impressive returns.",
+          "question": "Select the two words that both complete the sentence and produce equivalent meanings.",
+          "options": [
+            "Profitable",
+            "Unproductive",
+            "Lucrative",
+            "Futile",
+            "Gainful"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Profitable' and 'Lucrative' both mean yielding significant returns, which aligns with the intended meaning of the sentence."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The author’s style is marked by _____ wit and a clever use of language, appealing to readers who appreciate both humor and intellect.",
+          "question": "Select the two words that both complete the sentence and produce equivalent meanings.",
+          "options": [
+            "Dry",
+            "Scathing",
+            "Judicious",
+            "Subtle",
+            "Wry"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'Dry' and 'Wry' describe understated, deadpan wit; they function equivalently here."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The new guidelines are intended to streamline the process, making it more _____ and user-friendly for everyone involved.",
+          "question": "Select the two words that both complete the sentence and produce equivalent meanings.",
+          "options": [
+            "Tedious",
+            "Effortless",
+            "Efficient",
+            "Cumbersome",
+            "Smooth"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Effortless' and 'Smooth' both convey ease; they are the equivalent pair here."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's lecture was engaging and _____, sparking the students' interest in the complex topic.",
+          "question": "Select the two words that both complete the sentence and produce equivalent meanings.",
+          "options": [
+            "Tedious",
+            "Inspiring",
+            "Enlightening",
+            "Dull",
+            "Stimulating"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Inspiring' and 'Stimulating' both suggest that the lecture energized interest."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "numeric",
+          "stimulus": "If x = 3 and y = 4, what is the value of 3x + 2y?",
+          "question": "Calculate the value.",
+          "correct": 17,
+          "difficulty": "easy",
+          "explanation": "Compute 3x + 2y = 3(3) + 2(4) = 9 + 8 = 17."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "In a class of 30 students, 60% are girls. How many boys are in the class?",
+          "question": "Calculate the number of boys.",
+          "options": [
+            "A) 10",
+            "B) 12",
+            "C) 14",
+            "D) 16",
+            "E) 18"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "60% of 30 is 18 girls; boys = 30 - 18 = 12."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A rectangular garden has a length of 10 meters and a width of 5 meters. What is the area?",
+          "question": "Compute the area of the garden.",
+          "options": [
+            "A) 25",
+            "B) 50",
+            "C) 75",
+            "D) 100",
+            "E) 150"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Area = length × width = 10 × 5 = 50 square meters."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "An item is originally priced at $200. If it is sold at a 15% discount, what is the sale price?",
+          "question": "Calculate the discounted price.",
+          "options": [
+            "A) $150",
+            "B) $160",
+            "C) $165",
+            "D) $170",
+            "E) $175"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Discount = 0.15 × 200 = $30; sale price = $200 − $30 = $170."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "Solve for x: 2x - 4 = 10.",
+          "question": "Find the value of x.",
+          "options": [
+            "A) 7",
+            "B) 5",
+            "C) 6",
+            "D) 8",
+            "E) 9"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "2x = 14 → x = 7."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are prime numbers? Options are: 11, 14, 17, 21, 23.",
+          "question": "Select all prime numbers.",
+          "options": [
+            "A) 11",
+            "B) 14",
+            "C) 17",
+            "D) 21",
+            "E) 23"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "11, 17, and 23 are prime; 14 and 21 are composite."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A park is shaped like a right-angled triangle with base 6 meters and height 8 meters. What are the possible lengths of the hypotenuse?",
+          "question": "Choose all valid hypotenuse lengths.",
+          "options": [
+            "A) 6",
+            "B) 8",
+            "C) 10",
+            "D) 12",
+            "E) 14"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "By the Pythagorean theorem: 6² + 8² = 36 + 64 = 100, so c = 10."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider the functions f(x) = x^2 - 4 and g(x) = 2x + 3. Which values of x satisfy both f(x) = 0 and g(x) = 7?",
+          "question": "Select all values that satisfy both equations.",
+          "options": [
+            "A) -2",
+            "B) 2",
+            "C) 0",
+            "D) 4",
+            "E) 7"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "f(x)=0 → x=±2; g(x)=7 → x=2. Intersection is x=2."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "If a rectangle's perimeter is 24 and its length is twice its width, find possible values for the width.",
+          "question": "Select all possible widths.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 6"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "P = 2(l + w) = 24 with l=2w → 2(3w)=24 → w=4."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Which of the following are solutions to the inequality 3x - 5 > 7?",
+          "question": "Select all solutions to the inequality.",
+          "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6",
+            "E) 7"
+          ],
+          "correct": [
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "3x > 12 → x > 4. Thus 5, 6, 7 satisfy."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 4/5   Quantity B: 5/6",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "4/5 = 0.8, 5/6 ≈ 0.8333 → Quantity B is greater."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 2x + 3, where x = 7.    Quantity B: 6x - 14",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "A = 17; B = 28 → B > A."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a circle with radius 3.    Quantity B: The area of a square with side 4.",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Area(circle)=9π≈28.27; Area(square)=16 → A > B."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Calculate the sum: 3.2 + 4.8 + 6.5",
+          "question": "What is the sum?",
+          "correct": 14.5,
+          "difficulty": "easy",
+          "explanation": "3.2 + 4.8 + 6.5 = 14.5."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "If f(x) = 2x + 3, what is f(5)?",
+          "question": "Calculate the value of f(x) at x = 5.",
+          "correct": 13,
+          "difficulty": "easy",
+          "explanation": "f(5) = 2·5 + 3 = 13."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people believe that government funding for the arts is unnecessary and that this money should be allocated to more practical areas such as education and healthcare. Others argue that the arts are equally important to society and should receive equal funding. Discuss both views and give your opinion."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "A recent study by Gardner University found that students who use laptops in the classroom have lower grades than those who do not. Therefore, the university has decided to ban the use of laptops during lectures to improve academic performance. Evaluate the reasoning behind the university's decision and provide an alternative explanation for the study's findings."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 6,
+    "total_checked": 30,
+    "timestamp": "2025-09-06T00:00:00Z",
+    "notes": [
+      "v11: Prompt updated to single-blank instruction; kept type 'single' and key 'C' (Pragmatic).",
+      "v13: Explanation tightened to clarify Dry/Wry equivalence.",
+      "v14: Kept correct pair (B,E); clarified explanation.",
+      "q1: Removed placeholder options from numeric item; numeric answer retained (17).",
+      "q2–q5, q6–q10: Added explicit option texts; ensured keys align with option ordering.",
+      "Minor copy edits for consistency (hyphenation, spacing) without altering content."
+    ]
+  }
+}

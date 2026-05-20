@@ -1,0 +1,525 @@
+{
+  "exam": "GRE",
+  "version_id": "d51738ed-bd5c-4d51-becc-ad7e18045035",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocab",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The life of the honeybee is surprisingly complex, involving sophisticated systems of communication and cooperation that allow the colony to function as a superorganism. While individual bees have limited capacity for independent learning, they demonstrate remarkable adaptability when working as a group.",
+          "question": "What does the passage primarily discuss?",
+          "options": [
+            "A. The complexity of honeybee life and their cooperative communication systems",
+            "B. The independent learning abilities of individual bees",
+            "C. The process by which bees produce honey",
+            "D. The dangers honeybees face from pesticides"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The focus is on colony-level communication/cooperation enabling a superorganism."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Despite its popularity, the novel has been criticized for its lack of depth. Some critics argue that while the characters are compelling, the plot is overly simplistic and predictable.",
+          "question": "What is the primary criticism mentioned in the passage?",
+          "options": [
+            "A. The novel has received universal acclaim",
+            "B. The plot is simplistic and predictable",
+            "C. The novel contains well-developed subplots",
+            "D. The narrative is richly complex and layered"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Critics fault the plot for simplicity and predictability."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In recent years, philosophers have been grappling with the question of whether emerging technologies fundamentally change the nature of human interaction. Some argue that while communication may increase, the depth of such interactions is diminished.",
+          "question": "According to the passage, what concern do some philosophers have about emerging technologies?",
+          "options": [
+            "A. Technology will increase the number of interactions people have",
+            "B. Technology will reduce the need for any communication at all",
+            "C. Interaction may become shallower even as communication increases",
+            "D. Technology will eliminate loneliness entirely"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "They worry depth declines even if frequency rises."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "As globalization progresses, the cultural identity of smaller nations can sometimes be overshadowed. This often leads to a homogenization of culture, where unique customs and traditions are lost in favor of a more uniform global culture.",
+          "question": "What is the main consequence of globalization mentioned in the passage?",
+          "options": [
+            "A. Increased nationalism in smaller nations",
+            "B. Global economic crises",
+            "C. Strengthening of unique local customs",
+            "D. Cultural homogenization and loss of unique traditions"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "The passage highlights homogenization and loss of distinct customs."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "In the study of zoology, understanding the migratory patterns of birds can offer insights into ecological balance. Birds act as indicators of environmental health, as changes in their migration can signal changes in their ecosystems.",
+          "question": "How do migratory patterns of birds help in ecological studies?",
+          "options": [
+            "A. They serve as indicators of environmental health",
+            "B. They provide exact long-range weather forecasts",
+            "C. They directly determine predator population sizes",
+            "D. They automatically increase biodiversity"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Migration shifts can signal ecosystem changes."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the professor was initially considered ______, her groundbreaking research gained her international recognition.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. obscure",
+            "B. celebrated",
+            "C. infamous",
+            "D. reputable",
+            "E. nominal"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Initially” contrasts with later fame; “obscure” fits."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The scientist's theory was initially met with skepticism, but it was later ______ by additional experiments that supported her findings.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. refuted",
+            "B. corroborated",
+            "C. disputed",
+            "D. ignored",
+            "E. complicated"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "Supporting experiments “corroborated” the theory."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite the ______ nature of the evidence against the defendant, the jury found him guilty.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. overwhelming",
+            "B. inconclusive",
+            "C. irrefutable",
+            "D. persuasive",
+            "E. scant"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "“Despite” signals a surprise; guilty verdict despite “inconclusive” evidence."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The film was a box office disappointment, ______ by critics and largely ignored by the public.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. panned",
+            "B. praised",
+            "C. acclaimed",
+            "D. postponed",
+            "E. censored"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "“Panned” = harshly criticized, matching the negative outcome."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Modern art often demands that viewers ______ their preconceived notions of what art should be.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. challenge",
+            "B. accept",
+            "C. ignore",
+            "D. reinforce",
+            "E. abandon"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "Modern art pushes viewers to question assumptions—“challenge.”"
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The governor's attempt to ______ the issue only served to exacerbate the situation, as her comments were deemed offensive by many.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A. defuse",
+            "B. incite",
+            "C. provoke",
+            "D. placate",
+            "E. mollify"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both “defuse” and “mollify” mean to calm; the failure made things worse."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The CEO's remarks were so ______ that they quickly spread and dominated the headlines for days.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A. provocative",
+            "B. mundane",
+            "C. inflammatory",
+            "D. banal",
+            "E. incendiary"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Provocative” and “inflammatory” both suggest remarks likely to draw intense attention."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's findings were not only groundbreaking but also highly ______, suggesting potential applications across various fields.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A. controversial",
+            "B. innovative",
+            "C. traditional",
+            "D. pioneering",
+            "E. derivative"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both convey novelty aligned with “groundbreaking.”"
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Though her approach was unorthodox, it proved to be surprisingly ______, leading to successful results beyond expectations.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A. futile",
+            "B. efficient",
+            "C. effective",
+            "D. ineffective",
+            "E. productive"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Effective” and “productive” both match the success described."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The report was so poorly written that it was largely ______, leading to widespread confusion about its intended message.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A. impenetrable",
+            "B. readable",
+            "C. incomprehensible",
+            "D. transparent",
+            "E. obscure"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both indicate very hard to understand, matching the confusion described."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x + 2 = 7, what is the value of x?",
+          "question": "Calculate x.",
+          "options": [
+            "A. 3",
+            "B. 5",
+            "C. 7",
+            "D. 9",
+            "E. 12"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "x = 7 − 2 = 5."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle's length is twice its width. If the width is 4 units, calculate the area of the rectangle.",
+          "question": "What is the area?",
+          "options": [
+            "A. 16",
+            "B. 32",
+            "C. 48",
+            "D. 64",
+            "E. 80"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Length = 8, width = 4 → area = 32."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "Solve for y: 3y - 9 = 0.",
+          "question": "What is the value of y?",
+          "options": [
+            "A. -3",
+            "B. 0",
+            "C. 3",
+            "D. 6",
+            "E. 9"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "3y = 9 → y = 3."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "Consider the set of numbers {3, 4, 5, 8, 10}. Which of the following are factors of the sum of the numbers in the set?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 3",
+            "B. 5",
+            "C. 10",
+            "D. 15",
+            "E. 20"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Sum = 30; factors among choices: 3, 5, 10, 15."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following numbers are prime? 11, 18, 31, 45",
+          "options": [
+            "A. 11",
+            "B. 18",
+            "C. 31",
+            "D. 45"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "11 and 31 are prime; 18 and 45 are composite."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A triangle has interior angles that are in the ratio 3:4:5. Calculate the measure of the largest angle.",
+          "question": "What is the largest angle?",
+          "options": [
+            "A. 30",
+            "B. 50",
+            "C. 60",
+            "D. 75",
+            "E. 150"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "3x+4x+5x=180 → x=15 → largest = 5x = 75°."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Select the even integers from the following list: 7, 12, 15, 18, 21, 24",
+          "options": [
+            "A. 7",
+            "B. 12",
+            "C. 15",
+            "D. 18",
+            "E. 21",
+            "F. 24"
+          ],
+          "correct": [
+            "B",
+            "D",
+            "F"
+          ],
+          "difficulty": "easy",
+          "explanation": "Even: 12, 18, 24."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Determine the numbers that are solutions to both x^2 = 16 and x = 2x - 8.",
+          "question": "Choose all correct answers.",
+          "options": [
+            "A. -4",
+            "B. -2",
+            "C. 0",
+            "D. 4",
+            "E. 8"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "x^2=16 → x=±4; x=2x−8 → x=8; sets are disjoint → no solution in common."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The perimeter of a square with a side length of 5.\nQuantity B: 20",
+          "question": "Compare Quantity A and Quantity B.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 4×5 = 20 → equal."
+        },
+        {
+          "id": "q10",
+          "type": "quant_compare",
+          "stimulus": "x is a positive integer.\nQuantity A: 2x\nQuantity B: x^2",
+          "question": "Compare Quantity A and Quantity B.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "x=1 → A>B; x=2 → A=B; x>2 → B>A. Relationship cannot be determined."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "The average of four numbers is 10.\nQuantity A: The sum of the four numbers\nQuantity B: 40",
+          "question": "Compare Quantity A and Quantity B.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Sum = 4×10 = 40 → equal."
+        },
+        {
+          "id": "q12",
+          "type": "numeric",
+          "stimulus": "Calculate the product of the roots of the equation x^2 - 5x + 6 = 0.",
+          "question": "Enter the product of the roots.",
+          "correct": 6,
+          "difficulty": "medium",
+          "explanation": "Product = c/a = 6."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "The median of a set of numbers is 8. If the numbers in the set are 6, 7, x, 9, 10, what is x?",
+          "question": "Enter the value of x.",
+          "correct": 8,
+          "difficulty": "medium",
+          "explanation": "Sorted list has x in the middle → x=8."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Calculate 25% of 200.",
+          "question": "What is the result?",
+          "correct": 50,
+          "difficulty": "easy",
+          "explanation": "0.25×200 = 50."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A circle has a radius of 7 units. What is the circumference of the circle?",
+          "question": "Calculate the circumference.",
+          "correct": 44,
+          "difficulty": "medium",
+          "explanation": "C=2πr ≈ 2×3.14×7 = 43.96 ≈ 44."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "People should undertake risky experiences only if they result in substantial personal growth. Write a response in which you discuss the extent to which you agree or disagree with the statement. In your response, consider specific ways in which agreeing or disagreeing with the statement could impact individual decision-making."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a regional newspaper. 'In the past, our region has relied heavily on the tourism industry for economic stability. Now, however, we must diversify our economy by investing in alternative sectors such as technology and renewable energy. Such investments will provide more stable and lucrative sources of revenue for the future.' Write a response in which you analyze the stated and/or unstated assumptions of the argument. Be sure to explain how the argument depends on these assumptions and what the implications might be if the assumptions prove unwarranted."
+        }
+      ]
+    }
+  }
+}

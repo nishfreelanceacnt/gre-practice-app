@@ -1,0 +1,532 @@
+{
+  "exam": "GRE",
+  "version_id": "83ff753b-6fe7-41cc-a435-0097b0c6bb91",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic",
+      "data interpretation",
+      "arithmetic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Many ecologists believe that preserving biodiversity is essential for the stability of ecosystems. Biodiversity helps ecosystems recover from disturbances, and diverse plant species can improve productivity by utilizing different resources. While economic factors often take precedence in policymaking, the long-term benefits of biodiversity, including ecosystem services such as pollination and water purification, must be considered.",
+          "question": "What is the main idea of the passage?",
+          "options": [
+            "A) Biodiversity is not important in economic planning.",
+            "B) Ecosystems can be stable with less biodiversity.",
+            "C) Biodiversity is crucial for ecosystem stability and should be considered in policymaking.",
+            "D) Economic factors always override ecological considerations."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage emphasizes the importance of biodiversity in maintaining ecosystem stability and suggests it should be a priority in policymaking, making option C the correct answer."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Despite the rise in electronic communications, the art of letter writing has managed to survive. Many individuals still cherish the personal touch that a handwritten letter provides. Furthermore, letters can be preserved as historical documents, giving us insight into the past. This lasting form of communication has not been eclipsed by modern technology because it appeals to human sentimentality.",
+          "question": "According to the passage, why might handwritten letters still be valued?",
+          "options": [
+            "A) They can be easily shared electronically.",
+            "B) They provide a personal touch and historical record.",
+            "C) They are more economical than electronic communication.",
+            "D) They are preferred by modern technology."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage mentions that handwritten letters provide a personal touch and can be preserved as historical documents, making B correct."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Though often criticized for its subjective nature, abstract art persists as a popular genre among artists and collectors. It challenges the viewer's perceptions and encourages a more profound interpretation beyond literal representation. This enigmatic quality is precisely why some critics argue that abstract art occupies a distinct and vital space in the art world.",
+          "question": "What role does abstract art play according to the passage?",
+          "options": [
+            "A) It provides clear representations.",
+            "B) It challenges viewers to interpret beyond the literal.",
+            "C) It offers an outdated form of art.",
+            "D) It is readily understood by all."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage explains that abstract art challenges perceptions and encourages deep interpretation, making option B correct."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "In recent years, urban areas have witnessed significant growth in green spaces. These developments are not only visually appealing but also contribute to the well-being of residents by reducing pollution, providing recreational areas, and fostering community interactions. Such initiatives form part of broader efforts to make cities more sustainable and liveable.",
+          "question": "Which of the following is a benefit of green spaces mentioned in the passage?",
+          "options": [
+            "A) They increase urban temperatures.",
+            "B) They provide more space for commercial buildings.",
+            "C) They reduce pollution and enhance community well-being.",
+            "D) They lead to urban sprawl."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage lists benefits of green spaces, including pollution reduction and community well-being, making C the correct choice."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Migration patterns have shifted dramatically in the past few decades, with increased movement towards urban centers. This shift is attributed to various factors, including economic opportunities, better educational facilities, and social advancements. However, the rapid rise of urban populations presents challenges, such as infrastructural strain and socioeconomic disparities.",
+          "question": "Which challenge is mentioned as a result of increased urban migration?",
+          "options": [
+            "A) Decreased education opportunities",
+            "B) Reduced economic opportunities",
+            "C) Infrastructural strain and socioeconomic disparities",
+            "D) Decreased social advancements"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage mentions infrastructural strain and socioeconomic disparities as challenges associated with increased migration to urban centers, making option C correct."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Many sociologists now view wealth not as the sole determining factor of success, but also consider the _____ of personal fulfillment and happiness.",
+          "question": "Select the most appropriate word to complete the sentence.",
+          "options": [
+            "A) pretense",
+            "B) conundrum",
+            "C) facets",
+            "D) lore",
+            "E) antithesis"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests that success is not solely about wealth but also involves other aspects like personal fulfillment and happiness. 'Facets' (C) captures this multiplicity."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The new legislation, though _____ lived, had a significant impact on environmental policy by setting unprecedented standards.",
+          "question": "Select the most appropriate word to complete the sentence.",
+          "options": [
+            "A) adaptively",
+            "B) negligently",
+            "C) easily",
+            "D) short-lived",
+            "E) generously"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence indicates a limited duration, and 'short-lived' (D) best fits the context of temporary legislation."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Though typically a man of few words, Jonathan's speech was remarkably _____, captivating the audience from start to finish.",
+          "question": "Select the most appropriate word to complete the sentence.",
+          "options": [
+            "A) verbose",
+            "B) succinct",
+            "C) offhand",
+            "D) eloquent",
+            "E) ponderous"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Jonathan's speech, though unexpected, was captivating, suggesting it was well-articulated or 'eloquent' (D)."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The research was disparaged by the scientific community due to its lack of _____, leading to skepticism about its conclusions.",
+          "question": "Select the most appropriate word to complete the sentence.",
+          "options": [
+            "A) transparency",
+            "B) bias",
+            "C) rigour",
+            "D) conformity",
+            "E) novelty"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Research criticized for lacking seriousness or thoroughness would lack 'rigour' (C), undermining confidence in its conclusions."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Historically, the _____ of an individual was often measured by their influence and achievements rather than their wealth.",
+          "question": "Select the most appropriate word to complete the sentence.",
+          "options": [
+            "A) credence",
+            "B) eminence",
+            "C) opacity",
+            "D) valor",
+            "E) omnipotence"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The context suggests a high standing or distinction, which aligns with 'eminence' (B)."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "While many find Charles highly charismatic, others consider him simply _____, lacking any genuine charm.",
+          "question": "Select the two choices that fit the meaning of the sentence as a whole and produce sentences that are alike in meaning.",
+          "options": [
+            "A) bland",
+            "B) enchanting",
+            "C) unremarkable",
+            "D) intriguing",
+            "E) pedestrian"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'bland' (A) and 'pedestrian' (E) suggest a lack of distinctiveness or charm, matching the sentence context."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The writer's prose was ____; filled with vivid imagery and compelling descriptions that left readers entranced.",
+          "question": "Select the two choices that fit the meaning of the sentence as a whole and produce sentences that are alike in meaning.",
+          "options": [
+            "A) prosaic",
+            "B) masterful",
+            "C) mundane",
+            "D) captivating",
+            "E) unimpressive"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Masterful' (B) and 'captivating' (D) both describe prose that is very engaging and impactful, matching the stimulus."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite their unassuming presence, the new gadgets were surprisingly _____, proving crucial in the day's events.",
+          "question": "Select the two choices that fit the meaning of the sentence as a whole and produce sentences that are alike in meaning.",
+          "options": [
+            "A) trivial",
+            "B) inconsequential",
+            "C) pivotal",
+            "D) indispensable",
+            "E) minor"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Pivotal' (C) and 'indispensable' (D) suggest an essential role, fitting the surprise effectiveness of the gadgets."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The artist was known for his _____ lifestyle, often seen at extravagant parties and events.",
+          "question": "Select the two choices that fit the meaning of the sentence as a whole and produce sentences that are alike in meaning.",
+          "options": [
+            "A) ascetic",
+            "B) bohemian",
+            "C) lavish",
+            "D) austere",
+            "E) opulent"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'lavish' (C) and 'opulent' (E) describe a luxurious, extravagant lifestyle, consistent with the sentence context."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "She was _____ about the new policy, unsure whether it would have positive or negative effects on the community.",
+          "question": "Select the two choices that fit the meaning of the sentence as a whole and produce sentences that are alike in meaning.",
+          "options": [
+            "A) resolute",
+            "B) equivocal",
+            "C) ambivalent",
+            "D) indifferent",
+            "E) optimistic"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Equivocal' (B) and 'ambivalent' (C) both convey mixed or uncertain feelings about the policy, matching “unsure whether it would be positive or negative.”"
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the value of x if 5x + 3 = 2x + 15?",
+          "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6",
+            "E) 7"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Solving 5x + 3 = 2x + 15 gives 3x = 12, so x = 4. The correct option is B."
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following numbers are prime? Select all that apply: 7, 10, 13, 18, 23",
+          "options": [
+            "A) 7",
+            "B) 10",
+            "C) 13",
+            "D) 18",
+            "E) 23"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "A prime number is only divisible by 1 and itself. 7, 13, and 23 meet this criterion, while 10 and 18 do not, as they have additional divisors."
+        },
+        {
+          "id": "q3",
+          "type": "quant_compare",
+          "stimulus": "Let x be a positive integer such that x^2 < 20.",
+          "question": "Quantity A: x  \nQuantity B: 4",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given."
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Let x ∈ {1,2,3,4} since x^2 < 20. Then A = x and B = 4. For x = 1,2,3 we have A < B; for x = 4 we have A = B. Therefore the relationship between A and B is not determined (not always greater or equal). The correct option is D."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 5 units.",
+          "question": "What is the perimeter of the rectangle?",
+          "options": [
+            "A) 15",
+            "B) 25",
+            "C) 30",
+            "D) 35",
+            "E) 40"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The perimeter of a rectangle is calculated as 2 times the sum of its length and width. Hence, the perimeter is 2*(10 + 5) = 30 units."
+        },
+        {
+          "id": "q5",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "If a car travels at a speed of 60 miles per hour for 3 hours, how far does it travel?",
+          "correct": 180,
+          "difficulty": "easy",
+          "explanation": "Distance is calculated as speed multiplied by time. Therefore, distance = 60 miles/hour * 3 hours = 180 miles."
+        },
+        {
+          "id": "q6",
+          "type": "quant_compare",
+          "stimulus": "Let y be the average of the first four positive whole numbers.",
+          "question": "Quantity A: y  \nQuantity B: 3",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Average of 1,2,3,4 is (1+2+3+4)/4 = 2.5. Hence Quantity A < Quantity B (3); Quantity B is greater."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following inequalities are true? Select all that apply:  \nI. 5 > 3 + 1  \nII. -2 < 0  \nIII. 7 <= 6 + 1",
+          "options": [
+            "A) I only",
+            "B) I and II",
+            "C) II and III",
+            "D) I, II, and III",
+            "E) None"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "All three statements are true; option D lists I, II, and III."
+        },
+        {
+          "id": "q8",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "What is 15% of 200?",
+          "correct": 30,
+          "difficulty": "easy",
+          "explanation": "To find 15% of 200, compute (0.15)*200 = 30."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "The base of a triangle is twice its height.",
+          "question": "Quantity A: Area of the triangle  \nQuantity B: Height squared",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given."
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "Area = (1/2)*base*height with base = 2h gives Area = (1/2)*(2h)*h = h^2, which equals height^2. Therefore Quantity A equals Quantity B for all h; the correct choice is C."
+        },
+        {
+          "id": "q10",
+          "type": "single",
+          "stimulus": "",
+          "question": "The sum of three consecutive even integers is 72. What is the smallest of these integers?",
+          "options": [
+            "A) 20",
+            "B) 22",
+            "C) 24",
+            "D) 26",
+            "E) 28"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "Let the integers be x, x+2, x+4. Their sum is 3x+6=72, so 3x=66 and x=22. The smallest integer is 22, i.e., option B."
+        },
+        {
+          "id": "q11",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following expressions are equivalent to (x^2 - y^2)? Select all that apply: \nI. (x+y)(x-y) \nII. (x-y)^2 + 2xy \nIII. (x-y)(x+y)",
+          "options": [
+            "A) I only",
+            "B) II only",
+            "C) I and III",
+            "D) II and III",
+            "E) I, II, and III"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Expression for (x^2 - y^2) can be factored into (x+y)(x-y), thus both I and III are equivalents. II is indeed not equivalent because it expands to a different form."
+        },
+        {
+          "id": "q12",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "If John's age is three times that of his son and the sum of their ages is 48, what is his son's age?",
+          "correct": 12,
+          "difficulty": "medium",
+          "explanation": "Let son's age be x. Then John's age is 3x. Equation: x + 3x = 48. Thus, 4x = 48, giving x = 12."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 2^5 \nQuantity B: 3^4",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given."
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "2^5 = 32; 3^4 = 81; since 32 < 81, Quantity B is greater."
+        },
+        {
+          "id": "q14",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following are perfect squares? Select all that apply: \n16, 23, 64, 81, 100",
+          "options": [
+            "A) 16",
+            "B) 23",
+            "C) 64",
+            "D) 81",
+            "E) 100"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "16, 64, 81, and 100 are perfect squares as their integers can be squared to produce these numbers: 4^2, 8^2, 9^2, 10^2, respectively. 23 is not a perfect square."
+        },
+        {
+          "id": "q15",
+          "type": "single",
+          "stimulus": "",
+          "question": "The ratio of boys to girls in a class is 3:4. If there are 21 boys, how many girls are there?",
+          "options": [
+            "A) 24",
+            "B) 28",
+            "C) 30",
+            "D) 32",
+            "E) 36"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The ratio of boys to girls is 3:4, so if there are 21 boys, the number of girls is (4/3)*21 = 28."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should prioritize the needs of their own citizens over the needs of other countries. Discuss the extent to which you agree or disagree with this statement. Use specific reasons and examples to support your position."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the board of directors at Cine-Plex: 'In the past year, attendance at our downtown cinema locations has decreased significantly, while our suburban locations have seen a steady increase. Therefore, to improve profitability, we should build more cinemas in suburban areas.' Analyze the reasoning behind this recommendation. Discuss any assumptions made and possible alternative explanations that could weaken the conclusions drawn."
+        }
+      ]
+    }
+  }
+}

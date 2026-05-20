@@ -1,0 +1,554 @@
+{
+  "exam": "GRE",
+  "version_id": "7232c687-4950-4a44-9d3a-e40cc6764c10",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 3
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The company announced its plan to cut prices by 20% across the board. Although this decision might reduce their revenue in the short term, their strategy depends on increasing their market share. *Analysts are uncertain about the long-term effects and warn that it could lead to a price war in the industry.*",
+          "question": "What do analysts warn about the company's strategy?",
+          "options": [
+            "A. It will definitely increase market share.",
+            "B. It could lead to a price war in the industry.",
+            "C. It will decrease the company's market share.",
+            "D. It is likely to increase revenue immediately."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that analysts warn the strategy could lead to a price war, thus making B the correct choice."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Recent studies show that the migration patterns of birds are increasingly affected by urbanization. As cities expand, they bring changes in habitat, food availability, and micro-climates, which can confuse the birds' natural migratory cues.",
+          "question": "What is one effect of urbanization mentioned in the passage?",
+          "options": [
+            "A. Decrease in bird population sizes.",
+            "B. Alteration in bird migratory patterns.",
+            "C. Increase in natural habitats.",
+            "D. Enhanced food availability for all birds."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly states that migration patterns are affected due to urbanization, which aligns with option B."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Nature Conservation groups have long argued that the preservation of biodiversity is critical. They posit that the loss of any species poses risks not just to ecosystems but to human life itself. These concerns have prompted a series of policy adjustments aimed at sustainable resource management.",
+          "question": "According to the passage, why is biodiversity preservation important?",
+          "options": [
+            "A. It provides more land for agriculture.",
+            "B. It is the sole source of entertainment for humans.",
+            "C. It poses risks to ecosystems and human life if lost.",
+            "D. It enhances urban development."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage mentions that losing biodiversity poses risks to ecosystems and human life, thus C is the correct answer."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "While economic factors are certainly worth considering, cultural aspects have a profound impact on warfare too. Many conflicts around the world have roots in ethnic tensions, religious differences, and clashing value systems.",
+          "question": "What role do cultural aspects play in warfare according to the passage?",
+          "options": [
+            "A. They have no significant impact on warfare.",
+            "B. They are the primary cause of all wars.",
+            "C. They can profoundly influence conflicts.",
+            "D. They help resolve conflicts peacefully."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states that cultural aspects have a profound impact on warfare, making option C correct."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "One study found that employees who take short, frequent breaks throughout the day are more productive than those who take fewer, longer breaks. The study’s authors suggest this pattern helps to maintain high levels of concentration and reduces burnout.",
+          "question": "What finding is highlighted in the study mentioned in the passage?",
+          "options": [
+            "A. Longer breaks are more effective than shorter breaks.",
+            "B. No break patterns affect productivity.",
+            "C. Short, frequent breaks improve productivity.",
+            "D. Frequent breaks increase burnout rates."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states that short, frequent breaks improve productivity, aligning with option C."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although traditional farming methods are often ________ by advocates of modern agriculture, recent studies suggest they can enhance soil quality and biodiversity.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. scrutinized",
+            "B. lauded",
+            "C. dismissed",
+            "D. emulated",
+            "E. ignored"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence implies a contrast between the views of modern agriculture advocates and the benefits of traditional methods; 'dismissed' indicates a lack of appreciation consistent with the contrast."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The negotiator was valued for her ________ nature, which allowed her to defuse potential conflicts with remarkable ease.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. abrasive",
+            "B. conciliatory",
+            "C. belligerent",
+            "D. apathetic",
+            "E. reticent"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Conciliatory' means intended to placate or pacify, which helps in diffusing conflicts, fitting the context of the sentence."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "His interpretation of the scandal was remarkably ________; he avoided sensationalism and focused instead on factual reporting.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. objective",
+            "B. biased",
+            "C. distorted",
+            "D. subjective",
+            "E. inflammatory"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Objective' fits as it suggests a fair interpretation focusing on facts rather than bias or sensationalism."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The scientist's theory remains ________ despite recent challenges; she has a wealth of empirical data that supports her claims.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. uncorroborated",
+            "B. untenable",
+            "C. viable",
+            "D. controversial",
+            "E. speculative"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Viable' suggests the theory is capable of working successfully, supported by empirical data, as stated in the sentence."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Despite the manager's efforts to clarify the rules, they remained ________ to the team, leading to frequent misunderstandings.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. transparent",
+            "B. obscure",
+            "C. clear",
+            "D. unequivocal",
+            "E. straightforward"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "If the rules lead to misunderstandings, then they are 'obscure', meaning not clear or difficult to understand."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The efficacy of the experimental drug was questioned because, while it alleviated symptoms, it also produced several ________ side effects.",
+          "question": "Select the two options that best complete the sentence.",
+          "options": [
+            "A. beneficial",
+            "B. negligible",
+            "C. innocuous",
+            "D. detrimental",
+            "E. adverse",
+            "F. favorable"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Detrimental' and 'adverse' both refer to harmful effects, consistent with the questioning of the drug's efficacy due to side effects."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Though initially celebrated for her groundbreaking research, the scientist faced ________ from her peers, who questioned the validity of her findings.",
+          "question": "Select the two options that best complete the sentence.",
+          "options": [
+            "A. admiration",
+            "B. skepticism",
+            "C. approval",
+            "D. censure",
+            "E. support",
+            "F. suspicion"
+          ],
+          "correct": [
+            "B",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'skepticism' and 'suspicion' appropriately describe peers questioning the validity of the findings."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite earning widespread acclaim, the novel's ending left many readers ________, unsure about the author's true intent.",
+          "question": "Select the two options that best complete the sentence.",
+          "options": [
+            "A. satisfied",
+            "B. bewildered",
+            "C. perplexed",
+            "D. indifferent",
+            "E. enlightened",
+            "F. unimpressed"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Bewildered' and 'perplexed' both suggest a state of being confused, fitting the context of readers feeling unsure."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The lecture was so ________ that it held the audience's attention for over an hour without any disruptions.",
+          "question": "Select the two options that best complete the sentence.",
+          "options": [
+            "A. tedious",
+            "B. engaging",
+            "C. monotonous",
+            "D. captivating",
+            "E. dull",
+            "F. plodding"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'engaging' and 'captivating' describe a talk that holds attention; the remaining choices describe boring talks."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The ambitious expansion plan was ultimately ________ due to unforeseen financial constraints, forcing the company to reevaluate its strategy.",
+          "question": "Select the two options that best complete the sentence.",
+          "options": [
+            "A. abandoned",
+            "B. pursued",
+            "C. implemented",
+            "D. postponed",
+            "E. canceled",
+            "F. financed"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Abandoned' and 'canceled' both imply that the plan was not followed through due to financial constraints."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 cm and a width of 4 cm.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "A. 14 cm²",
+            "B. 20 cm²",
+            "C. 40 cm²",
+            "D. 44 cm²",
+            "E. 80 cm²"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The area of a rectangle is found by multiplying the length by the width: 10 cm * 4 cm = 40 cm²."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "Solve for x in the equation: 3x + 5 = 20.",
+          "question": "What is the value of x?",
+          "options": [
+            "A. 3",
+            "B. 5",
+            "C. 7",
+            "D. 10",
+            "E. 15"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Subtract 5 from both sides: 3x = 15; divide by 3: x = 5."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "If the ratio of apples to oranges in a fruit basket is 3:2 and there are 15 apples,",
+          "question": "how many oranges are there?",
+          "options": [
+            "A. 5",
+            "B. 10",
+            "C. 12",
+            "D. 20",
+            "E. 25"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The ratio 3:2 means for every 3 apples, there are 2 oranges. If there are 15 apples, there are (15/3)*2 = 10 oranges."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A cylindrical container has a radius of 3 cm and a height of 5 cm.",
+          "question": "What is the volume of the cylinder? (Use π = 3.14)",
+          "options": [
+            "A. 141.3 cm³",
+            "B. 94.2 cm³",
+            "C. 47.1 cm³",
+            "D. 56.5 cm³",
+            "E. 28.3 cm³"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Volume = π r^2 h = 3.14 × 3^2 × 5 = 3.14 × 9 × 5 = 141.3 cm³."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The function f(x) = 2x - 4 is defined for all real numbers x.",
+          "question": "What is the value of f(3)?",
+          "options": [
+            "A. 2",
+            "B. 4",
+            "C. 6",
+            "D. 8",
+            "E. 10"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Compute f(3) = 2·3 − 4 = 6 − 4 = 2, so the correct choice is A."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider circles A and B with radii 5 cm and 7 cm respectively. Select all that apply.",
+          "question": "Which of the following are true about the two circles?",
+          "options": [
+            "A. Circle A has a larger area than Circle B.",
+            "B. Circle B has a larger circumference than Circle A.",
+            "C. Circle A is smaller than Circle B in both area and circumference.",
+            "D. The diameter of Circle B is longer than the diameter of Circle A.",
+            "E. Circles A and B have the same area."
+          ],
+          "correct": [
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The area of a circle is πr², and the circumference is 2πr. Both area and circumference are larger for Circle B due to its larger radius. Thus, statements B, C, and D are true."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Let x and y be integers such that 2x + y = 10. Select all pairs (x, y) that could satisfy this equation.",
+          "question": "Which of the following pairs are solutions?",
+          "options": [
+            "A. (3, 4)",
+            "B. (5, 0)",
+            "C. (2, 6)",
+            "D. (4, 2)",
+            "E. (0, 10)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Evaluate 2x + y for each pair: A: 2*3 + 4 = 10; B: 2*5 + 0 = 10; C: 2*2 + 6 = 10; D: 2*4 + 2 = 10; E: 2*0 + 10 = 10."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "If a, b, and c are integers where a = 2, b = 4, and c = 8, consider the equation: a² + b² = c². Select all statements that are true.",
+          "question": "Which statements are true?",
+          "options": [
+            "A. a and b are the same",
+            "B. The equation holds true for the given values",
+            "C. c is greater than a",
+            "D. a² + b² > c²",
+            "E. a, b, c form a Pythagorean triple"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Only statement C is true: c > a. A, B, D are false because 2 ≠ 4 and 2^2 + 4^2 = 20 ≠ 8^2 = 64; E is false since (2, 4, 8) do not form a Pythagorean triple."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "In a class of 30 students, 18 are enrolled in math, 12 in science, and some in both subjects. Select the statements that must be true.",
+          "question": "Which statements are necessarily true?",
+          "options": [
+            "A. At least some students are enrolled in both subjects.",
+            "B. Exactly 30 students are enrolled in either subject.",
+            "C. The total number of enrollments is 30.",
+            "D. At least 6 students are enrolled in both subjects.",
+            "E. No students take both subjects."
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "A is necessarily true because the prompt states 'some in both'. C is true since 18 + 12 = 30 represents the total enrollments counted across the two subjects (not unique students). B, D, and E are not guaranteed."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "An office building has 4 floors, each floor has 10 offices. Each office can be occupied by 1 to 5 people. Select all statements that are possible.",
+          "question": "Which statements describe possible scenarios?",
+          "options": [
+            "A. The building can house 200 people.",
+            "B. Every office can be empty.",
+            "C. The building can house exactly 100 people.",
+            "D. All offices are half-occupied.",
+            "E. Each floor can hold up to 55 people at once."
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "There are 40 offices total (4×10). Max capacity is 40×5 = 200 (A). Exactly 100 is possible, e.g., 20 offices with 2 people and 20 with 3 (20×2 + 20×3 = 100) (C). Offices cannot be empty (rules say 1–5 occupants), 'half-occupied' is not meaningful with integer occupants, and each floor’s max is 10×5 = 50 (not 55)."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 2x + 3 when x = 4 \nQuantity B: 12",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Calculating Quantity A gives 2(4) + 3 = 11, which is less than Quantity B, which is 12."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The area of a triangle with base 10 and height 5 \nQuantity B: 50",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The area of the triangle is (1/2) * base * height = 25, which is less than 50."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: Sum of the first 10 positive integers \nQuantity B: 55",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The sum of the first n integers: n(n+1)/2. For n=10: 10(11)/2 = 55."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The perimeter of a square with side 6 \nQuantity B: 24",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The perimeter of the square is 4 * side = 24, which is equal to Quantity B."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Calculate the number of different permutations of the letters in the word 'LEADER'.",
+          "question": "What is the total number of permutations?",
+          "correct": 360,
+          "difficulty": "hard",
+          "explanation": "'LEADER' has 6 letters with 'E' repeated, so use 6!/2! = 360."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In a rapidly changing world, tradition serves as a barrier to progress. Discuss both mechanisms by which tradition can hinder progress and ways in which tradition might benefit innovation or development."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the manager of an electronics store: 'Over the past two years, the number of customers at our downtown location has declined each quarter, even though our research indicates that downtown locations in similar cities have seen an increase in foot traffic. It seems clear that the problem lies with our store’s poor customer service.' Evaluate the logical soundness of this argument, considering alternative explanations and factors."
+        }
+      ]
+    }
+  }
+}

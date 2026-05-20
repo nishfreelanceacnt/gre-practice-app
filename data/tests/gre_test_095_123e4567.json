@@ -1,0 +1,545 @@
+{
+  "exam": "GRE",
+  "version_id": "9eed3232-b6e2-4c8b-b3f0-8419f9762f19",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In the early 19th century, several factors influenced the industrialization of Europe. Railroads, expansion of trade routes, and the technological innovations served as catalysts for mass production, altering the social and economic landscapes significantly.",
+          "question": "According to the passage, which of the following contributed to the industrialization of Europe?",
+          "options": [
+            "A. Technological innovations",
+            "B. Railroads",
+            "C. Expansion of trade routes",
+            "D. All of the above"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly states that technological innovations, railroads, and expansion of trade routes all contributed to the industrialization of Europe, making option D the correct choice."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "While the initial invention of the printing press led to an increase in literacy rates in Europe, it was the subsequent accessibility of books that truly democratized knowledge, allowing broader segments of the population to engage with written material.",
+          "question": "The author implies that the printing press alone was insufficient to democratize knowledge without:",
+          "options": [
+            "A. An increase in literacy rates",
+            "B. Subsequent accessibility of books",
+            "C. Training of new printers",
+            "D. Support from religious institutions"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage highlights that although the invention of the printing press was pivotal, it was the access to books that allowed knowledge to be democratized. Thus, option B is correct."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "New research in neuroscience suggests that memory is not just a static repository of information but an active process that involves reconstruction whenever a recollection occurs.",
+          "question": "The research suggests that memory is:",
+          "options": [
+            "A. Static",
+            "B. A reconstruction process",
+            "C. Unchangeable once formed",
+            "D. Independent of recollection"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "According to the passage, memory is described as an active reconstruction process, explicitly linked with the act of recollection, making B the correct answer."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Although originally criticized, the theory of plate tectonics has transformed how geologists understand the dynamic nature of Earth's surface.",
+          "question": "Which of the following best summarizes the passage?",
+          "options": [
+            "A. Plate tectonics was accepted immediately by geologists.",
+            "B. The theory of plate tectonics enhanced geologists' comprehension of Earth's surface.",
+            "C. Most geologists still dispute plate tectonics.",
+            "D. Plate tectonics has not impacted geological thought."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that the theory of plate tectonics significantly changed geological perspectives, which is succinctly summarized by option B."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The repeated failures of the crops due to unseasonable frosts forced the villagers to adopt new agricultural strategies such as greenhouse farming and crop rotation.",
+          "question": "What was one consequence of the villagers facing repeated crop failures?",
+          "options": [
+            "A. Emigration to cities",
+            "B. Development of greenhouse farming",
+            "C. Increased reliance on old techniques",
+            "D. Expansion into animal husbandry"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage indicates that as a result of repeated crop failures, the villagers were compelled to adopt new strategies like greenhouse farming, making option B correct."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The scientist was rewarded for her __________ contributions to the field, influencing not only her colleagues but also the next generation of researchers.",
+          "question": "Choose the best word to fit the blank.",
+          "options": [
+            "A. negligible",
+            "B. prodigious",
+            "C. tedious",
+            "D. trivial",
+            "E. marginal"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context indicates the scientist's contributions were significant, thus 'prodigious' (meaning remarkably large or impressive) best fits the blank."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The evidence was so __________ that the jury found it easy to reach a consensus.",
+          "question": "Choose the best word to fit the blank.",
+          "options": [
+            "A. confusing",
+            "B. inconsequential",
+            "C. compelling",
+            "D. ambiguous",
+            "E. perplexing"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'compelling' suggests strong and persuasive evidence, which makes it easier for a jury to reach a consensus as stated in the sentence."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite the team's financial constraints, they executed the project with __________ efficiency.",
+          "question": "Choose the best word to fit the blank.",
+          "options": [
+            "A. remarkable",
+            "B. erratic",
+            "C. desultory",
+            "D. casual",
+            "E. indifferent"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context implies that the project was completed effectively despite financial constraints, so 'remarkable' is the appropriate choice."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The director's approach to the film was radical, rejecting __________ trends in favor of more experimental techniques.",
+          "question": "Choose the best word to fit the blank.",
+          "options": [
+            "A. avant-garde",
+            "B. traditional",
+            "C. conventional",
+            "D. innovative",
+            "E. contemporary"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence contrasts radical/rejecting trends with traditional trends; 'traditional' best fits the blank."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "His demeanor during the negotiations was so __________ that even his opponents respected him.",
+          "question": "Choose the best word to fit the blank.",
+          "options": [
+            "A. acrimonious",
+            "B. impetuous",
+            "C. measured",
+            "D. volatile",
+            "E. callous"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "A demeanor that is 'measured' would imply calmness and control, earning respect even from opponents."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the artist was rarely seen in public, her artwork was __________ by critics, often being described as innovative and groundbreaking.",
+          "question": "Choose the two words that fit the blank.",
+          "options": [
+            "A. derided",
+            "B. lauded",
+            "C. disparaged",
+            "D. espoused",
+            "E. acclaimed",
+            "F. ignored"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence states that the artist's work was seen as innovative and groundbreaking, positive descriptors that match 'lauded' and 'acclaimed.'"
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "As a speaker, she was both __________ and insightful; audiences always left feeling enlightened.",
+          "question": "Choose the two words that fit the blank.",
+          "options": [
+            "A. pedantic",
+            "B. clear",
+            "C. eloquent",
+            "D. verbose",
+            "E. articulate",
+            "F. confusing"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The descriptors 'insightful' and 'enlightened' support the meanings of 'eloquent' and 'articulate,' indicating proficiency in speech."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite his __________ demeanor, he was highly respected for his intellect and strategic thinking.",
+          "question": "Choose the two words that complete the sentence.",
+          "options": [
+            "A. aloof",
+            "B. amiable",
+            "C. indifferent",
+            "D. sociable",
+            "E. genial",
+            "F. distant"
+          ],
+          "correct": [
+            "A",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "In the context of high respect despite demeanor, 'aloof' and 'distant' imply an outwardly unfriendly attitude, contrasting with his intellectual respect."
+        },
+        {
+          "id": "v14",
+          "type": "single",
+          "stimulus": "The company's recent financial success was __________ by its unresolved legal issues, leading investors to remain cautious.",
+          "question": "Choose the word that fit the blank.",
+          "options": [
+            "A. offset",
+            "B. bolstered",
+            "C. enhanced",
+            "D. undermined",
+            "E. marred",
+            "F. improved"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The sentence has one blank; only one correct answer is appropriate for a 'single' type. 'Undermined' fits the sentence; while 'marred' could also fit, a single-answer item should have one key."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Because of the dense fog, the outlines of the nearby mountains were __________, creating an ethereal landscape.",
+          "question": "Choose the two words that fit the blank.",
+          "options": [
+            "A. vivid",
+            "B. obscured",
+            "C. indistinct",
+            "D. clear",
+            "E. sharp",
+            "F. blurred"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The dense fog would make the outlines 'obscured' or 'indistinct,' aligning with the description of an 'ethereal' landscape."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangular garden has a length of 20 meters and a width of 15 meters.",
+          "question": "What is the perimeter of the garden?",
+          "options": [
+            "A. 30 meters",
+            "B. 35 meters",
+            "C. 70 meters",
+            "D. 90 meters",
+            "E. 100 meters"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 2(length + width) = 2(20 + 15) = 2 * 35 = 70 meters, so the correct answer is C."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A car travels at a constant speed of 60 miles per hour.",
+          "question": "How many miles will it travel in 3.5 hours?",
+          "options": [
+            "A. 180",
+            "B. 200",
+            "C. 210",
+            "D. 220",
+            "E. 230"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Distance = Speed × Time = 60 miles/hour × 3.5 hours = 210 miles. Hence, the correct answer is C."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "Consider a set of consecutive integers starting from 40 to 50, inclusive.",
+          "question": "Which of the following are prime numbers?",
+          "options": [
+            "A. 41",
+            "B. 42",
+            "C. 43",
+            "D. 44",
+            "E. 47"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Prime numbers in the range are 41, 43, and 47. The numbers 42, 44, 45, 46, 48, 49, and 50 are not prime as they have divisors other than 1 and themselves."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "If 2x + 3y = 12 and x - y = 4, solve for x and y.",
+          "question": "Which of the following values satisfy the equations for x?",
+          "options": [
+            "A. x = 4",
+            "B. x = 5",
+            "C. x = 6",
+            "D. x = 7",
+            "E. x = 8"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "Solving 2x + 3y = 12 and x - y = 4 gives y = x - 4 and 2x + 3(x - 4) = 12 => 5x = 24 => x = 24/5 = 4.8. Substituting back yields y = 0.8. None of the options A–E equals 4.8, so no option is correct."
+        },
+        {
+          "id": "q5",
+          "type": "quant_compare",
+          "stimulus": "Solve for x, given x^2 - 6x + 9 = 0",
+          "question": "Quantity A: x\nQuantity B: 3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The equation x^2 - 6x + 9 = 0 can be factored to (x - 3)^2 = 0, which gives x = 3. Thus, Quantity A equals Quantity B, making the answer C."
+        },
+        {
+          "id": "q6",
+          "type": "quant_compare",
+          "stimulus": "Given 5y^2 - 20y + 15 = 0",
+          "question": "Quantity A: y when solved\nQuantity B: 2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Solving 5y^2 - 20y + 15 = 0 yields y = 1 or y = 3. Since Quantity A would be either 1 or 3, and Quantity B = 2, A > B for y = 3 but A < B for y = 1; therefore the relationship cannot be determined. The correct choice is D (Cannot determine)."
+        },
+        {
+          "id": "q7",
+          "type": "single",
+          "stimulus": "The sum of the first n positive integers is 210.",
+          "question": "What is the value of n?",
+          "options": [
+            "A. 10",
+            "B. 15",
+            "C. 20",
+            "D. 21",
+            "E. 25"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Set n(n+1)/2 = 210. Then n^2 + n - 420 = 0. Positive root: n = (-1 + sqrt(1681))/2 = (-1 + 41)/2 = 20, which matches option C."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider the function f(x) = 2x² - 5x + 3.",
+          "question": "Which of the following values of x yield a non-negative value for f(x)?",
+          "options": [
+            "A. x = 0",
+            "B. x = 1",
+            "C. x = 2",
+            "D. x = 3",
+            "E. x = -1"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "f(x) = 2x^2 - 5x + 3 has roots at x = 1 and x = 3/2; with upward opening, f(x) >= 0 for x <= 1 or x >= 3/2. All provided x-values (0, 1, 2, 3, -1) lie outside (or at the endpoints of) the interval (1, 3/2), so each yields a nonnegative value."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "stimulus": "A bag contains 4 red, 5 green, and 6 blue marbles.",
+          "question": "If two marbles are drawn at random, what is the probability that one is green and one is blue?",
+          "correct": 0.285714285714,
+          "difficulty": "hard",
+          "explanation": "Compute: total pairs = C(15,2) = 105; favorable pairs (1 green and 1 blue) = C(5,1) * C(6,1) = 30; probability = 30/105 = 2/7 ≈ 0.285714. None of the given options equals 2/7, so switch the item to numeric to reflect the actual value."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "stimulus": "Solve for x in the equation: 3x + 7 = 2x + 12",
+          "question": "What is the value of x?",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "Subtract 2x from both sides to get x + 7 = 12. Subtract 7 from both sides to find x = 5."
+        },
+        {
+          "id": "q11",
+          "type": "numeric",
+          "stimulus": "The area of a triangle is 24 square units, and its base is 8 units long.",
+          "question": "What is the height of the triangle?",
+          "correct": 6,
+          "difficulty": "medium",
+          "explanation": "Area of triangle = 0.5 * base * height. Hence, 24 = 0.5 * 8 * height => 24 = 4 * height; thus, height = 24 / 4 = 6 units."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "The function g(x) is defined as g(x) = x² - 4x + 4.",
+          "question": "Quantity A: g(4)\nQuantity B: 4",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Substituting x = 4 in g(x) gives 4² - 4(4) + 4 = 16 - 16 + 4 = 4. Quantity A equals Quantity B, hence C is correct."
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "stimulus": "The average of four numbers is 8.5. If three of the numbers are 6, 9, and 12, what is the fourth number?",
+          "question": "Find the fourth number.",
+          "options": [
+            "A. 6",
+            "B. 7",
+            "C. 8",
+            "D. 9",
+            "E. 10"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Total sum of four numbers is 4 * 8.5 = 34. The sum of the known numbers is 6 + 9 + 12 = 27. Thus, the fourth number = 34 - 27 = 7."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "A circle has a circumference of 18π.",
+          "question": "Quantity A: Radius of the circle\nQuantity B: 9",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Radius r = circumference/(2π) = 18π/(2π) = 9; thus Quantity A = 9 = Quantity B."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "The cube root of 343 is",
+          "question": "Enter the value.",
+          "correct": 7,
+          "difficulty": "easy",
+          "explanation": "The cube root of 343 is determined as 343^(1/3) = 7, given 343 = 7 * 7 * 7."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people believe that no significant progress in society can be made without major scientific breakthroughs. Others feel that human progress is largely determined by cultural changes. Discuss the extent to which you agree or disagree with these views."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "In a study of adult household members, more men than women reported that they generally eat breakfast every day. The study concluded that women are not health-conscious because they skip breakfast more often than men do. Discuss how well reasoned you find this argument. Consider the assumptions behind the argument, and suggest ways it might be strengthened or weakened."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 9,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T20:44:47.545496Z",
+    "notes": [
+      "v6: correct str->list for multi/SE/text_completion",
+      "v7: correct str->list for multi/SE/text_completion",
+      "v8: correct str->list for multi/SE/text_completion",
+      "v9: correct str->list for multi/SE/text_completion",
+      "v9: FIX -> Incorrect answer key: best fill is 'traditional' (B), not 'conventional' (C).",
+      "v10: correct str->list for multi/SE/text_completion",
+      "v14: FIX -> Inconsistent item: type is sentence_equivalence (which implies two blanks and two correct options) but the stem has a single blank and the claimed_correct lists two options.",
+      "q4: FIX -> Incorrect answer key: no given option satisfies x = 24/5.",
+      "q6: FIX -> Quantitative comparison is inconsistent: y has two possible values (1 and 3) after solving, so Quantity A is not determined relative to 2.",
+      "q7: FIX -> Claimed correct answer B is inconsistent with the calculation; the correct n is 20, which corresponds to option C.",
+      "q8: FIX -> Answer key incomplete/inaccurate; all given x-values yield f(x) >= 0; the correct set is all options A-E.",
+      "q9: FIX -> The correct probability is 2/7, which is not among the provided options; the item is labeled as 'multi' (multiple letters) but should reflect a numeric answer.",
+      "q13: FIX -> claimed_correct does not match computed correct option (7 -> B).",
+      "q14: FIX -> Incorrect answer key: Radius is 9, so Quantity A equals Quantity B; correct option should be C (A = B)."
+    ]
+  }
+}

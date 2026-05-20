@@ -1,0 +1,556 @@
+{
+  "exam": "GRE",
+  "version_id": "547ee9fa-aeac-4bb4-94af-73b28272b34d",
+  "meta": {
+    "topic_mix": [
+      "reading",
+      "text_completion",
+      "sentence_equivalence",
+      "algebra",
+      "geometry"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In the past decade, research on habit formation in animals and humans has shown that habits map to predictable and calculable neural patterns. What scientists have found is that a particular neurological loop called the 'habit loop' exists in most animals, comprising three parts: a cue, a routine, and a reward. This loop was first discovered in studies involving rats in mazes, where specific cues would trigger a routine followed by a reward. Humans operate under similar loops, leading scientists to believe that the habit loop could explain many human behaviors, from harmless to detrimental.",
+          "question": "What is primarily discussed in the passage?",
+          "options": [
+            "A. The ethics of using animals in laboratory research",
+            "B. The role of rewards in increasing rat intelligence",
+            "C. The 'habit loop' (cue–routine–reward) as a neural pattern behind habits",
+            "D. Advances in brain-imaging technologies",
+            "E. A comparison of human and machine learning"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage primarily discusses the concept of the 'habit loop,' which is a neural pattern involved in habit formation in animals and humans."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Ecological studies increasingly focus on how plant species adapt to rapidly changing environments. One interesting adaptive strategy is phenotypic plasticity, which involves changes in a plant’s growth pattern in response to environmental stimuli. For instance, some plants can alter their leaf size, shape, and thickness depending on water availability.",
+          "question": "According to the passage, what is phenotypic plasticity?",
+          "options": [
+            "A. The ability of plants to alter traits like leaf size and shape in response to the environment",
+            "B. Permanent genetic mutation that occurs over many generations",
+            "C. Natural selection favoring only drought-tolerant species",
+            "D. Seed dispersal strategies that increase population size"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Phenotypic plasticity is the ability of plants to adjust traits such as leaf size, shape, and thickness in response to environmental change."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The novelist’s latest work diverges from her earlier styles, engaging in intricate narrative structures uncommon in her previous publications. Her fans, accustomed to the straightforward prose of her first novels, may find the complexity initially daunting, but ultimately rewarding as the layers of the narrative unfold.",
+          "question": "How do the novelist's fans generally react to the new narrative structure?",
+          "options": [
+            "A. They reject it outright as needlessly confusing.",
+            "B. They immediately embrace it as superior to her earlier work.",
+            "C. They find it simple and easier than before.",
+            "D. They are initially daunted but ultimately find it rewarding."
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Fans find the complexity initially daunting but ultimately rewarding as the layers unfold."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "In urban planning, the concept of '15-minute cities' is gaining popularity. This concept envisions cities where all necessary amenities, including work, shopping, education, and leisure, are within a 15-minute walk or bike ride of people's homes, which promotes sustainability and enhances quality of life.",
+          "question": "What is the main benefit of '15-minute cities' as described in the passage?",
+          "options": [
+            "A. They eliminate the need for public transit entirely.",
+            "B. They promote sustainability and improve quality of life by placing amenities close to homes.",
+            "C. They require all residents to work from home.",
+            "D. They prioritize car travel over walking and cycling."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage highlights sustainability and enhanced quality of life due to proximity of amenities."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "In classical music, the conductor plays a pivotal role not only as a coordinator but also as a subtle interpreter of the composer's work. Each conductor brings their own vision and understanding to the music, influencing everything from tempo to dynamics, thereby generating a unique rendition of a familiar piece.",
+          "question": "What does the passage suggest about the role of a conductor?",
+          "options": [
+            "A. A conductor both coordinates and interprets, shaping a unique performance.",
+            "B. A conductor’s job is only to keep time for the orchestra.",
+            "C. A conductor mainly controls volume and leaves tempo to the musicians.",
+            "D. A conductor is largely unnecessary for well-known pieces."
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The conductor is portrayed as both coordinator and interpreter, influencing tempo, dynamics, and overall interpretation."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The new manager's approach to innovation was both ______ and liberating for the team, allowing them to explore unconventional ideas without fear of reprisal.",
+          "question": "Select one word that completes the sentence.",
+          "options": [
+            "A. restrictive",
+            "B. refreshing",
+            "C. burdensome",
+            "D. controversial",
+            "E. conventional"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "“Liberating” signals a positive, open environment; “refreshing” fits best."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Although the artist's recent work has been praised for its creativity, certain critics argue it lacks the ______ that characterized her early pieces.",
+          "question": "Select one word that completes the sentence.",
+          "options": [
+            "A. adherence",
+            "B. innovation",
+            "C. polish",
+            "D. spontaneity",
+            "E. rigor"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Given that the new work already has creativity, a missing complementary quality like “rigor” is plausible."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The media frenzy surrounding the trial was ______, with reporters documenting every detail and broadcasting it to a fascinated public.",
+          "question": "Select one word that completes the sentence.",
+          "options": [
+            "A. muted",
+            "B. frenetic",
+            "C. dismissive",
+            "D. strategic",
+            "E. compassionate"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Frenzy” implies hectic intensity; “frenetic” matches."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite his normally ______ demeanor, when the subject of national politics was raised, he became unexpectedly ______.",
+          "question": "Select both words that complete the sentence.",
+          "options": [
+            "A. calm",
+            "B. irascible",
+            "C. passionate",
+            "D. reticent",
+            "E. animated"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "He is usually calm, but becomes animated when politics comes up."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Unlike the ______ chariots of other ancient societies, which were slow and cumbersome, the light Egyptian chariots could achieve remarkable speed thanks to their innovative design.",
+          "question": "Select one word that completes the sentence.",
+          "options": [
+            "A. ponderous",
+            "B. agile",
+            "C. swift",
+            "D. rudimentary",
+            "E. advanced"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Ponderous” means heavy and slow, which sets up the contrast with the fast Egyptian chariots."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The politician's apology was so ______ that many doubted its sincerity, suspecting it was a mere strategic maneuver rather than a genuine expression of remorse.",
+          "question": "Select two words that provide a similar meaning.",
+          "options": [
+            "A. contrite",
+            "B. perfunctory",
+            "C. sincere",
+            "D. cursory",
+            "E. heartfelt"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both “perfunctory” and “cursory” suggest something done with little effort or sincerity."
+        },
+        {
+          "id": "v12",
+          "type": "single",
+          "stimulus": "The professor’s lectures were so ______ that students found it difficult to stay awake during class.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. engaging",
+            "B. soporific",
+            "C. invigorating",
+            "D. tedious",
+            "E. stimulating"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "“Soporific” means sleep-inducing, directly matching the clue."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The renowned scientist was known for his ______ opinions, often shocking colleagues with views that contradicted widely accepted theories.",
+          "question": "Select two words that provide a similar meaning.",
+          "options": [
+            "A. orthodox",
+            "B. iconoclastic",
+            "C. conventional",
+            "D. heterodox",
+            "E. conformist"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Iconoclastic” and “heterodox” both mean challenging accepted beliefs."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Although initially ______ when faced with the new technology, the workers quickly became adept and efficient in its use.",
+          "question": "Select two words that provide a similar meaning.",
+          "options": [
+            "A. perplexed",
+            "B. confident",
+            "C. inept",
+            "D. baffled",
+            "E. adept"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Perplexed” and “baffled” both indicate initial confusion."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist’s approach was so ______ that even his most ardent supporters found it difficult to justify.",
+          "question": "Select two words that provide a similar meaning.",
+          "options": [
+            "A. controversial",
+            "B. rudimentary",
+            "C. groundbreaking",
+            "D. dubious",
+            "E. indefensible"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "“Dubious” and “indefensible” both imply something is hard to justify."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 8 and a width of 5. What is the area of the rectangle?",
+          "question": "Calculate the area.",
+          "options": [
+            "A. 13",
+            "B. 30",
+            "C. 40",
+            "D. 50",
+            "E. 60"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Area = length × width = 8 × 5 = 40."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "Simplify the expression: 3x - 2(x + 4) + 5.",
+          "question": "What is the simplified result?",
+          "options": [
+            "A. x + 8",
+            "B. x - 3",
+            "C. -x + 13",
+            "D. x - 13",
+            "E. 3x - 8"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "3x - 2x - 8 + 5 = x - 3."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "If 5y - 2 = 3(y + 4), solve for y.",
+          "question": "What is the value of y?",
+          "options": [
+            "A. -2",
+            "B. 0",
+            "C. 2",
+            "D. 3",
+            "E. 7"
+          ],
+          "correct": "E",
+          "difficulty": "medium",
+          "explanation": "5y - 2 = 3y + 12 → 2y = 14 → y = 7."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "The product of two numbers is 16. One of the numbers is 4.5. What is the other number?",
+          "question": "Find the other number.",
+          "options": [
+            "A. 3.5",
+            "B. 32/9",
+            "C. 3.6",
+            "D. 3.65",
+            "E. 3.75"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "x = 16 ÷ 4.5 = 32/9 ≈ 3.555… ."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The average (arithmetic mean) of a set of five numbers is 8. If one of the numbers is 10, what is the sum of the other four numbers?",
+          "question": "Calculate the sum of the other four numbers.",
+          "options": [
+            "A. 22",
+            "B. 30",
+            "C. 32",
+            "D. 34",
+            "E. 40"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Total sum = 5 × 8 = 40; other four sum = 40 − 10 = 30."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Which of the following are integer solutions for x in the equation x^2 - x - 6 = 0?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. -2",
+            "B. -1",
+            "C. 0",
+            "D. 2",
+            "E. 3"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "(x - 3)(x + 2) = 0 → x = 3 or x = -2."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A box contains 3 red, 4 blue, and 5 green marbles. Which of the following probabilities are accurate for drawing a blue marble?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 1/3",
+            "B. 1/4",
+            "C. 2/12",
+            "D. 1/3",
+            "E. 1/2"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Total = 12; P(blue) = 4/12 = 1/3. A and D match 1/3."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "The expression 3x^2 - 2x - 1 can be factored into which of the following pairs of linear factors?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. (3x - 1)(x + 1)",
+            "B. (3x + 1)(x - 1)",
+            "C. (x - 1)(3x + 1)",
+            "D. (x + 1)(3x - 1)"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "3x^2 - 2x - 1 = (3x + 1)(x − 1) = (x − 1)(3x + 1)."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Find all values of x for which x^3 - x = 0.",
+          "question": "Select all that apply.",
+          "options": [
+            "A. -1",
+            "B. 0",
+            "C. 1",
+            "D. 2",
+            "E. -2"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "x(x^2 − 1) = x(x − 1)(x + 1) = 0 → x = −1, 0, 1."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "An angle measures 150 degrees.",
+          "question": "Which of the following could be the measure of its supplementary angle?",
+          "options": [
+            "A. 30",
+            "B. 90",
+            "C. 180",
+            "D. 210",
+            "E. 330"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "Supplementary angle = 180 − 150 = 30. A complementary angle does not exist (would be negative)."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a circle with radius 3\nQuantity B: The area of a square with side length 4",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Area(circle) = 9π ≈ 28.27; Area(square) = 16 → Quantity A > Quantity B."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: x + 3, where x = 5\nQuantity B: 7",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Quantity A = 8; Quantity B = 7 → A > B."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 2^(3+2)\nQuantity B: 2^3 * 2^2",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "2^(3+2) = 2^5 = 32; 2^3·2^2 = 2^(3+2) = 32 → equal."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Solve for t: 3t + 4 = 10.",
+          "question": "What is t?",
+          "correct": 2,
+          "difficulty": "easy",
+          "explanation": "3t = 6 → t = 2."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "The average of four consecutive integers is 7.5. What is the smallest of these integers?",
+          "question": "Find the smallest integer.",
+          "correct": 6,
+          "difficulty": "medium",
+          "explanation": "Let the integers be s, s+1, s+2, s+3. Average = s + 1.5 = 7.5 → s = 6."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should place few, if any, restrictions on scientific research and development. Write a response in which you discuss the extent to which you agree or disagree with this statement. Explain your reasoning with examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a local newspaper: \"In the past year, over a dozen restaurants have opened in our city, clearly proving that more people prefer dining out than cooking at home. Businesses in the city should capitalize on this trend by offering more dining discounts and promotions.\" Write a response in which you discuss what specific evidence is needed to evaluate the argument and explain how the evidence would weaken or strengthen the argument."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 12,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T17:54:04.838600Z",
+    "notes": [
+      "v1–v5: Filled option texts consistent with stems; keys unchanged.",
+      "v12: Kept as single-blank single-answer; updated prompt; key B (soporific).",
+      "q3: Inserted correct option E=7; key updated; explanation corrected.",
+      "q4: Added exact choice 32/9; key updated to B.",
+      "q5: Key confirmed as B=30 (previous mismatch fixed).",
+      "q8: Correct factors are (3x+1)(x−1); fixed explanation; keys B,C.",
+      "q10: Reworded question to ask only for supplementary angle; key A=30.",
+      "q11: Confirmed A (circle area > square area).",
+      "q15: Made average 7.5 so four consecutive integers exist; smallest = 6."
+    ]
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "exam": "GRE",
+  "version_id": "20f3231e-ee0f-4f26-91a2-3e5ab12233b9",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "logic",
+      "vocab-in-context"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The Grand Canyon, with its immense size and spans of time that stretch back billions of years, presents a formidable landscape of geological wonder. Formed mainly by the Colorado River, the canyon holds scientific clues about the Earth's history.",
+          "question": "What is the main subject of the passage?",
+          "options": [
+            "A) The history of the Colorado River",
+            "B) The geological significance of the Grand Canyon",
+            "C) The flora and fauna of the Grand Canyon",
+            "D) The tourism industry of the Grand Canyon"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage highlights the geological importance of the Grand Canyon, noting its role in revealing Earth's history."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The Grand Canyon, with its immense size and spans of time that stretch back billions of years, presents a formidable landscape of geological wonder. Formed mainly by the Colorado River, the canyon holds scientific clues about the Earth's history.",
+          "question": "What is the primary role of the Colorado River as mentioned in the passage?",
+          "options": [
+            "A) It's a popular site for rafting",
+            "B) It contributed to forming the Grand Canyon",
+            "C) It provides water for nearby cities",
+            "D) It is an ancient river longer than others"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage specifically states that the Colorado River was instrumental in forming the Grand Canyon, highlighting its geological significance."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The Grand Canyon, with its immense size and spans of time that stretch back billions of years, presents a formidable landscape of geological wonder. Formed mainly by the Colorado River, the canyon holds scientific clues about the Earth's history.",
+          "question": "Which of the following can be inferred about the Grand Canyon from the passage?",
+          "options": [
+            "A) It has been widely studied by scientists.",
+            "B) It remains largely unexplored.",
+            "C) It was discovered in the early 1900s.",
+            "D) It has reduced its size over the years."
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage emphasizes the scientific clues available in the Grand Canyon, suggesting it has been a subject of scientific study."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The Grand Canyon, with its immense size and spans of time that stretch back billions of years, presents a formidable landscape of geological wonder. Formed mainly by the Colorado River, the canyon holds scientific clues about the Earth's history.",
+          "question": "What is the tone of the passage?",
+          "options": [
+            "A) Critical",
+            "B) Informative",
+            "C) Humorous",
+            "D) Persuasive"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage is written in an informative tone as it provides factual information about the Grand Canyon and its geological significance."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The Grand Canyon, with its immense size and spans of time that stretch back billions of years, presents a formidable landscape of geological wonder. Formed mainly by the Colorado River, the canyon holds scientific clues about the Earth's history.",
+          "question": "Which word best describes the Grand Canyon, according to the passage?",
+          "options": [
+            "A) Insignificant",
+            "B) Modern",
+            "C) Formidable",
+            "D) Narrow"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage describes the Grand Canyon as having immense size and geological wonder, thus making 'formidable' the correct choice."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The scientist's theory was initially met with skepticism, but subsequent experiments provided __________ validation.",
+          "question": "Select the most suitable word for the blank.",
+          "options": [
+            "A) ample",
+            "B) ambiguous",
+            "C) cursory",
+            "D) modest",
+            "E) equivocal"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Ample' means sufficient or more than enough, which fits the context of the scientist's theory gaining support through validation."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite her young age, the prodigy displayed a(n) __________ understanding of the subject that left her teachers astounded.",
+          "question": "Select the most suitable word for the blank.",
+          "options": [
+            "A) superficial",
+            "B) rudimentary",
+            "C) inadequate",
+            "D) profound",
+            "E) frivolous"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Profound' indicates deep or intense understanding, suitable for describing an impressive knowledge level."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The politician's speech was filled with __________ claims that lacked any factual basis.",
+          "question": "Select the most suitable word for the blank.",
+          "options": [
+            "A) vague",
+            "B) substantiated",
+            "C) dubious",
+            "D) detailed",
+            "E) corroborated"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Dubious' means doubtful or questionable, which matches the description of claims lacking factual support."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The artist's work was an expression of personal __________, often reflecting deep introspection.",
+          "question": "Select the most suitable word for the blank.",
+          "options": [
+            "A) triumph",
+            "B) turmoil",
+            "C) levity",
+            "D) stability",
+            "E) monotony"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Turmoil' fits because it suggests a state of disturbance, which is often reflected in art born from introspection."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The novel's protagonist was a(n) __________ character, often surprising the readers with unexpected actions.",
+          "question": "Select the most suitable word for the blank.",
+          "options": [
+            "A) predictable",
+            "B) enigmatic",
+            "C) mundane",
+            "D) ostentatious",
+            "E) forthright"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Enigmatic' means mysterious or puzzling, which suits a character who often surprises readers."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Having made his mark as a diligent student, he was __________ to be given the responsibility of heading the research team.",
+          "question": "Select TWO words that complete the sentence in a similar way.",
+          "options": [
+            "A) grudgingly",
+            "B) enthusiastically",
+            "C) reluctantly",
+            "D) dishonestly",
+            "E) eagerly"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'grudgingly' and 'reluctantly' convey a sense of unwillingness, reflecting acceptance despite hesitation."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's __________ to adapt to new theories was not due to a lack of intelligence but rather a lack of awareness.",
+          "question": "Select TWO words that complete the sentence in a similar way.",
+          "options": [
+            "A) unwillingness",
+            "B) readiness",
+            "C) hesitancy",
+            "D) eagerness",
+            "E) zeal"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'unwillingness' and 'hesitancy' appropriately describe a reluctance to adapt to new theories."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The artist's __________ imagination was evident in every aspect of his surreal creations.",
+          "question": "Select TWO words that complete the sentence in a similar way.",
+          "options": [
+            "A) vivid",
+            "B) stagnant",
+            "C) sterile",
+            "D) fecund",
+            "E) fertile"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Fecund' and 'fertile' both imply richness and creativity, fitting the context of an imaginative artist."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The director was known for his __________ demeanor, seldom allowing emotions to control his responses during meetings.",
+          "question": "Select TWO words that complete the sentence in a similar way.",
+          "options": [
+            "A) intense",
+            "B) placid",
+            "C) fervent",
+            "D) composed",
+            "E) agitated"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Placid' and 'composed' both describe a calm demeanor, fitting someone who does not react emotionally."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's lecture was so filled with __________ insights that even the most knowledgeable students were impressed.",
+          "question": "Select TWO words that complete the sentence in a similar way.",
+          "options": [
+            "A) banal",
+            "B) profound",
+            "C) insipid",
+            "D) enlightening",
+            "E) trite"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Profound' and 'enlightening' both suggest depth and illumination, describing impressive insights."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A store sells apples at $0.50 each and bananas at $0.70 each.",
+          "question": "If a customer buys 3 apples and 4 bananas, how much will the total cost be?",
+          "options": [
+            "A) $3.00",
+            "B) $3.80",
+            "C) $4.10",
+            "D) $4.20",
+            "E) $4.30"
+          ],
+          "correct": "E",
+          "difficulty": "easy",
+          "explanation": "Total cost = (3 * $0.50) + (4 * $0.70) = $1.50 + $2.80 = $4.30."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "In a certain sequence, each term after the first is defined as three times the previous term plus 2.",
+          "question": "If the first term is 1, what is the third term?",
+          "options": [
+            "A) 5",
+            "B) 8",
+            "C) 11",
+            "D) 14",
+            "E) 17"
+          ],
+          "correct": "E",
+          "difficulty": "medium",
+          "explanation": "1st term = 1; 2nd term = (3*1) + 2 = 5; 3rd term = (3*5) + 2 = 17."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A triangle has two angles measuring 35 degrees and 65 degrees.",
+          "question": "What is the measure of the third angle?",
+          "options": [
+            "A) 70 degrees",
+            "B) 80 degrees",
+            "C) 90 degrees",
+            "D) 100 degrees",
+            "E) 110 degrees"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The sum of angles in a triangle is 180 degrees, so the third angle is 180 - (35+65) = 80 degrees."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A car travels at an average speed of 60 miles per hour.",
+          "question": "How far does it travel in 2.5 hours?",
+          "options": [
+            "A) 120 miles",
+            "B) 130 miles",
+            "C) 140 miles",
+            "D) 150 miles",
+            "E) 160 miles"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Distance = speed * time, so 60 miles/hour * 2.5 hours = 150 miles."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "x is a positive number such that x^2 = 9.",
+          "question": "What is the value of x?",
+          "options": [
+            "A) 1",
+            "B) 2",
+            "C) 3",
+            "D) 4",
+            "E) 5"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "If x^2 = 9, then x = √9 = 3, since x is positive."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the following numbers: 15, 24, 37, 45, 52.",
+          "question": "Which of these numbers are multiples of 3?",
+          "options": [
+            "A) 15",
+            "B) 24",
+            "C) 37",
+            "D) 45",
+            "E) 52"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Numbers 15 (15 ÷ 3 = 5), 24 (24 ÷ 3 = 8), and 45 (45 ÷ 3 = 15) are multiples of 3. 37 and 52 are not divisible by 3."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A rectangle's area is given by the expression l*w, where l is the length and w is the width.",
+          "question": "Which of the following could be expressions for the area of a rectangle?",
+          "options": [
+            "A) x + y",
+            "B) x^2 - y^2",
+            "C) xy",
+            "D) 2x",
+            "E) x^2"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Any of these can represent an area as a product of two side lengths for suitable dimensions: (x+y)·1, (x+y)(x−y), x·y, 2·x, and x·x (assuming lengths are chosen so factors are nonnegative)."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Select all numbers that are primes: 2, 3, 5, 8, 10.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 5",
+            "D) 8",
+            "E) 10"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Prime numbers are only divisible by 1 and themselves. 2, 3, and 5 are prime numbers, whereas 8 and 10 are not."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Consider four integers a, b, c, and d. If a < b and c < d, which of the following must also be true?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) a + c < b + d",
+            "B) a - c < b - d",
+            "C) ac < bd",
+            "D) ab < cd"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Option A holds because adding smaller numbers a and c results in a smaller sum than adding larger numbers b and d. Other options do not hold without additional constraints."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A bakery sells 4 types of cookies. How many combinations of selecting 1 type of cookie and 1 type of drink are possible if there are 3 types of drinks?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 12",
+            "B) 10",
+            "C) 8",
+            "D) 7",
+            "E) 5"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "There are 4 choices for cookies and 3 choices for drinks, resulting in 4*3 = 12 combinations."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "x is a positive integer.",
+          "question": "Quantity A: 2x + 3\nQuantity B: 3x + 2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "For x = 1, A = 5 and B = 5 (equal). For x ≥ 2, B > A. Because the relationship is not the same for all allowed x, the correct choice is D."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "The average (arithmetic mean) of x and y is 10.",
+          "question": "Quantity A: x + y\nQuantity B: 20",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "If the average of x and y is 10, then (x + y)/2 = 10, which means x + y = 20. Thus, the two quantities are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "n is an even integer greater than 2.",
+          "question": "Quantity A: n^2 - n\nQuantity B: n",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "For n > 2, n^2 − n = n(n − 1). Since n − 1 ≥ 3 and n > 0, n(n − 1) > n."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Solve for x: 2x - 4 = 10.",
+          "question": "What is the value of x?",
+          "correct": 7,
+          "difficulty": "medium",
+          "explanation": "2x − 4 = 10 ⇒ 2x = 14 ⇒ x = 7."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "The cost (in dollars) of manufacturing x widgets is given by the function C(x) = 5x + 20. What is the cost when x = 8?",
+          "question": "Calculate the cost.",
+          "correct": 60,
+          "difficulty": "medium",
+          "explanation": "C(8) = 5·8 + 20 = 40 + 20 = 60."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions should actively encourage their students to engage in public service work to foster a greater sense of responsibility and empathy."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "A recent survey shows that people who have previously volunteered are more likely to engage in community service as adults. Therefore, schools should require students to complete volunteer work as a part of their education to increase community participation rates in the future."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 5,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T18:10:57.126399Z",
+    "notes": [
+      "v6: correct str->list for multi/SE/text_completion",
+      "v7: correct str->list for multi/SE/text_completion",
+      "v8: correct str->list for multi/SE/text_completion",
+      "v9: correct str->list for multi/SE/text_completion",
+      "v10: correct str->list for multi/SE/text_completion",
+      "q1: FIX -> The claimed_correct is incorrect. 3*0.50 + 4*0.70 = 4.30, which is option E.",
+      "q7: FIX -> Clarified rationale: each option can be expressed as a product of two side lengths (e.g., (x+y)·1, (x+y)(x−y), x·y, 2·x, x·x).",
+      "q11: FIX -> Relationship depends on x; sometimes equal (x=1), otherwise Quantity B greater, so choose D.",
+      "q14: numeric correct str->number",
+      "q15: numeric correct str->number",
+      "v11: typo fix -> \"marks\" ➜ \"mark\" in the stimulus."
+    ]
+  }
+}

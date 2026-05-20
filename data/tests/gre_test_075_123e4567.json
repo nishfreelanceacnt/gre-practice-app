@@ -1,0 +1,553 @@
+{
+  "exam": "GRE",
+  "version_id": "26913661-b6b7-40f5-b4a2-b1f6b408ea6a",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "language",
+      "arithmetic",
+      "data interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, neuroscientists have made significant advances in understanding brain plasticity, the ability of the brain to change and adapt as a result of experience and learning. This understanding has profound implications for education, rehabilitation, and beyond.",
+          "question": "The passage mainly discusses:",
+          "options": [
+            "The historical development of neuroscience.",
+            "The implications of brain plasticity.",
+            "Advances in genetic research.",
+            "New educational techniques."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage focuses on the advancements in understanding brain plasticity and its implications, which makes option B the correct answer."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Although the artist was known for his vibrant palettes and intricate designs, his latest work marked a stark departure: minimalistic, monochromatic, and yet profoundly expressive.",
+          "question": "In the context of the passage, 'departure' most nearly means:",
+          "options": [
+            "Vacation",
+            "Separation",
+            "Divergence",
+            "Execution"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Here, 'departure' refers to a change or divergence from the artist's usual style, making C the correct choice."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The rise of remote work has led to significant changes in both management strategies and employee expectations. While some argue that this trend leads to increased productivity, others claim it diminishes team cohesion.",
+          "question": "The author's attitude toward remote work can best be described as:",
+          "options": [
+            "Supportive",
+            "Critical",
+            "Objective",
+            "Skeptical"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage presents both sides of the remote work discussion without adopting a personal stance, indicating an objective approach."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The discovery of exoplanets has captivated astronomers, offering insights into potential life beyond Earth. This exploration has not only expanded our scientific horizon but also challenged our understanding of planetary formation.",
+          "question": "According to the passage, the discovery of exoplanets has primarily affected which fields?",
+          "options": [
+            "Astronomy and biology",
+            "Chemistry and physics",
+            "Geology and meteorology",
+            "Sociology and anthropology"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "The passage mentions insights into potential life, which relates to biology and astronomy, thus making A the appropriate answer."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Cream was as important an ingredient in French cooking as butter, but unlike the latter, whose spread was limited by the vagaries of agricultural output, cream's dominance was primarily unchallenged due to the extensive dairy cultures of the region.",
+          "question": "The passage implies which of the following about butter?",
+          "options": [
+            "It was more expensive than cream.",
+            "It was not widely produced in France.",
+            "It faced limitations in availability.",
+            "It was a staple in non-French cuisines."
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The passage suggests that butter's spread was limited by agricultural factors, indicating that its availability faced some challenges."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The hiker's refuge, often deemed inaccessible due to its remote location, was considered a(n) _____ by seasoned adventurers.",
+          "question": "Choose the correct word to complete the sentence.",
+          "options": [
+            "oasis",
+            "enigma",
+            "haven",
+            "paradox",
+            "challenge"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests that despite its inaccessibility, the refuge is a safe and welcoming place, making 'haven' the correct choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Once considered an insider, Richard's increasingly _____ views alienated him from the organization.",
+          "question": "Choose the correct word to complete the sentence.",
+          "options": [
+            "conformist",
+            "radical",
+            "conservative",
+            "supportive",
+            "inconsistent"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The term 'alienated' suggests a move away from what is typical or accepted, which aligns with 'radical'."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The film was surprisingly _____, managing to blend humor with a profound social critique.",
+          "question": "Choose the correct word to complete the sentence.",
+          "options": [
+            "lighthearted",
+            "cumbersome",
+            "didactic",
+            "incisive",
+            "derivative"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "The combination of humor and social critique suggests sharpness and insight, qualities that describe something 'incisive'."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite initial resistance, the community board finally _____ the new urban development project.",
+          "question": "Choose the correct word to complete the sentence.",
+          "options": [
+            "rejected",
+            "dismantled",
+            "withheld",
+            "endorsed",
+            "challenged"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "As the resistance was overcome, it indicates acceptance or approval of the project, meaning 'endorsed' fits the context."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Jonah's coworkers found him to be both _____ and genuine, a rare combination in the highly competitive industry.",
+          "question": "Choose the correct word to complete the sentence.",
+          "options": [
+            "astute",
+            "affable",
+            "evasive",
+            "reticent",
+            "aloof"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast to a competitive environment suggests friendliness and approachability, thus 'affable' is appropriate."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The council member's report was ____; it obscured the true scale of the problem while superficially addressing those issues that had already gained public attention.",
+          "question": "Choose two words that complete the sentence and produce similar meanings.",
+          "options": [
+            "comprehensive",
+            "perfunctory",
+            "thorough",
+            "cursory",
+            "meticulous",
+            "superficial"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'perfunctory' and 'cursory' imply a lack of depth or thoroughness fitting the described limitations of the report."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "After years of neglect, the old estate was a(n) _____ ruin; its former grandeur was now faded and overgrown.",
+          "question": "Choose two words that complete the sentence and produce similar meanings.",
+          "options": [
+            "resplendent",
+            "dilapidated",
+            "opulent",
+            "derelict",
+            "luxurious",
+            "neglected"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'dilapidated' and 'derelict' suggest a state of disrepair and neglect, consistent with the description."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "While the official data seemed irrefutable, a deeper analysis suggested that the results were surprisingly _____, lacking statistical rigor.",
+          "question": "Choose two words that complete the sentence and produce similar meanings.",
+          "options": [
+            "reliable",
+            "robust",
+            "weak",
+            "tentative",
+            "trustworthy",
+            "questionable"
+          ],
+          "correct": [
+            "C",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "The context indicates a lack of reliability, making 'weak' and 'questionable' fitting synonyms."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "His speech was both _____ and poignant, touching all who heard it while also challenging them to think.",
+          "question": "Choose two words that complete the sentence and produce similar meanings.",
+          "options": [
+            "evocative",
+            "vapid",
+            "moving",
+            "tedious",
+            "forgettable",
+            "stirring"
+          ],
+          "correct": [
+            "C",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Moving' and 'stirring' are close synonyms for emotionally affecting, aligning best with 'poignant'."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Cassandra's approach to problem-solving was _____; she would meticulously evaluate every piece of available data before drawing a conclusion.",
+          "question": "Choose two words that complete the sentence and produce similar meanings.",
+          "options": [
+            "impetuous",
+            "analytical",
+            "rash",
+            "methodical",
+            "unconsidered",
+            "systematic"
+          ],
+          "correct": [
+            "D",
+            "F"
+          ],
+          "difficulty": "easy",
+          "explanation": "The description of careful, step-by-step evaluation aligns with 'methodical' and 'systematic'."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the value of x if 5x + 7 = 2x + 13?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Subtract 2x: 3x + 7 = 13; subtract 7: 3x = 6; divide by 3: x = 2."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "The perimeter of a rectangle is 20 cm, and its width is 4 cm. What is its length?",
+          "options": [
+            "5 cm",
+            "6 cm",
+            "7 cm",
+            "8 cm",
+            "9 cm"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 2(L + W) ⇒ 20 = 2(L + 4) ⇒ L = 6."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "",
+          "question": "Which of the following is a factor of x² − 9x + 20?",
+          "options": [
+            "x − 2",
+            "x − 4",
+            "x − 5",
+            "x − 7",
+            "x − 10"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "x² − 9x + 20 = (x − 5)(x − 4); thus x − 5 is a factor."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A sequence is defined recursively as follows: a₁ = 2, aₙ = aₙ₋₁ + 3 for n ≥ 2.",
+          "question": "What is the value of a₄?",
+          "options": [
+            "5",
+            "8",
+            "11",
+            "14",
+            "17"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "a₂ = 5, a₃ = 8, a₄ = 11."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "If the square root of a number is 12, what is the number?",
+          "options": [
+            "24",
+            "48",
+            "64",
+            "144",
+            "256"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "12² = 144."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the set of integers {3, 4, 7, 8, 9}.",
+          "question": "Which of the following integers are factors of 36?",
+          "options": [
+            "3",
+            "4",
+            "7",
+            "8",
+            "9"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Factors of 36 include 3, 4, and 9."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which points lie on the line y = 2x + 3?",
+          "options": [
+            "(0, 3)",
+            "(1, 5)",
+            "(2, 8)",
+            "(-1, 1)",
+            "(3, 10)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Check each point: (0,3), (1,5), and (−1,1) satisfy y = 2x + 3."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "",
+          "question": "If x² − 6x + 8 = 0, which of the following values of x satisfy the equation?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "(x − 2)(x − 4) = 0 ⇒ x = 2 or x = 4."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following numbers are prime?",
+          "options": [
+            "19",
+            "25",
+            "31",
+            "40",
+            "41"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "19, 31, and 41 are prime; 25 and 40 are composite."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of these fractions is equivalent to 3/4?",
+          "options": [
+            "6/8",
+            "9/12",
+            "12/16",
+            "15/20",
+            "18/24"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "All listed fractions reduce to 3/4."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: x + 3 where x = 5\nQuantity B: 8",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "With x = 5, both quantities equal 8."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 5/8\nQuantity B: 0.6",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "5/8 = 0.625, which is greater than 0.6."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: Area of a rectangle with length 5 and width 10\nQuantity B: The perimeter of the same rectangle",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Area = 50; perimeter = 30; thus Quantity A is greater."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Consider the expression x² - 5x + 6 = 0.",
+          "question": "What is the value of x if x is greater than 2?",
+          "correct": 3,
+          "difficulty": "medium",
+          "explanation": "(x − 2)(x − 3) = 0 ⇒ x = 2 or 3; with x > 2, x = 3."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "The average of four numbers is 7. Three of the numbers are 4, 6, and 8. What is the fourth number?",
+          "correct": 10,
+          "difficulty": "easy",
+          "explanation": "Total = 7 × 4 = 28; known sum = 18; fourth = 10."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Technology has made children less creative than they were in the past. Write a response in which you discuss the extent to which you agree or disagree with the assertion and explain your reasoning."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from a dean at Omega University: \"Fewer students are graduating without significant student debt at Omega University compared to our competitors. Therefore, Omega University must be offering more financial assistance than other institutions.\" Write a response in which you examine the stated and/or unstated assumptions of the argument. Be sure to explain how the argument depends on these assumptions and what the implications are if the assumptions prove unwarranted."
+        }
+      ]
+    }
+  }
+}

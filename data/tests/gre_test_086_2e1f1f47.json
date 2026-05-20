@@ -1,0 +1,550 @@
+{
+  "exam": "GRE",
+  "version_id": "5c34f3f5-61c0-49a1-9956-c57f845d7f28",
+  "meta": {
+    "topic_mix": [
+      "reading",
+      "algebra",
+      "geometry",
+      "text_completion",
+      "sentence_equivalence",
+      "arithmetic",
+      "data_interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The rise of social media platforms has transformed modern communication and social interaction. Platforms like Facebook and Twitter allow individuals to connect with others across the globe, share thoughts instantaneously, and access a variety of information. However, some critics argue that social media has also led to negative consequences, such as the erosion of privacy and the spread of misinformation.",
+          "question": "What is one primary benefit of social media platforms according to the passage?",
+          "options": [
+            "A) Erosion of privacy",
+            "B) Global connectivity",
+            "C) Spread of misinformation",
+            "D) Instant sharing of thoughts"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that platforms like Facebook and Twitter allow individuals to connect with others across the globe, which supports global connectivity."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The ancient philosopher Socrates was known for his belief in the power of questioning and dialogue. He famously stated that 'the unexamined life is not worth living,' emphasizing the importance of self-reflection and reasoning. His method of inquiry, now known as the Socratic method, remains influential in educational practices today, encouraging critical thinking among students.",
+          "question": "According to the passage, how has the Socratic method influenced modern education?",
+          "options": [
+            "A) By discouraging dialogue",
+            "B) By emphasizing rote memorization",
+            "C) By encouraging critical thinking",
+            "D) By focusing solely on self-reflection"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage notes that the Socratic method encourages critical thinking among students, indicating its influential role in fostering analytical skills in modern education."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Recent studies suggest that exercise has psychological benefits beyond physical health improvements. Regular physical activity is correlated with lower levels of stress and anxiety, and it may also improve mood and cognitive function. While exercise alone may not cure mental health issues, it is considered a valuable component in a holistic approach to mental well-being.",
+          "question": "What is the role of exercise in mental health according to the passage?",
+          "options": [
+            "A) It is a complete cure for mental health issues",
+            "B) It has no impact on psychological well-being",
+            "C) It is part of a holistic treatment approach",
+            "D) It causes stress and anxiety"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage clearly states that exercise is a valuable component in a holistic approach to mental well-being, thus supporting statement C."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The architectural design of ancient Roman amphitheaters reflects their dual purpose: entertainment and social integration. These structures, such as the Colosseum, were not only venues for gladiatorial combat but also served as gathering places where people of different classes could mingle. The grandeur and accessibility of these sites highlight the Romans' understanding of architecture as a tool for societal coherence.",
+          "question": "What aspect of Roman amphitheaters is highlighted in the passage?",
+          "options": [
+            "A) Their exclusive access",
+            "B) Their role in social integration",
+            "C) Their function as marketplaces",
+            "D) Their small size"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage focuses on how Roman amphitheaters served as gathering places where people of different classes could mingle, implying their role in social integration."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Climate change presents an unprecedented challenge to agricultural productivity worldwide. Rising temperatures and unpredictable weather patterns are already impacting crop yields, especially in rural regions that lack adaptive infrastructure. Efforts to mitigate these effects include technological innovations, such as improved irrigation systems and climate-resistant seeds, which offer hope for sustaining food production.",
+          "question": "What solutions does the passage suggest for mitigating the impact of climate change on agriculture?",
+          "options": [
+            "A) Decreasing food production",
+            "B) Ignoring climate impact",
+            "C) Developing climate-resistant seeds",
+            "D) Restricting technological innovations"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage mentions technological innovations, including climate-resistant seeds, as efforts to mitigate the effects of climate change on agriculture."
+        },
+        {
+          "id": "tc1",
+          "type": "text_completion",
+          "stimulus": "Although the new theory was initially greeted with ___, it became more widely accepted once additional experiments provided ___ evidence.",
+          "question": "Choose the words that best complete the sentence.",
+          "options": [
+            "A) enthusiasm, tangential",
+            "B) skepticism, corroborative",
+            "C) indifference, irrelevant",
+            "D) acclaim, contradictory",
+            "E) disbelief, flawed"
+          ],
+          "correct": [
+            "B",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "First blank should be 'skepticism' and second should be 'corroborative'; both correspond to option B, so the correct choices are B for both blanks."
+        },
+        {
+          "id": "tc2",
+          "type": "text_completion",
+          "stimulus": "Despite the professor's reputation as a fierce critic, her review was surprisingly ___, suggesting that she found the work more than just ___.",
+          "question": "Choose the words that best complete the sentence.",
+          "options": [
+            "A) harsh, tolerable",
+            "B) favorable, competent",
+            "C) dismissive, groundbreaking",
+            "D) scathing, adequate",
+            "E) positive, questionable"
+          ],
+          "correct": [
+            "B",
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The contrast 'despite' indicates that although the professor is critical, her review was positive, pointing to her finding the work more than just competent."
+        },
+        {
+          "id": "tc3",
+          "type": "text_completion",
+          "stimulus": "The novel's protagonist is so ___ that readers often find themselves ___ her insights and struggles as if they were their own.",
+          "question": "Choose the words that best complete the sentence.",
+          "options": [
+            "A) enigmatic, puzzled by",
+            "B) charismatic, empathizing with",
+            "C) aloof, distanced from",
+            "D) unapproachable, endeared to",
+            "E) abstract, indifferent to"
+          ],
+          "correct": [
+            "B",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence implies that the protagonist's nature allows readers to relate strongly to her, suggesting 'charismatic, empathizing with' as the correct answers."
+        },
+        {
+          "id": "tc4",
+          "type": "text_completion",
+          "stimulus": "The committee was ___ by her proposal; while they admired its originality, they were concerned about the ___ costs associated with its implementation.",
+          "question": "Choose the words that best complete the sentence.",
+          "options": [
+            "A) unimpressed, receding",
+            "B) intrigued, exorbitant",
+            "C) confused, negligible",
+            "D) discouraged, anticipated",
+            "E) unimpressed, surmountable"
+          ],
+          "correct": [
+            "B",
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The passage requires words that show both attraction and reservation: 'intrigued' by the originality, and 'exorbitant' costs causing concern."
+        },
+        {
+          "id": "tc5",
+          "type": "text_completion",
+          "stimulus": "Her remarkable ability to remain ___ during stressful situations left her colleagues in a state of ___ admiration.",
+          "question": "Choose the words that best complete the sentence.",
+          "options": [
+            "A) unflappable, remote",
+            "B) agitated, secret",
+            "C) composed, awed",
+            "D) flustered, intense",
+            "E) distracted, lukewarm"
+          ],
+          "correct": [
+            "C",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The two blanks are completed by the same option (C: 'composed, awed'), so the answer should be ['C','C']."
+        },
+        {
+          "id": "se1",
+          "type": "sentence_equivalence",
+          "stimulus": "The new gallery's display is so ___ that even seasoned art critics find themselves disoriented at times.",
+          "question": "Select the two answer choices that best complete the sentence.",
+          "options": [
+            "A) predictable",
+            "B) labyrinthine",
+            "C) straightforward",
+            "D) convoluted",
+            "E) intuitive"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Labyrinthine' and 'convoluted' both imply complexity and challenge, fitting the context of confusing art displays that disorient critics."
+        },
+        {
+          "id": "se2",
+          "type": "single",
+          "stimulus": "Although the concept seemed ___ at first, further investigation revealed it was largely impractical.",
+          "question": "Select the ONE answer choice that best completes the sentence.",
+          "options": [
+            "A) naive",
+            "B) sensible",
+            "C) visionary",
+            "D) feasible",
+            "E) impractical"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The concessive 'Although' signals a contrast: it seemed workable initially but proved impractical later. 'Feasible' best sets up that contrast."
+        },
+        {
+          "id": "se3",
+          "type": "sentence_equivalence",
+          "stimulus": "The speaker's presentation was so ___ that few listeners managed to make any sense of it.",
+          "question": "Select the two answer choices that best complete the sentence.",
+          "options": [
+            "A) coherent",
+            "B) rambling",
+            "C) lucid",
+            "D) disjointed",
+            "E) organized"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Rambling' and 'disjointed' both suggest that the presentation was poorly structured, leaving the audience confused, as the context implies."
+        },
+        {
+          "id": "se4",
+          "type": "sentence_equivalence",
+          "stimulus": "Far from being ___, the committee's decision was swift and resolute.",
+          "question": "Select the two answer choices that best complete the sentence.",
+          "options": [
+            "A) tentative",
+            "B) rapid",
+            "C) indecisive",
+            "D) sluggish",
+            "E) quick"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests decisiveness. 'Tentative' and 'indecisive' are opposites of 'swift and resolute,' making them the correct choices."
+        },
+        {
+          "id": "se5",
+          "type": "sentence_equivalence",
+          "stimulus": "Once revered as a visionary leader, the CEO's recent decisions have been regarded as increasingly ___ by the board of directors.",
+          "question": "Select the two answer choices that best complete the sentence.",
+          "options": [
+            "A) misguided",
+            "B) astute",
+            "C) shrewd",
+            "D) questionable",
+            "E) farsighted"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Misguided' and 'questionable' both highlight the directors' negative perception of the CEO's recent decisions."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x is a positive integer and x^2 = 49, what is the value of x?",
+          "question": "Choose the correct answer.",
+          "options": [
+            "A) 4",
+            "B) 5",
+            "C) 6",
+            "D) 7",
+            "E) 8"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "x^2 = 49 implies x = √49. Solving this gives x = 7 since x is a positive integer."
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "stimulus": "A manufacturer produces three types of widgets: A, B, and C. If the manufacturer produces 300 widgets in total, and the number of type A widgets is twice the number of type B widgets, while the number of type C widgets is 50 more than the number of type A widgets, how many widgets of each type did the manufacturer produce?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 50 type A widgets",
+            "B) 100 type B widgets",
+            "C) 150 type A widgets",
+            "D) 200 type C widgets",
+            "E) 100 type C widgets"
+          ],
+          "correct": [],
+          "difficulty": "medium",
+          "explanation": "Let B = b, then A = 2b and C = 2b + 50. Total: b + 2b + (2b + 50) = 300 ⇒ 5b = 250 ⇒ b = 50. Thus A = 100 and C = 150. None of the listed options matches these exact counts."
+        },
+        {
+          "id": "q3",
+          "type": "quant_compare",
+          "stimulus": "Let n be an integer where 3 < n < 8.",
+          "question": "Quantity A: n^2\n\nQuantity B: 25",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "n can be 4, 5, 6, or 7. If n = 5, n^2 = 25 making the quantities equal. If n is 4, n^2 = 16; if 6, n^2 = 36; if 7, n^2 = 49. Hence, the relationship cannot always be determined."
+        },
+        {
+          "id": "q4",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "If a rectangular box has a length of 8 units, a width of 5 units, and a height of 3 units, what is its volume?",
+          "correct": 120,
+          "difficulty": "easy",
+          "explanation": "Volume = length × width × height = 8 × 5 × 3 = 120 cubic units."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The sum of three consecutive integers is 72. What is the value of the middle integer?",
+          "question": "Choose the correct answer.",
+          "options": [
+            "A) 23",
+            "B) 24",
+            "C) 25",
+            "D) 26",
+            "E) 27"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let x, x+1, x+2 be the integers. Then x + (x+1) + (x+2) = 72 simplifies to 3x + 3 = 72. Solving, 3x = 69, so x = 23. The middle integer is x + 1 = 24."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A restaurant menu offers 3 appetizers, 4 main courses, and 2 desserts. If a customer can choose one item from each category, how many different meal combinations are possible?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 9",
+            "B) 12",
+            "C) 18",
+            "D) 24",
+            "E) 32"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The number of combinations is 3 appetizers × 4 main courses × 2 desserts = 24. Hence, only D (24) is correct."
+        },
+        {
+          "id": "q7",
+          "type": "quant_compare",
+          "stimulus": "x > 0",
+          "question": "Quantity A: (2x)^2\n\nQuantity B: 8x",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "For x>0, compare 4x^2 and 8x: 4x^2 > 8x iff x>2; 4x^2 = 8x at x=2; 4x^2 < 8x for 0<x<2. Since the relation depends on x, the correct answer is D (cannot determine)."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider the function f(x) = 2x + 1 for x ≥ 1. Which of the following values are possible outputs of the function?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6",
+            "E) 7"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "For f(x) = 2x + 1 with x ≥ 1, f(x) ≥ 3 for all x. Since x is real, every real number ≥ 3 is achievable (e.g., x = 1 → 3, x = 1.5 → 4, x = 2 → 5, x = 2.5 → 6, x = 3 → 7). Therefore, all listed outputs (3, 4, 5, 6, 7) are possible."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "stimulus": "A circle has a radius of 4 units. What is its area?",
+          "question": "Provide your answer to the nearest whole number.",
+          "correct": 50,
+          "difficulty": "medium",
+          "explanation": "Area of a circle = πr^2. Substituting the radius, 4, we get: π × 4^2 = 16π ≈ 50.24, rounded to the nearest whole number = 50."
+        },
+        {
+          "id": "q10",
+          "type": "single",
+          "stimulus": "If a = b - 2 and b = 5, what is the value of a?",
+          "question": "Choose the correct answer.",
+          "options": [
+            "A) 1",
+            "B) 2",
+            "C) 3",
+            "D) 4",
+            "E) 5"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Substitute b = 5 into a = b - 2: a = 5 - 2 = 3."
+        },
+        {
+          "id": "q11",
+          "type": "multi",
+          "stimulus": "A box contains 10 red, 15 green, and 20 blue marbles. If 2 marbles are drawn at random, what is the probability that both are blue?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 0.1",
+            "B) 0.2",
+            "C) 0.3",
+            "D) 0.4",
+            "E) 0.5"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "Probability both blue = (20/45)*(19/44) = 380/1980 = 19/99 ≈ 0.1919; therefore, the correct choice is B (0.2)."
+        },
+        {
+          "id": "q12",
+          "type": "numeric",
+          "stimulus": "Solve for x: 3x + 5 = 20",
+          "question": "Provide your answer as an integer.",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "To solve: 3x + 5 = 20, subtract 5 from both sides: 3x = 15. Divide by 3: x = 5."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The perimeter of a square with a side length of 4 units.\n\nQuantity B: 20 units",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Perimeter of square = 4 * side length = 4 * 4 = 16 units. Quantity B is greater than Quantity A."
+        },
+        {
+          "id": "q14",
+          "type": "multi",
+          "stimulus": "From a group of 6 people, a committee of 3 people is to be formed. How many different committees can be formed?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 10",
+            "B) 15",
+            "C) 20",
+            "D) 30",
+            "E) 60"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Choosing 3 from 6 yields C(6,3) = 20, so only option C is correct."
+        },
+        {
+          "id": "q15",
+          "type": "single",
+          "stimulus": "A rectangle has a width of 3 units and a length of 5 units greater than its width. What is the area of the rectangle?",
+          "question": "Choose the correct answer.",
+          "options": [
+            "A) 8",
+            "B) 15",
+            "C) 24",
+            "D) 32",
+            "E) 48"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Length = width + 5 = 3 + 5 = 8. Area = length × width = 8 × 3 = 24 square units."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to incorporate more practical skills into their academic programs in order to better prepare students for the workforce. Discuss the extent to which you agree or disagree with this statement. Support your position with reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a local newspaper: 'Our town's recent increase in crime rates is directly linked to the opening of the new downtown nightclub. We must consider revoking its license to improve safety.' Write a response evaluating the argument's assumptions and conclusions. Be sure to consider alternative explanations and evidence that might weaken the conclusion."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "manual_review",
+    "model": "gpt-5-nano",
+    "fixed": 6,
+    "total_checked": 30,
+    "timestamp": "2025-09-10T00:00:00Z",
+    "notes": [
+      "tc1/tc2/tc3/tc4/tc5: Standardized multi-blank text-completion keys to include one letter per blank (e.g., ['B','B']).",
+      "se2: Item required only one completion; updated type to 'single', revised prompt to 'Select the ONE answer...', and set correct to 'D' with contrast-based explanation.",
+      "q2: Confirmed none of the listed choices match the computed counts (A=100, B=50, C=150); left correct as an empty set and clarified solution in explanation.",
+      "q7: Verified QC relation depends on x; 'D' (cannot be determined) retained with inequality analysis.",
+      "q8: Outputs for f(x)=2x+1 (x≥1) include all options; ensured correct includes A–E.",
+      "Minor wording cleanups in explanations for consistency and clarity."
+    ]
+  }
+}

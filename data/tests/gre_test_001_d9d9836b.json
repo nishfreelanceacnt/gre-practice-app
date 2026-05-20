@@ -1,0 +1,547 @@
+{
+  "exam": "GRE",
+  "version_id": "d907b6eb-21da-4d5c-ab0f-d75ced0a1ddf",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic",
+      "data interpretation",
+      "arithmetic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The rise of social media has transformed how people interact, create, and consume information. With platforms such as Twitter and Instagram, individuals and businesses alike can reach a global audience instantly. However, this connectivity also brings challenges, including misinformation and privacy concerns.",
+          "question": "According to the passage, what is one challenge associated with social media?",
+          "options": [
+            "A) Increased business opportunities",
+            "B) Instant global reach",
+            "C) Misinformation",
+            "D) Enhanced personal connections"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage mentions misinformation as one of the challenges related to social media, making it the correct answer."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The development of renewable energy sources is critical to reducing carbon emissions. Solar and wind power have become more efficient and cost-effective over the last decade. However, storage of this energy remains a significant hurdle, as current battery technology is not yet advanced enough to store large amounts of energy effectively.",
+          "question": "What does the passage primarily focus on?",
+          "options": [
+            "A) The efficiency of solar and wind power",
+            "B) The importance of battery technology in renewable energy",
+            "C) Carbon emissions reduction strategies",
+            "D) Advances in renewable energy"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage discusses the development of renewable energy sources, specifically solar and wind power, and the challenges they face, holistically focusing on advances in renewable energy."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In recent years, there has been a growing interest in personal fitness and wellness. This trend is evident in the booming sales of fitness trackers and mobile apps designed to monitor health metrics. Interestingly, older demographics are increasingly engaging in physical activities and using technology to track their progress.",
+          "question": "What surprising trend is mentioned in the passage?",
+          "options": [
+            "A) Increase in mobile app usage",
+            "B) Fitness tracker sales growth",
+            "C) Older demographics becoming more active",
+            "D) Rising interest in personal wellness"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage highlights the unexpected trend that older demographics are becoming more active, thus making option C the surprising detail mentioned."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The once-luxurious buildings of the city have become dilapidated over time. Many factors have contributed to this decay, including economic downturns and natural disasters. Recent efforts to revitalize the downtown area aim to preserve the historical character of the architecture while also modernizing the infrastructure.",
+          "question": "What is the primary goal of the recent efforts mentioned in the passage?",
+          "options": [
+            "A) To demolish old buildings",
+            "B) To modernize the infrastructure",
+            "C) To preserve historical architecture while modernizing",
+            "D) To build new luxury apartments"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states the goal as preserving historical architecture while updating infrastructure, thus making C the correct choice."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Economic theory often assumes that individuals act rationally to maximize their utility. However, behavioral economics challenges this view by pointing out systematic biases and irrational behaviors in decision-making. For instance, people may rely on heuristics, which are mental shortcuts that can lead to suboptimal decisions.",
+          "question": "How does behavioral economics differ from traditional economic theory according to the passage?",
+          "options": [
+            "A) It emphasizes the importance of utility maximization",
+            "B) It assumes perfect rationality in decision-making",
+            "C) It highlights biases and irrational behaviors",
+            "D) It uses traditional models to predict market trends"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "Behavioral economics is characterized by its focus on biases and irrational behavior, making C the correct answer as it contrasts with traditional economic theories of rationality."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite the diplomat's attempts to (i) _______ the tense situation, his efforts were frequently thwarted by individuals with a (ii) _______ for conflict.",
+          "question": "Fill in the blanks.",
+          "options": [
+            "A) escalate",
+            "B) mitigate",
+            "C) provoke",
+            "D) penchant",
+            "E) aversion",
+            "F) fear"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "To resolve or reduce tension, 'mitigate' fits blank (i) because a diplomat would try to reduce intensity. 'Penchant' fits blank (ii) as it means a strong liking or inclination, matching with those who seem to invite conflict."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The novel's protagonist is portrayed as significantly more (i) _______ than her counterparts, which allows her to navigate the social challenges she faces with (ii) _______.",
+          "question": "Fill in the blanks.",
+          "options": [
+            "A) crafty",
+            "B) naive",
+            "C) reticent",
+            "D) ease",
+            "E) difficulty",
+            "F) apprehension"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The words 'crafty' and 'ease' accurately depict a character who is clever and thus can handle social challenges smoothly."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist's groundbreaking research was initially (i) _______ by her peers, who were reluctant to abandon their longstanding theories, but eventually, her theories gained (ii) _______ as more evidence was presented.",
+          "question": "Fill in the blanks.",
+          "options": [
+            "A) celebrated",
+            "B) dismissed",
+            "C) overlooked",
+            "D) traction",
+            "E) repudiation",
+            "F) disapproval"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Despite initial dismissal indicated by 'B', the last part signals acceptance, hence 'traction' fits blank (ii) suggesting her ideas gained momentum."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "His belief in the project's success remained _______ even in the face of numerous setbacks and widespread skepticism from his colleagues.",
+          "question": "Choose the most appropriate word to complete the sentence.",
+          "options": [
+            "A) steadfast",
+            "B) wavering",
+            "C) tentative",
+            "D) indifferent",
+            "E) uncertain"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Steadfast’ means firmly committed, which fits well as he remained committed despite challenges."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The artist’s work was characterized by (i) _______ colors and (ii) _______ themes, making it refreshingly different from her peers’ more predictable creations.",
+          "question": "Fill in the blanks.",
+          "options": [
+            "A) vibrant",
+            "B) subdued",
+            "C) clashing",
+            "D) conventional",
+            "E) innovative",
+            "F) traditional"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests a contrast with predictability, so 'vibrant' and 'innovative' work to describe something lively and new."
+        },
+        {
+          "id": "v11",
+          "type": "text_completion",
+          "stimulus": "Although the professor’s lecture was intended to be (i) _______, it ended up being a (ii) _______ exploration of tangential topics.",
+          "question": "Fill in the blanks.",
+          "options": [
+            "A) succinct",
+            "B) verbose",
+            "C) comprehensive",
+            "D) haphazard",
+            "E) random",
+            "F) systematic"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Blank (i): 'succinct' matches the intended quality; Blank (ii): 'haphazard' matches the unintended outcome. Also fixes the article to 'a haphazard exploration'."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Social media can be a _______ tool; it can shape opinions just as easily as it can reinforce misconceptions.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) nascent",
+            "B) formidable",
+            "C) neutral",
+            "D) pervasive",
+            "E) influential",
+            "F) superficial"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'formidable' and 'influential' convey power and significant impact, relating to shaping opinions and reinforcing misconceptions."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The manager's decision was seen as _______ by the board members, as it drastically deviated from established protocols.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) conventional",
+            "B) predictable",
+            "C) radical",
+            "D) prudent",
+            "E) reckless",
+            "F) unorthodox"
+          ],
+          "correct": [
+            "C",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Radical’ and ‘unorthodox’ both indicate a deviation from norms or conventions, aligning with a drastic change."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Once a remote outpost, the small town has now become a _______ hub of commerce and is bustling with activity.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) thriving",
+            "B) struggling",
+            "C) dormant",
+            "D) burgeoning",
+            "E) desolate",
+            "F) sluggish"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "‘Thriving’ and ‘burgeoning’ both describe a place that is growing or lively, matching the description of bustling activity."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The new policy was _______ by the community; it was both critiqued for its limitations and praised for its potential.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) lambasted",
+            "B) repudiated",
+            "C) lauded",
+            "D) embraced",
+            "E) scrutinized",
+            "F) dissected"
+          ],
+          "correct": [
+            "E",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "‘Scrutinized’ and ‘dissected’ convey careful, critical examination, consistent with being both critiqued and praised."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If 4x - 7 = 13, what is x?",
+          "question": "Solve for x.",
+          "options": [
+            "A) 2.5",
+            "B) 3",
+            "C) 5",
+            "D) 6",
+            "E) 7"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "To solve for x, add 7 to both sides to get 4x = 20, then divide by 4 to find x = 5."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A right triangle has one angle measuring 30 degrees. What is the measure of the other non-right angle?",
+          "question": "Find the measure of the other angle.",
+          "options": [
+            "A) 30 degrees",
+            "B) 45 degrees",
+            "C) 60 degrees",
+            "D) 75 degrees",
+            "E) 90 degrees"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "In a right triangle, the angles sum to 180 degrees. Subtracting the 90-degree right angle and the 30-degree angle gives 60 degrees for the remaining angle."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 12 and a width of 5. What is its area?",
+          "question": "Calculate the area.",
+          "options": [
+            "A) 17",
+            "B) 24",
+            "C) 37",
+            "D) 60",
+            "E) 84"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Area of a rectangle is given by length times width, so 12 * 5 = 60."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "The average (arithmetic mean) of five numbers is 16. If four of the numbers are 10, 15, 20, and 25, what is the fifth number?",
+          "question": "Find the fifth number.",
+          "options": [
+            "A) 5",
+            "B) 10",
+            "C) 15",
+            "D) 20",
+            "E) 25"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Total sum must be 80 (5 × 16). The four given numbers sum to 70, so the fifth number is 80 − 70 = 10, which is option B."
+        },
+        {
+          "id": "q5",
+          "type": "numeric",
+          "stimulus": "3x - 2y = 12 and y = 2x + 1. What is the value of x?",
+          "question": "Solve for x.",
+          "correct": -14,
+          "difficulty": "medium",
+          "explanation": "Substitute y = 2x + 1 into 3x − 2y = 12: 3x − 2(2x + 1) = 12 → 3x − 4x − 2 = 12 → −x = 14 → x = −14."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A jar contains red, blue, and green marbles. If there are 3 red, 5 blue, and 2 green marbles, what fraction of the marbles are red or blue?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 2/5",
+            "B) 3/5",
+            "C) 1/2",
+            "D) 4/5",
+            "E) 4/7"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Red or blue marbles = 3 + 5 = 8; total = 10; fraction = 8/10 = 4/5 (option D only)."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "In a sequence where each term is the sum of the two preceding terms starting from 1 and 1, which of the following numbers can be in the sequence?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 5",
+            "B) 8",
+            "C) 9",
+            "D) 13",
+            "E) 21"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The Fibonacci sequence starts 1, 1, 2, 3, 5, 8, 13, 21, ... So 5, 8, 13, and 21 appear in the sequence."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A basket contains 4 apples, 6 oranges, and 10 pears. If one fruit is selected at random, what is the probability that it is either an apple or a pear?",
+          "question": "Choose all correct probabilities.",
+          "options": [
+            "A) 1/4",
+            "B) 7/10",
+            "C) 3/5",
+            "D) 2/3",
+            "E) 4/5"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Total fruits = 20; apples + pears = 14; probability = 14/20 = 7/10 (option B only)."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "The number 231 can be expressed as the product of which of the following pairs of integers?",
+          "question": "Select all correct pairs.",
+          "options": [
+            "A) 7 and 33",
+            "B) 3 and 77",
+            "C) 11 and 21",
+            "D) 9 and 25",
+            "E) 13 and 17"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "231 = 3 × 7 × 11; valid pairs are 7×33, 3×77, and 11×21."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A class of students scored an average of 75 on a test. If half of the students scored below 75 and half scored above, which of the following must be true?",
+          "question": "Choose all statements that must be true.",
+          "options": [
+            "A) The median is 75.",
+            "B) The mode is 75.",
+            "C) The sum of all scores is 75 times the number of students.",
+            "D) More students scored above the average than below."
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Mean = 75 implies total sum = 75 × (number of students). With half below and half above, the median need not be 75; mode is not implied."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "x > 0",
+          "question": "Compare Quantity A and Quantity B.\n\nQuantity A: 3x + 2\nQuantity B: 2x + 3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "No single relationship holds for all positive x (e.g., x=0.5 gives B>A; x=2 gives A>B)."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Let n be a non-negative integer.",
+          "question": "Quantity A: n^2\nQuantity B: n + n\n\nCompare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "For n=0: equal; n=1: B>A; n=2: equal; n≥3: A>B. Relationship cannot be determined overall."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Let a = 3 and b = 2",
+          "question": "Quantity A: a^2 + b\nQuantity B: ab + a^2\n\nCompare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "A = 11; B = 15; hence B > A."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "The sum of four consecutive even numbers is 60. What is the first number?",
+          "correct": 12,
+          "difficulty": "medium",
+          "explanation": "Let the numbers be x, x+2, x+4, x+6. Then 4x + 12 = 60 → x = 12."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A sum of money is shared among three people: Alice, Bob, and Carol, in the ratio 3:2:5. If Carol receives $150, what is the total sum of money?",
+          "question": "Find the total sum.",
+          "correct": 300,
+          "difficulty": "easy",
+          "explanation": "Total parts = 10; 5 parts = $150 ⇒ 1 part = $30 ⇒ total = 10 × $30 = $300."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Claim: Governments should prioritize funding for public transportation over road infrastructure improvements. Reason: Investing in public transportation reduces congestion and environmental impact more effectively than expanding road networks."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared as an editorial in a local newspaper: 'Over the past two years, the number of bicycle lanes in our city has increased, and the city observed a 15% increase in the number of people using bicycles for their daily commute. Therefore, to improve the city’s air quality and reduce traffic, the city council should add even more bicycle lanes.' Evaluate the logical soundness of the argument."
+        }
+      ]
+    }
+  }
+}

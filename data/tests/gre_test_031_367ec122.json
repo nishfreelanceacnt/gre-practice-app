@@ -1,0 +1,539 @@
+{
+  "exam": "GRE",
+  "version_id": "0d2617d3-a3b8-4277-994b-ca6fbf0ee08e",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocab-in-context",
+      "logic",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, many economists have argued that advancements in technology are a driving force behind economic growth in developed countries. They suggest that technologies such as the internet and robotics increase productivity, reduce costs, and create new markets. However, some critics argue that technology contributes to job displacement and income inequality.",
+          "question": "According to the passage, what do some critics believe is a negative consequence of technology?",
+          "options": [
+            "A) Technology increases job satisfaction.",
+            "B) Technology leads to job displacement.",
+            "C) Technology reduces income inequality.",
+            "D) Technology decreases economic growth."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage mentions that some critics argue that technology contributes to job displacement and income inequality, making option B the correct answer."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Recent studies indicate that exposure to green spaces can have a positive effect on human health, reducing stress and encouraging physical activity. Urban planners are increasingly incorporating parks and nature reserves into city designs to enhance community well-being.",
+          "question": "What is one benefit of green spaces mentioned in the passage?",
+          "options": [
+            "A) They increase urban pollution.",
+            "B) They reduce stress.",
+            "C) They deter physical activity.",
+            "D) They decrease community interaction."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage directly states that exposure to green spaces can reduce stress, making option B the correct answer."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The study of ancient civilizations often relies on the interpretation of archaeological evidence, which can sometimes lead to conflicting theories. As new findings come to light, historians must be willing to revise previously accepted beliefs about these civilizations. This adaptability is crucial for keeping historical narratives accurate and reflective of new information.",
+          "question": "What does the passage imply about the study of ancient civilizations?",
+          "options": [
+            "A) Historians should never change their theories.",
+            "B) Archaeological evidence is always conclusive.",
+            "C) Historical narratives may need revision with new evidence.",
+            "D) Ancient civilizations are unimportant in modern studies."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage emphasizes the need for historians to revise previously accepted beliefs with new findings, implying that historical narratives may need revision, making C the correct answer."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Many scholars have debated the role of art in society. While some argue that art serves to challenge societal norms and provoke thought, others maintain that its purpose is merely to entertain. Despite differing views, there is a consensus that art plays an integral role in reflecting and shaping cultural values.",
+          "question": "Which of the following best describes the consensus mentioned in the passage?",
+          "options": [
+            "A) Art should only entertain.",
+            "B) Art has no role in society.",
+            "C) Art reflects and shapes cultural values.",
+            "D) Art is universally agreed upon."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage mentions a consensus that art plays an integral role in reflecting and shaping cultural values, making option C the correct answer."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The development of renewable energy technologies has been at the forefront of global efforts to reduce carbon emissions. Wind, solar, and hydroelectric power offer sustainable alternatives to fossil fuels and have dramatically increased in efficiency in recent years. However, the initial investment costs can be prohibitive, posing significant challenges to their widespread adoption.",
+          "question": "What challenge to adopting renewable energy is mentioned in the passage?",
+          "options": [
+            "A) Decreased efficiency of technologies.",
+            "B) Prohibitive initial investment costs.",
+            "C) Lack of global interest.",
+            "D) Overreliance on fossil fuels."
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "The passage specifically mentions that the initial investment costs of renewable energy technologies can be prohibitive, making option B the correct answer."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although traditionally considered a sign of ____, recent research suggests that mindfulness practices can increase cognitive function and emotional resilience.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) ignorance",
+            "B) tranquility",
+            "C) confusion",
+            "D) anger",
+            "E) stubbornness"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "Mindfulness is often associated with tranquility, rather than negativity or confusion, making option B the correct answer."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite the manager's attempts to appear ____, his ____, decisions indicated that he was anything but unruffled.",
+          "question": "Choose the pair of words that best completes the sentence.",
+          "options": [
+            "A) calm - erratic",
+            "B) agitated - consistent",
+            "C) serene - systematic",
+            "D) anxious - erratic",
+            "E) patient - hurried"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The juxtaposition of appearance and decision-making in the sentence implies a contrast, so 'calm' and 'erratic' is the most fitting pair (option A)."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The politician's speech was notable for its ____ use of statistics, aiming to obscure rather than illuminate the facts.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) blatant",
+            "B) discerning",
+            "C) artful",
+            "D) negligible",
+            "E) clumsy"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests manipulation or using statistics in a deceptive way, making 'artful' the most suitable choice (option C)."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The biologist found the specimen's behavior to be so ____ that it defied all prior observations and expectations.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) predictable",
+            "B) erratic",
+            "C) conventional",
+            "D) lucid",
+            "E) transparent"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "For behavior to defy observations and expectations, it would likely be 'erratic' or unpredictable, making this the best choice (option B)."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The artist was known for her ____ use of color, often opting for subtle hues that conveyed deep emotional resonance.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) flamboyant",
+            "B) mundane",
+            "C) subdued",
+            "D) garish",
+            "E) ostentatious"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The context implies subtlety in the artist's use of color, making 'subdued' the most appropriate choice (option C)."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The judge's comments were so _____ that the defense attorney was left with little hope of swaying the jury.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) conciliatory",
+            "B) vehement",
+            "C) encouraging",
+            "D) scathing",
+            "E) indifferent"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'vehement' and 'scathing' convey strongly negative, forceful remarks that would dampen hopes of persuasion."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Far from being _______, the CEO's approach was instead quite innovative and forward-thinking.",
+          "question": "Select the two choices that complete the sentence.",
+          "options": [
+            "A) inventive",
+            "B) archaic",
+            "C) progressive",
+            "D) outdated",
+            "E) redundant"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Given that the CEO was innovative, the contrast implies the opposite of modern thinking; 'archaic' and 'outdated' fit."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The film director's latest work was _____ enough to captivate critics and audiences alike, despite its otherwise conventional plot.",
+          "question": "Select the two choices that complete the sentence.",
+          "options": [
+            "A) intricate",
+            "B) dull",
+            "C) banal",
+            "D) intriguing",
+            "E) mesmerizing"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Intriguing' and 'mesmerizing' both suggest engaging qualities that explain the acclaim despite a conventional plot."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "While the author’s arguments are largely persuasive, the text is occasionally marred by an excess of _____ that obscures the central message.",
+          "question": "Select the two choices that complete the sentence.",
+          "options": [
+            "A) verbosity",
+            "B) brevity",
+            "C) eloquence",
+            "D) verbiage",
+            "E) conciseness"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'verbosity' and 'verbiage' indicate excessive wordiness that can obscure meaning."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The young artist was hailed as an _____ prodigy, blending classical techniques with modern aesthetics in a manner that seemed effortless.",
+          "question": "Select the two choices that complete the sentence.",
+          "options": [
+            "A) precocious",
+            "B) orthodox",
+            "C) avant-garde",
+            "D) traditional",
+            "E) innovative"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "With 'an' before the blank, 'avant-garde' and 'innovative' both fit grammatically and semantically, conveying modern, forward-looking talent."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A recipe calls for 2 cups of sugar. If a baker wants to make 3.5 times the recipe, how many cups of sugar are needed?",
+          "question": "Calculate the total cups of sugar needed.",
+          "options": [
+            "A) 5",
+            "B) 7",
+            "C) 6",
+            "D) 7.5",
+            "E) 8"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "3.5 × 2 = 7, so the correct option is B (7 cups)."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "Consider the sequence where each term is generated by the equation a_n = a_(n-1) + 2, with a_1 = 3.",
+          "question": "What is the 5th term of the sequence?",
+          "options": [
+            "A) 11",
+            "B) 13",
+            "C) 9",
+            "D) 17",
+            "E) 15"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "a1 = 3; a_n = a_{n-1} + 2 → a2=5, a3=7, a4=9, a5=11. Therefore the 5th term is 11, i.e., option A."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "If the function f(x) = 2x^2 - 3x + 1, find f(2).",
+          "question": "Calculate f(2).",
+          "options": [
+            "A) 3",
+            "B) 5",
+            "C) 7",
+            "D) 9",
+            "E) 11"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Compute f(2) = 2(2)^2 - 3(2) + 1 = 8 - 6 + 1 = 3, which corresponds to option A."
+        },
+        {
+          "id": "q4",
+          "type": "numeric",
+          "stimulus": "Solve for x if 2x - 4 = 3(x + 5).",
+          "question": "What is the value of x?",
+          "options": null,
+          "correct": -19,
+          "difficulty": "medium",
+          "explanation": "2x - 4 = 3x + 15 ⇒ -x = 19 ⇒ x = -19."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "In a right triangle, one angle is 60 degrees. What is the measure of the third angle?",
+          "question": "Calculate the measure of the third angle.",
+          "options": [
+            "A) 30",
+            "B) 60",
+            "C) 90",
+            "D) 45",
+            "E) 75"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "In a right triangle, the sum of angles equals 180 degrees. With one angle 60 degrees and one 90 degrees: 180 - 90 - 60 = 30, option A."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A survey was conducted where participants indicated their favorite fruit. The results showed 40% liked apples, 30% preferred bananas, 20% were for oranges, and 10% for grapes.",
+          "question": "Select all true statements based on the survey results.",
+          "options": [
+            "A) More participants preferred apples to grapes.",
+            "B) Grapes were the least popular fruit.",
+            "C) Bananas were more preferred than apples.",
+            "D) Oranges and bananas together were preferred over apples."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "A) 40% > 10% is true. B) 10% is the least, true. D) Oranges (20%) + Bananas (30%) = 50% > Apples (40%), true. C) is false."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "The following graph displays the annual sales revenues ($1,000) for Company X over 5 years:\n2018: $200\n2019: $250\n2020: $300\n2021: $350\n2022: $400",
+          "question": "Based on the sales data, select all true statements.",
+          "options": [
+            "A) Sales increased every year.",
+            "B) Sales doubled from 2018 to 2022.",
+            "C) The largest sales increase was from 2020 to 2021.",
+            "D) Sales were highest in 2020."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Sales rose each year (A). They doubled from 200 to 400 (B). The year-over-year increase of $50 from 2020 to 2021 is a (tied) largest increase (also $50 in other years), so C is true. D is false; 2022 is highest."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A bin contains 5 red, 3 blue, and 2 green balls.",
+          "question": "If one ball is drawn, which statements are true?",
+          "options": [
+            "A) The probability of drawing a red ball is 50%.",
+            "B) The probability of drawing a blue ball is 30%.",
+            "C) The probability of drawing a green ball is 20%.",
+            "D) The chance of selecting not-red (green or blue) is 50%."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Total 10 balls: P(red)=5/10=50%, P(blue)=3/10=30%, P(green)=2/10=20%, P(not red)=(3+2)/10=50%."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Consider the function, f(x) = 2x^2 - x - 1.",
+          "question": "Which values of x make f(x) = 0?",
+          "options": [
+            "A) -1",
+            "B) 0",
+            "C) 1",
+            "D) 2",
+            "E) -1/2"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "2x^2 - x - 1 = 0 ⇒ (2x + 1)(x - 1) = 0 ⇒ x = -1/2 or x = 1."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A dataset consists of the numbers: 4, 8, 15, 16, 23, 42.",
+          "question": "Which statements about this dataset are true?",
+          "options": [
+            "A) The mean is 18.",
+            "B) The median is 16.",
+            "C) The mode is 15.",
+            "D) The range is 38.",
+            "E) There are no repeated numbers."
+          ],
+          "correct": [
+            "A",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Mean = 108/6 = 18 (A). Median = (15+16)/2 = 15.5 (so B false). No repeats (E). Range = 42 − 4 = 38 (D)."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The perimeter of a square with side length 5.\nQuantity B: The circumference of a circle with radius 4.",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Perimeter = 4·5 = 20. Circumference = 2π·4 ≈ 25.13. Quantity B is greater."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 45% of 200\nQuantity B: 90 squared",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "Quantity A = 0.45·200 = 90. Quantity B = 90^2 = 8100. Quantity B is greater."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a triangle with base 8 and height 4.\nQuantity B: 16",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Area = (1/2)·8·4 = 16. Quantities are equal."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Solve for x in the equation 3x + 7 = 19.",
+          "question": "Calculate the value of x.",
+          "options": null,
+          "correct": 4,
+          "difficulty": "easy",
+          "explanation": "3x = 12 ⇒ x = 4."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Find the average of the numbers 10, 20, 30, 40, 50.",
+          "question": "Calculate the average.",
+          "options": null,
+          "correct": 30,
+          "difficulty": "easy",
+          "explanation": "Sum = 150; 150/5 = 30."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Discuss the extent to which you agree or disagree with the claim that technological advancements have severely limited individuals' privacy. Use reasons and examples to support your argument."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the chief executive of a high-tech company: 'In order to increase profits, we should improve our customer service offering to ensure repeat business. Focusing our resources on retaining existing clients will lead to a greater increase in profitability than seeking new customers would.' Discuss how well reasoned you find this argument. Consider what additional evidence might strengthen or weaken the argument."
+        }
+      ]
+    }
+  }
+}

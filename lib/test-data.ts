@@ -1,0 +1,38 @@
+import fs from 'fs';
+import path from 'path';
+import type { GRETest, TestMeta } from './types';
+import { TIER_LIMITS } from './types';
+
+const DATA_DIR = path.join(process.cwd(), 'data', 'tests');
+
+let _index: TestMeta[] | null = null;
+
+export function getTestIndex(): TestMeta[] {
+  if (_index) return _index;
+  const raw = fs.readFileSync(path.join(DATA_DIR, 'index.json'), 'utf-8');
+  const data = JSON.parse(raw);
+  _index = (data.tests as Record<string, unknown>[]).map((t, i) => ({
+    id: i + 1,
+    filename: t.filename as string,
+    version_id: t.version_id as string,
+    counts: t.counts as TestMeta['counts'],
+    meta: t.meta as TestMeta['meta'],
+  }));
+  return _index;
+}
+
+export function getTestMeta(id: number): TestMeta | null {
+  return getTestIndex().find((t) => t.id === id) ?? null;
+}
+
+export function getTest(id: number): GRETest | null {
+  const meta = getTestMeta(id);
+  if (!meta) return null;
+  const raw = fs.readFileSync(path.join(DATA_DIR, meta.filename), 'utf-8');
+  return JSON.parse(raw) as GRETest;
+}
+
+export function canAccessTest(id: number, tier: string): boolean {
+  const limit = TIER_LIMITS[tier as keyof typeof TIER_LIMITS] ?? 0;
+  return id <= limit;
+}

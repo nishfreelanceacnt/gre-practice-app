@@ -1,0 +1,539 @@
+{
+  "exam": "GRE",
+  "version_id": "78f711a8-54d5-4b39-8c0f-00d26864e469",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "arithmetic",
+      "vocab-in-context",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, the concept of 'smart cities' has gained significant attention. These are urban areas that leverage technology and data to enhance the quality of life for their inhabitants. Smart cities aim to optimize resource consumption, reduce waste, and improve public services. While some argue that the implementation of such technologies could lead to privacy concerns, others believe that the benefits outweigh the risks.",
+          "question": "What is the primary purpose of smart cities according to the passage?",
+          "options": [
+            "A) To increase technological dependence",
+            "B) To enhance the quality of life",
+            "C) To prioritize economic growth",
+            "D) To protect citizens' privacy"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that the purpose of smart cities is to 'enhance the quality of life' for inhabitants by leveraging technology and data. Other options are not explicitly mentioned as purposes."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The art of storytelling has been a powerful vehicle for cultural transmission and emotional expression across generations. From ancient myths to modern novels, storytelling has facilitated the sharing of values, morals, and communal experiences. However, with the rise of digital media, traditional storytelling forms are seemingly under threat; yet, some argue that they are merely evolving.",
+          "question": "According to the passage, how has storytelling changed with modern developments?",
+          "options": [
+            "A) It has become more accurate.",
+            "B) Storytelling forms are evolving.",
+            "C) Digital media has diminished its importance.",
+            "D) It now exclusively serves educational purposes."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage notes that while digital media presents a threat to traditional forms of storytelling, some argue these forms are evolving rather than being replaced or diminished."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Bioluminescence is a fascinating natural phenomenon wherein living organisms produce light. This ability is seen in various species, from deep-sea fish to fireflies. The primary purpose of bioluminescence is often communication or predation, though it also can serve as a form of camouflage.",
+          "question": "What is a secondary use of bioluminescence mentioned in the passage?",
+          "options": [
+            "A) Migration",
+            "B) Camouflage",
+            "C) Photosynthesis",
+            "D) Heat production"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "While the primary purposes of bioluminescence are communication and predation, the passage states that it can also serve as a form of camouflage, which is a secondary use."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "In recent archaeological studies, researchers have discovered evidence of early human settlements that were far more complex than previously thought. These settlements featured advanced forms of societal organization and intricate architectural designs. This challenges the notion that early humans lived only in simple and transient groups.",
+          "question": "What does the passage suggest about early human settlements?",
+          "options": [
+            "A) They were primarily simple structures.",
+            "B) They followed a hierarchical structure.",
+            "C) They included advanced societal organization.",
+            "D) They were mostly nomadic."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage indicates that recent studies have shown early human settlements had 'advanced forms of societal organization,' challenging the idea they were simple or transient."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The rapid advancement of artificial intelligence (AI) technology is reshaping industries across the globe. While automation promises enhancements in efficiency, it also brings challenges such as potential job displacement. Consequently, there is an increasing emphasis on reskilling the workforce to adapt to this changing landscape.",
+          "question": "What is a potential negative outcome of AI advancements mentioned in the passage?",
+          "options": [
+            "A) Decreased global connectivity",
+            "B) Increased environmental pollution",
+            "C) Potential job displacement",
+            "D) Higher education costs"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly mentions 'potential job displacement' as a challenge brought about by AI advancements. Other options are not discussed."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite its __________ appearance, the invention turned out to be a major breakthrough in renewable energy technology.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) unassuming",
+            "B) ostentatious",
+            "C) complex",
+            "D) outdated",
+            "E) controversial"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Unassuming' fits the context, suggesting that despite it not appearing extraordinary, the invention was significant. The other options imply different qualities not consistent with the breakthrough nature."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Historians faced a(n) __________ task as they attempted to piece together the fragmentary records of the ancient civilization's history.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) insurmountable",
+            "B) straightforward",
+            "C) mundane",
+            "D) daunting",
+            "E) rewarding"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Daunting' fits well since the task is described as complex due to 'fragmentary records.' 'Straightforward' or 'mundane' would not describe challenging tasks."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The speech was notable for its __________ language, which appealed to the audience's emotions rather than their reason.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) elevated",
+            "B) decorative",
+            "C) bombastic",
+            "D) rational",
+            "E) plain"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'bombastic' suggests inflated or pompous language aimed more at emotions, consistent with appealing to emotions over reason. Other options do not imply this style."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The scientist's research was __________ by colleagues, despite its innovative methodology.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) lauded",
+            "B) disregarded",
+            "C) endorsed",
+            "D) overlooked",
+            "E) championed"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Despite its innovative approach, if it was 'overlooked,' it wasn't given attention or recognized, which fits the context. 'Lauded' or 'endorsed' would suggest positive acknowledgment."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The author’s latest novel is precisely the opposite of __________; it is a complex work that requires careful and thoughtful reading.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) erudite",
+            "B) simplistic",
+            "C) verbose",
+            "D) intricate",
+            "E) minuscule"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Simplistic,' meaning overly simple, fits the context as the opposite of a 'complex' work requiring careful reading. Other words don’t provide an antonymic relationship."
+        },
+        {
+          "id": "v11",
+          "type": "single",
+          "stimulus": "Although the experiment was difficult to set up, its results were ________, providing clear evidence to support the hypothesis.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) dubious",
+            "B) decisive",
+            "C) equivocal",
+            "D) unambiguous",
+            "E) inconclusive",
+            "F) definitive"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "‘Decisive’ aligns with results that provide clear evidence supporting the hypothesis."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The prime minister's address was so ________ that it left the majority of listeners equally inspired and bewildered.",
+          "question": "Select the two answers that best complete the sentence.",
+          "options": [
+            "A) commonplace",
+            "B) provocative",
+            "C) ambiguous",
+            "D) straightforward",
+            "E) opaque",
+            "F) transparent"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Ambiguous' and 'opaque' both imply a lack of clear understanding, which fits the context of leaving listeners inspired yet bewildered. The other terms imply clarity or being ordinary."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "His argument was ________ at best, lacking the depth and coherence necessary to persuade the discerning audience.",
+          "question": "Select the two answers that best complete the sentence.",
+          "options": [
+            "A) superficial",
+            "B) witty",
+            "C) profound",
+            "D) flimsy",
+            "E) robust",
+            "F) serious"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The terms 'superficial' and 'flimsy' both indicate lack of substance, fitting the context of lacking depth and coherence. Other options do not convey this weakness."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "While the new policy was intended to streamline operations, many employees found it to be ________, resulting in confusion and increased workload.",
+          "question": "Select the two answers that best complete the sentence.",
+          "options": [
+            "A) convoluted",
+            "B) beneficial",
+            "C) ineffectual",
+            "D) tedious",
+            "E) perplexing",
+            "F) pragmatic"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Convoluted' and 'perplexing' both suggest the policy caused confusion, which aligns with increased workload, thus fitting the sentence context."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The director’s latest film is a departure from his usual style, marked by its ________ narrative structure, capturing the viewer's attention through its complexity.",
+          "question": "Select the two answers that best complete the sentence.",
+          "options": [
+            "A) simplistic",
+            "B) intricate",
+            "C) mundane",
+            "D) complex",
+            "E) prosaic",
+            "F) straightforward"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Intricate' and 'complex' both suggest a complicated narrative structure, which captures attention, matching the context provided."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 5 units.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "A) 25",
+            "B) 30",
+            "C) 40",
+            "D) 50",
+            "E) 60"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The area of a rectangle is calculated by multiplying the length by the width. Thus, 10 * 5 = 50 units²."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "The function f(x) = 2x² - 3x + 5 represents a parabola.",
+          "question": "What is the value of f(2)?",
+          "options": [
+            "A) 5",
+            "B) 7",
+            "C) 9",
+            "D) 11",
+            "E) 13"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Compute f(2): f(2) = 2(2)^2 - 3(2) + 5 = 2*4 - 6 + 5 = 8 - 6 + 5 = 7. So the correct answer is B (7)."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "Samantha is twice as old as Marcus.",
+          "question": "If the sum of their ages is 36, how old is Marcus?",
+          "options": [
+            "A) 10",
+            "B) 12",
+            "C) 14",
+            "D) 16",
+            "E) 18"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let M represent Marcus’s age. Samantha's age is 2M. Equation: M + 2M = 36. Solving: 3M = 36 yields M = 12."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A triangle has side lengths of 7 units, 24 units, and 25 units.",
+          "question": "What type of triangle is it?",
+          "options": [
+            "A) Acute",
+            "B) Right",
+            "C) Obtuse",
+            "D) Isosceles",
+            "E) Equilateral"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Use the Pythagorean theorem a² + b² = c² for sides 7, 24, and 25. Here, 7² + 24² = 49 + 576 = 625, which equals 25², confirming a right triangle."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "In a group of 150 students, 90 are enrolled in math, 70 in science, and 30 are enrolled in both.",
+          "question": "How many students are enrolled in either math or science, but not both?",
+          "options": [
+            "A) 100",
+            "B) 110",
+            "C) 120",
+            "D) 130",
+            "E) 140"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "Calculate those only in math: (90 - 30); in only science: (70 - 30). Total is 60 + 40 = 100 students not in both."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A sequence follows the pattern: 3, 6, 12, 24, ...",
+          "question": "Select all values that could be the 5th term in the sequence.",
+          "options": [
+            "A) 36",
+            "B) 48",
+            "C) 60",
+            "D) 72",
+            "E) 96"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "In the geometric sequence 3, 6, 12, 24, the ratio is 2 and the 5th term is 24*2 = 48. 96 would be the 6th term."
+        },
+        {
+          "id": "q7",
+          "type": "numeric",
+          "stimulus": "A box contains 5 red, 7 blue, and 8 green marbles.",
+          "question": "If a marble is drawn at random, what is the probability that it is blue or green? Enter your answer as a decimal.",
+          "correct": 0.75,
+          "difficulty": "medium",
+          "explanation": "Total marbles = 5 + 7 + 8 = 20. Blue or green = 7 + 8 = 15. Probability = 15/20 = 0.75."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A cyclist travels 45 miles against the wind in 3 hours and returns with the wind in 1.5 hours.",
+          "question": "Which options could represent the average speed for the entire trip?",
+          "options": [
+            "A) 15 mph",
+            "B) 20 mph",
+            "C) 25 mph",
+            "D) 30 mph",
+            "E) 35 mph"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Total distance = 45 + 45 = 90 miles. Total time = 3 + 1.5 = 4.5 hours. Average speed = 90/4.5 = 20 mph."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Consider the inequality 3x - 5 > 4.",
+          "question": "Which of the following could be solutions for x?",
+          "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6",
+            "E) 7"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Solving 3x - 5 > 4: 3x > 9; x > 3. Thus, any value greater than 3, like 4, 5, 6, and 7, can be a solution."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "In a lottery where each ticket has an equal chance of winning, the probability of a single ticket winning is 1 in 200.",
+          "question": "Which probabilities represent winning with 2 different tickets?",
+          "options": [
+            "A) 1/200",
+            "B) 2/200",
+            "C) 1/100",
+            "D) 2/100",
+            "E) 1/50"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Probability for 1 ticket is 1/200; for 2 tickets: 2/200 = 1/100. Both B and C represent the same probability expressed differently."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The average of the numbers 10, 15, 20, 25\nQuantity B: 18",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Average A = (10+15+20+25)/4 = 70/4 = 17.5; B = 18; hence Quantity B > Quantity A."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "x > 0, Quantity A: x²\nQuantity B: x",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "If x > 0, the comparison between x^2 and x depends on x: 0 < x < 1 gives x^2 < x, x = 1 gives x^2 = x, and x > 1 gives x^2 > x. Hence Quantity A vs Quantity B cannot be determined."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 5 × 4 × 2\nQuantity B: 40",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Calculating Quantity A: 5 × 4 × 2 = 40, which equals Quantity B. Thus, both quantities are equal."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "y is a nonzero integer and average of y and -y is 0.",
+          "question": "Quantity A: y\nQuantity B: 0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The average of y and -y is 0, which doesn't specify y itself; it could be any nonzero integer positive or negative. Relationship is undetermined."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "The sides of a square are increased by 20%.",
+          "question": "By what percentage does the area of the square increase?",
+          "correct": 44,
+          "difficulty": "hard",
+          "explanation": "If original side length is s, the new side is 1.2s. New area is (1.2s)² = 1.44s². Area increase = 1.44 - 1 = 0.44, or 44%."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some believe that people's value in society is determined more by their contributions in the workplace than by their contributions to family or community. Discuss the extent to which you agree or disagree with this perspective. Use relevant examples to support your view."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "In a recent survey, over 70% of respondents stated they typically feel more stressed by the demands of their jobs than by their personal responsibilities. The company proposing flexible working hours believes this change will alleviate stress levels among employees. Write an essay evaluating the argument. Ensure to consider the possible implications, both positive and negative, of adopting flexible working hours as a stress-reduction strategy in your response."
+        }
+      ]
+    }
+  }
+}

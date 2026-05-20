@@ -1,0 +1,538 @@
+{
+  "exam": "GRE",
+  "version_id": "5a863b06-1f98-4b79-a631-3b3940ef6da8",
+  "meta": {
+    "topic_mix": [
+      "reading",
+      "vocabulary",
+      "arithmetic",
+      "algebra",
+      "geometry",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The study of natural phenomena has led to the development of many scientific theories that attempt to explain these phenomena in terms that are both comprehensive and accurate. While some theories become widely accepted, especially if they can predict future events, others may fall out of favor if new evidence comes to light.",
+          "question": "According to the passage, what factor might cause a scientific theory to fall out of favor?",
+          "options": [
+            "A. Lack of comprehensive terms",
+            "B. Inability to predict future events",
+            "C. New evidence",
+            "D. Accurate explanations",
+            "E. Unwidespread acceptance"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that a theory may fall out of favor if new evidence comes to light, as new information can challenge existing explanations."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In the late 19th century, the Impressionists developed a new method of painting that broke from traditional techniques. They focused on capturing the transient effects of light and atmosphere, using broad brushstrokes and a lighter palette to create images that seemed to re-create a fleeting moment in time.",
+          "question": "What was one characteristic of the Impressionists' method of painting?",
+          "options": [
+            "A. Detailed brushstrokes",
+            "B. A darker palette",
+            "C. Capturing transient effects of light",
+            "D. Traditional techniques",
+            "E. Historical subjects"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage specifically mentions that Impressionists focused on capturing the transient effects of light, setting their method apart from traditional techniques."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Many scholars argue that the First Industrial Revolution was sparked by a confluence of numerous factors, including the advent of the steam engine, the rise of factories, and the expanding colonial markets. These developments fundamentally changed the economic landscape by enabling mass production and more efficient transportation.",
+          "question": "What does the passage suggest was an effect of the First Industrial Revolution?",
+          "options": [
+            "A. Decreased efficiency in production",
+            "B. A reduction in colonial markets",
+            "C. An unchanged economic landscape",
+            "D. The development of mass production",
+            "E. A decline of the steam engine"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage implies that mass production was enabled by these factors, fundamentally changing the economic landscape, contrasting options like A, B, or C."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Through extensive research, biologists have found that ecosystems are remarkably resilient. When a species within the ecosystem becomes extinct, the system can often adjust through a process called ecological succession, where new species fill the roles vacated by the extinct species.",
+          "question": "What process is described as a response to a species' extinction in an ecosystem?",
+          "options": [
+            "A. Environmental degradation",
+            "B. Species relocation",
+            "C. Biological inertia",
+            "D. Ecological succession",
+            "E. Genetic mutation"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "The passage describes ecological succession as the process where new species fill roles left by extinct species, making other options inaccurate."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The great works of literature, in varying ways, explore the question of what constitutes a life well lived. While some focus on the pursuit of happiness and personal fulfillment, others emphasize duty, sacrifice, and service to others as the pinnacles of human achievement.",
+          "question": "What theme do great works of literature often explore, according to the passage?",
+          "options": [
+            "A. The importance of wealth",
+            "B. The structure of governments",
+            "C. The concept of a well-lived life",
+            "D. The history of human achievement",
+            "E. Techniques of literary devices"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explains that great works of literature explore the question of a life well lived, aligning with option C directly."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the painting was generally considered an accurate portrayal of the landscape, critics argued that it was _____ in certain details, which diminished its overall effectiveness.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. precise",
+            "B. distorted",
+            "C. exaggerated",
+            "D. meticulous",
+            "E. subtle"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast in the sentence suggests the painting was not accurate in some details; 'distorted' implies inaccurate representation, which fits the context."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "To call science a purely objective pursuit is to ignore the fact that all people possess certain inherent _____ that can affect their interpretations and conclusions.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. biases",
+            "B. insights",
+            "C. understandings",
+            "D. techniques",
+            "E. directives"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence highlights a contradiction with the idea of objective science; 'biases' fits this contrast as they affect interpretations."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite the professor's extensive knowledge, his lectures remained _____, often failing to engage the students or clarify complex topics.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. captivating",
+            "B. tedious",
+            "C. enlightening",
+            "D. concise",
+            "E. emboldening"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence suggests a contradiction, implying the professor's lectures are not engaging; 'tedious' conveys this lack of engagement."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The city's new regulations, aimed at preserving historic architecture, were viewed by some residents as overly _____, limiting renovation and discouraging modern innovation.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. lenient",
+            "B. adaptable",
+            "C. stringent",
+            "D. wasteful",
+            "E. conventional"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The context implies the regulations are restrictive; 'stringent' conveys strictness, fitting the sentence contrast with modern innovation."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The reporter's investigation revealed a practice that was not only unethical but also potentially _____, endangering the health and safety of the workers.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. irreproachable",
+            "B. hazardous",
+            "C. beneficial",
+            "D. inconsequential",
+            "E. peculiar"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word should align with 'endangering the health,' making 'hazardous' the logical choice as it indicates danger."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The novel's protagonist is as _____ as she is intelligent, able to navigate both social intricacies and intellectual challenges with ease.",
+          "question": "Select the TWO answers that fit the blank in the sentence.",
+          "options": [
+            "A. astute",
+            "B. inept",
+            "C. charming",
+            "D. adroit",
+            "E. irrational"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'astute' and 'adroit' convey capable, skillful competence that aligns with navigating social and intellectual challenges; the other options do not."
+        },
+        {
+          "id": "v12",
+          "type": "single",
+          "stimulus": "The scientist's groundbreaking study was _____ by her colleagues at first, only later gaining widespread acceptance and acclaim.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. lauded",
+            "B. overlooked",
+            "C. dismissed",
+            "D. embraced",
+            "E. ignored"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "Converted to a single-answer item. 'Overlooked' best captures initial inattention before later acceptance; 'dismissed' and 'ignored' are plausible but imply active rejection or continued neglect."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "He remained _____ in his decision, refusing to be swayed by the arguments put forth by his peers.",
+          "question": "Select the TWO answers that fit the blank in the sentence.",
+          "options": [
+            "A. steadfast",
+            "B. indecisive",
+            "C. unwavering",
+            "D. erratic",
+            "E. resolute"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'steadfast' and 'unwavering' are close synonyms and produce equivalent meanings; 'resolute' is similar but excluded to preserve the GRE convention of exactly two correct choices."
+        },
+        {
+          "id": "v14",
+          "type": "single",
+          "stimulus": "The speaker’s ability to persuade his audience lay in his _____ manner, combining eloquence with steadfast logic.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. forthright",
+            "B. charming",
+            "C. abrasive",
+            "D. compelling",
+            "E. insincere"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Converted to a single-answer item. 'Compelling' matches the persuasive blend of eloquence and logic."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite their popularity, the films were often seen as _____ by critics who sought deeper meaning and originality.",
+          "question": "Select the TWO answers that fit the blank in the sentence.",
+          "options": [
+            "A. derivative",
+            "B. original",
+            "C. innovative",
+            "D. unoriginal",
+            "E. groundbreaking"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'derivative' and 'unoriginal' capture the critics’ view that the films lacked originality."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 8 and a width of 5.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "A. 13",
+            "B. 30",
+            "C. 40",
+            "D. 45",
+            "E. 50"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The area of a rectangle is calculated by length × width = 8 × 5 = 40."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "Solve for x in the equation 2x + 3 = 11.",
+          "question": "What is the value of x?",
+          "options": [
+            "A. 3",
+            "B. 4",
+            "C. 6",
+            "D. 7",
+            "E. 8"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Subtract 3 from both sides: 2x = 8. Then, divide by 2: x = 4."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A shop sells pens at $2 each and notebooks at $5 each. If you buy 3 pens and 2 notebooks, what is the total cost?",
+          "question": "What is the total cost?",
+          "options": [
+            "A. $14",
+            "B. $16",
+            "C. $19",
+            "D. $20",
+            "E. $21"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Calculate the cost: (3 pens × $2) + (2 notebooks × $5) = $6 + $10 = $20."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "Select all numbers that are greater than 5 and less than 15.",
+          "question": "Which numbers are correct? 3, 7, 12, 16, 18",
+          "options": [
+            "A. 3",
+            "B. 7",
+            "C. 12",
+            "D. 16",
+            "E. 18"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Only 7 and 12 fit the condition of being greater than 5 and less than 15."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "A series of calculations were made, resulting in a list of numbers: 4, 9, 16, 25, 36, 49. Which of the following are perfect squares?",
+          "question": "Select all that are perfect squares.",
+          "options": [
+            "A. 9",
+            "B. 16",
+            "C. 25",
+            "D. 36",
+            "E. 49"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "All options are perfect squares, as each is the result of squaring an integer (3, 4, 5, 6, 7)."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Given the set of numbers {13, 18, 21, 29, 34}, choose all that are prime numbers.",
+          "question": "Select all prime numbers.",
+          "options": [
+            "A. 13",
+            "B. 18",
+            "C. 21",
+            "D. 29",
+            "E. 34"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Prime numbers are those greater than 1 with no divisors other than 1 and themselves. Only 13 and 29 are prime."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "The following numbers are part of a sequence: 5, 15, 25, 35, 45. Select all numbers that are divisible by 5.",
+          "question": "Select all divisible by 5.",
+          "options": [
+            "A. 15",
+            "B. 25",
+            "C. 35",
+            "D. 45",
+            "E. None"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "All the given numbers are multiples of 5: 15, 25, 35, 45, making each divisible by 5."
+        },
+        {
+          "id": "q8",
+          "type": "single",
+          "stimulus": "What is the sum of the angles in a triangle?",
+          "question": "What is the sum?",
+          "options": [
+            "A. 90 degrees",
+            "B. 180 degrees",
+            "C. 270 degrees",
+            "D. 360 degrees",
+            "E. 540 degrees"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "By definition, the sum of the internal angles of a triangle is always 180 degrees."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The average of 10, 20, 30\nQuantity B: 25",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Average of 10, 20, 30 is (10+20+30)/3 = 20. Compare: 20 < 25, so Quantity B is greater."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Choose all equations that have x = 2 as a solution.",
+          "question": "Select all applicable equations: 1) x + 2 = 4; 2) 2x = 5; 3) x^2 - 4 = 0; 4) x - 3 = -1",
+          "options": [
+            "A. 1",
+            "B. 2",
+            "C. 3",
+            "D. 4"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Equation 1: x+2=4 with x=2 is true. Equation 3: x^2-4=0 with x=2 gives 4-4=0, true. Equation 4: x-3=-1 with x=2 gives -1, true. Only equation 2 (2x=5) is false for x=2."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 2² + 2³\nQuantity B: 2^5",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Calculate Quantity A: 2² + 2³ = 4 + 8 = 12. Calculate Quantity B: 2^5 = 32. Since 12 < 32, Quantity B is greater."
+        },
+        {
+          "id": "q12",
+          "type": "numeric",
+          "stimulus": "Solve for y in the equation: 3y + 6 = 15.",
+          "question": "What is the value of y?",
+          "correct": 3,
+          "difficulty": "easy",
+          "explanation": "Subtract 6 from both sides to get 3y = 9, then divide by 3 to solve y = 3."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The perimeter of a square with side length 6\nQuantity B: 24",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Perimeter of a square = 4 × side length = 4 × 6 = 24, so the two quantities are equal."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "An isosceles triangle has two sides of equal length 7 and a base of 4.",
+          "question": "What is the perimeter of the triangle?",
+          "correct": 18,
+          "difficulty": "medium",
+          "explanation": "Perimeter is the sum of all sides: 7 + 7 + 4 = 18."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "If the average of seven numbers is 15, what is the sum of these numbers?",
+          "question": "What is the sum of the numbers?",
+          "correct": 105,
+          "difficulty": "medium",
+          "explanation": "Average is sum/number of items, so sum = average × number of items = 15 × 7 = 105."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Discuss the extent to which technology has impacted relationships and human interaction over the past two decades."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the manager of a chain of retail clothing stores: \"Over the past two years, we have seen a significant increase in the sales of our online store, while the sales of the physical stores have declined. To take advantage of this trend, we should close two of our physical locations and focus more on expanding our online presence. Discuss how well-reasoned you find this argument.\""
+        }
+      ]
+    }
+  }
+}

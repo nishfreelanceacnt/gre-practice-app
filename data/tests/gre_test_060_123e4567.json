@@ -1,0 +1,563 @@
+{
+  "exam": "GRE",
+  "version_id": "b9732d30-a874-4ab6-9227-baaa1ccaaf42",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "logic",
+      "data interpretation",
+      "vocab-in-context",
+      "arithmetic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The year 1998 was marked by major technological advancements that influenced both social and economic realms. In particular, the rapid spread of the internet changed how businesses operated globally. Companies were able to reach new markets, reducing costs and enhancing customer service. These advancements also sparked debates about privacy and data security, as businesses began to gather unprecedented amounts of personal information.",
+          "question": "According to the passage, what was one major effect of technological advancements in 1998?",
+          "options": [
+            "A. They enabled businesses to reach new markets globally.",
+            "B. They prevented companies from using the internet for customer service.",
+            "C. They eliminated concerns about privacy and data security.",
+            "D. They increased the cost of doing business online."
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly states that companies were able to reach new markets due to the spread of the internet. Other answer choices contradict or overstate the text."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, urban farming has gained popularity as a viable means of producing food in cities. These initiatives often focus on sustainability and community involvement, bridging the gap between urban residents and their food sources. However, challenges such as limited space and resources can hinder the expansion of urban farms.",
+          "question": "The passage suggests that urban farming...",
+          "options": [
+            "A. eliminates the need for community involvement in food production.",
+            "B. connects residents to their food sources through sustainable, community-focused efforts.",
+            "C. faces no limitations related to space or resources in cities.",
+            "D. guarantees production levels that replace rural agriculture."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Urban farming bridges the gap between residents and food sources and emphasizes sustainability and community involvement; the passage also notes space/resource constraints."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The Renaissance period was characterized by a revival of interest in classical art and literature. This cultural movement began in Italy in the 14th century and gradually spread throughout Europe over the next few centuries. Notable figures from this era include Leonardo da Vinci and Michelangelo, whose works epitomize Renaissance ideals of humanism and naturalism.",
+          "question": "Which of the following best captures the essence of the Renaissance period as described in the passage?",
+          "options": [
+            "A. A revival of classical art and literature emphasizing humanism and naturalism.",
+            "B. A widespread rejection of classical ideals in favor of medieval scholasticism.",
+            "C. A primarily scientific revolution originating in the 12th century.",
+            "D. A movement that began in northern Europe in the 18th century."
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly describes the Renaissance as a revival of classical art/literature, centered on humanism and naturalism, beginning in 14th-century Italy."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The introduction of strict fishing quotas in 2015 aimed to address the problem of overfishing in the Atlantic Ocean. While some fishermen were initially opposed to the new regulations, citing economic hardships, many eventually acknowledged the necessity of preserving fish populations for future generations.",
+          "question": "What was the primary goal of the fishing quotas introduced in 2015?",
+          "options": [
+            "A. To increase short-term profits for commercial fishers.",
+            "B. To combat overfishing and preserve fish populations.",
+            "C. To expand fishing territories into new regions.",
+            "D. To promote recreational (sport) fishing tourism."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The quotas were intended to address overfishing and preserve fish populations."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The director's latest film departs from her usual style, opting for a minimalist approach. Whereas her previous works were characterized by elaborate sets and complex storylines, this film features a single location and focuses on the interactions between two characters over the course of a single day.",
+          "question": "The director's latest film is most notable for its...",
+          "options": [
+            "A. return to elaborate sets and complex plotting.",
+            "B. documentary realism with numerous locations and non-actors.",
+            "C. extensive use of special effects and large ensemble cast.",
+            "D. minimalist, single-location focus on two characters over one day."
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "The passage highlights a minimalist approach: one location and two characters across a single day."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the initial reports were __________, subsequent investigations revealed numerous flaws in the methodology, casting doubt on the validity of the conclusions.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. controversial",
+            "B. comprehensive",
+            "C. misleading",
+            "D. thorough",
+            "E. superficial"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast indicates the reports lacked depth; 'superficial' aligns with later-discovered methodological flaws."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite her considerable reputation as a pianist, she was surprisingly __________ public performances, preferring the privacy of her own studio.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. adept at",
+            "B. enthusiastic about",
+            "C. indifferent to",
+            "D. wary of",
+            "E. dismissive of"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Despite” signals contrast with public acclaim; 'wary of' matches her preference for privacy."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "With the new policy in place, any attempts to __________ regulations will result in severe penalties including heavy fines and suspensions.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. circumvent",
+            "B. implement",
+            "C. support",
+            "D. reinforce",
+            "E. measure"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "Penalties target those who try to avoid or bypass rules; 'circumvent' fits."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Her essay was a clear and __________ critique of the novel, offering insights that were as profound as they were engaging.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. incoherent",
+            "B. superficial",
+            "C. incisive",
+            "D. verbose",
+            "E. obscure"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "‘Incisive’ captures sharp, penetrating analysis consistent with the praise."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The new evidence provided was so __________ that it prompted a re-examination of the case and ultimately led to a different verdict.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. inconclusive",
+            "B. compelling",
+            "C. irrelevant",
+            "D. ambiguous",
+            "E. erroneous"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Evidence that triggers a new verdict would be 'compelling.'"
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although many considered the painting to be __________, some collectors found its simplicity profoundly moving.",
+          "question": "Select the two choices that complete the sentence in a way that produces equivalent meaning.",
+          "options": [
+            "A. uninspiring",
+            "B. disappointing",
+            "C. simplistic",
+            "D. elegant",
+            "E. unpretentious",
+            "F. mundane"
+          ],
+          "correct": [
+            "A",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Uninspiring’ and ‘mundane’ both reflect the viewpoint of those who did not value the painting."
+        },
+        {
+          "id": "v12",
+          "type": "single",
+          "stimulus": "The scientist's __________ views on climate change have made her a contentious figure, celebrated by some and criticized by others.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. rigid",
+            "B. pioneering",
+            "C. controversial",
+            "D. conventional",
+            "E. radical",
+            "F. cautious"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The mixed reaction points most directly to 'controversial.'"
+        },
+        {
+          "id": "v13",
+          "type": "single",
+          "stimulus": "The company designed the new operating system to be __________, reducing complexity while enhancing user experience.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. intuitive",
+            "B. sophisticated",
+            "C. convoluted",
+            "D. opaque",
+            "E. cumbersome",
+            "F. experimental"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "‘Intuitive’ best captures reduced complexity and an improved experience; the other choices do not."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The novel's protagonist is presented as a(n) __________ hero, who follows his own moral compass, regardless of societal expectations.",
+          "question": "Select the two choices that complete the sentence in a way that produces equivalent meaning.",
+          "options": [
+            "A. unconventional",
+            "B. archetypal",
+            "C. nonconformist",
+            "D. typical",
+            "E. enigmatic",
+            "F. orthodox"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both ‘unconventional’ and ‘nonconformist’ match the description."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "While the museum's architectural design was considered avant-garde, the exhibition itself was rather __________, lacking the innovation expected.",
+          "question": "Select the two choices that complete the sentence in a way that produces equivalent meaning.",
+          "options": [
+            "A. pedestrian",
+            "B. groundbreaking",
+            "C. routine",
+            "D. outlandish",
+            "E. innovative",
+            "F. conventional"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Pedestrian’ and ‘routine’ both convey ordinariness."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "",
+          "question": "If 5x - 3 = 2, what is the value of x?",
+          "options": [
+            "A. 0",
+            "B. 1",
+            "C. 2",
+            "D. 3",
+            "E. 4"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Add 3: 5x = 5; divide by 5: x = 1."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "A rectangular garden has a length of 10 meters and a width of 5 meters. What is the perimeter of the garden?",
+          "options": [
+            "A. 15 meters",
+            "B. 20 meters",
+            "C. 25 meters",
+            "D. 30 meters",
+            "E. 35 meters"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 2(10 + 5) = 30."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the greatest common divisor of 36 and 60?",
+          "options": [
+            "A. 4",
+            "B. 6",
+            "C. 12",
+            "D. 18",
+            "E. 24"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "GCD(36,60) = 12."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "",
+          "question": "If the average of five numbers is 20, what is their sum?",
+          "options": [
+            "A. 80",
+            "B. 90",
+            "C. 100",
+            "D. 110",
+            "E. 120"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Sum = 20 × 5 = 100."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "A cube has a volume of 64 cubic meters. What is the length of one side of the cube?",
+          "options": [
+            "A. 2",
+            "B. 3",
+            "C. 4",
+            "D. 5",
+            "E. 6"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Side = ∛64 = 4."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider sets A and B where A = {2, 4, 6, 8} and B = {4, 8, 12}.",
+          "question": "Which elements belong to both set A and set B? Select all that apply.",
+          "options": [
+            "A. 2",
+            "B. 4",
+            "C. 6",
+            "D. 8",
+            "E. 12"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "A ∩ B = {4, 8}."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "In a class of 40 students, 25 students play basketball, and 20 students play soccer. If 10 students play both sports, how many students play neither sport?",
+          "options": [
+            "A. 5",
+            "B. 10",
+            "C. 15",
+            "D. 20",
+            "E. 25"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "At least one sport = 25 + 20 − 10 = 35; neither = 40 − 35 = 5."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "The number line shows points A, B, and C. A = -2, B = 3, C = 5.",
+          "question": "Which points are closer to each other? Select all that apply.",
+          "options": [
+            "A. A and B",
+            "B. A and C",
+            "C. B and C"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "|B−C| = 2 is the smallest distance."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following are prime numbers? Select all that apply.",
+          "options": [
+            "A. 2",
+            "B. 9",
+            "C. 11",
+            "D. 15",
+            "E. 17"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "2, 11, and 17 are prime; 9 and 15 are composite."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following expressions are equal to 64 × 3? Select all that apply.",
+          "options": [
+            "A. 192",
+            "B. 192 + 0",
+            "C. 190 + 2",
+            "D. 128 + 64",
+            "E. 384/2"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "64 × 3 = 192; each choice evaluates to 192."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 2 × (3 + 4)\nQuantity B: 2 × 3 + 2 × 4",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "A = 2×7 = 14; B = 6 + 8 = 14; equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Let x be a positive integer.",
+          "question": "Quantity A: x^2 + 1\nQuantity B: (x + 1)^2 − x",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "B = x^2 + x + 1 > x^2 + 1 = A for x > 0."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 7^3\nQuantity B: 343",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "7^3 = 343; equal."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Let x be a real number such that 0 < x < 1.",
+          "question": "Quantity A: x^2\nQuantity B: x",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "For 0 < x < 1, x^2 < x."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Find the sum of the arithmetic sequence starting at 2, ending at 50, with a common difference of 2.",
+          "question": "Enter your answer as a number.",
+          "correct": 650,
+          "difficulty": "hard",
+          "explanation": "n = (50 − 2)/2 + 1 = 25; S = n/2 × (first + last) = 25/2 × 52 = 650."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people believe that the best way to solve the world's environmental problems is to increase the price of fossil fuels. Discuss the extent to which you agree or disagree with this statement. Support your position with appropriate reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "In an effort to increase sales, XYZ Company has decided to increase advertising. They anticipate that this will result in a 15% increase in sales, as it did the last time a similar advertising strategy was implemented. Discuss how well reasoned you find this argument and what, if anything, would make it more sound. Consider possible alternative explanations for the increase in sales previously experienced."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 10,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T18:43:30.195488Z",
+    "notes": [
+      "v1–v5: Added full option texts; resolved ambiguity so only one option reflects the passage’s claim.",
+      "v6: Set correct to list form for text_completion; prompt added.",
+      "v7–v10: Added explicit question prompts.",
+      "v11, v14, v15: Added sentence equivalence prompts; choices verified.",
+      "v12, v13: Set to single-answer; removed synonym overlap in v13 options to keep a single best answer.",
+      "q6–q10: Clarified multi-select stems; verified keys.",
+      "All items: Minor wording/punctuation consistency; ensured schema coherence."
+    ]
+  }
+}

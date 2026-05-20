@@ -1,0 +1,537 @@
+{
+  "exam": "GRE",
+  "version_id": "c9163977-aa81-4a22-8932-924cfc2aadfb",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocab",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Passage: The Industrial Revolution was a period of major industrialization that took place during the late 1700s and early 1800s. It was characterized by the shift from manual labor to mechanized work and had profound effects on society, economy, and technologies.",
+          "question": "What characterizes the period known as the Industrial Revolution?",
+          "options": [
+            "A) The decline of agriculture",
+            "B) The rise of mechanized work",
+            "C) The end of slavery",
+            "D) The start of World War I",
+            "E) The development of the internet"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The Industrial Revolution is characterized by the shift from manual labor to mechanized work, making option B correct."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Passage: Many historians consider the Enlightenment to be a major turning point in history because of its ideas on reason, science, and individualism which greatly influenced modern western societies.",
+          "question": "Which aspect of the Enlightenment is mentioned as influential in the passage?",
+          "options": [
+            "A) Socialism",
+            "B) Capitalism",
+            "C) Individualism",
+            "D) Collective agriculture",
+            "E) Theocratic rule"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage mentions individualism as one of the key ideas of the Enlightenment, influencing modern societies, making C the correct answer."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Passage: Jane Austen's novels often portray the life and emotional tribulations of young women in the early 19th century English middle class. Her writing is celebrated for its wit, social insight, and realism.",
+          "question": "What is Jane Austen's writing renowned for according to the passage?",
+          "options": [
+            "A) Its dark humor",
+            "B) Its exploration of the supernatural",
+            "C) Its social insight",
+            "D) Its simplistic language",
+            "E) Its male protagonists"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly states that Jane Austen's writing is celebrated for its social insight, making C the correct answer."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Passage: Despite the challenges of the political climate, the artist continued to produce work that was often critical of the regime. Her paintings became symbols of resistance and tools for political expression.",
+          "question": "How did the artist's work function within the context of the political regime?",
+          "options": [
+            "A) It was banned by the government",
+            "B) It served as a form of resistance",
+            "C) It aligned with governmental propaganda",
+            "D) It was ignored by the public",
+            "E) It was solely abstract without political context"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that the artist's work was critical of the regime and served as symbols of resistance, making B the correct answer."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Passage: In her research, Dr. Liao found that stress impacts not only psychological health but also physiological processes. Her work demonstrated the intricate interconnections between mind and body.",
+          "question": "What does Dr. Liao's research focus on?",
+          "options": [
+            "A) The psychological impacts of medication",
+            "B) The historical evolution of stress",
+            "C) The mind-body connection",
+            "D) The effects of diet on mood",
+            "E) The benefits of meditation"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explains that Dr. Liao's research demonstrated the connections between mind and body, making C the correct choice."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Because she was unwilling to compromise, her position remained ______ in the negotiations.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A) indeterminate",
+            "B) ambiguous",
+            "C) intransigent",
+            "D) vacuous",
+            "E) conciliatory"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'intransigent,' meaning unwilling to change or compromise, fits the context of someone whose position remains unchanged in negotiations."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The city council's proposal was deemed ______ and impractical by many of the residents.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A) arcane",
+            "B) pragmatic",
+            "C) quixotic",
+            "D) deliberate",
+            "E) meticulous"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'quixotic' implies that the proposal was impractically idealistic, matching the critical perception by the residents."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Under the ______ of her mentor, she was able to complete the project ahead of schedule and with excellent results.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A) auspices",
+            "B) detriment",
+            "C) ignorance",
+            "D) displeasure",
+            "E) antagonism"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'auspices' means support or guidance, which fits the context of successful project completion under the mentor's guidance."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite the ______ climate of the period, the artist continued to create works that pushed boundaries and challenged societal norms.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A) tumultuous",
+            "B) serene",
+            "C) benign",
+            "D) stagnant",
+            "E) apathetic"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "The word 'tumultuous' refers to a period full of chaos and disorder, which aligns with the idea of pushing boundaries amidst challenges."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The scientist's theory was ______ at first, but over time, it gained widespread acceptance.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A) esoteric",
+            "B) repudiated",
+            "C) lauded",
+            "D) acclaimed",
+            "E) defamed"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "Initially described as 'esoteric,' meaning understood by only a few, eventually gained wider acceptance over time, making A the correct choice."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The new law, touted as a necessary reform, was actually a ______ measure designed to increase governmental control over private enterprises.",
+          "question": "Select two choices that complete the sentence with equivalent meaning.",
+          "options": [
+            "A) surreptitious",
+            "B) transparent",
+            "C) clandestine",
+            "D) open",
+            "E) honest"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'surreptitious' and 'clandestine' mean undercover or secretive, matching the description of a measure designed to increase control under the guise of reform."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "She found the professor's lectures to be both ______ and enlightening, providing a wealth of information that was not only interesting but also highly applicable.",
+          "question": "Select two choices that complete the sentence with equivalent meaning.",
+          "options": [
+            "A) pedantic",
+            "B) trite",
+            "C) didactic",
+            "D) instructive",
+            "E) banal"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Didactic' and 'instructive' are near-synonyms meaning teaching or educational, fitting the positive, information-rich description."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Though initially deemed too ______ to be realistic, the plan was eventually adopted by the board after further discussion and modification.",
+          "question": "Select two choices that complete the sentence with equivalent meaning.",
+          "options": [
+            "A) utopian",
+            "B) impractical",
+            "C) visionary",
+            "D) feasible",
+            "E) executable"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'utopian' and 'impractical' suggest unrealistic idealism, matching the initial reaction before adoption."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The ______ attitude of the audience was surprising given the serious nature of the presentation.",
+          "question": "Select two choices that complete the sentence with equivalent meaning.",
+          "options": [
+            "A) apathetic",
+            "B) indifferent",
+            "C) animated",
+            "D) lively",
+            "E) engaged"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'apathetic' and 'indifferent' describe a lack of interest, which contrasts with the serious nature of the presentation."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the team was initially ______ in their approach, the increasing pace of competition demanded a more proactive strategy.",
+          "question": "Select two choices that complete the sentence with equivalent meaning.",
+          "options": [
+            "A) reactive",
+            "B) cautious",
+            "C) passive",
+            "D) assertive",
+            "E) bold"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'reactive' and 'passive' imply responding rather than initiating—hence the need to shift to a proactive strategy."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If 3x + 5 = 20, what is the value of x?",
+          "question": "Solve for x.",
+          "options": [
+            "A) 5",
+            "B) 6",
+            "C) 7",
+            "D) 4",
+            "E) 3"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "To solve 3x + 5 = 20, subtract 5 from both sides to get 3x = 15, then divide by 3 to find x = 5."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 and a width of 4. What is the area of the rectangle?",
+          "question": "Find the area of the rectangle.",
+          "options": [
+            "A) 14",
+            "B) 20",
+            "C) 40",
+            "D) 30",
+            "E) 50"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The area of a rectangle is given by length multiplied by width. Thus, area = 10 * 4 = 40."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The price of a laptop was reduced by 20% during a sale. After the sale, the laptop was priced at $800. What was the original price of the laptop?",
+          "question": "Calculate the original price of the laptop.",
+          "options": [
+            "A) $1000",
+            "B) $960",
+            "C) $1150",
+            "D) $1020",
+            "E) $1100"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Let the original price be P. After a 20% reduction, the price is $800. Therefore, 0.8P = $800. Solving for P gives P = $1000."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "If the sequence is defined by a_n = 3n + 2, what is the 5th term of the sequence?",
+          "question": "Find the 5th term of the sequence.",
+          "options": [
+            "A) 15",
+            "B) 16",
+            "C) 17",
+            "D) 18",
+            "E) 19"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Substitute n = 5 into the expression a_n = 3n + 2. Then a_5 = 3(5) + 2 = 15 + 2 = 17."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A circle has a circumference of 16π. What is its radius?",
+          "question": "Determine the radius of the circle.",
+          "options": [
+            "A) 8",
+            "B) 6",
+            "C) 4",
+            "D) 5",
+            "E) 7"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Circumference of a circle is given by C = 2πr. If 2πr = 16π, then r = 16π/(2π) = 8."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A box contains 3 red, 4 green, and 5 blue balls. A ball is randomly drawn from the box. What is the probability that it is either red or blue?",
+          "question": "Select all applicable probabilities.",
+          "options": [
+            "A) 5/12",
+            "B) 3/12",
+            "C) 8/12",
+            "D) 9/12",
+            "E) 7/12"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Total balls = 12. Red or blue = 3 + 5 = 8, so probability = 8/12 = 2/3. The only option equal to 8/12 is C. (Note: 8/12 simplifies to 2/3; 9/12 = 3/4 and is not equivalent.)"
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "John scored 45, 50, and 55 on three exams. What are his possible average scores if his fourth exam score is an integer between 50 and 60 inclusive?",
+          "question": "Select all possible average scores given the constraint.",
+          "options": [
+            "A) 51",
+            "B) 52",
+            "C) 53",
+            "D) 54",
+            "E) 55"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Total after four exams: 150 + x with x in [50, 60] (integer). Average = (150 + x)/4, which ranges from 50 to 52.5 in 0.25 increments. The only integer averages in this range are 50, 51, and 52. Among the options, 51 (A) and 52 (B) are possible."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider the functions f(x) = x^2 and g(x) = 2x+1. For which values of x do these functions intersect?",
+          "question": "Select all x-values for which f(x) and g(x) intersect.",
+          "options": [
+            "A) -1",
+            "B) 0",
+            "C) 1",
+            "D) 2",
+            "E) -2"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "Solve x^2 = 2x + 1 → x^2 − 2x − 1 = 0 → x = 1 ± √2 (approximately −0.414 and 2.414). None of the options match, so no selection."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "A company manufactures shirts at a variable cost structure: $20 for labor, $10 for materials, and $5 per shirt. Identify the formulas that correctly determine the total cost (C) to produce n shirts.",
+          "question": "Determine correct total cost formulas.",
+          "options": [
+            "A) C = 20n + 10 + 5n",
+            "B) C = 25n + 10",
+            "C) C = 20 + 10 + 5n",
+            "D) C = 35 + 5n",
+            "E) C = 10n + 25"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Labor ($20) and materials ($10) are fixed; variable cost is $5 per shirt. Thus C = 30 + 5n (option C)."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A factory's output is increased by 15% each month. If the initial output was 100 units, what are the possible outputs after one year if calculated monthly?",
+          "question": "Select all possible rounded outputs.",
+          "options": [
+            "A) 300",
+            "B) 160",
+            "C) 419",
+            "D) 196",
+            "E) 527"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "After 12 months: 100 × (1.15)^12 ≈ 535. None of the provided choices equals this rounded value."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "x = -3",
+          "question": "Quantity A: |x|\nQuantity B: x^2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Compute: |-3| = 3; (-3)^2 = 9. Thus Quantity B > Quantity A."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Let x be a nonzero real number.",
+          "question": "Quantity A: x\nQuantity B: x^2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "If 0 < x < 1, then x^2 < x; if x = 1, they’re equal; if x > 1 or x < 0, x^2 > x. Relationship cannot be determined."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Given a > b > 0",
+          "question": "Quantity A: a ∗ b\nQuantity B: a + b",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Depending on a and b, ab can be greater, equal to, or less than a + b; the relationship cannot be determined."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A car travels at a speed of 60 miles per hour for 2 hours. How far does it travel?",
+          "question": "Calculate the distance traveled.",
+          "correct": 120,
+          "difficulty": "easy",
+          "explanation": "Distance = speed × time = 60 × 2 = 120 miles."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A cube has a side length of 3 centimeters. What is the volume of the cube?",
+          "question": "Calculate the volume of the cube.",
+          "correct": 27,
+          "difficulty": "medium",
+          "explanation": "Volume = side^3 = 3^3 = 27 cm³."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to dissuade students from pursuing fields of study in which they are unlikely to succeed. Discuss the extent to which you agree or disagree with the above statement. Provide reasons and examples to support your views."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following is a letter to the editor of a local newspaper. 'In light of the recent decline in local wildlife populations, our city council should reconsider their plans to develop the remaining open spaces in the area. Increasing urban areas will only exacerbate environmental problems and harm the natural habitats of these species.' Discuss how well reasoned you find this argument. Consider what evidence might strengthen or weaken the argument and explain your reasoning."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "exam": "GRE",
+  "version_id": "73b8d8df-25b3-4699-9d9c-0bf40513be44",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "data interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In the realm of quantum physics, the concept of superposition suggests that particles can exist in multiple states at once until they are observed or measured. This uncertainty at the fundamental level has led to numerous philosophical debates about the nature of reality itself.",
+          "question": "What is the primary topic of the passage?",
+          "options": [
+            "A) The philosophical debates on reality",
+            "B) The fundamental concept of superposition",
+            "C) The nature of particles",
+            "D) Measurement in quantum physics"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage focuses on explaining the concept of superposition as it relates to quantum physics, which is the central topic discussed."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, the development of artificial intelligence has sparked both excitement and concern. Proponents argue that AI can revolutionize industries from healthcare to transportation, while critics warn about the potential for job displacement and ethical quandaries.",
+          "question": "The author's attitude towards artificial intelligence can best be described as",
+          "options": [
+            "A) Enthusiastic",
+            "B) Concerned",
+            "C) Neutral",
+            "D) Opposed"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The author presents both positive and negative aspects of AI, suggesting a neutral tone without leaning towards enthusiasm or concern."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Studies have shown that children who are exposed to multiple languages from an early age tend to develop superior cognitive flexibility. This adaptability is believed to arise from the need to switch between different linguistic structures.",
+          "question": "The benefits of multilingual exposure mentioned in the passage include",
+          "options": [
+            "A) Enhanced vocabulary",
+            "B) Improved memory",
+            "C) Cognitive flexibility",
+            "D) Faster language acquisition"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage specifically mentions 'superior cognitive flexibility' as a benefit of multilingual exposure."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Despite its dramatic portrayal in media, lightning is a fascinating and complex natural phenomenon that can produce temperatures hotter than the sun's surface and discharge hundreds of millions of volts.",
+          "question": "The author’s purpose in the passage is to",
+          "options": [
+            "A) Compare lightning to other natural phenomena",
+            "B) Describe the media portrayal of lightning",
+            "C) Provide intriguing facts about lightning",
+            "D) Explain the causes of lightning"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage provides a brief insight into the characteristics of lightning with engaging details, focusing on its fascination."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The advent of gene editing technologies has revolutionized the field of biology, offering unprecedented power to alter genetic material. However, this power comes with significant ethical and safety considerations.",
+          "question": "Which of the following best summarizes the passage?",
+          "options": [
+            "A) Gene editing technology poses ethical challenges.",
+            "B) Gene editing is a powerful yet controversial technology.",
+            "C) The safety of gene editing is well established.",
+            "D) Biology has been completely revolutionized by gene editing."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage identifies both the transformative power and the associated ethical challenges of gene editing, which makes it powerful yet controversial."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The scientist's findings were considered _______ because they contradicted well-established theories.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) innovative",
+            "B) controversial",
+            "C) predictable",
+            "D) redundant",
+            "E) cautious"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence indicates that the scientist's findings contradicted established theories, which makes them controversial."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Although the artist's early work was regarded as ________, her later pieces were considered groundbreaking.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) derivative",
+            "B) innovative",
+            "C) shocking",
+            "D) traditional",
+            "E) obscure"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast in the sentence suggests that her early work was not original, making 'derivative' the correct choice."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The politician's speech was filled with _______ intended to evoke strong emotions rather than rational thought.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) rhetoric",
+            "B) logic",
+            "C) data",
+            "D) ambiguity",
+            "E) allusions"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "Rhetoric is often used to evoke emotions, fitting the description of the speech contents."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "After years of intensive training, the dancer's movements became increasingly _______ and seemingly effortless.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) awkward",
+            "B) fluid",
+            "C) intricate",
+            "D) erratic",
+            "E) basic"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence implies that the training led to ease and grace, hence 'fluid' is the appropriate choice."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Their financial success was due largely to their _______ approach to investing, which minimized risk while maximizing gains.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) reckless",
+            "B) conservative",
+            "C) experimental",
+            "D) cautious",
+            "E) innovative"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Conservative describes a risk-averse investing approach focused on protecting principal while seeking steady gains; it fits the sentence better than 'cautious'."
+        },
+        {
+          "id": "v11",
+          "type": "single",
+          "stimulus": "Despite initial criticism, the CEO's strategy proved surprisingly _______ and led to unprecedented growth for the company.",
+          "question": "Choose the ONE option that best completes the sentence.",
+          "options": [
+            "A) ineffective",
+            "B) lucrative",
+            "C) risky",
+            "D) successful",
+            "E) unproductive"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "With a single blank, one choice is required. 'Lucrative' best captures the idea of growth translating into strong financial results."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The author was known for his _______ style, captivating readers with vivid imagery and elaborate descriptions.",
+          "question": "Choose the two options that best complete the sentence.",
+          "options": [
+            "A) simplistic",
+            "B) florid",
+            "C) terse",
+            "D) ornate",
+            "E) plain"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'florid' and 'ornate' describe an elaborate and vivid writing style, which matches the context of captivating readers."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The judge's decision was deemed _______ by the public, as it seemed to favor the wealthy defendant over the underprivileged plaintiff.",
+          "question": "Choose the two options that best complete the sentence.",
+          "options": [
+            "A) fair",
+            "B) biased",
+            "C) equitable",
+            "D) impartial",
+            "E) prejudiced"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Biased' and 'prejudiced' both convey a lack of fairness that suits the public's perception of the judge's decision."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her _______ demeanor during the negotiations demonstrated her professionalism and ability to remain composed under pressure.",
+          "question": "Choose the two options that best complete the sentence.",
+          "options": [
+            "A) calm",
+            "B) anxious",
+            "C) poised",
+            "D) nervous",
+            "E) flustered"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'calm' and 'poised' fit the description of professionalism and composure, aligning with the sentence context."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist was _______ by the unexpected results, prompting him to re-evaluate his hypothesis and consider alternative explanations.",
+          "question": "Choose the two options that best complete the sentence.",
+          "options": [
+            "A) perplexed",
+            "B) confident",
+            "C) enlightened",
+            "D) baffled",
+            "E) assured"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Perplexed' and 'baffled' both describe a state of confusion suitable given the context of unexpected results."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "The sum of three consecutive integers is 51.",
+          "question": "What is the greatest of these integers?",
+          "options": [
+            "A) 15",
+            "B) 16",
+            "C) 17",
+            "D) 18",
+            "E) 19"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Let the integers be x, x+1, and x+2. The equation x + (x+1) + (x+2) = 51 simplifies to 3x + 3 = 51, leading to 3x = 48 and x = 16. Thus, the greatest integer is x+2 = 18."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangular field has a length that is twice its width.",
+          "question": "If the perimeter of the field is 60 meters, what is the width of the field?",
+          "options": [
+            "A) 10 meters",
+            "B) 12 meters",
+            "C) 15 meters",
+            "D) 20 meters",
+            "E) 25 meters"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Let the width be w, then the length is 2w. The perimeter is 2(w + 2w) = 6w = 60, so w = 10 meters."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "Each student in a class of 30 students took a test.",
+          "question": "If the average score was 75, what was the total score for the class?",
+          "options": [
+            "A) 2250",
+            "B) 2300",
+            "C) 2350",
+            "D) 2400",
+            "E) 2450"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The total score is the average score multiplied by the number of students: 75 x 30 = 2250."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A car travels 150 miles in 3 hours.",
+          "question": "What is the car's average speed in miles per hour?",
+          "options": [
+            "A) 45 mph",
+            "B) 50 mph",
+            "C) 55 mph",
+            "D) 60 mph",
+            "E) 65 mph"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Average speed is total distance divided by total time: 150 miles / 3 hours = 50 mph."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "In a geometric sequence, the first term is 3 and the second term is 6.",
+          "question": "What is the fourth term?",
+          "options": [
+            "A) 24",
+            "B) 12",
+            "C) 18",
+            "D) 48",
+            "E) 54"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The common ratio (r) is 6/3 = 2. The fourth term is 3 * (2^3) = 3 * 8 = 24."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Which of the following are factors of 36?",
+          "question": "Select ALL that apply.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 5",
+            "D) 9",
+            "E) 12"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, and 36. Choices A, B, D, and E are all factors of 36."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Consider the equation x^2 - 5x + 6 = 0.",
+          "question": "Which of the following are solutions to the equation?",
+          "options": [
+            "A) 1",
+            "B) 2",
+            "C) 3",
+            "D) 4",
+            "E) 5"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The quadratic factors to (x-2)(x-3)=0, leading to solutions x=2 and x=3."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A tech company is hiring people skilled in the following programming languages: Python, Java, and C++.",
+          "question": "Which languages can a candidate know and still be hired?",
+          "options": [
+            "A) Only Python",
+            "B) Only Java",
+            "C) Only C++",
+            "D) Python and Java",
+            "E) All three"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "The company is open to candidates with any combination of these skills, so all options are valid for being hired."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "The following numbers are given: 2, 5, 9, 12, 15, 20.",
+          "question": "Which numbers are prime?",
+          "options": [
+            "A) 2",
+            "B) 5",
+            "C) 9",
+            "D) 12",
+            "E) 15",
+            "F) 20"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Only 2 and 5 are prime numbers; 9, 12, 15, and 20 have other divisors besides 1 and themselves."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A bakery sells the following amounts of pastries: croissants (20), muffins (15), and donuts (10).",
+          "question": "Which of the following represent more than half of the total pastries sold?",
+          "options": [
+            "A) Croissants",
+            "B) Muffins",
+            "C) Donuts"
+          ],
+          "correct": [],
+          "difficulty": "easy",
+          "explanation": "Total = 45; more than half = >22.5; none of the categories have more than 22.5; hence no option is correct."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Coupon A gives a discount of $10 on a $100 purchase. Coupon B gives 15% off the same purchase.",
+          "question": "Which discount is greater?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Coupon A: $100 - $10 = $90. Coupon B: $100 - 15% of $100 = $85. Therefore, Coupon B offers a greater discount."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Let x = 4 and y = 6.",
+          "question": "Compare x² and y.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "x squared (x²) is 16 (since 4 x 4 = 16), and y is 6. Hence, x² is greater than y."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "The function f(x) = 2x + 3.",
+          "question": "Quantity A: f(4), Quantity B: 10",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "f(4) = 2(4) + 3 = 8 + 3 = 11. Quantity A (11) is greater than Quantity B (10)."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A rectangle has an area of 48 square units and one side length of 6 units.",
+          "question": "Length of the other side.",
+          "correct": 8,
+          "difficulty": "medium",
+          "explanation": "Area = 6 × (other side) = 48, so other side = 48/6 = 8."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A store sells a product for $60 after a 25% discount.",
+          "question": "What was the original price?",
+          "correct": 80,
+          "difficulty": "medium",
+          "explanation": "If $60 is 75% (100% - 25%), then the original price is $60 ÷ 0.75 = $80."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to dissuade students from pursuing fields of study in which they are unlikely to succeed. Discuss the extent to which you agree or disagree with the claim, supporting your position with reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from a city’s Department of Transportation: 'In a recent survey, over 70% of residents indicated that they would prefer to have more public parks rather than expanded public transportation services. As a result, we recommend reallocating budget resources to create more parks in the city.' Discuss how well reasoned you find this argument, pointing out its strengths and weaknesses."
+        }
+      ]
+    }
+  }
+}

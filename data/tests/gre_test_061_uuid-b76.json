@@ -1,0 +1,525 @@
+{
+  "exam": "GRE",
+  "version_id": "5c67130f-dd31-4555-9aa5-7a051737ee52",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Despite the seemingly chaotic movements of individual bees, the hive operates as an efficient and organized entity. Bees communicate primarily through the waggle dance, which conveys vital information about the direction and distance of food sources. Each bee's ability to contribute to the hive’s collective intelligence is crucial for survival.",
+          "question": "What is the main purpose of the passage?",
+          "options": [
+            "A. To argue that bees move randomly and lack coordination",
+            "B. To describe the anatomy of bees in detail",
+            "C. To explain how communication enables efficient, organized hive behavior",
+            "D. To propose a new technology based on bee flight mechanics"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage focuses on the hive’s efficient organization made possible by communication (e.g., the waggle dance)."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, urban farming has emerged as a powerful trend in major cities around the world. Not only does it provide fresh produce to city dwellers, but it also serves as a community-building activity and a means of re-connecting people with nature.",
+          "question": "According to the passage, which of the following is NOT a benefit of urban farming?",
+          "options": [
+            "A. Providing fresh produce to city residents",
+            "B. Building community among participants",
+            "C. Re-connecting people with nature",
+            "D. Eliminating the need for rural agriculture altogether"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage lists fresh produce, community-building, and reconnection with nature as benefits; it does not claim urban farming replaces rural agriculture."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The architectural style known as Brutalism was popular during the mid-20th century and often characterized by massive, monolithic, and ‘blocky’ appearances with a rigid geometric style and predominantly concrete construction.",
+          "question": "What can be inferred about Brutalism from the passage?",
+          "options": [
+            "A. It was primarily built from wood and glass.",
+            "B. Its blocky concrete forms make it readily identifiable.",
+            "C. It originated in the 18th century.",
+            "D. It is defined by delicate ornamentation."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The description (blocky, monolithic, concrete, rigid geometry) implies a distinctive, recognizable look."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Research in behavioral economics has revealed that individuals often make irrational decisions due to cognitive biases. These biases can lead to suboptimal outcomes contrary to what would be expected if individuals were purely rational.",
+          "question": "What does the passage suggest about decision-making?",
+          "options": [
+            "A. It is often influenced by cognitive biases, leading to irrational choices.",
+            "B. It is always perfectly rational when information is available.",
+            "C. It becomes irrational only under perfect information.",
+            "D. It is unaffected by biases in market contexts."
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "Cognitive biases can lead to irrational, suboptimal choices; the passage rejects pure rationality."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Ancient maps often depicted regions with imagined details and fantastical elements, partly due to limited exploration and partly as artistic expressions. This followed the philosophical idea that the world was as much a place of imagination as of observation.",
+          "question": "The author suggests that ancient maps were:",
+          "options": [
+            "A. Strictly accurate records of surveyed lands",
+            "B. Purely artistic works with no informational value",
+            "C. A blend of observation and imagination",
+            "D. Identical across cultures due to shared standards"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "They mixed limited observation with imaginative/expressive elements."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "While _______ in her poetry, she was considered by many to be one of the most _______ writers of her time.",
+          "question": "Choose the best words to complete the sentence.",
+          "options": [
+            "A. conventional",
+            "B. innovative",
+            "C. verbose",
+            "D. lauded",
+            "E. controversial"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Her work could be stylistically innovative yet provoke debate, making her controversial."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The scientist’s theory was initially _______ by her peers, but subsequent findings _______ her position.",
+          "question": "Choose the best words to complete the sentence.",
+          "options": [
+            "A. disregarded",
+            "B. supported",
+            "C. embraced",
+            "D. undermined",
+            "E. vindicated"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Initially dismissed (disregarded), later justified (vindicated)."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite the project’s apparent success, the _______ issues could not be ignored, as they risked future _______.",
+          "question": "Choose the best words to complete the sentence.",
+          "options": [
+            "A. financial",
+            "B. underlying",
+            "C. solvable",
+            "D. failures",
+            "E. successes"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Underlying issues threaten future failures."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The novel’s protagonist was often seen as a _______ character, driven more by fate than by her own _______.",
+          "question": "Choose the best words to complete the sentence.",
+          "options": [
+            "A. passive",
+            "B. engaging",
+            "C. active",
+            "D. choices",
+            "E. narrative"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Being led by fate implies passivity and a lack of personal choices."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Much to her chagrin, she found her new boss’s style of management to be thoroughly _______, often leading to confusion and frustration among the team.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. unfocused",
+            "B. methodical",
+            "C. chaotic",
+            "D. inspiring",
+            "E. direct"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Confusion and frustration suggest chaos."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The teacher’s explanations of geometrical concepts were so _______ that even students most challenged by mathematics found themselves engaged.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. accurate",
+            "B. inspiring",
+            "C. opaque",
+            "D. invigorated",
+            "E. clarified",
+            "F. stimulating"
+          ],
+          "correct": [
+            "B",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both ‘inspiring’ and ‘stimulating’ fit the single blank and are near-synonyms, yielding equivalent meanings."
+        },
+        {
+          "id": "v12",
+          "type": "text_completion",
+          "stimulus": "Although the legislative measure was intended to _______ transparency, it inadvertently _______ ambiguity in the process.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. obscure",
+            "B. promote",
+            "C. spread",
+            "D. fostered",
+            "E. clarified",
+            "F. introduced"
+          ],
+          "correct": [
+            "B",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "Intended to promote transparency, but ended up introducing ambiguity."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Known for his _______ speeches, the senator often lost the audience’s attention.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. verbose",
+            "B. concise",
+            "C. emotional",
+            "D. laconic",
+            "E. prolix",
+            "F. succinct"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "‘Verbose’ and ‘prolix’ are synonyms describing overly wordy speech."
+        },
+        {
+          "id": "v14",
+          "type": "text_completion",
+          "stimulus": "Despite extensive research, the scientist’s theory remained _______ because supporting evidence was _______.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. controversial",
+            "B. elusive",
+            "C. accepted",
+            "D. conclusive",
+            "E. scarce",
+            "F. abundant"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "A theory can remain elusive when supporting evidence is scarce."
+        },
+        {
+          "id": "v15",
+          "type": "text_completion",
+          "stimulus": "Her presentation was praised not only for its _______ but also for the _______ delivery.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. accuracy",
+            "B. clarity",
+            "C. rhythmic",
+            "D. erratic",
+            "E. coherent",
+            "F. fluid"
+          ],
+          "correct": [
+            "B",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Clarity’ pairs naturally with ‘fluid’ delivery; other combinations introduce ambiguity or negative tone."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "Simplify the expression: 5x - 3(x + 2) + 4.",
+          "question": "What is the simplified form?",
+          "options": [
+            "A. 2x + 6",
+            "B. 2x - 2",
+            "C. 8x + 4",
+            "D. 2x + 10",
+            "E. 2x - 4"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "5x - 3x - 6 + 4 = 2x - 2."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "Find the area of a triangle with vertices at (0, 0), (4, 0), and (0, 3).",
+          "question": "What is the area?",
+          "options": [
+            "A. 12",
+            "B. 6",
+            "C. 8",
+            "D. 3",
+            "E. 4"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Right triangle with base 4 and height 3: (1/2)·4·3 = 6."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "If a number is decreased by 20% and then increased by 25%, the final value is 60. What was the original number?",
+          "question": "What is the original number?",
+          "options": [
+            "A. 60",
+            "B. 80",
+            "C. 75",
+            "D. 70",
+            "E. 65"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Multiplying by 0.8 then 1.25 yields a net factor of 1. Final equals original, so the original is 60."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "A basket contains 6 apples, 4 bananas, and 5 oranges.",
+          "question": "Which of the following are possible contents if picking three fruits at random? Select all that apply.",
+          "options": [
+            "A. 1 apple, 1 banana, 1 orange",
+            "B. 2 apples, 1 orange",
+            "C. 3 bananas",
+            "D. 2 bananas, 1 orange",
+            "E. 3 apples"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Each combination uses available counts without exceeding stock; all are feasible."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "Identify the values that satisfy the inequality: (x + 2)(x - 3) < 0.",
+          "question": "Choose all that apply.",
+          "options": [
+            "A. -4",
+            "B. 0",
+            "C. 2",
+            "D. 4",
+            "E. 5"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The product is negative for x in (-2, 3). Among options: 0 and 2 qualify."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Factors of a number multiply to give 400.",
+          "question": "Which of the pairs are factors of 400? Select all that apply.",
+          "options": [
+            "A. (1, 400)",
+            "B. (4, 100)",
+            "C. (10, 40)",
+            "D. (5, 50)",
+            "E. (20, 30)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "1×400, 4×100, and 10×40 equal 400; 5×50=250, 20×30=600."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Consider the function f(x) = 3x^2 - 6x + 4.",
+          "question": "Select the points that lie on the curve. Select all that apply.",
+          "options": [
+            "A. (0, 4)",
+            "B. (1, 1)",
+            "C. (2, 4)",
+            "D. (3, 7)",
+            "E. (1, -1)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "f(0)=4, f(1)=1, f(2)=4; f(3)=13 ≠ 7; (1,-1) not on curve."
+        },
+        {
+          "id": "q8",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The sum of 40% of 200 and 30.\nQuantity B: 110.",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "0.40·200 = 80; 80 + 30 = 110 = Quantity B."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The perimeter of a square with side 5.\nQuantity B: 20.",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 4·5 = 20; equal."
+        },
+        {
+          "id": "q10",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The product of numbers 8 and 9.\nQuantity B: 75.",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "8×9 = 72 < 75; thus Quantity B is greater."
+        },
+        {
+          "id": "q11",
+          "type": "numeric",
+          "question": "Find the value of x: 4x + 3 = 19.",
+          "correct": 4,
+          "difficulty": "easy",
+          "explanation": "4x = 16 → x = 4."
+        },
+        {
+          "id": "q12",
+          "type": "numeric",
+          "question": "Calculate the median of the set {12, 7, 22, 17, 15}.",
+          "correct": 15,
+          "difficulty": "medium",
+          "explanation": "Ordered set: {7, 12, 15, 17, 22}; median is 15."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "question": "Solve for y: 3y - 9 = 3.",
+          "correct": 4,
+          "difficulty": "easy",
+          "explanation": "3y = 12 → y = 4."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "question": "What is the remainder when 109 is divided by 11?",
+          "correct": 10,
+          "difficulty": "medium",
+          "explanation": "11×9=99; 109−99=10."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "question": "A rectangle's length is twice its width. If the perimeter is 36, find its width.",
+          "correct": 6,
+          "difficulty": "hard",
+          "explanation": "2(2w + w)=36 → 6w=36 → w=6."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Claim: The most important qualities of a successful leader are compassion and empathy.\nReason: Leaders who are compassionate and empathetic engender trust among their team members.\nWrite a response in which you discuss the extent to which you agree or disagree with the claim and the reason on which that claim is based. In developing and supporting your position, consider ways in which the statement might or might not hold true and explain how these considerations shape your position."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from a manager at an environmental research firm:\n\"In light of recent studies indicating that Carter Lake is contaminated, we should discontinue our current research efforts in the area and allocate our resources to Greenfields, which preliminary studies indicate is less polluted. Doing so will allow us to continue research in a potentially healthier environment.\"\nWrite a response in which you examine the stated and/or unstated assumptions of the argument. Be sure to explain how the argument depends on these assumptions and what the implications are if the assumptions prove unwarranted."
+        }
+      ]
+    }
+  }
+}

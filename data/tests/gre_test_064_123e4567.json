@@ -1,0 +1,512 @@
+{
+  "exam": "GRE",
+  "version_id": "ca8898a5-e6fb-40bf-ad33-10ce80626962",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "logic",
+      "vocab"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The recent introduction of digital reading platforms has led to a surge in availability of texts, yet traditionalists argue that the tactile feel of print books remains unmatched. While digital reading offers convenience via storage and access, concerns around screen time and eye strain have been noted.",
+          "question": "Which of the following best summarizes the passage?",
+          "options": [
+            "A. Digital reading platforms are universally superior to print books.",
+            "B. Traditional books are becoming obsolete due to digital platforms.",
+            "C. Digital platforms offer convenience, but traditional books have unique benefits.",
+            "D. Eye strain from screens is the only concern with digital reading."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage highlights both the convenience and concerns of digital reading compared to traditional print. Option C captures this balance while the others present an imbalanced view."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In the study of optics, the discovery of light diffraction expanded the understanding of wave behavior. Initially thought to travel exclusively in straight lines, light was later understood to bend around obstacles—this revelation enabled advances in both theoretical and applied physics.",
+          "question": "What does the passage suggest about the initial beliefs regarding light?",
+          "options": [
+            "A. Light was thought to oscillate in complex patterns.",
+            "B. Light was considered a particle without wave properties.",
+            "C. Light was initially believed to travel only in straight lines.",
+            "D. Light's bending around obstacles was always widely accepted."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly states that light was initially considered to travel 'exclusively in straight lines.' Thus, C is correct. Other options do not match the provided information."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Bioluminescent organisms utilize chemical reactions to emit light. This unique ability serves varied purposes such as predation, mating, and defense. Researchers are studying these organisms to potentially apply such mechanisms in medical imaging and environmental monitoring.",
+          "question": "Based on the passage, how might studying bioluminescent organisms benefit humans?",
+          "options": [
+            "A. They can help reduce light pollution.",
+            "B. They might lead to advances in medical and environmental technologies.",
+            "C. They are primarily of entertainment value.",
+            "D. They replace traditional street lighting."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage mentions that researchers are exploring the mechanisms used by bioluminescent organisms for applications in medical imaging and environmental monitoring, which is captured in B. Other options are not supported by the passage."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Despite evidence that regular moderate exercise has health benefits, participation rates remain low in many regions. Socioeconomic factors and access to recreational facilities play crucial roles in shaping individuals' exercise habits, highlighting the importance of policy interventions to increase physical activity.",
+          "question": "What issue does the passage highlight regarding exercise?",
+          "options": [
+            "A. Exercise offers no real health benefits.",
+            "B. Increased exercise participation is solely dependent on willpower.",
+            "C. Socioeconomic factors influence exercise habits.",
+            "D. Recreational facilities are unnecessary for physical activity."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly states that socioeconomic factors and access to facilities are crucial in determining exercise habits. Option C aligns with this statement. Other options either distort the focus or contradict the passage."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The novel sought to reconstruct the history of a town through a fictional lens, intertwining actual events with imaginative narratives. Critics praised its ability to weave fact with fiction, enriching the reader's understanding of local history.",
+          "question": "According to the passage, why was the novel well-received?",
+          "options": [
+            "A. It relied solely on factual events.",
+            "B. It presented a purely fictional account of history.",
+            "C. It effectively blended real events with fiction.",
+            "D. It avoided imaginative elements entirely."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage clearly states that critics appreciated the novel's blend of reality and fiction, making C the correct choice. Options A, B, and D misrepresent the novel's approach."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The manager's attempts to _____ the issue were met with skepticism; the board members felt his solutions were overly simplistic.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A. obscure",
+            "B. resolve",
+            "C. exacerbate",
+            "D. belabor",
+            "E. mystify"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests that the manager was trying to solve the issue, yet met skepticism, indicating his efforts were meant to resolve it. Other words would imply worsening or complicating, which doesn't align with the intention described."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Although the initial phases of the project were promising, unforeseen _____ led to its eventual failure.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A. successes",
+            "B. expansions",
+            "C. complications",
+            "D. synergies",
+            "E. simplifications"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The phrase 'led to its eventual failure' implies that something negative or challenging occurred. 'Complications' fits this context, whereas other options suggest positive or neutral developments."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The film's protagonist is portrayed as ruthlessly ambitious, willing to _____ moral principles for personal gain.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A. uphold",
+            "B. sacrifice",
+            "C. obscure",
+            "D. deny",
+            "E. champion"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context of 'ruthlessly ambitious' and 'personal gain' implies a disregard for ethics. 'Sacrifice' fits this context, suggesting he is willing to compromise morals, unlike 'uphold' or 'champion,' which imply moral integrity."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The historian was accused of _____ the facts in order to align the narrative with her thesis.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A. misrepresenting",
+            "B. preserving",
+            "C. highlighting",
+            "D. ignoring",
+            "E. expounding"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The accusation implies altering the facts to suit a purpose, which is best captured by 'misrepresenting.' 'Preserving' or 'highlighting' would imply maintaining or emphasizing the facts, not distortion."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The CEO's _____ approach to innovation has helped the company remain at the forefront of its industry, often outpacing competitors.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A. cautious",
+            "B. dynamic",
+            "C. hesitant",
+            "D. orthodox",
+            "E. passive"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The phrase 'helped the company remain at the forefront' suggests a positive, progressive approach. 'Dynamic' implies energy and innovation, whereas 'cautious' or 'passive' would not suit the context of staying ahead."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The committee's decision to reject the unprecedented proposal was met with _____ from those who advocated for change.",
+          "question": "Select the two answer choices that fit the meaning of the sentence as a whole.",
+          "options": [
+            "A. acclamation",
+            "B. consternation",
+            "C. indifference",
+            "D. enthusiasm",
+            "E. dismay"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence implies that advocates for change were unhappy with the rejection of a proposal, suggesting negative emotion. 'Consternation' and 'dismay' both indicate such responses, unlike 'acclamation' or 'enthusiasm,' which are positive."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The artist was known for his _____ use of colors, creating works that were both vibrant and harmonious.",
+          "question": "Select the two answer choices that fit the meaning of the sentence as a whole.",
+          "options": [
+            "A. judicious",
+            "B. indiscriminate",
+            "C. selective",
+            "D. reckless",
+            "E. calculated"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests skillful and deliberate use of colors to achieve vibrancy and harmony. 'Judicious' and 'calculated' both imply careful and thoughtful choice, unlike 'indiscriminate' or 'reckless,' which suggest a lack of care."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite her _____ demeanor, the manager was known for making tough, fair decisions.",
+          "question": "Select the two answer choices that fit the meaning of the sentence as a whole.",
+          "options": [
+            "A. abrasive",
+            "B. amiable",
+            "C. affable",
+            "D. stern",
+            "E. imposing"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The phrase 'despite her...demeanor' suggests a mismatch between appearance and behavior. 'Amiable' and 'affable' imply a pleasant demeanor, contrasting with a readiness to make 'tough, fair decisions.'"
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The sudden resignation of the CEO left the company in a state of _____, with stakeholders urgently calling for clarity and direction.",
+          "question": "Select the two answer choices that fit the meaning of the sentence as a whole.",
+          "options": [
+            "A. serenity",
+            "B. turmoil",
+            "C. chaos",
+            "D. stability",
+            "E. tranquility"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The phrase 'sudden resignation...left in a state of' combined with stakeholders calling for clarity suggests a negative state. 'Turmoil' and 'chaos' imply confusion and disorder, fitting the context."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Known for his _____ behavior during team meetings, the department head often surprised new employees with his engaging and inclusive leadership style.",
+          "question": "Select the two answer choices that fit the meaning of the sentence as a whole.",
+          "options": [
+            "A. reticent",
+            "B. verbose",
+            "C. taciturn",
+            "D. effusive",
+            "E. laconic"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence contrasts 'behavior during meetings' with 'engaging and inclusive leadership.' 'Reticent' and 'taciturn' suggest silence or reserve, contrasting with engaging leadership, fitting the surprise element for new employees."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle is three times as long as it is wide. If its perimeter is 48 units, what is its width?",
+          "question": "Find the width of the rectangle.",
+          "options": [
+            "A. 4 units",
+            "B. 6 units",
+            "C. 8 units",
+            "D. 9 units",
+            "E. 12 units"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let width = w, then length = 3w. Perimeter of rectangle = 2(width + length) = 2(w + 3w) = 8w. Thus, 8w = 48, so w = 6 units."
+        },
+        {
+          "id": "q2",
+          "type": "numeric",
+          "stimulus": "The average of five numbers is 20. After removing one number, the average of the remaining four numbers is 22.",
+          "question": "What number was removed?",
+          "correct": 12,
+          "difficulty": "medium",
+          "explanation": "Total of five numbers is 5 * 20 = 100. Sum of remaining four is 4 * 22 = 88. Removed number = 100 - 88 = 12."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A car travels 60 miles per hour for 2 hours, and then 40 miles per hour for 3 hours.",
+          "question": "What is the average speed of the car for the entire journey?",
+          "options": [
+            "A. 45 mph",
+            "B. 48 mph",
+            "C. 50 mph",
+            "D. 52 mph",
+            "E. 55 mph"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Total distance = 60 * 2 + 40 * 3 = 120 + 120 = 240 miles. Total time = 2 + 3 = 5 hours. Average speed = 240 miles / 5 hours = 48 mph."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "If a number x is tripled and then reduced by 12, the result is 15.",
+          "question": "What is the value of x?",
+          "options": [
+            "A. 7",
+            "B. 9",
+            "C. 10",
+            "D. 12",
+            "E. 13"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Equation: 3x - 12 = 15. 3x = 27. x = 9."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A square has an area of 64 square units.",
+          "question": "What is the perimeter of the square?",
+          "options": [
+            "A. 16 units",
+            "B. 24 units",
+            "C. 32 units",
+            "D. 36 units",
+            "E. 40 units"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Side of the square is √64 = 8 units. Perimeter = 4 * side = 32 units."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A basket contains 8 red, 5 green, and 7 blue balls.",
+          "question": "If a ball is randomly selected, which colors could have a probability of being selected greater than 1/3?",
+          "options": [
+            "A. Red",
+            "B. Green",
+            "C. Blue"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Red: 8/20 = 0.4 > 1/3; Green: 5/20 = 0.25 < 1/3; Blue: 7/20 = 0.35 > 1/3. Therefore, Red and Blue satisfy the condition."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A baker bakes 30% more chocolate cakes than vanilla cakes. If he bakes 100 cakes in total, and some cakes are chocolate and some are vanilla, which quantities represent possible numbers of chocolate and vanilla cakes?",
+          "question": "Select all that apply:",
+          "options": [
+            "A. 40 chocolate, 60 vanilla",
+            "B. 45 chocolate, 55 vanilla",
+            "C. 52 chocolate, 48 vanilla"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "There is no integer solution to c = 1.3·v with c + v = 100. Therefore, none of the given options (A, B, or C) represent possible quantities."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "In a survey, 50% of respondents like apples, 30% like bananas, and 20% like both.",
+          "question": "Which of the following could be true about the rest?",
+          "options": [
+            "A. 25% like neither apples nor bananas",
+            "B. 50% like only apples",
+            "C. 10% like only bananas"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Only bananas: 30% - 20% = 10%. Therefore, option C is the only could-be-true choice."
+        },
+        {
+          "id": "q9",
+          "type": "single",
+          "stimulus": "A bookstore sold 120 copies of a novel at $10 each and 80 copies at $8 each on Day 1. On Day 2, it sold 150 copies at $9 each.",
+          "question": "Which day had the greater total revenue?",
+          "options": [
+            "A. Day 1 (120 at $10 and 80 at $8)",
+            "B. Day 2 (150 at $9)"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Day 1 revenue = 120×10 + 80×8 = 1200 + 640 = 1840. Day 2 revenue = 150×9 = 1350. Day 1 is greater."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "The cost of an item is marked to increase by 20% but was later reduced by 25%.",
+          "question": "Which of the following describe the final selling price compared to the original price?",
+          "options": [
+            "A. It increased by 5%",
+            "B. It decreased by 5%",
+            "C. It remained the same"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "Let the original price be x. After a 20% increase, price = 1.2x. After a 25% decrease, final price = 0.75×1.2x = 0.9x, which is a 10% decrease. None of the options matches."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Let a = 3 and b = -2.",
+          "question": "Compare the quantities: A) a + b  \nB) a - b",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "A) a + b = 1. B) a - b = 5. Quantity B is greater."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Let x be a positive number such that x^2 = 16.",
+          "question": "Compare the quantities: A) x  \nB) 4",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Given x > 0 and x^2 = 16, x = 4. The quantities are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 4 - 0.5^2  \nQuantity B: 3.75",
+          "question": "Compare the quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Quantity A = 4 - 0.25 = 3.75, which equals Quantity B."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A train travels a distance of 180 miles at a speed of 60 miles per hour with no stops.",
+          "question": "How long does the train journey take in hours?",
+          "correct": 3,
+          "difficulty": "easy",
+          "explanation": "Time = distance / speed = 180 / 60 = 3 hours."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "If each ticket to a concert costs $15 and a group of friends buys 7 tickets.",
+          "question": "What is the total cost in dollars?",
+          "correct": 105,
+          "difficulty": "easy",
+          "explanation": "Total cost = 15 × 7 = 105."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions should actively promote equal participation in STEM fields among genders to address historical imbalances in these areas. Discuss the extent to which you agree or disagree with this statement, providing reasons and examples to support your view."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a local newspaper: 'The town of Hayboro should invest in renewable energy sources to diversify its power supply and reduce dependency on fossil fuels. By following this approach, Hayboro can achieve energy sustainability and boost its local economy.' Discuss how well-reasoned you find this argument. Consider what, if anything, is taken for granted, or could be strengthened, and outline additional evidence that would strengthen the argument."
+        }
+      ]
+    }
+  }
+}

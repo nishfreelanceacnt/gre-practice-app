@@ -1,0 +1,550 @@
+{
+  "exam": "GRE",
+  "version_id": "06ff044e-0a5e-44ff-85f4-eb26ed457d88",
+  "meta": {
+    "topic_mix": [
+      "vocab-in-context",
+      "algebra",
+      "geometry",
+      "reading",
+      "logic",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Despite their cultural importance, few researchers have studied traditional rock carvings in isolation. Recent studies demonstrate that these carvings, or petroglyphs, hold significant archeological value independent of their historical context in which they are typically analyzed.",
+          "question": "What does the passage mainly discuss?",
+          "options": [
+            "A) The historical context of rock carvings",
+            "B) The cultural importance of petroglyphs",
+            "C) New studies on the archeological value of petroglyphs",
+            "D) Methods used to study rock carvings",
+            "E) The challenges in preserving rock carvings"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage mentions that recent studies have started analyzing petroglyphs for their archeological value, which is independent of their usual historical context. Options A and D are minor aspects; B and E are not mentioned."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The phenomenon of urban heat islands is characterized by increased temperatures in metropolitan areas compared to their rural surroundings. This effect is primarily due to human activities, such as industrial processes, transportation, and energy use, which emit heat and cause alterations in land surfaces through construction.",
+          "question": "What is a primary cause of urban heat islands according to the passage?",
+          "options": [
+            "A) Natural climate patterns",
+            "B) Energy use and industrial processes",
+            "C) Large bodies of water",
+            "D) Differences in air pressure",
+            "E) Geographic location"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage clearly states that human activities like energy use and industrial processes are primary causes of urban heat, making option B the correct choice. Other options are not mentioned."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Although many believed the artist's work to be innovative at the time of creation, subsequent studies have shown that the techniques employed were actually derivative of earlier movements. Nevertheless, the unique combination used in this artist's pieces garnered significant attention and helped establish a new art style.",
+          "question": "The word 'derivative' in the passage most nearly means:",
+          "options": [
+            "A) Pioneering",
+            "B) Imitative",
+            "C) Simplified",
+            "D) Robust",
+            "E) Expansive"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "'Derivative' suggests something derived from something else. Since the artist's techniques were based on earlier movements, 'imitative' (B) correctly captures the meaning in this context."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The analysis of economic trends often includes an examination of both leading and lagging indicators. Leading indicators, like stock prices and new business permits, can predict economic changes, while lagging indicators, such as employment rates, reflect changes after they have already occurred.",
+          "question": "According to the passage, how do leading indicators differ from lagging indicators?",
+          "options": [
+            "A) They are more reliable in predicting economic changes.",
+            "B) They are based on subjective analysis rather than data.",
+            "C) They forecast changes while lagging indicators confirm past trends.",
+            "D) They are consistent across various economic sectors.",
+            "E) They include the data on inflation rates."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage describes leading indicators as predictive tools and lagging ones as reflective, making option C correct. Other options misinterpret the roles assigned to these economic trends."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Researchers have argued that the prevalence of social media has amplified misinformation, primarily because these platforms encourage rapid sharing of content. As a result, false narratives can spread before they are fact-checked, leading to widespread misconceptions.",
+          "question": "What is the main implication of the passage about social media's impact?",
+          "options": [
+            "A) It leads to increased privacy concerns.",
+            "B) It changes the way people communicate.",
+            "C) It supports the rapid spread of misinformation.",
+            "D) It contributes to cultural homogenization.",
+            "E) It enhances access to diverse viewpoints."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that social media leads to the rapid sharing of misinformation. This directly aligns with option C, making it the correct choice. Other options either misinterpret or are irrelevant to the main focus."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "While the author was known for her rather __________ views, her latest book advocates a surprisingly traditionalist approach.",
+          "question": "Choose the option that best completes the sentence.",
+          "options": [
+            "A) radical",
+            "B) conservative",
+            "C) predictable",
+            "D) outdated",
+            "E) ambiguous"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast indicated by 'surprisingly traditionalist' suggests that the author's previous views were not traditional, thus making 'radical' an appropriate choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Given the immense popularity of the series, it was __________ that the sequel would garner just as much acclaim.",
+          "question": "Choose the option that best completes the sentence.",
+          "options": [
+            "A) unexpected",
+            "B) inevitable",
+            "C) disappointing",
+            "D) trivial",
+            "E) unlikely"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The immense popularity of the series leads to the expectation that the sequel would be similarly successful, making 'inevitable' an appropriate word to complete the sentence."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Although the student's response was mathematically __________, it was conceptually flawed.",
+          "question": "Choose the option that best completes the sentence.",
+          "options": [
+            "A) incorrect",
+            "B) questionable",
+            "C) intricate",
+            "D) accurate",
+            "E) irrelevant"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence describes a contrast, where the mathematical part is correct but the conceptual understanding is lacking, making 'accurate' the correct choice."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite their occasional __________, the revised guidelines are generally considered to be an improvement over the previous ones.",
+          "question": "Choose the option that best completes the sentence.",
+          "options": [
+            "A) clarity",
+            "B) precision",
+            "C) shortcomings",
+            "D) effusiveness",
+            "E) compliance"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'despite' indicates a contrast. For the guidelines to generally be considered an improvement, they must have some issues, making 'shortcomings' the appropriate choice."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Reaching the summit of the mountain was a __________ feat, accomplished only after months of preparation and relentless determination.",
+          "question": "Choose the option that best completes the sentence.",
+          "options": [
+            "A) trivial",
+            "B) formidable",
+            "C) leisurely",
+            "D) routine",
+            "E) fortuitous"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Considering the significant effort involved ('months of preparation and relentless determination'), the feat must have been challenging, making 'formidable' the correct choice."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Known for his __________ demeanor, the diplomat easily navigated the complexities of international negotiations.",
+          "question": "Select the two answers that fit the meaning of the sentence as a whole.",
+          "options": [
+            "A) affable",
+            "B) irascible",
+            "C) courteous",
+            "D) belligerent",
+            "E) hostile"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence implies that the diplomat's demeanor was a positive asset in international negotiations. Both 'affable' and 'courteous' suggest amiability, making them the two correct choices."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The research presented was so __________ that even the seasoned scholars in the audience found it difficult to follow.",
+          "question": "Select the two answers that fit the meaning of the sentence as a whole.",
+          "options": [
+            "A) rudimentary",
+            "B) convoluted",
+            "C) straightforward",
+            "D) intricate",
+            "E) simplistic"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'convoluted' and 'intricate' suggest complexity, fitting the context of seasoned scholars finding it difficult to follow. Therefore, these are the correct choices."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite his __________ manner, the CEO was highly respected by his employees for his fairness and integrity.",
+          "question": "Select the two answers that fit the meaning of the sentence as a whole.",
+          "options": [
+            "A) abrupt",
+            "B) amiable",
+            "C) gruff",
+            "D) genial",
+            "E) brusque"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'abrupt' and 'brusque' suggest a direct, potentially off-putting demeanor, which contrasts with the respect the CEO garners, making them the correct choices."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's latest article was both __________ and enlightening, challenging the conventional understandings of climate patterns.",
+          "question": "Select the two answers that fit the meaning of the sentence as a whole.",
+          "options": [
+            "A) erroneous",
+            "B) groundbreaking",
+            "C) innovative",
+            "D) misleading",
+            "E) derivative"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'groundbreaking' and 'innovative' align with the context of providing new insights and challenging conventional understandings, making them the correct answers."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The procedures outlined in the manual were so __________ that even experienced users found them cumbersome.",
+          "question": "Select the two answers that fit the meaning of the sentence as a whole.",
+          "options": [
+            "A) simple",
+            "B) straightforward",
+            "C) tortuous",
+            "D) unclear",
+            "E) elaborate"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'tortuous' and 'elaborate' suggest complexity, which matches the context of experienced users finding the procedures cumbersome, making them the correct options."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "numeric",
+          "stimulus": "Let x and y be two numbers such that x + y = 10 and x = 2y.",
+          "question": "What is the value of x?",
+          "correct": 6.666666666666667,
+          "difficulty": "easy",
+          "explanation": "From x + y = 10 and x = 2y, substitute y = x/2 to get x + x/2 = 10 => (3/2)x = 10 => x = 20/3 ≈ 6.6667. The original multiple-choice options did not include this value; using a numeric answer resolves the inconsistency."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "The area of a triangle is 30 square units, and the height is 5 units.",
+          "question": "What is the length of the base of the triangle?",
+          "options": [
+            "A) 3",
+            "B) 6",
+            "C) 8",
+            "D) 10",
+            "E) 12"
+          ],
+          "correct": "E",
+          "difficulty": "easy",
+          "explanation": "Correct answer is E (12). Area = (base * height)/2 => 30 = (base * 5)/2 => base = 12."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A cylindrical can has a radius of 2 units and a height of 7 units.",
+          "question": "What is the volume of the cylinder?",
+          "options": [
+            "A) 28π",
+            "B) 44π",
+            "C) 56π",
+            "D) 72π",
+            "E) 88π"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The volume of a cylinder is π * radius² * height. Substituting the values, Volume = π * 2² * 7 = 28π."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "If f(x) = 2x + 3, what is f(f(x))?",
+          "question": "Calculate f(f(x)) when x = 1.",
+          "options": [
+            "A) 5",
+            "B) 7",
+            "C) 9",
+            "D) 11",
+            "E) 13"
+          ],
+          "correct": "E",
+          "difficulty": "medium",
+          "explanation": "First, find f(1) = 2(1) + 3 = 5. Now, calculate f(5) = 2(5) + 3 = 13."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The mean of a set of numbers is 20. If one new number is added to the set, the new mean becomes 22.",
+          "question": "By how much did the total of the numbers increase?",
+          "options": [
+            "A) 2",
+            "B) 10",
+            "C) 20",
+            "D) 30",
+            "E) Cannot be determined"
+          ],
+          "correct": "E",
+          "difficulty": "medium",
+          "explanation": "Let n be the original number of terms. Original sum = 20n. After adding x, (20n + x)/(n+1) = 22 => 20n + x = 22n + 22 => x = 2n + 22. The increase depends on n, which is unknown; therefore it cannot be determined."
+        },
+        {
+          "id": "q6",
+          "type": "single",
+          "stimulus": "A rectangle has a length twice its width.",
+          "question": "If the perimeter of the rectangle is 36 units, which of the following could be the dimensions of the rectangle?",
+          "options": [
+            "A) 4 by 8",
+            "B) 6 by 12",
+            "C) 5 by 10",
+            "D) 3 by 6",
+            "E) 8 by 16"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Perimeter 36 gives l + w = 18. With l = 2w, 3w = 18, so w = 6 and l = 12. Only option B satisfies both conditions."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "The sum of two numbers is 15, and their product is 56.",
+          "question": "Which of the following are the two numbers?",
+          "options": [
+            "A) 7 and 8",
+            "B) 5 and 10",
+            "C) 2 and 28",
+            "D) 4 and 11",
+            "E) 8 and 7"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "7 and 8 sum to 15 and multiply to 56; order can be (7,8) or (8,7)."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "If a and b are integers such that a < b and a + b = 10,",
+          "question": "which of the following could be the pair (a, b)?",
+          "options": [
+            "A) (5, 5)",
+            "B) (3, 7)",
+            "C) (0, 10)",
+            "D) (4, 6)",
+            "E) (6, 4)"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "B, C, and D satisfy a < b and a + b = 10. A violates a < b; E reverses the inequality."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "A survey recorded the following hours students spent on homework weekly: 5, 7, 5, 8, 10, 10, 8, 7.",
+          "question": "Which of the following are correct about the dataset?",
+          "options": [
+            "A) Mean is 7.5",
+            "B) Median is 7.5",
+            "C) The dataset has a unique mode of 5",
+            "D) The dataset has a unique mode of 8",
+            "E) Median is 8"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Sorted data: 5,5,7,7,8,8,10,10. Mean = 60/8 = 7.5; median = (7+8)/2 = 7.5. There is no unique mode (four values tie), so C and D are false; E is false."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "In a box of 20 bulbs, each independent bulb has a 0.3 probability of failure.",
+          "question": "Which of the following statements is/are correct?",
+          "options": [
+            "A) About 6 bulbs are expected to fail.",
+            "B) Probability that all bulbs work is nonzero.",
+            "C) The probability increases as more bulbs are tested.",
+            "D) The failure of one affects the others.",
+            "E) Each individual bulb has a nonzero probability of failing."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "A: Expected failures = 20 × 0.3 = 6. B: P(all work) = 0.7^20 > 0. C: Vague/unsupported as stated. D: False (independent). E: For each bulb, P(fail) = 0.3 > 0."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Let 3x + 4 = 19",
+          "question": "Compare: x, 5",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "3x + 4 = 19 ⇒ x = 5, so the quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Point P is 3 units away from the center of circle O with a radius of 5 units.",
+          "question": "Compare: Distance from P to circumference of circle O, 2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Distance from P to the circle = radius − OP = 5 − 3 = 2; equal to 2."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "If f(x) = x^2 - 4x + 3,",
+          "question": "Compare: f(2), 0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "f(2) = 4 − 8 + 3 = −1 < 0, so Quantity B is greater."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "The function g(x) satisfies g(3) = 4 and g(9) = 10.",
+          "question": "What is g(6) if g(x) is linear?",
+          "correct": 7,
+          "difficulty": "medium",
+          "explanation": "Slope m = (10−4)/(9−3) = 1; g(x) = x + 1 ⇒ g(6) = 7."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A rectangle's length is 4 times its width. If the width is doubled, keeping the length same, the area becomes 256 square units.",
+          "question": "What is the original perimeter of the rectangle?",
+          "correct": 56.568542494,
+          "difficulty": "hard",
+          "explanation": "Let width w, length 4w. New area: (2w)(4w) = 8w^2 = 256 ⇒ w^2 = 32 ⇒ w = 4√2, length = 16√2, perimeter = 2(w + l) = 40√2 ≈ 56.57."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Education is the single most important factor in the development of a country. Discuss the extent to which you agree or disagree with this statement. Support your perspective with reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "A recent study claims that people who commute using the subway are more productive at work than those who drive. However, the study only surveyed employees from three companies in one city. Discuss how well reasoned you find this argument. Consider potential biases or flaws in the study's methodology that could affect its validity."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 3,
+    "total_checked": 30,
+    "timestamp": "2025-09-10T00:00:00Z",
+    "notes": [
+      "q1: Removed multiple-choice options; kept numeric answer 20/3 ≈ 6.6667.",
+      "q9: Clarified mode statements to avoid ambiguity about uniqueness; keys unchanged (A,B).",
+      "q10: Rewrote option E for clarity about nonzero failure probability; keys unchanged (A,B,E)."
+    ]
+  }
+}

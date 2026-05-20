@@ -1,0 +1,569 @@
+{
+  "exam": "GRE",
+  "version_id": "f0dbc96a-cd3c-43da-86f1-abc62980b20c",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Researchers have discovered a new species of frog in the dense rainforests of Southeast Asia. This species has unique adaptations that allow it to thrive in its specific environment. Unlike most frogs, this species can glide from one tree to another, making it a fascinating subject for further study.",
+          "question": "What is the main purpose of the passage?",
+          "options": [
+            "A) To describe a new species of frog",
+            "B) To explain the importance of rainforests",
+            "C) To discuss gliding adaptations in animals",
+            "D) To highlight the need for environmental conservation"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage primarily aims to inform readers about the discovery of a new species of frog and its unique ability to glide, thus making option A the correct choice."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In the late 19th century, impressionist painters, such as Claude Monet and Pierre-Auguste Renoir, challenged conventional art norms with their emphasis on light and movement. Their focus on capturing moments with vibrant colors and loose brushwork distinguished their style from the detailed, structured compositions of their predecessors.",
+          "question": "According to the passage, how did impressionist painters differ from their predecessors?",
+          "options": [
+            "A) By emphasizing detailed, structured compositions",
+            "B) Through the use of monochromatic color schemes",
+            "C) By focusing on light, movement, and vibrant colors",
+            "D) With a preference for sculpting over painting"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explains that impressionist painters differed from previous artists by focusing on light, movement, and the use of vibrant colors, so option C is correct."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The economic policies implemented during the early 2000s have been a subject of extensive debate among economists. Some argue that tax cuts spurred economic growth, while others contend that they disproportionately benefited the wealthy, leading to increased income inequality.",
+          "question": "What is the primary issue discussed in the passage?",
+          "options": [
+            "A) The benefits of tax cuts for economic growth",
+            "B) The impact of economic policies on income inequality",
+            "C) The role of economists in shaping policy",
+            "D) The differences between early 2000s and 2010s policies"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage focuses on the debate regarding whether tax cuts benefited economic growth or led to increased income inequality, making option B the correct answer."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "A recent study published in a scientific journal outlines the benefits of daily physical exercise on mental health. The researchers found that individuals engaging in at least 30 minutes of physical activity each day reported lower levels of stress and anxiety compared to those with a sedentary lifestyle.",
+          "question": "What conclusion can be drawn from the study described in the passage?",
+          "options": [
+            "A) Daily physical exercise has no impact on mental health",
+            "B) Sedentary lifestyles contribute to reduced stress",
+            "C) Engaging in daily exercise may lower stress and anxiety levels",
+            "D) Physical activity should be performed in morning hours for best results"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage concludes that daily physical exercise is linked to lower levels of stress and anxiety, thus option C correctly summarizes this finding."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The rapid advancements in artificial intelligence have provoked discussions about the future implications of AI on various industries. While some believe AI will lead to increased efficiency and innovation, others worry about the potential for job displacement and ethical concerns.",
+          "question": "What is the primary concern about artificial intelligence mentioned in the passage?",
+          "options": [
+            "A) It may hinder technological progress",
+            "B) It could result in job displacement",
+            "C) It enhances data security",
+            "D) It leads to higher operational costs"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage highlights concerns over job displacement and ethical issues related to AI, so option B correctly identifies the primary concern."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the CEO's plan was initially greeted with skepticism, it ultimately proved to be a __________ move, greatly increasing the company’s profits and market share.",
+          "question": "Select one word for the blank.",
+          "options": [
+            "A) reckless",
+            "B) prudent",
+            "C) fortuitous",
+            "D) detrimental",
+            "E) enigmatic"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The clue 'increasing the company’s profits and market share' suggests that the move was wise and beneficial, making 'prudent' the correct choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Faced with the __________ outlook of the economy, investors are advised to be cautious and not overly optimistic about immediate gains.",
+          "question": "Select one word for the blank.",
+          "options": [
+            "A) bleak",
+            "B) promising",
+            "C) transient",
+            "D) complex",
+            "E) stable"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context suggests a need for caution, which indicates a negative or uncertain economic outlook. Therefore, 'bleak' fits best."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite its __________ appearance, the sculpture was remarkably sturdy and able to withstand significant force.",
+          "question": "Select one word for the blank.",
+          "options": [
+            "A) ornate",
+            "B) robust",
+            "C) delicate",
+            "D) ungainly",
+            "E) lustrous"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast between the sculpture's appearance and its ability to withstand force indicates it seemed 'delicate.'"
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "In a bid to foster creativity in the workplace, the company encouraged its employees to engage in more __________ thinking.",
+          "question": "Select one word for the blank.",
+          "options": [
+            "A) rigid",
+            "B) prescriptive",
+            "C) analytical",
+            "D) divergent",
+            "E) monotonous"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Divergent thinking refers to a creative process of generating varied ideas and perspectives, which aligns with fostering 'creativity.'"
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The once-popular restaurant is now struggling to remain open due to the owner's __________ attitude towards necessary business changes.",
+          "question": "Select one word for the blank.",
+          "options": [
+            "A) innovative",
+            "B) indifferent",
+            "C) proactive",
+            "D) strategic",
+            "E) booming"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The struggle to remain open suggests a lack of action or interest, indicating 'indifferent' is the correct choice."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The author’s latest book is both __________ and engaging, deftly weaving complex concepts into a narrative that’s accessible to a non-specialist audience.",
+          "question": "Select two words that fit the blank.",
+          "options": [
+            "A) intricate",
+            "B) soporific",
+            "C) arcane",
+            "D) intricate",
+            "E) accessible"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The two words that fit the blank with similar meaning are 'intricate' and 'arcane'. 'D' duplicates 'A' and cannot form two distinct options."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Her approach to problem-solving is refreshingly __________; she does not rely on the same old methods and always looks for new angles.",
+          "question": "Select two words that fit the blank.",
+          "options": [
+            "A) innovative",
+            "B) conventional",
+            "C) antiquated",
+            "D) novel",
+            "E) static"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Innovative' and 'novel' both imply new and creative approaches, aligning with the context of not relying on 'the same old methods.'"
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "While the professor’s lectures were __________, the students found them surprisingly enlightening and informative.",
+          "question": "Select two words that fit the blank.",
+          "options": [
+            "A) tedious",
+            "B) illuminating",
+            "C) monotonous",
+            "D) captivating",
+            "E) dull"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'tedious' and 'monotonous' suggest a boring lecture style that contrasts with the students finding them 'enlightening,' creating an ironic contrast."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The committee’s decision to grant the award was __________; every member agreed on the candidate’s exceptional work.",
+          "question": "Select two words that fit the blank.",
+          "options": [
+            "A) controversial",
+            "B) polarizing",
+            "C) unanimous",
+            "D) dissident",
+            "E) consensual"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Unanimous' and 'consensual' both fit the description of 'every member agreed,' indicating complete agreement on the decision."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The ancient ruins were found to be not only awe-inspiring in their presence but also remarkably __________ in their structural integrity.",
+          "question": "Select two words that fit the blank.",
+          "options": [
+            "A) fragile",
+            "B) robust",
+            "C) ephemeral",
+            "D) enduring",
+            "E) ancient"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Robust' and 'enduring' both imply strong and lasting qualities, which align with the description of 'remarkable structural integrity.'"
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "Solve the equation for x: 3x - 7 = 11.",
+          "question": "What is the value of x?",
+          "options": [
+            "A) 4",
+            "B) 5",
+            "C) 6",
+            "D) 7",
+            "E) 8"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Add 7 to both sides: 3x = 18. Divide both sides by 3: x = 6. Thus, the correct answer is C."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": null,
+          "question": "If a car travels 60 miles in 1.5 hours, what is its average speed in miles per hour?",
+          "options": [
+            "A) 30",
+            "B) 40",
+            "C) 45",
+            "D) 50",
+            "E) 60"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Average speed = Distance / Time = 60 miles / 1.5 hours = 40 mph; therefore, the correct answer is B."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The perimeter of a rectangle is 30 meters.",
+          "question": "If the width of the rectangle is 5 meters, what is its length?",
+          "options": [
+            "A) 10",
+            "B) 12",
+            "C) 15",
+            "D) 20",
+            "E) 22"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Perimeter = 2(length + width). 30 = 2(L + 5). Solve for L: 15 = L + 5, so L = 10. Answer is A."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": null,
+          "question": "What is the value of 2^5?",
+          "options": [
+            "A) 16",
+            "B) 24",
+            "C) 32",
+            "D) 48",
+            "E) 64"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "2^5 means 2 multiplied by itself 5 times: 2 x 2 x 2 x 2 x 2 = 32. Correct answer is C."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A bag contains 5 red, 4 blue, and 6 green marbles.",
+          "question": "What is the probability of drawing a blue marble?",
+          "options": [
+            "A) 1/3",
+            "B) 2/5",
+            "C) 1/4",
+            "D) 3/7",
+            "E) 4/15"
+          ],
+          "correct": "E",
+          "difficulty": "medium",
+          "explanation": "Total marbles = 5 + 4 + 6 = 15. Probability of blue = 4/15. Thus, option E is correct."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Select all numbers that are prime.",
+          "question": "Which numbers are prime?",
+          "options": [
+            "A) 11",
+            "B) 22",
+            "C) 37",
+            "D) 51",
+            "E) 63"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "11 and 37 are prime numbers (only divisible by 1 and themselves). 22, 51, and 63 are not. Thus, options A and C are correct."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Consider the quadratic equation: x^2 - 4x - 5 = 0.",
+          "question": "Which values are solutions?",
+          "options": [
+            "A) -1",
+            "B) 1",
+            "C) 5",
+            "D) -5",
+            "E) 4"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Factoring gives (x - 5)(x + 1) = 0, so x = 5 and x = -1 are solutions. Thus, options A and C are correct."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A set of numbers contains 2, 4, 6, 8, and 10.",
+          "question": "Select all the factors of 24.",
+          "options": [
+            "A) 2",
+            "B) 4",
+            "C) 6",
+            "D) 8",
+            "E) 10"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Among the given numbers, 2, 4, 6, and 8 are factors of 24 (24 = 2×12 = 4×6 = 8×3); 10 is not a factor."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "A polygon has 8 sides.",
+          "question": "Which are true?",
+          "options": [
+            "A) It is a hexagon",
+            "B) It can be a regular polygon",
+            "C) The sum of its interior angles is 1080 degrees",
+            "D) Its exterior angles sum to 360 degrees",
+            "E) It has diagonals"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "For an octagon (8 sides), interior angle sum is (8-2)*180 = 1080°, so option C is true; A is false; B, D, E are true as stated."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Consider the function f(x) = x^2 - x - 6.",
+          "question": "Which x values make f(x) zero?",
+          "options": [
+            "A) -2",
+            "B) 0",
+            "C) 1",
+            "D) 2",
+            "E) 3"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Factoring gives (x - 3)(x + 2) = 0, so x = 3 and x = -2 are solutions. Options A and E are correct."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a circle with radius 4. Quantity B: 50",
+          "question": "Compare Quantity A and Quantity B.",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Area of circle = πr^2 = π(4^2) = 16π ≈ 50.27, greater than 50. Hence, A is the answer."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The perimeter of a square with side 6. Quantity B: 24",
+          "question": "Compare Quantity A and Quantity B.",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 4 * side = 4 * 6 = 24. Thus, the quantities are equal, making C correct."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: √49. Quantity B: 7",
+          "question": "Compare Quantity A and Quantity B.",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "√49 = 7, hence the quantities are equal. C is the correct choice."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The median of the set {2, 3, 5, 8, 10}. Quantity B: 6",
+          "question": "Compare Quantity A and Quantity B.",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The list is already in order, and the median is 5, which is less than 6 (Quantity B). Thus, the answer is B."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Find the value of x: 5x - 3 = 2x + 12.",
+          "question": "What is x?",
+          "options": null,
+          "correct": 5,
+          "difficulty": "medium",
+          "explanation": "Move terms involving x to one side: 5x - 2x = 12 + 3; 3x = 15, so x = 5."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should implement policies to encourage a more balanced distribution of resources between urban and rural areas. Discuss the extent to which you agree or disagree with this statement. Develop your position with reasons and/or examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memorandum from the president of Humana College: 'Last year, our local school district adopted a new mathematics curriculum for the high school, which includes an emphasis on real-world problem-solving and projects. Their standardized test scores increased by an average of 16 percent. To improve our students' mathematical skills and increase overall test scores, Humana College should adopt this curriculum as part of our advanced mathematics courses.' Discuss how well reasoned you find this argument. Point out any questionable assumptions or facets of the argument that could hinder the conclusion."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 4,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T20:29:25.908061Z",
+    "notes": [
+      "v6: correct str->list for multi/SE/text_completion",
+      "v7: correct str->list for multi/SE/text_completion",
+      "v8: correct str->list for multi/SE/text_completion",
+      "v9: correct str->list for multi/SE/text_completion",
+      "v10: correct str->list for multi/SE/text_completion",
+      "v11: FIX -> The claimed_correct lists A and D, but D is a duplicate of A; the two distinct correct choices are A and C (intricate and arcane).",
+      "q2: FIX -> Incorrect answer key for a single-correct item; calculation shows 40 mph which corresponds to option B, not C.",
+      "q8: FIX -> The correct set of factors includes 8 as well; the provided answer missed D (8).",
+      "q9: FIX -> The claimed_correct omits option C, which is true for an octagon (interior angle sum = (8-2)*180 = 1080°). The correct set is B, C, D, E."
+    ]
+  }
+}

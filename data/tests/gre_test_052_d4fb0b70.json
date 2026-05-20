@@ -1,0 +1,561 @@
+{
+  "exam": "GRE",
+  "version_id": "8d8be948-c1c0-4d07-b8a7-cd49b4c50279",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, climate change has become a major subject of debate and research. Scientists have highlighted the importance of understanding global temperature trends and their impacts on ecosystems. Various studies suggest that human activity is one of the key contributors to climate change, with carbon emissions playing a significant role. In response, many governments have begun implementing policies aimed at reducing carbon footprints and promoting sustainable practices.",
+          "question": "What is the primary focus of the passage?",
+          "options": [
+            "A. The role of human activity in climate change",
+            "B. Policies to reduce carbon footprint",
+            "C. The importance of understanding global temperature trends",
+            "D. The debate on climate change"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage's main focus is on the importance of understanding global temperature trends and their impacts on ecosystems, which is stated explicitly at the beginning."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Despite the initial excitement around electric vehicles (EVs), there remain significant challenges in their adoption. One major issue is the limited battery range of most EVs, which can hinder long-distance travel without frequent recharging. Additionally, the infrastructure for recharging EVs is still underdeveloped in many regions, posing convenience issues for users.",
+          "question": "Which of the following challenges is NOT mentioned in the passage?",
+          "options": [
+            "A. Range limitations of EV batteries",
+            "B. The underdeveloped recharging infrastructure",
+            "C. The high cost of electric vehicles",
+            "D. The convenience issues for users"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage mentions range limitations, infrastructure issues, and convenience problems but does not discuss the cost of EVs."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The rise of fast fashion has brought about numerous socioeconomic and environmental issues. On one hand, fast fashion offers consumers the latest trends at affordable prices, making fashion more accessible. On the other, it promotes a culture of disposability, resulting in significant waste and pollution. Furthermore, the demand for rapid production often leads to exploitative labor practices in developing countries.",
+          "question": "According to the passage, what is one benefit of fast fashion?",
+          "options": [
+            "A. It promotes an eco-friendly culture",
+            "B. It provides affordable access to the latest fashion trends",
+            "C. It ensures high-quality production standards",
+            "D. It reduces waste and pollution"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage states that fast fashion offers consumers the latest trends at affordable prices, thus making fashion more accessible, which is considered a benefit."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Digital currencies have attracted attention due to their potential to revolutionize financial transactions. Unlike traditional currencies, digital currencies operate on decentralized networks, making transactions more secure and less susceptible to government manipulation. However, these currencies are also criticized for their volatility and potential use in illegal activities.",
+          "question": "What is a downside of digital currencies mentioned in the passage?",
+          "options": [
+            "A. They are susceptible to government manipulation",
+            "B. They are operated on centralized networks",
+            "C. Their potential use in illegal activities",
+            "D. They make transactions insecure"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The passage mentions the potential use of digital currencies in illegal activities as a criticism, highlighting this as a downside."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Between 2000 and 2010, the population of City X grew by approximately 25%. This rapid growth was largely attributed to the city's burgeoning technology sector, which attracted workers from various parts of the country. Concurrently, the city faced challenges in housing supply and infrastructure, which struggled to keep pace with the swelling population.",
+          "question": "What was a consequence of City X's population growth?",
+          "options": [
+            "A. An increase in the technology sector",
+            "B. An abundance of housing",
+            "C. Challenges in keeping up with infrastructure needs",
+            "D. A decline in worker attraction"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly mentions that City X faced challenges in housing supply and infrastructure, which were consequences of the population growth."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although initially regarded as merely ________, the practice of mindfulness has gained credibility within the scientific community as researchers continue to uncover its neurological benefits.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. controversial",
+            "B. revolutionary",
+            "C. esoteric",
+            "D. pragmatic",
+            "E. outdated"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence contrasts the initial perception of mindfulness with its growing scientific credibility. 'Esoteric' fits as it suggests something initially viewed as obscure or niche."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The professor's lecture was so ________ that even the most diligent students found it difficult to remain engaged.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. dynamic",
+            "B. compelling",
+            "C. monotonous",
+            "D. informative",
+            "E. concise"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The use of 'difficult to remain engaged' suggests that the lecture was boring or uninteresting, making 'monotonous' the best fit."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite his outward show of optimism, the businessman was ________ about the potential success of the new venture.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. equivocal",
+            "B. optimistic",
+            "C. skeptical",
+            "D. enthralled",
+            "E. content"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast between 'outward show of optimism' and his true feelings implies that he harbored doubts, making 'skeptical' the correct choice."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The committee's decision to ________ the proposal suggested a drastic shift in its policy stance.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. endorse",
+            "B. retract",
+            "C. implement",
+            "D. reject",
+            "E. contemplate"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "The phrase 'drastic shift in its policy stance' implies that the decision was unexpected and significant. 'Endorse' fits this context as it means to support something previously not supported."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Her argument was both ________ and ________, leaving no room for rebuttal.",
+          "question": "Choose the pair of words that best complete the sentence.",
+          "options": [
+            "A. comprehensive, cursory",
+            "B. convoluted, detailed",
+            "C. lucid, compelling",
+            "D. vague, detailed",
+            "E. innovative, traditional"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The phrase 'leaving no room for rebuttal' indicates the argument was clear and persuasive. 'Lucid and compelling' appropriately fit these criteria."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The lecture was so ________ that many students were seen nodding off in class.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. intriguing",
+            "B. tedious",
+            "C. fascinating",
+            "D. soporific",
+            "E. engaging"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Soporific' and 'tedious' both mean dull or sleep-inducing, which aligns with the students nodding off."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The politician's statement was so ________ that it elicited questions from even his most ardent supporters.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. ambiguous",
+            "B. clear",
+            "C. straightforward",
+            "D. enigmatic",
+            "E. unequivocal"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Ambiguous' and 'enigmatic' both suggest a lack of clarity, which explains why even supporters were puzzled."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Although initially ________ as an artist, he eventually gained widespread recognition for his unique style.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. obscure",
+            "B. celebrated",
+            "C. overlooked",
+            "D. controversial",
+            "E. renowned"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Obscure' and 'overlooked' both convey being little-known or not given attention at first, matching the contrast with later recognition."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her attempts to reconcile the two opposing parties were ultimately ________, as the discord was too deep-rooted.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. futile",
+            "B. successful",
+            "C. rewarding",
+            "D. fruitless",
+            "E. productive"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Futile' and 'fruitless' both imply that her efforts were in vain, which fits with the idea that the discord was too deep-rooted to resolve."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "In the context of the novel, the protagonist's actions could be seen as morally ________, leaving readers divided on the issue.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. ambiguous",
+            "B. clear",
+            "C. indefensible",
+            "D. defensible",
+            "E. questionable"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Ambiguous' and 'questionable' both suggest uncertainty or doubt, which aligns with leaving readers divided."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A car travels 60 miles in 1.5 hours. What is the average speed of the car in miles per hour?",
+          "question": "Calculate the average speed.",
+          "options": [
+            "A. 30",
+            "B. 40",
+            "C. 50",
+            "D. 60",
+            "E. 70"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Average speed is calculated as total distance divided by total time. 60 miles / 1.5 hours = 40 miles per hour."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": null,
+          "question": "Which of the following numbers is a multiple of both 3 and 4?",
+          "options": [
+            "A. 6",
+            "B. 9",
+            "C. 12",
+            "D. 15",
+            "E. 18"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "A number that is a multiple of both 3 and 4 must be a multiple of 12 (since 3 and 4 are coprime). Among the options, only 12 is a multiple of both."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "Consider the rectangle with width 5 and length 10.",
+          "question": "What is the perimeter of the rectangle?",
+          "options": [
+            "A. 15",
+            "B. 20",
+            "C. 25",
+            "D. 30",
+            "E. 35"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The perimeter of a rectangle is calculated as 2 * (width + length). Thus, it is 2 * (5 + 10) = 30."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": null,
+          "question": "If a = 3 and b = 4, what is the value of (a^2 + b^2)?",
+          "options": [
+            "A. 9",
+            "B. 16",
+            "C. 25",
+            "D. 34",
+            "E. 52"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Plug in the values: (3^2 + 4^2) = 9 + 16 = 25."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": null,
+          "question": "Which of the following is the value of x, if 5x + 3 = 18?",
+          "options": [
+            "A. 3",
+            "B. 4",
+            "C. 5",
+            "D. 6",
+            "E. 7"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Solve for x: 5x + 3 = 18 --> 5x = 15 --> x = 3."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": null,
+          "question": "Select all prime numbers from the following options.",
+          "options": [
+            "A. 2",
+            "B. 4",
+            "C. 5",
+            "D. 9",
+            "E. 11"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Prime numbers are numbers greater than 1 with no divisors other than 1 and itself. Thus, 2, 5, and 11 are prime."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Consider the sequence defined by: a_1 = 3, a_(n+1) = a_n + 2.",
+          "question": "Which of the following numbers appear in the sequence?",
+          "options": [
+            "A. 5",
+            "B. 9",
+            "C. 10",
+            "D. 15",
+            "E. 20"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sequence is arithmetic with a common difference of 2. Starting from 3: the sequence goes 3, 5, 7, 9, ..., which includes 5, 9, and 15."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider the inequality 2x - 5 > 3.",
+          "question": "Which of the following values satisfy the inequality?",
+          "options": [
+            "A. 2",
+            "B. 4",
+            "C. 5",
+            "D. 6",
+            "E. 8"
+          ],
+          "correct": [
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "From 2x - 5 > 3, x > 4, so values 5, 6, and 8 (C, D, E) satisfy; 2 and 4 do not."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": null,
+          "question": "Select all solutions to the equation x^2 - x - 6 = 0.",
+          "options": [
+            "A. -3",
+            "B. -2",
+            "C. 1",
+            "D. 2",
+            "E. 3"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Factoring the equation x^2 - x - 6 = (x - 3)(x + 2) = 0 gives solutions x = 3 and x = -2."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": null,
+          "question": "If a = 3 and b = 4, which of the following expressions equal 25?",
+          "options": [
+            "A. ab + b",
+            "B. a^2 + b^2",
+            "C. (a + b)^2",
+            "D. a(a + b)",
+            "E. 5^2"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "a^2 + b^2 = 3^2 + 4^2 = 9 + 16 = 25, and 5^2 = 25. Only these expressions equal 25 among the options."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Let x = 7.",
+          "question": "Quantity A: x - 3; Quantity B: 3x",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Plug x = 7 into both quantities: Quantity A is 7 - 3 = 4, Quantity B is 3(7) = 21. Thus, Quantity B is greater."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "The sequence is arithmetic: 3, 7, 11, 15, ...",
+          "question": "Quantity A: The 4th term; Quantity B: 15",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "4th term in the sequence can be calculated as: 3rd term + 4 = 11 + 4 = 15. Therefore, the two quantities are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "A box contains 3 red balls and 5 blue balls.",
+          "question": "Quantity A: Probability of drawing a red ball; Quantity B: Probability of drawing a blue ball",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Total balls = 8. Probability of red = 3/8, blue = 5/8. Thus, probability of drawing a blue ball is greater."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Let m = -2 and n = 4.",
+          "question": "Quantity A: (m + n); Quantity B: n",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Calculate: m + n = -2 + 4 = 2. Compare 2 to 4 (n), so n is greater."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": null,
+          "question": "What is the result of 8^(1/3)?",
+          "correct": 2,
+          "difficulty": "hard",
+          "explanation": "The cube root of 8 (8^(1/3)) is 2, because 2^3 = 8."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Technology is changing both the way we interact and the very nature of social relationships. Discuss the extent to which you agree or disagree with this statement. Support your position with reasons and examples from your own experience, observations, or reading."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "A recent study found that the neighborhoods with more public parks tend to have lower crime rates. Based on this finding, a city council proposes allocating additional funds to create more public parks throughout the city. Write a response in which you discuss what questions would need to be answered to decide whether the recommendation is likely to have the predicted result. Be sure to explain how the answers to these questions would help to evaluate the recommendation."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 1,
+    "total_checked": 30,
+    "timestamp": "2025-09-06T00:00:00Z",
+    "notes": [
+      "v13: Clarified explanation for sentence equivalence—SE uses a single blank with two synonymous correct choices; kept correct key as [\"A\",\"C\"].",
+      "q8: Key already correct (C, D, E) for x > 4.",
+      "q9: Key already correct (B, E) after factoring (x - 3)(x + 2) = 0."
+    ]
+  }
+}

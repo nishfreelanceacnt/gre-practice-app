@@ -1,0 +1,553 @@
+{
+  "exam": "GRE",
+  "version_id": "88571509-24dc-45af-b3d8-cbb0d14d1c54",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "arithmetic",
+      "data interpretation",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The rise of digital technology has significantly transformed the way we communicate, work, and consume information. With the proliferation of smartphones and the internet, information is now accessible at the fingertips of millions, leading to a more connected world. However, this rapid change also brings challenges, such as digital privacy concerns and the digital divide.",
+          "question": "What does the passage mainly discuss?",
+          "options": [
+            "A) The evolution of smartphones",
+            "B) The impact of digital technology",
+            "C) Privacy concerns in the digital age",
+            "D) The future of communication"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage primarily discusses how digital technology has transformed various aspects of life, focusing on its impact and challenges."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The novel's protagonist is a complex character, driven by a quest for knowledge that often leads him into dangerous situations. His insatiable curiosity is both his greatest strength and his most significant flaw, as it blinds him to the perils he creates along his journey.",
+          "question": "Which of the following best describes the protagonist's character?",
+          "options": [
+            "A) Cautious but determined",
+            "B) Curious but reckless",
+            "C) Knowledgeable and wise",
+            "D) Fearful and timid"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "His quest for knowledge often leads him into danger, indicating curiosity and recklessness."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In recent years, the field of cognitive science has gained prominence due to its interdisciplinary approach, combining insights from psychology, neuroscience, and artificial intelligence to better understand the human mind. This convergence of disciplines not only encourages innovation but also poses challenges related to integrating diverse methodologies.",
+          "question": "What is a challenge mentioned in relation to cognitive science?",
+          "options": [
+            "A) Encouraging innovation",
+            "B) Integrating diverse methodologies",
+            "C) Lack of interdisciplinary approach",
+            "D) Understanding artificial intelligence"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly notes the challenge of integrating diverse methodologies."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Global climate change is prompting governments and organizations worldwide to reevaluate their energy policies. The transition to renewable energy sources like wind, solar, and hydroelectric power is seen as crucial to reducing carbon emissions and mitigating the impacts of global warming.",
+          "question": "According to the passage, why is the transition to renewable energy important?",
+          "options": [
+            "A) To increase financial profits",
+            "B) To ensure consistent energy supply",
+            "C) To reduce carbon emissions",
+            "D) To stop technological advancements"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Transitioning to renewables is described as crucial for reducing carbon emissions."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The ecosystem services concept is a valuable framework for understanding the benefits that nature provides to humanity. These services include provisioning, regulating, cultural, and supporting functions, all of which are vital for human survival and well-being.",
+          "question": "What are 'ecosystem services' as described in the passage?",
+          "options": [
+            "A) Governmental regulations on ecosystems",
+            "B) Technological support for ecosystems",
+            "C) Benefits nature provides to humanity",
+            "D) Cultural activities related to ecosystems"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "They are the benefits nature provides to people."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "While the professor’s lectures were often long and (i) __________, they were also incredibly (ii) __________ because of her deep knowledge and insightful analysis.",
+          "question": "Select the words that best fit the blanks.",
+          "options": [
+            "A) tedious",
+            "B) eloquent",
+            "C) concise",
+            "D) engaging",
+            "E) enlightening"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Long and (i) tedious” contrasts with “incredibly (ii) enlightening.”"
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The CEO's decision to save costs by cutting employee benefits was seen as a (i) __________ move that prioritized short-term gains over (ii) __________ well-being.",
+          "question": "Select the words that best fit the blanks.",
+          "options": [
+            "A) prudent",
+            "B) myopic",
+            "C) virtuous",
+            "D) immediate",
+            "E) long-term"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The decision is short-sighted (myopic) and sacrifices long-term well-being."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite the harsh criticism from the media, the novel was a commercial (i) __________, selling millions of copies within the first few months of release.",
+          "question": "Select the word that best fits the blank.",
+          "options": [
+            "A) failure",
+            "B) hit",
+            "C) error",
+            "D) blunder",
+            "E) oversight"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "Selling millions of copies signals a commercial “hit.”"
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The scientist's new theory was initially met with (i) __________ from the academic community, but after more data was collected, it gained (ii) __________.",
+          "question": "Select the words that best fit the blanks.",
+          "options": [
+            "A) acclaim",
+            "B) skepticism",
+            "C) credence",
+            "D) disbelief",
+            "E) clarification"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "First, skepticism; later, it gained credence."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Jonas approached the opportunity with (i) __________, understanding the potential risks but also the (ii) __________ rewards.",
+          "question": "Select the words that best fit the blanks.",
+          "options": [
+            "A) hesitation",
+            "B) confidence",
+            "C) boundless",
+            "D) considerable",
+            "E) minimal"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "He hesitated due to risks, though he recognized the considerable rewards."
+        },
+        {
+          "id": "v11",
+          "type": "single",
+          "stimulus": "A tenacious researcher, Maria was known for her ability to __________ even the most complex scientific problems.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) foresight",
+            "B) solve",
+            "C) decipher",
+            "D) ignore",
+            "E) struggle"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "“Solve” most naturally fits “scientific problems.”"
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The new policy changes were __________, designed to benefit the broader community rather than a select few.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) ambiguous",
+            "B) egalitarian",
+            "C) democratic",
+            "D) inequitable",
+            "E) partisan"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both imply fairness and broad benefit."
+        },
+        {
+          "id": "v13",
+          "type": "single",
+          "stimulus": "His explanation of the process was so __________ that even the most seasoned experts were impressed by his clarity.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) equivocal",
+            "B) lucid",
+            "C) comprehensive",
+            "D) perplexing",
+            "E) convoluted"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "“Lucid” directly matches “clarity.”"
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The athlete's performance was so __________ that she set a new world record and won unanimous praise from critics.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) outstanding",
+            "B) mediocre",
+            "C) frustrating",
+            "D) exhilarating",
+            "E) commendable"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Outstanding’ and ‘commendable’ both convey exceptional merit."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite initial opposition, the project was both __________ and lauded, leading to its widespread implementation.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) dismissed",
+            "B) accepted",
+            "C) rejected",
+            "D) embraced",
+            "E) ignored"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "‘Accepted’ and ‘embraced’ align with being lauded and widely implemented."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If a = 4 and b = 3, what is the value of the expression 2a + 3b?",
+          "question": "Calculate the value of the expression.",
+          "options": [
+            "A) 12",
+            "B) 17",
+            "C) 22",
+            "D) 24",
+            "E) 27"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "2(4) + 3(3) = 8 + 9 = 17."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "In a right triangle, one angle measures 35°. What is the measure of the other non-right angle?",
+          "question": "Find the measure of the other non-right angle.",
+          "options": [
+            "A) 35°",
+            "B) 45°",
+            "C) 55°",
+            "D) 65°",
+            "E) 75°"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The two non-right angles sum to 90°, so 90° − 35° = 55°."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The area of a square is 49 square units. What is the length of one side?",
+          "question": "Determine the side length of the square.",
+          "options": [
+            "A) 5",
+            "B) 6",
+            "C) 7",
+            "D) 8",
+            "E) 9"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "s^2 = 49 ⇒ s = 7."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "The function f(x) = 3x + 7 is defined for all real numbers. What is f(2)?",
+          "question": "Calculate f(2).",
+          "options": [
+            "A) 10",
+            "B) 13",
+            "C) 17",
+            "D) 21",
+            "E) 23"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "f(2) = 3(2) + 7 = 13."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "If the average of five numbers is 20, what is their sum?",
+          "question": "Determine the sum of the numbers.",
+          "options": [
+            "A) 80",
+            "B) 90",
+            "C) 100",
+            "D) 110",
+            "E) 120"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Sum = 5 × 20 = 100."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are prime?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 11",
+            "B) 15",
+            "C) 17",
+            "D) 21",
+            "E) 29"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "11, 17, and 29 are prime; 15 and 21 are composite."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A school has four clubs: Math, Science, Art, and Drama. If no student can be in more than one club, which of the following combinations are possible if there are 20 students?",
+          "question": "Select all possible combinations.",
+          "options": [
+            "A) 5, 5, 5, 5",
+            "B) 6, 6, 6, 2",
+            "C) 4, 4, 6, 6",
+            "D) 7, 6, 4, 3",
+            "E) 8, 5, 4, 3"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Each option sums to 20 with no overlaps; all distributions are possible."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A rectangle has a length of 8 units and a width of 3 units. Which of the following perimeters are possible if dimensions can change but maintain integer values?",
+          "question": "Select all possible values for the perimeter.",
+          "options": [
+            "A) 20 units",
+            "B) 22 units",
+            "C) 24 units",
+            "D) 26 units",
+            "E) 30 units"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "With integer sides l, w, P = 2(l + w) can be any even integer ≥ 4; all listed values are feasible."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "The sequence 2, 4, 8, 16, ... follows which mathematical rules?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) Each term is twice the previous term.",
+            "B) It is an arithmetic sequence.",
+            "C) The nth term is represented by 2^n.",
+            "D) It has a constant difference between terms.",
+            "E) It is a geometric sequence."
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "It’s geometric with ratio 2; nth term 2^n; not arithmetic (no constant difference)."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "An investor considers three funds: Fund A (3%), Fund B (5%), Fund C (4%). Given investments in only two funds, which combinations yield at least a 4.5% average rate? Assume equal amounts in each.",
+          "question": "Select all possible combinations.",
+          "options": [
+            "A) A and B",
+            "B) A and C",
+            "C) B and C",
+            "D) A and A",
+            "E) C and C"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Only B and C average (5% + 4%)/2 = 4.5%. A+B = 4.0%; A+C = 3.5%. D/E are single-fund cases."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The square of 5\nQuantity B: 25",
+          "question": "Compare Quantity A and Quantity B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "5^2 = 25; the quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: x + 5, where x > 0\nQuantity B: 5 + x",
+          "question": "Compare Quantity A and Quantity B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Commutativity of addition ⇒ x + 5 = 5 + x."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The circumference of a circle with radius r\nQuantity B: 2πr",
+          "question": "Compare Quantity A and Quantity B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Circumference formula is 2πr; quantities are equal."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a triangle with base 6 and height 4\nQuantity B: 12",
+          "question": "Compare Quantity A and Quantity B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Area = (1/2)bh = (1/2)(6)(4) = 12; equal."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "If a and b are two consecutive integers and a = 8, what is b?",
+          "question": "Find the value of b.",
+          "correct": 9,
+          "difficulty": "easy",
+          "explanation": "Consecutive integers differ by 1: b = 8 + 1 = 9."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In a world where technology is constantly evolving and affecting our daily lives, some people believe that technological advances generally enhance the quality of life. Others argue that these developments increase stress and challenge privacy. Discuss the extent to which you agree or disagree with this perspective. Support your position with examples and reasoning."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memorandum from the human resources director of a large corporation: 'To increase employee productivity, we should implement a flexible work schedule that allows employees to work when they feel most productive. Recent surveys have shown that employees value a flexible work environment and believe that it improves their work performance.' Discuss how well reasoned you find this argument. Consider the logical soundness of the argument and/or what evidence might strengthen or weaken it."
+        }
+      ]
+    }
+  }
+}

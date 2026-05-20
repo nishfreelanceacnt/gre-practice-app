@@ -1,0 +1,547 @@
+{
+  "exam": "GRE",
+  "version_id": "f7f7ce3f-0d37-4d4d-b73e-5c0b44cec51a",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic",
+      "arithmetic",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The passage of the Clean Air Act in the United States was a significant step in the fight against air pollution. Implemented in 1970, it aimed to regulate emissions from both industrial and vehicular sources. This legislation has undergone several amendments, each introducing more stringent standards and addressing new pollutants.",
+          "question": "According to the passage, what is the primary purpose of the Clean Air Act?",
+          "options": [
+            "To address water pollution",
+            "To regulate emissions",
+            "To improve transportation",
+            "To increase industrial output"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that the Clean Air Act 'aimed to regulate emissions from both industrial and vehicular sources,' indicating that its main purpose is to regulate emissions."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Studies have shown that sleep plays a critical role in cognitive function. Sleep deprivation can lead to lapses in attention, memory deficits, and reduced mental acuity. Conversely, adequate sleep is linked to improved mood, better judgment, and increased creativity.",
+          "question": "What can be inferred about the relationship between sleep and mood?",
+          "options": [
+            "Lack of sleep has no effect on mood",
+            "Adequate sleep is associated with improved mood",
+            "Sleep deprivation improves mood",
+            "Sleep has no impact on cognitive functions"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that 'adequate sleep is linked to improved mood,' allowing us to infer that there is a positive relationship between adequate sleep and mood."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In the realm of quantum physics, the concept of entanglement is often seen as counterintuitive. Entangled particles remain connected such that the state of one particle instantly influences the state of another, no matter the distance between them.",
+          "question": "Which of the following best describes quantum entanglement?",
+          "options": [
+            "Particles that interfere with each other",
+            "Particles in close proximity affecting each other",
+            "Particles remaining connected regardless of distance",
+            "Particles losing connection over distance"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explains that 'entangled particles remain connected such that the state of one particle instantly influences the state of another, no matter the distance,' which matches option C."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Fossil records provide significant insights into the Earth's ancient environments. However, they are often incomplete due to several natural processes that can destroy or obscure evidence over time, such as erosion and geological activity.",
+          "question": "Why are fossil records often incomplete, according to the passage?",
+          "options": [
+            "They are not adequately studied",
+            "They are primarily found in uninhabited areas",
+            "Natural processes can destroy or obscure evidence",
+            "Ancient environments did not produce many fossils"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states that fossil records 'are often incomplete due to several natural processes that can destroy or obscure evidence,' so option C correctly describes this reason."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "A study on the effects of classical music on plant growth revealed that plants exposed to such music grew taller and were healthier compared to those in silence. The researchers hypothesize that the vibrations from the music could simulate favorable growing conditions.",
+          "question": "What hypothesis did researchers form from the study on plants and classical music?",
+          "options": [
+            "Classical music makes plants produce more oxygen",
+            "Vibrations from the music benefit plant growth conditions",
+            "Plants are insensitive to environmental stimuli",
+            "Music has no effect on the environment"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "The researchers hypothesized that 'the vibrations from the music could simulate favorable growing conditions,' making option B the correct choice."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite the senator's _____ behavior in the past, her recent actions have been surprisingly judicious, suggesting a significant change in character.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "reckless",
+            "prudent",
+            "disparaging",
+            "altruistic",
+            "stoic"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence contrasts past behavior with recent judicious actions, implying past behavior was reckless."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The nation's economic growth can be ascribed to many factors, most notably the government's ability to implement policies that are explicitly designed to _____ innovation.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "hinder",
+            "promote",
+            "obscure",
+            "dampen",
+            "predict"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "Since the context is about economic growth, policies that 'promote innovation' would sensibly contribute to this."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "While the maze of intricate details can be overwhelming at first glance, the ____ of the argument is rather straightforward.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "complexity",
+            "novelty",
+            "essence",
+            "length",
+            "irony"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The 'essence' (basic nature) contrasts with the 'intricate details,' making it the right choice."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The committee's decision was considered _____, lacking any solid evidence or reasoning to underpin it.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "arbitrary",
+            "meticulous",
+            "flawless",
+            "judicious",
+            "systematic"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The lack of evidence or reasoning makes the decision seem arbitrary."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Although the theory was initially met with skepticism, it is now considered _____ by most scholars in the field.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "debunked",
+            "obsolete",
+            "erroneous",
+            "fundamental",
+            "unfounded"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "The transition from skepticism to acceptance suggests the theory is now seen as fundamental."
+        },
+        {
+          "id": "v11",
+          "type": "text_completion",
+          "stimulus": "The lecture was not only _____ but also tedious, leaving the audience both bored and restless.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "engaging",
+            "enlightening",
+            "monotonous",
+            "lively",
+            "dull"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Monotonous’ directly matches the description of a tedious talk that bored the audience."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Because the politician was known for his _____ language, his speeches were often difficult for the general public to understand.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "convoluted",
+            "clear",
+            "obscure",
+            "articulate",
+            "simplistic"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'convoluted' and 'obscure' suggest language that is hard to understand."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The new policy was implemented to address issues of inequality that had long been _____ in the institution.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "overlooked",
+            "evident",
+            "ingrained",
+            "publicized",
+            "ignored"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'overlooked' and 'ignored' indicate problems present but not acted upon."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the artist's early struggles, her work is now recognized as both innovative and _____.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "derivative",
+            "influential",
+            "mournful",
+            "pivotal",
+            "uninspired"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Influential’ and ‘pivotal’ both convey significance and impact."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's methods were _____ by her peers, who were skeptical of her unconventional approach.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "dismissed",
+            "copied",
+            "scrutinized",
+            "questioned",
+            "endorsed"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "‘Scrutinized’ and ‘questioned’ both reflect skeptical examination."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "Solve for x: 3x - 9 = 0",
+          "question": "What is the value of x?",
+          "options": [
+            "0",
+            "3",
+            "9",
+            "-3",
+            "6"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "3x = 9 ⇒ x = 3."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a width of 5 units and an area of 40 square units.",
+          "question": "What is the length of the rectangle?",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Area = width × length ⇒ 40 = 5 × L ⇒ L = 8."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The sum of a number and twice its square is 10.",
+          "question": "Find the number (choose the positive solution).",
+          "options": [
+            "1",
+            "2",
+            "-2",
+            "3",
+            "-1"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "x + 2x^2 = 10 ⇒ 2x^2 + x - 10 = 0 ⇒ x = [-1 ± 9]/4 ⇒ x = 2 or x = -2.5; positive solution is 2."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A circle has a circumference of 20π.",
+          "question": "What is the radius of the circle?",
+          "options": [
+            "5",
+            "10",
+            "15",
+            "20",
+            "25"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "2πr = 20π ⇒ r = 10."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "If 4x - 7 = 5 + 3x, what is the value of x?",
+          "question": "Solve for x.",
+          "options": [
+            "5",
+            "7",
+            "-2",
+            "12",
+            "0"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "4x - 7 = 5 + 3x ⇒ x = 12."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Which of the following are factors of 60?",
+          "question": "Select all that apply.",
+          "options": [
+            "2",
+            "7",
+            "10",
+            "15",
+            "20"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "60 has factors 2, 10, 15, and 20 (among others)."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A triangle has sides of lengths 5, 12, and 13.",
+          "question": "Which of the following statements are true about this triangle?",
+          "options": [
+            "It is an isosceles triangle.",
+            "It is a right triangle.",
+            "It has a perimeter of 30.",
+            "It is an equilateral triangle.",
+            "It is a scalene triangle."
+          ],
+          "correct": [
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "5² + 12² = 13² ⇒ right triangle; perimeter = 30; all sides different ⇒ scalene."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider the algebraic expression 3(x - 2) + x.",
+          "question": "Which of the following are equivalent to the expression 3(x - 2) + x?",
+          "options": [
+            "4x - 6",
+            "x + 6",
+            "3x - 2",
+            "4x - 6",
+            "3x + 2"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "3(x - 2) + x = 3x - 6 + x = 4x - 6."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are divisible by both 2 and 3?",
+          "question": "Select all that apply.",
+          "options": [
+            "12",
+            "18",
+            "25",
+            "30",
+            "45"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Divisible by 2 and 3 ⇒ divisible by 6: 12, 18, and 30 qualify."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A farmer has a rectangular plot with length 3 times its width.",
+          "question": "Which of the following express possible dimensions of the plot?",
+          "options": [
+            "Length = 9, Width = 3",
+            "Length = 15, Width = 5",
+            "Length = 12, Width = 4",
+            "Length = 8, Width = 2",
+            "Length = 6, Width = 2"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Pairs satisfying L = 3W are (9,3), (15,5), (12,4), and (6,2); (8,2) does not."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 3(2 + 4) \nQuantity B: 18",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "3(2 + 4) = 18, so the quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The sum of all integers from 1 to 10\nQuantity B: 55",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Sum = 10·11/2 = 55 ⇒ equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The value of x in 5x + 3 = 23\nQuantity B: 4",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "5x + 3 = 23 ⇒ x = 4 ⇒ equal."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A cube has a volume of 64 cubic units.",
+          "question": "What is the length of one side of the cube?",
+          "correct": 4,
+          "difficulty": "medium",
+          "explanation": "s^3 = 64 ⇒ s = 4."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "If a car travels at a speed of 60 miles per hour, how far will it travel in 2.5 hours?",
+          "question": "Provide the distance.",
+          "correct": 150,
+          "difficulty": "medium",
+          "explanation": "Distance = 60 × 2.5 = 150 miles."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "People should undertake risky or daring endeavors only after they have carefully considered potential consequences. Write a response in which you discuss the extent to which you agree or disagree with the statement and explain your reasoning for the position you take. In developing and supporting your position, you should consider ways in which the statement might or might not hold true and explain how these considerations shape your position."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The town of Greeneville plans to revitalize its downtown by converting empty warehouses into arts and entertainment facilities. An official notes that a similar project in the nearby town of Brookside resulted in a 15% increase in tourism. Write a response in which you examine the stated and/or unstated assumptions of the argument. Be sure to address how the argument depends on these assumptions and what the implications are for the argument if the assumptions prove unwarranted."
+        }
+      ]
+    }
+  }
+}

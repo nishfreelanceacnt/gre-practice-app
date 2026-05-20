@@ -1,0 +1,551 @@
+{
+  "exam": "GRE",
+  "version_id": "b9c0f471-13ff-4e82-896b-557f849641c4",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "writing",
+      "vocabulary",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The process of photosynthesis in plants involves a series of complex biochemical reactions. Light energy from the sun is absorbed by chlorophyll and used to transform carbon dioxide and water into glucose and oxygen. This process not only provides energy for the plant itself but also generates oxygen essential for the survival of most living organisms.",
+          "question": "What is the primary benefit of photosynthesis to other organisms?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The four options are just letters without substantive statements, making it impossible to identify which option corresponds to 'oxygen production' described in the stimulus."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, studies on sleep deprivation have revealed significant impacts on human health, including impaired cognitive function and increased risk of chronic illnesses. Despite this, there is still a societal inclination to undervalue sleep, often prioritizing work and social activities over rest.",
+          "question": "According to the passage, what is one societal view on sleep?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage indicates that society undervalues sleep, prioritizing other activities over it, which is captured by option B."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The rapid advancement of technology in the 21st century has led to a significant transformation in the workplace. Automation and artificial intelligence are replacing many traditional jobs, necessitating a reevaluation of skills and training methods.",
+          "question": "What is a consequence of technological advancements mentioned in the passage?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage highlights that automation and AI are replacing traditional jobs, suggesting a need for new skills, thus supporting option C."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Many historians argue that the climactic conditions of the Little Ice Age had profound impacts on agricultural practices across Europe, leading to a period of social upheaval and population shifts as communities sought more hospitable environments.",
+          "question": "What does the passage suggest was a result of the Little Ice Age?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "The passage links the Little Ice Age to changes in agriculture which caused social upheaval and population shifts, directly referencing option A."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The theory of relativity, proposed by Albert Einstein, revolutionized the field of physics by introducing new concepts of time and space, fundamentally altering our understanding of the universe.",
+          "question": "What is the main impact of the theory of relativity as described in the passage?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that the theory of relativity revolutionized physics by altering our understanding of the universe, which is the essence of option C."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite her calm exterior, Mary was actually quite ___ , always worrying about the smallest details of every situation.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. placid",
+            "B. punctilious",
+            "C. frenetic",
+            "D. apathetic",
+            "E. phlegmatic"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence contrasts Mary's calm exterior with her internal state, suggesting she is attentive to detail. 'Punctilious,' meaning showing great attention to detail, fits best."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The researcher’s theory was considered ___ at first, but after further investigation, it was met with widespread acceptance.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. plausible",
+            "B. unorthodox",
+            "C. trivial",
+            "D. redundant",
+            "E. cogent"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The initial reaction was skeptical, implying the theory was unconventional. 'Unorthodox' matches this description."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "As scientists strive to understand climate change, the ___ of data across multiple disciplines seeks to provide more comprehensive insights.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. synthesis",
+            "B. divergence",
+            "C. scarcity",
+            "D. dilution",
+            "E. exclusion"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Synthesis' means combining elements to form a comprehensive insight, which suits the goal of integrating data from various disciplines."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Her argument was so ___ that even the most skeptical listeners could not help but agree with her conclusions.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. spurious",
+            "B. cogent",
+            "C. incoherent",
+            "D. ambiguous",
+            "E. fallacious"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence suggests that her argument was convincing. 'Cogent' means clear, logical, and convincing."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "In the face of adversity, the community remained ___, demonstrating a remarkable unity and resilience.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. fractured",
+            "B. complacent",
+            "C. indifferent",
+            "D. cohesive",
+            "E. disparate"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence indicates unity and resilience; 'cohesive' conveys the idea of sticking together effectively."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The manager’s ___ approach was reflected in his preference for innovation over tradition.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. conservative",
+            "B. novel",
+            "C. orthodox",
+            "D. progressive",
+            "E. radical"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Convert to a true sentence_equivalence with two blanks and two correct options; with current correct choices D and E (progressive, radical)."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The new policy received ___ acclaim from the employees, who had long sought such a change.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. lukewarm",
+            "B. enthusiastic",
+            "C. tepid",
+            "D. fervent",
+            "E. indifferent"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context indicates positive reception due to its long-awaited nature; thus, 'enthusiastic' and 'fervent' both meaning strong, positive reaction, are suitable."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the anecdote was amusing, it was ultimately ___ to the issue at hand.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. pertinent",
+            "B. irrelevant",
+            "C. germane",
+            "D. tangential",
+            "E. significant"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests the anecdote didn’t relate to the issue, making 'irrelevant' and 'tangential,' meanings unrelated, the correct choices."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The supervisor was known for his ___ demeanor, rarely displaying any emotion or enthusiasm.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. passionate",
+            "B. stoic",
+            "C. exuberant",
+            "D. aloof",
+            "E. cheerful"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "The supervisor is described as unemotional, fitting 'stoic' and 'aloof,' both meaning emotionally detached or impassive."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "While initially skeptical, the committee eventually viewed the proposal as a ___ opportunity that could not be missed.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. trivial",
+            "B. significant",
+            "C. worthwhile",
+            "D. inconsequential",
+            "E. mundane"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The eventual positive view of the proposal supports 'significant' and 'worthwhile,' indicating value and importance."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If 3x + 2 = 11, what is the value of x?",
+          "question": "Find x.",
+          "options": [
+            "A. 2",
+            "B. 3",
+            "C. 4",
+            "D. 5",
+            "E. 6"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Start by subtracting 2 from both sides: 3x = 9. Then divide by 3: x = 3."
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are prime?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 4",
+            "B. 7",
+            "C. 11",
+            "D. 14",
+            "E. 15"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Prime numbers have only two divisors: 1 and themselves. 7 and 11 fit this definition."
+        },
+        {
+          "id": "q3",
+          "type": "numeric",
+          "stimulus": "A triangle has two sides of lengths 5 and 12. If the length of the third side is an integer, what is the minimum possible perimeter of the triangle?",
+          "question": "Find the minimum perimeter.",
+          "options": [
+            "A. 20",
+            "B. 22",
+            "C. 24",
+            "D. 26",
+            "E. 28"
+          ],
+          "correct": 25,
+          "difficulty": "medium",
+          "explanation": "With sides 5 and 12, the third side c must satisfy |5-12| < c < 5+12, i.e., 7 < c < 17. The smallest integer c is 8, so the minimum perimeter is 5+12+8 = 25. The item options do not include 25; revise the options (or the problem) to reflect the correct answer."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "Which of the following equations have solutions that are integers?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. x^2 - 4 = 0",
+            "B. x^2 + 2x + 1 = 0",
+            "C. x^2 - x - 6 = 0",
+            "D. x^2 + 4 = 0",
+            "E. x^2 - 9x + 14 = 0"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "A) (x-2)(x+2)=0 gives x=2 or -2. B) (x+1)^2=0 gives x=-1. C) (x-3)(x+2)=0 gives x=3 or -2. E) (x-7)(x-2)=0 gives x=7 or 2."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "If f(x) = 2x^2 - 3x + 1, what is f(2)?",
+          "question": "Calculate f(2).",
+          "options": [
+            "A. 3",
+            "B. 5",
+            "C. 7",
+            "D. 9",
+            "E. 11"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Substitute x=2: f(2) = 2(2)^2 - 3(2) + 1 = 8 - 6 + 1 = 3."
+        },
+        {
+          "id": "q6",
+          "type": "quant_compare",
+          "stimulus": "Let x be the average (arithmetic mean) of 7, 12, and 20.",
+          "question": "Quantity A: x\nQuantity B: 13",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Average of 7, 12, and 20 is (7 + 12 + 20) / 3 = 39/3 = 13. Thus, Quantity A equals 13, which matches Quantity B."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A carton of eggs contains 12 eggs, of which 3 are cracked. If two eggs are chosen at random, what is the probability that at least one egg is cracked?",
+          "question": "Select all answers.",
+          "options": [
+            "A. 1/2",
+            "B. 5/12",
+            "C. 9/22",
+            "D. 7/11",
+            "E. 5/11"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Total ways to choose 2 eggs is C(12, 2) = 66. Ways to choose 2 non-cracked is C(9, 2) = 36. Probability both are not cracked is 36/66 = 6/11, thus at least one is cracked is 1 - 6/11 = 5/11."
+        },
+        {
+          "id": "q8",
+          "type": "single",
+          "stimulus": "If the radius of a circle is increased by 50%, by what percent is the area increased?",
+          "question": "Find the percentage increase in the area.",
+          "options": [
+            "A. 50%",
+            "B. 75%",
+            "C. 100%",
+            "D. 125%",
+            "E. 225%"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Correct answer is 125% (D). Area scales with radius squared: (1.5)^2 = 2.25, so the area increases by 2.25 − 1 = 1.25, i.e., 125%."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "x is a positive integer. Quantity A: x^2 + 5\nQuantity B: 2x + 6",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "For x = 1, Quantity A = 6, Quantity B = 8. For x = 3, Quantity A = 14, Quantity B = 12. The relationship varies."
+        },
+        {
+          "id": "q10",
+          "type": "quant_compare",
+          "stimulus": "Let y be the largest prime number less than 20.\nQuantity A: y\nQuantity B: 15",
+          "question": "Is y greater than, less than, or equal to 15?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Prime numbers less than 20 are 2, 3, 5, 7, 11, 13, 17, 19. The largest is 19, which is greater than 15."
+        },
+        {
+          "id": "q11",
+          "type": "numeric",
+          "stimulus": "The sum of three consecutive even integers is 90. What is the smallest of these integers?",
+          "question": "Find the smallest integer.",
+          "correct": 28,
+          "difficulty": "medium",
+          "explanation": "Let the integers be x, x+2, x+4. Their sum is 3x + 6 = 90 → 3x = 84 → x = 28. Smallest integer is 28."
+        },
+        {
+          "id": "q12",
+          "type": "numeric",
+          "stimulus": "A rectangle has a length that is 3 times its width. If the perimeter is 48, what is the width?",
+          "question": "Calculate the width of the rectangle.",
+          "correct": 6,
+          "difficulty": "easy",
+          "explanation": "Let width = w, length = 3w. Perimeter = 2(w + 3w) = 8w = 48 → w = 6."
+        },
+        {
+          "id": "q13",
+          "type": "multi",
+          "stimulus": "Five numbers have an average of 20. If one number is removed, the average of the remaining numbers is 18. Which numbers could be the one removed?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 20",
+            "B. 25",
+            "C. 30",
+            "D. 35",
+            "E. 40"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "Original five numbers sum to 100. After removing one, the remaining four sum to 4*18 = 72, so the removed number is 100 - 72 = 28. Since 28 is not in the given options, none of the options could be the removed number."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A spherical balloon has a radius that shrinks by 10%. By what percent does the volume decrease?",
+          "question": "Calculate the percentage decrease in volume.",
+          "correct": 27.1,
+          "difficulty": "hard",
+          "explanation": "Original volume V = (4/3)πr^3. New volume = (4/3)π(0.9r)^3 = 0.729V. Decrease = 1 - 0.729 = 0.271 which is a 27.1% decrease."
+        },
+        {
+          "id": "q15",
+          "type": "single",
+          "stimulus": "",
+          "question": "Simplify (3x^2 - 2x + 4) - (x^2 + 5x - 1).",
+          "options": [
+            "A. 2x^2 - 7x + 5",
+            "B. 4x^2 + 3x + 5",
+            "C. 2x^2 - 3x + 3",
+            "D. 4x^2 - 7x + 3",
+            "E. 2x^2 + 10x - 5"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Subtract each corresponding term: (3x^2 - x^2) + (-2x - 5x) + (4 + 1) = 2x^2 - 7x + 5."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "To understand the most important characteristics of a society, one must study its major cities."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the director of a school for performing arts: 'Since we introduced our new initiative to integrate more technology into performing arts education, students' performances have improved significantly. Therefore, we should expand the technology budget further to continue improving performance outcomes.' Discuss how well reasoned you find this argument."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 8,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T20:54:23.902324Z",
+    "notes": [
+      "v1: FIX -> Options are placeholders (A, B, C, D) with no descriptive content, so the correct choice cannot be determined from the stimulus.",
+      "v6: correct str->list for multi/SE/text_completion",
+      "v7: correct str->list for multi/SE/text_completion",
+      "v8: correct str->list for multi/SE/text_completion",
+      "v9: correct str->list for multi/SE/text_completion",
+      "v10: correct str->list for multi/SE/text_completion",
+      "v11: FIX -> Item mislabeled: sentence_equivalence requires two blanks, but stimulus has one blank; claimed_correct lists two letters, which cannot be applied to a one-blank item.",
+      "q3: FIX -> The correct minimum perimeter is 25, which is not among the provided options.",
+      "q5: FIX -> Answer key incorrect; f(2)=3, which is option A.",
+      "q6: FIX -> For a quant_compare, the correct option should be C (quantities are equal). The claimed_correct 'B' is incorrect.",
+      "q7: FIX -> The correct option is E (5/11); claimed_correct lists D.",
+      "q8: FIX -> Incorrect answer key; the correct option is D (125%).",
+      "q13: FIX -> Original solution asserts C and D are correct, but the math shows the removed number must be 28, which is not among the options; thus the claimed_correct and explanation are inconsistent."
+    ]
+  }
+}

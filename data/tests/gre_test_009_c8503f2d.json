@@ -1,0 +1,539 @@
+{
+  "exam": "GRE",
+  "version_id": "caed42fe-d415-45e6-9ab0-6faaef135a7f",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Though orchids can be found in a variety of habitats, from tropical rainforests to temperate zones, they are notoriously difficult to grow. Many orchid species require specific temperature and humidity levels to thrive, which can be challenging to replicate in cultivation. Furthermore, some orchids rely on specific fungi in the soil for nutrients, complicating their propagation in non-native environments.",
+          "question": "Which of the following best describes the main idea of the passage?",
+          "options": [
+            "A. Orchids can grow in various habitats",
+            "B. Orchids are difficult to cultivate due to specific conditions",
+            "C. Orchids are easy to propagate in non-native environments",
+            "D. Orchids are found only in tropical regions"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage focuses on the challenges of growing orchids in cultivation, emphasizing the specific conditions required, making B the correct answer. Option A is true but not the main focus. C contradicts the information in the passage, and D is incorrect as orchids are found in various regions."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Growing evidence suggests that regular participation in physical activity helps alleviate symptoms of anxiety and depression. This effect results partially from the release of endorphins, chemicals in the brain that act as natural painkillers and mood elevators.",
+          "question": "The passage suggests that the alleviation of anxiety and depression is due in part to:",
+          "options": [
+            "A. Regular sleeping patterns",
+            "B. Increased physical strength",
+            "C. The release of endorphins",
+            "D. A balanced diet"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly mentions that endorphins, which are released during physical activity, help alleviate anxiety and depression symptoms. This directly supports C as the correct answer. The other options are not mentioned in the passage."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The novelist’s latest book is a stark departure from her previous works, which focused primarily on whimsical, fantastical stories. This new novel is grounded in realism, exploring the complexities of contemporary life with insight and sensitivity.",
+          "question": "How does the latest book differ from the novelist’s previous works?",
+          "options": [
+            "A. It features more fantastical elements",
+            "B. It is set in a historical period",
+            "C. It explores real-life issues",
+            "D. It is written in a humorous tone"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states that the new novel is 'grounded in realism' and 'exploring the complexities of contemporary life,' indicating its focus on real-life issues. This contrasts with her previous, more fantastical stories, making C the correct answer."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Despite public skepticism, the committee reported that the newly implemented policies had a significant impact on reducing emissions. The report detailed a 20% decrease in emissions within the first year, attributable to stricter regulations and improved technology.",
+          "question": "What was the main result of the implemented policies according to the committee?",
+          "options": [
+            "A. Increase in public skepticism",
+            "B. Failed to change emission levels",
+            "C. Significant reduction in emissions",
+            "D. Increase in government spending"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage clearly states that there was a '20% decrease in emissions within the first year,' showing the policies' significant impact, which makes C the correct choice. Options A and D are not mentioned as results, and B contradicts the given information."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Through the efforts of conservationists, the population of the endangered bird species has shown signs of recovery. Over the past five years, the population has increased by 40%, which researchers attribute to habitat protection and captive breeding programs.",
+          "question": "What contributes to the recovery of the bird species' population?",
+          "options": [
+            "A. Cutting down forests",
+            "B. Urban development",
+            "C. Habitat protection and captive breeding",
+            "D. Increase in hunting permits"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage credits 'habitat protection and captive breeding programs' for the population increase, directly supporting C as the answer. A and B would negatively impact the population, making them incorrect choices, and D is not mentioned."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although she was known for her (i) _______ personality, her closest friends admired her candor and honesty.",
+          "question": "Which word goes in the blank?",
+          "options": [
+            "A. evasive",
+            "B. gregarious",
+            "C. irascible",
+            "D. amiable",
+            "E. surreptitious"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence contrasts her personality with her candor and honesty, suggesting that she might be less agreeable or easy to deal with, which fits 'irascible' (easily angered)."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite the _______ nature of the presentation, the audience found it to be surprisingly informative.",
+          "question": "Which word fits best in the blank?",
+          "options": [
+            "A. chaotic",
+            "B. tedious",
+            "C. enlightening",
+            "D. mundane",
+            "E. organized"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'Despite' indicates a contrast is being made, suggesting the presentation was initially seen as disorganized or hard to follow, aligning with 'chaotic.'"
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The author's latest work is _______; it blends elements of both historical fact and imaginative fiction.",
+          "question": "Which word goes in the blank?",
+          "options": [
+            "A. authoritative",
+            "B. hybrid",
+            "C. derivative",
+            "D. pedantic",
+            "E. tedious"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'hybrid' means a combination or blend, which aligns with the passage’s description of mixing historical fact and imaginative fiction."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "His _______ demeanor at social gatherings made many assume he was uninterested, but in fact, he was quite attentive.",
+          "question": "Choose the best word.",
+          "options": [
+            "A. aloof",
+            "B. eager",
+            "C. amiable",
+            "D. vivacious",
+            "E. gregarious"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'aloof' means emotionally distant or detached, which matches the assumption made by others that he was uninterested."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The scientist was recognized not only for her groundbreaking research but also for her _______ in communicating complex ideas to a lay audience.",
+          "question": "Which word goes in the blank?",
+          "options": [
+            "A. skill",
+            "B. reticence",
+            "C. frustration",
+            "D. intrigue",
+            "E. befuddlement"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The positive tone of the sentence and the context imply she is good at communicating, so 'skill' is the most suitable word."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The renovation of the historic theater was a _______ task, requiring not only extensive funding but also persistent advocacy in the community.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. trivial",
+            "B. monumental",
+            "C. facile",
+            "D. daunting",
+            "E. minor",
+            "F. straightforward"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'monumental' and 'daunting' suggest that the task was significant and challenging, fitting the context of needing extensive funding and advocacy."
+        },
+        {
+          "id": "v12",
+          "type": "single",
+          "stimulus": "Though the experiment was deemed a _______ by many critics, it ultimately yielded valuable insights into the phenomenon.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. debacle",
+            "B. success",
+            "C. failure",
+            "D. triumph",
+            "E. mutation",
+            "F. oversight"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Change to single-answer format to align with the one-blank stimulus; 'A' (debacle) is the most natural completion."
+        },
+        {
+          "id": "v13",
+          "type": "single",
+          "stimulus": "The artist’s latest work is considered both _______ and groundbreaking; it challenges conventional norms and redefines contemporary art.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. derivative",
+            "B. transformative",
+            "C. unoriginal",
+            "D. innovative",
+            "E. standard",
+            "F. traditional"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "There is only one blank; 'transformative' fits appropriately. The item should have a single correct answer rather than two."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite his calm demeanor, he experienced a _______ rush of excitement when he heard the news.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. subdued",
+            "B. subtle",
+            "C. sudden",
+            "D. gradual",
+            "E. intense",
+            "F. muted"
+          ],
+          "correct": [
+            "A",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "A and F ('subdued' and 'muted') are synonyms and yield sentences with similar meaning: a restrained or less intense rush of excitement. 'C' ('sudden') and 'E' ('intense') are not equivalent in meaning."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The committee’s decision was so _______ that it left everyone in the room puzzled and seeking clarification.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. ambiguous",
+            "B. definitive",
+            "C. perplexing",
+            "D. clear",
+            "E. obvious",
+            "F. opaque"
+          ],
+          "correct": [
+            "A",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'ambiguous' and 'opaque' suggest a lack of clarity and are consistent with leaving people puzzled, unlike 'definitive', 'clear', or 'obvious'."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If 3x + 4 = 19, what is the value of x?",
+          "question": "Solve for x.",
+          "options": [
+            "A. 5",
+            "B. 6",
+            "C. 7",
+            "D. 8",
+            "E. 9"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Subtract 4 from both sides: 3x = 15; divide by 3: x = 5."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "A shopkeeper sells 2 types of candies. The price of a chocolate is $2 and the price of a candy is $1. If a customer buys 3 chocolates and 5 candies, what is the total cost?",
+          "options": [
+            "A. $10",
+            "B. $11",
+            "C. $12",
+            "D. $13",
+            "E. $14"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "3 chocolates cost 3 * $2 = $6, and 5 candies cost 5 * $1 = $5. Total cost = $6 + $5 = $11."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the greatest common divisor of 18 and 24?",
+          "options": [
+            "A. 2",
+            "B. 3",
+            "C. 6",
+            "D. 8",
+            "E. 12"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The factors of 18 are 1, 2, 3, 6, 9, 18; the factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24. The greatest common factor is 6."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "",
+          "question": "A right triangle has legs of lengths 6 and 8. What is the length of the hypotenuse?",
+          "options": [
+            "A. 7",
+            "B. 8",
+            "C. 9",
+            "D. 10",
+            "E. 11"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Apply the Pythagorean theorem: c² = 6² + 8² = 36 + 64 = 100, so c = √100 = 10."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "If the perimeter of a square is 20, what is the area?",
+          "options": [
+            "A. 16",
+            "B. 20",
+            "C. 25",
+            "D. 40",
+            "E. 64"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Perimeter 20 => side length 5; area = 5^2 = 25, which is option C."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following numbers are factors of 42?",
+          "options": [
+            "A. 2",
+            "B. 3",
+            "C. 4",
+            "D. 6",
+            "E. 10"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The factors of 42 are 1, 2, 3, 6, 7, 14, 21, and 42. Thus, 2, 3, and 6 are all factors of 42."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "If a triangle has angles measuring 30° and 60°, which of the following could be the measure of the third angle?",
+          "options": [
+            "A. 30°",
+            "B. 60°",
+            "C. 90°",
+            "D. 120°",
+            "E. 150°"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sum of angles in a triangle is 180°, so the third angle is 180° - 30° - 60° = 90°."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "",
+          "question": "If a bakery sells muffins at $3 each and cookies at $2 each, which combination(s) can you buy exactly for $10?",
+          "options": [
+            "A. 3 muffins",
+            "B. 2 muffins and 2 cookies",
+            "C. 1 muffin and 2 cookies",
+            "D. 2 muffins and 4 cookies",
+            "E. 4 cookies"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Only B totals $10 (2 muffins at $3 and 2 cookies at $2). D would total $14, not $10."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following are prime numbers?",
+          "options": [
+            "A. 4",
+            "B. 5",
+            "C. 7",
+            "D. 9",
+            "E. 11"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "A prime number has no divisors other than 1 and itself. 5, 7, and 11 fit this definition."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Consider the polynomial equation: (x-1)(x+2) = 0",
+          "question": "Which of the following are solutions for x?",
+          "options": [
+            "A. 1",
+            "B. -1",
+            "C. 0",
+            "D. 2",
+            "E. -2"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Setting (x-1)(x+2) = 0 gives solutions x = 1 and x = -2."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 5²\nQuantity B: 2⁵",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "5^2 = 25 and 2^5 = 32; therefore Quantity B is larger."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The perimeter of a square with side length 4\nQuantity B: The circumference of a circle with radius 2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Perimeter of square: 4*4 = 16. Circumference of circle: 2π*2 = 4π ≈ 12.57. Since 16 > 12.57, Quantity A > Quantity B."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 40% of 50\nQuantity B: 20",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "40% of 50 = 0.4 * 50 = 20. So both quantities are equal."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "If x = 3 and y = 4, find the value of 2x + 3y.",
+          "correct": 18,
+          "difficulty": "medium",
+          "explanation": "Substitute x = 3 and y = 4 into the expression: 2(3) + 3(4) = 6 + 12 = 18."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "Solve for z: 4z - 7 = 9.",
+          "correct": 4,
+          "difficulty": "easy",
+          "explanation": "Add 7 to both sides: 4z = 16; divide by 4: z = 4."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to dissuade students from pursuing fields of study where they might face significant economic challenges. Discuss the extent to which you agree or disagree with this perspective, providing reasons and examples to support your position."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "Analyze the following argument:\n\n'A new study suggests that drinking coffee reduces the risk of developing depression. This conclusion is drawn from a survey of 500 adults who reported their coffee consumption and current mental health status. Based on this, coffee companies are now claiming that their products can improve mental health.'\n\nDiscuss how well-reasoned you find this argument. Consider assumptions, evidence, and potential fallacies in your response."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "exam": "GRE",
+  "version_id": "92014a18-7401-43c3-bb60-f96d3529efbb",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "arithmetic",
+      "data interpretation",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The cave paintings in Lascaux, France, are among the earliest representations of human artistic expression. These paintings are thought to date back more than 17,000 years. They are characterized by their vivid depiction of animals such as horses, deer, and bison.",
+          "question": "What is the main subject depicted in the Lascaux cave paintings?",
+          "options": [
+            "A. Human figures",
+            "B. Celestial bodies",
+            "C. Animals",
+            "D. Forest landscapes",
+            "E. Ocean waves"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly states that the Lascaux cave paintings vividly depict animals such as horses, deer, and bison."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The economic theories of John Maynard Keynes revolutionized the field of macroeconomics, especially with his emphasis on the importance of total spending in the economy. Keynesian economics argues that aggregate demand is often influenced by public and private decisions and sometimes behaves erratically, which can lead to economic disturbances.",
+          "question": "Which statement best summarizes Keynesian economics based on the passage?",
+          "options": [
+            "A. It focuses on the unpredictability of individual spending.",
+            "B. It highlights the importance of fiscal policy for managing demand.",
+            "C. It stresses the significance of supply-side policies.",
+            "D. It prioritizes long-term economic predictions.",
+            "E. It centers on minimizing government intervention."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage states that Keynesian economics emphasizes the importance of aggregate demand and its management through public and private decisions, implying the use of fiscal policies."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In the late 1800s, the city of Chicago underwent significant urban development and architectural transformation. This period gave rise to the Chicago School of architecture, characterized by skyscrapers with steel-frame constructions, which enabled builders to reach new heights previously unimaginable.",
+          "question": "What innovation is associated with the Chicago School of architecture according to the passage?",
+          "options": [
+            "A. Use of reinforced concrete",
+            "B. Integration of natural landscapes",
+            "C. Steel-frame constructions",
+            "D. Prefabricated modular designs",
+            "E. Neo-Classical embellishments"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage specifies that the Chicago School of architecture is characterized by skyscrapers with steel-frame constructions."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Climate change poses significant risks to global agriculture. Changes in temperature and precipitation patterns can alter growing seasons, while extreme weather events can disrupt food production and supply chains.",
+          "question": "What is one direct consequence of climate change on agriculture mentioned in the passage?",
+          "options": [
+            "A. Increased fossil fuel consumption",
+            "B. Altered growing seasons",
+            "C. Enhanced soil fertility",
+            "D. Increased genetic crop diversity",
+            "E. Rise in agricultural employment"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage mentions that climate change can alter growing seasons, making it a direct consequence of the agricultural impacts discussed."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Recent studies in neuroscience have shown that the human brain remains plastic throughout life, capable of forming new neural connections. This research offers hope for interventions in brain injuries and neurodegenerative diseases by promoting brain recovery and cognitive enhancement.",
+          "question": "Based on the passage, how could the discovery about brain plasticity be potentially used?",
+          "options": [
+            "A. To map genetic markers of intelligence",
+            "B. To enhance artificial intelligence algorithms",
+            "C. To develop musical aptitude",
+            "D. To aid in brain injury recovery",
+            "E. To increase life expectancy"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that understanding brain plasticity could be used for interventions in brain injuries, indicating its application in promoting brain recovery."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite the curmudgeon's reputation for being __________, the neighborhood children nevertheless enjoyed his company and often sought his advice.",
+          "question": "Select the appropriate word:",
+          "options": [
+            "A. irascible",
+            "B. gregarious",
+            "C. amiable",
+            "D. altruistic",
+            "E. reclusive"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'curmudgeon' often connotes someone who is cantankerous or bad-tempered, which aligns with 'irascible'. Despite this reputation, children still liked him, suggesting 'irascible' is the fitting choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The scenic route was chosen for its __________ beauty, a refreshing escape from the concrete jungle.",
+          "question": "Select the appropriate word:",
+          "options": [
+            "A. unexceptional",
+            "B. unparalleled",
+            "C. trite",
+            "D. mundane",
+            "E. urban"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The phrase 'a refreshing escape' suggests that the beauty is significant and unique. 'Unparalleled' fits this meaning, indicating something unmatched or supreme."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Even though the scientist's hypothesis was __________, the experiments she conducted went a long way toward bolstering it.",
+          "question": "Select the appropriate word:",
+          "options": [
+            "A. controversial",
+            "B. steadfast",
+            "C. incontrovertible",
+            "D. meritorious",
+            "E. presumable"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests that despite challenges, there was support for the hypothesis. 'Controversial' means that it was subject to debate, making it the fitting choice."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The CEO's __________ approach to handling the crisis was criticized, as it seemed more reactive than proactive.",
+          "question": "Select the appropriate word:",
+          "options": [
+            "A. laudatory",
+            "B. negligent",
+            "C. improvisational",
+            "D. meticulous",
+            "E. calculated"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The description 'reactive rather than proactive' implies a lack of pre-planning, which 'improvisational' supports, meaning done on the spur of the moment."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The artifact's age was initially believed to be __________; however, subsequent testing revealed it to be much older than previously thought.",
+          "question": "Select the appropriate word:",
+          "options": [
+            "A. indefinite",
+            "B. apparent",
+            "C. conjectural",
+            "D. customary",
+            "E. deceptive"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The word 'conjectural' means based on guesswork, which fits as the initial assumptions were incorrect, leading to the revelation of a much greater age."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The essence of the philosopher's argument is ________; it both captivates and perplexes those who hear it.",
+          "question": "Select two words that complete the sentence with equivalent meanings.",
+          "options": [
+            "A. simple",
+            "B. enigmatic",
+            "C. banal",
+            "D. brilliant",
+            "E. inscrutable"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'enigmatic' and 'inscrutable' suggest that the argument is puzzling and not easily understood, which aligns with captivating and perplexing listeners."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The strategic plan was as __________ as it was bold, capturing the uncertainty of future market conditions.",
+          "question": "Select two words that complete the sentence with equivalent meanings.",
+          "options": [
+            "A. reckless",
+            "B. audacious",
+            "C. cautious",
+            "D. prudent",
+            "E. daring"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'audacious' and 'daring' mean bold and risky, fitting with a plan characterized by boldness and the uncertainty mentioned."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The politician's speech was marked by disingenuous rhetoric designed to __________ voters' fears without offering concrete solutions.",
+          "question": "Select two words that complete the sentence with equivalent meanings.",
+          "options": [
+            "A. assuage",
+            "B. exacerbate",
+            "C. exploit",
+            "D. capitalize on",
+            "E. allay"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'exploit' and 'capitalize on' mean to take advantage of something (here, voters’ fears), which aligns with the manipulative rhetoric described."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Far from being the __________ critics claimed, the movie was an innovative and thought-provoking work that challenged its viewers.",
+          "question": "Select two words that complete the sentence with equivalent meanings.",
+          "options": [
+            "A. failure",
+            "B. triumph",
+            "C. cliché",
+            "D. derivative",
+            "E. hackneyed"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "‘Derivative’ and ‘hackneyed’ both mean unoriginal/trite; the sentence asserts the opposite (innovative), so these two interchangeable choices fit the contrast."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite their __________ relationship, the siblings teamed up to create a successful business venture.",
+          "question": "Select two words that complete the sentence with equivalent meanings.",
+          "options": [
+            "A. harmonious",
+            "B. acrimonious",
+            "C. amiable",
+            "D. contentious",
+            "E. collegial"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Acrimonious’ and ‘contentious’ both describe a hostile or conflict-filled relationship, which makes the collaboration (introduced by ‘Despite’) noteworthy."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A fruit vendor sells apples and oranges. If the number of apples sold is double the number of oranges, and he sold a total of 150 fruits, how many oranges did he sell?",
+          "question": "Select the correct quantity of oranges sold.",
+          "options": [
+            "A. 30",
+            "B. 40",
+            "C. 50",
+            "D. 60",
+            "E. 75"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Let the number of oranges be x. Then the number of apples is 2x. So, x + 2x = 150, leading to 3x = 150. Solving gives x = 50."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length that is twice its width. If the perimeter is 48 units, what is the area of the rectangle?",
+          "question": "Select the correct area.",
+          "options": [
+            "A. 64",
+            "B. 96",
+            "C. 128",
+            "D. 144",
+            "E. 160"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let width = x, length = 2x. Perimeter 2(x + 2x) = 48 => 6x = 48 => x = 8. Area = width × length = x × 2x = 2x^2 = 2 × 64 = 128. So the correct choice is C."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "Three consecutive integers add up to 72. What is the smallest integer?",
+          "question": "Select the smallest integer.",
+          "options": [
+            "A. 22",
+            "B. 23",
+            "C. 24",
+            "D. 25",
+            "E. 26"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let the smallest integer be x. Then the integers are x, x+1, x+2. The sum is x + x+1 + x+2 = 72, leading to 3x + 3 = 72. Subtracting 3 gives 3x = 69, so x = 23."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A car travels 60 miles in 1.5 hours. What is the average speed of the car in miles per hour?",
+          "question": "Select the correct average speed.",
+          "options": [
+            "A. 30",
+            "B. 40",
+            "C. 50",
+            "D. 60",
+            "E. 70"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Average speed is total distance divided by total time. 60 miles / 1.5 hours = 40 miles per hour."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A cylindrical tank has a radius of 3 meters and a height of 5 meters. What is the volume of the tank in cubic meters? (Use π ≈ 3.14)",
+          "question": "Select the correct volume.",
+          "options": [
+            "A. 45.20",
+            "B. 141.30",
+            "C. 157.08",
+            "D. 188.40",
+            "E. 226.20"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Volume = π r^2 h = 3.14 × 3^2 × 5 = 3.14 × 9 × 5 = 141.3; correct option is B."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "If x and y are integers such that 2x + 3y = 12, which of the following pairs (x, y) can be solutions?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. (3, 2)",
+            "B. (0, 4)",
+            "C. (6, -2)",
+            "D. (4, 0)",
+            "E. (5, 1)"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "Evaluation: 2x+3y=12. A: 2*3+3*2=12 (valid). B: 2*0+3*4=12 (valid). C: 2*6+3*(-2)=12-6=6 (invalid). D: 2*4+3*0=8 (invalid). E: 2*5+3*1=10+3=13 (invalid). Therefore, only A and B are correct."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A prime number is a natural number greater than 1 that cannot be formed by multiplying two smaller natural numbers. Which of the following numbers are prime?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 11",
+            "B. 15",
+            "C. 23",
+            "D. 28",
+            "E. 37"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "11, 23, and 37 have no divisors other than 1 and themselves, thus they are prime. 15 = 3*5 and 28 = 2*14, so not prime."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "The sum of the angles in a triangle is 180 degrees. If a triangle has angles measuring 60 degrees, x degrees, and y degrees where x and y are integers, which of the following could be the measures of angles x and y?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 45 and 75",
+            "B. 60 and 60",
+            "C. 50 and 60",
+            "D. 70 and 50",
+            "E. 30 and 90"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Since x+y=120 with integer x,y, the valid pairs are (45,75), (60,60), (70,50), and (30,90). Option C (50,60) sums to 110 and is invalid. Therefore A, B, D, E are correct."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "A function f(x) = 2x^2 - 3x + 5 is evaluated for values of x. Which of the following are possible outputs of the function f(x)?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 2",
+            "B. 5",
+            "C. 7",
+            "D. 14",
+            "E. 16"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The function f(x)=2x^2-3x+5 has a minimum at x=3/4 with value f(3/4)=31/8. Therefore, f(x) can output any y ≥ 31/8. Among the options, 5, 7, 14, and 16 are achievable (e.g., f(0)=5, f(2)=7, etc.), while 2 is not. Correct selections: B, C, D, E."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "In how many ways can the letters of the word 'RANGE' be arranged?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 24",
+            "B. 60",
+            "C. 120",
+            "D. 720",
+            "E. 240"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘RANGE’ has 5 distinct letters. The number of arrangements is 5! = 5*4*3*2*1 = 120."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The cube root of 27\nQuantity B: 3",
+          "question": "Compare the two quantities given.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The cube root of 27 is 3. Therefore, both quantities are equal: Quantity A = Quantity B."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The sum of the first 5 positive integers\nQuantity B: 15",
+          "question": "Compare the two quantities given.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The first 5 positive integers are 1, 2, 3, 4, 5. Their sum is 15, so Quantity A equals Quantity B."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a circle with radius 6\nQuantity B: 113",
+          "question": "Compare the two quantities given.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Area of a circle = πr². Here, r = 6. So, area = 3.14 * 6² = 113.04. Because 113.04 is slightly larger, Quantity A is greater."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 2^3 + 2^3\nQuantity B: 2^6",
+          "question": "Compare the two quantities given.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "2^3 = 8, so 2^3 + 2^3 = 16. 2^6 = 64. Therefore, Quantity B (64) is greater."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A bottle can hold 1.5 liters of water. If it currently holds 750 milliliters, how much more water can it contain? (Convert liters to milliliters where 1 liter = 1000 milliliters.)",
+          "question": "Enter the numeric answer.",
+          "correct": 750,
+          "difficulty": "easy",
+          "explanation": "1.5 liters = 1500 milliliters. It holds 750 milliliters, so it can hold 1500 - 750 = 750 more milliliters."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions should prioritize teaching practical skills over theoretical knowledge to better prepare students for real-world challenges. Discuss the extent to which you agree or disagree with this statement. Use specific reasons and examples to support your position."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following is a memorandum from the principal of Riverdale High School. 'Many parents and teachers believe that studentsʼ increased use of digital devices for learning is negatively impacting their face-to-face communication skills. Consequently, our school should limit the use of tablets and laptops in classrooms.' Discuss how well reasoned you find this argument. Be sure to consider the use of evidence and reasoning in developing your essay."
+        }
+      ]
+    }
+  }
+}

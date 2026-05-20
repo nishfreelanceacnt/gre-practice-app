@@ -1,0 +1,533 @@
+{
+  "exam": "GRE",
+  "version_id": "8e18b710-3eaa-4fd8-9547-b21598aea640",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "text_completion",
+      "sentence_equivalence",
+      "data interpretation",
+      "arithmetic",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Recent archaeological findings in the ruins of an ancient city have prompted scholars to reassess the timeline of human settlement in the area. It was previously thought that the site was inhabited around 2000 BCE, but new evidence suggests settlement may have occurred as early as 3000 BCE.",
+          "question": "What is the main point of the passage?",
+          "options": [
+            "A) Archaeological findings have confirmed earlier theories about settlement timelines.",
+            "B) New evidence challenges previous beliefs about when the area was first settled.",
+            "C) The site was inhabited long after previously thought.",
+            "D) Scholars have stopped researching the site."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage discusses how new archaeological findings suggest an earlier settlement date than previously believed, which is best captured by option B."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The evolution of social media platforms has drastically altered the way people communicate across the globe. Unlike traditional media, these platforms offer immediacy and accessibility, dramatically enhancing users’ ability to interact in real-time.",
+          "question": "According to the passage, how do social media platforms differ from traditional media?",
+          "options": [
+            "A) They provide immediate and accessible communication.",
+            "B) They limit users’ ability to interact.",
+            "C) They are less reliable than traditional media.",
+            "D) They do not offer real-time interaction."
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage highlights that social media platforms differ by offering immediacy and accessibility for real-time interaction, which is not typically associated with traditional media."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In order to improve the performance of students, some educational institutions are considering extending the school day by an hour. However, there is no consensus on whether this additional time should be spent on academic instruction, extracurricular activities, or a combination of both.",
+          "question": "What is uncertain according to the passage?",
+          "options": [
+            "A) Whether students want longer school days.",
+            "B) How the additional time should be allocated.",
+            "C) Whether the extended day will improve performance.",
+            "D) If the extended day will include lunch breaks."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage states that there is no consensus on how the additional hour should be allocated, making option B the correct answer."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "As the demand for renewable energy sources grows, so too does the need for improved energy storage technology. Innovators are focusing on developing batteries that can store large amounts of energy for long periods, which would make renewable energy more viable as a primary energy source.",
+          "question": "What is the relationship between renewable energy and energy storage technology, as described in the passage?",
+          "options": [
+            "A) Growing renewable energy demands necessitate better storage technologies.",
+            "B) Improved storage technology has decreased the demand for renewable energy.",
+            "C) Renewable energy sources have reduced the need for energy storage.",
+            "D) Energy storage technology is unrelated to renewable energy."
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly states the growing demand for renewable energy creates a need for more advanced storage technology, pointing to option A as the correct answer."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Among various art movements, Surrealism stands out due to its focus on unlocking the power of the unconscious mind. Surrealist artists sought to depict imagery that transcended realism, often employing techniques such as juxtaposition and unexpected symbolism.",
+          "question": "Which of the following best describes a characteristic of Surrealism according to the passage?",
+          "options": [
+            "A) A focus on realistic depictions.",
+            "B) Emphasis on logical representations.",
+            "C) Use of techniques like juxtaposition and symbolism.",
+            "D) A reliance solely on abstract ideas."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage mentions that Surrealists often used juxtaposition and unexpected symbolism to achieve their distinct style, thus option C is correct."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the book was largely considered __________, some critics purported that its narrative was highly unpredictable and intriguing.",
+          "question": "Choose the best option to fill in the blank.",
+          "options": [
+            "A) tedious",
+            "B) riveting",
+            "C) humorous",
+            "D) mysterious",
+            "E) groundbreaking"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence contrasts the general view of the book as 'tedious' with a minority opinion that it was 'unpredictable and intriguing', so option A fits the context."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite his __________ demeanor, the lawyer was renowned for his ferocious courtroom tactics and persuasive oratory skills.",
+          "question": "Choose the best option to fill in the blank.",
+          "options": [
+            "A) affable",
+            "B) belligerent",
+            "C) cantankerous",
+            "D) reclusive",
+            "E) abrasive"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence sets up a contrast between the lawyer’s friendly, pleasant demeanor and his aggressive courtroom tactics, making 'affable' the correct choice."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist's theory was initially __________ by the academic community, only to be validated years later after new supporting data emerged.",
+          "question": "Choose the best option to fill in the blank.",
+          "options": [
+            "A) rejected",
+            "B) embraced",
+            "C) ignored",
+            "D) acclaimed",
+            "E) ridiculed"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence indicates that the theory was later validated, suggesting it was initially rejected, making 'rejected' the correct choice."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Her argument was not merely contentious; it was altogether __________, challenging the foundation of the established practices.",
+          "question": "Choose the best option to fill in the blank.",
+          "options": [
+            "A) trivial",
+            "B) groundbreaking",
+            "C) commonplace",
+            "D) supportive",
+            "E) erroneous"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests the argument had substantial impact by 'challenging the foundation,' so 'groundbreaking' is the appropriate choice."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The committee was __________ by the nuance and complexity of the proposal, necessitating multiple sessions to reach a conclusion.",
+          "question": "Choose the best option to fill in the blank.",
+          "options": [
+            "A) baffled",
+            "B) delighted",
+            "C) invigorated",
+            "D) amused",
+            "E) convinced"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The need for multiple sessions implies confusion or difficulty, which 'baffled' conveys appropriately."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Far from being __________, the scientist's hypothesis was characterized by an unexpected creativity that defied conventional thinking.",
+          "question": "Select the two options that best complete the sentence with similar meaning.",
+          "options": [
+            "A) novel",
+            "B) derivative",
+            "C) boring",
+            "D) innovative",
+            "E) uninspired"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence indicates the hypothesis was creative and defied convention, so words implying lack of originality ('derivative' and 'uninspired') fit the blank."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The research findings were so unexpected and __________ that they swiftly garnered the attention of experts around the globe.",
+          "question": "Select the two options that best complete the sentence with similar meaning.",
+          "options": [
+            "A) innovative",
+            "B) captivating",
+            "C) rudimentary",
+            "D) groundbreaking",
+            "E) discredited"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context suggests that the findings were not just unexpected but also positively significant, so both 'innovative' and 'groundbreaking' aptly fit."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "While the author's ideas are often considered __________, they are grounded in thorough research and logical reasoning.",
+          "question": "Select the two options that best complete the sentence with similar meaning.",
+          "options": [
+            "A) conventional",
+            "B) radical",
+            "C) unorthodox",
+            "D) mundane",
+            "E) predictable"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Despite thorough grounding, the ideas are not what one would expect, hence 'radical' and 'unorthodox' fit as similar meanings."
+        },
+        {
+          "id": "v14",
+          "type": "single",
+          "stimulus": "Though initially expected to be __________, the policy changes gradually led to unintended positive outcomes for the organization.",
+          "question": "Choose the best option to fill in the blank.",
+          "options": [
+            "A) detrimental",
+            "B) effective",
+            "C) beneficial",
+            "D) counterproductive",
+            "E) futile"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Given the later positive outcomes, the expectation must have been negative; 'detrimental' best fits the contrast."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's lecture was not merely __________; it was also enlightening, providing students with a profound understanding of complex theories.",
+          "question": "Select the two options that best complete the sentence with similar meaning.",
+          "options": [
+            "A) informative",
+            "B) tedious",
+            "C) engaging",
+            "D) monotonous",
+            "E) illuminating"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'informative' and 'illuminating' are close in meaning and make parallel, natural sentences with 'not merely … also enlightening'."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "numeric",
+          "stimulus": null,
+          "question": "Evaluate the expression: 3^2 + 4 ÷ 2 * 3 - 1",
+          "options": null,
+          "correct": 14,
+          "difficulty": "easy",
+          "explanation": "Order of operations: 3^2 = 9; 4 ÷ 2 = 2; 2 * 3 = 6; 9 + 6 − 1 = 14."
+        },
+        {
+          "id": "q2",
+          "type": "numeric",
+          "stimulus": null,
+          "question": "If x = 2 and y = 3, what is the value of 4x - (2y + 3)?",
+          "options": null,
+          "correct": -1,
+          "difficulty": "easy",
+          "explanation": "Compute 4(2) − (2·3 + 3) = 8 − (6 + 3) = −1."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "Consider the following statement: If a number is even, then it is divisible by 2.",
+          "question": "Which of the following can logically be inferred from the statement above?",
+          "options": [
+            "A) A number divisible by 2 is always even.",
+            "B) An even number multiplied by any integer can only be even.",
+            "C) Adding two even numbers results in an odd number.",
+            "D) An odd number subtracted from an even number can be even.",
+            "E) If a number is not divisible by 2, it is not even."
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "B follows from the definition: if n is even, n = 2k, so n·m = 2(km), still divisible by 2 (even). E is the contrapositive of the given statement and is therefore logically equivalent."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": null,
+          "question": "Which of the following fractions are equivalent to 0.25?",
+          "options": [
+            "A) 1/2",
+            "B) 1/4",
+            "C) 3/4",
+            "D) 2/8",
+            "E) 4/16"
+          ],
+          "correct": [
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "0.25 = 1/4 = 2/8 = 4/16."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": null,
+          "question": "A rectangular garden has a length of 30 meters and a width of 20 meters. Which of the following statements are true?",
+          "options": [
+            "A) The perimeter is 100 meters.",
+            "B) The area is 500 square meters.",
+            "C) If the length is doubled, the new perimeter is 160 meters.",
+            "D) Decreasing both the length and width by 5 meters results in an area of 450 square meters.",
+            "E) Increasing the width by 10 meters makes the area 900 square meters."
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Perimeter = 2(30+20)=100 (A). Doubling length: 2(60+20)=160 (C). Increasing width to 30 gives area 30×30=900 (E)."
+        },
+        {
+          "id": "q6",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: 7x - 10 when x = 3\nQuantity B: 9",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "7(3) − 10 = 11 > 9."
+        },
+        {
+          "id": "q7",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: The area of a circle with radius r\nQuantity B: The circumference of a circle with radius r",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Area = πr^2 and circumference = 2πr. If r>2, A>B; if r=2, A=B; if 0<r<2, B>A. Cannot determine."
+        },
+        {
+          "id": "q8",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: 4^2 + 3^2\nQuantity B: 5^2",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "16+9=25 equals 25."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "stimulus": null,
+          "question": "Solve for y: 2y - 6 = 10",
+          "options": null,
+          "correct": 8,
+          "difficulty": "easy",
+          "explanation": "2y=16 → y=8."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "stimulus": null,
+          "question": "Find the average of the following numbers: 12, 18, 22, 30",
+          "options": null,
+          "correct": 20.5,
+          "difficulty": "medium",
+          "explanation": "Sum 82; 82/4 = 20.5."
+        },
+        {
+          "id": "q11",
+          "type": "single",
+          "stimulus": null,
+          "question": "A triangle has sides of 9 cm, 12 cm, and 15 cm. What type of triangle is it?",
+          "options": [
+            "A) Scalene",
+            "B) Isosceles",
+            "C) Equilateral",
+            "D) Right",
+            "E) Obtuse"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "9^2+12^2=81+144=225=15^2 → right triangle."
+        },
+        {
+          "id": "q12",
+          "type": "multi",
+          "stimulus": null,
+          "question": "Which of the following are prime numbers?",
+          "options": [
+            "A) 2",
+            "B) 4",
+            "C) 11",
+            "D) 15",
+            "E) 17"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "2, 11, and 17 have exactly two positive divisors."
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "stimulus": null,
+          "question": "What is the distance between the points (3, 4) and (0, 0)?",
+          "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6",
+            "E) 7"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "√(3^2+4^2)=√25=5."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: The slope of the line passing through points (1, 2) and (4, 10)\nQuantity B: 3",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "Slope = (10−2)/(4−1) = 8/3 ≈ 2.67 < 3."
+        },
+        {
+          "id": "q15",
+          "type": "multi",
+          "stimulus": null,
+          "question": "Which of the following types of numbers are integers?",
+          "options": [
+            "A) -1",
+            "B) 0.5",
+            "C) 3.0",
+            "D) √4",
+            "E) π"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Integers are whole numbers (…−2, −1, 0, 1, 2,…). −1 is an integer; 3.0 equals 3; √4 = 2. 0.5 and π are not integers."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should allocate more funding to scientific research in order to solve complex global problems such as climate change, pandemics, and energy crises. Discuss the extent to which you agree or disagree with this statement. Provide reasons and examples to support your view."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from a regional manager of a large grocery store chain: 'In order to improve sales, we need to reduce the variety of products on our shelves and focus instead on selling popular, high-demand items. This approach has been successfully employed by other regional branches, leading to a 20% increase in profits.' Discuss how well reasoned you find this argument. In your discussion, address what, if anything, would strengthen or weaken the argument. Be sure to consider the logical implications of the argument."
+        }
+      ]
+    }
+  }
+}

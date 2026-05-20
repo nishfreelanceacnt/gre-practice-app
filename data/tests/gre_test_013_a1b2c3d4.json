@@ -1,0 +1,563 @@
+{
+  "exam": "GRE",
+  "version_id": "f39212a0-8730-45a0-b1fa-a9e95921ed04",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "logic",
+      "vocab-in-context",
+      "arithmetic",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "While most people assume that luxury goods are sold only through the most exclusive channels, some brands have found success in merging exclusivity with accessibility. By doing so, these brands have not only maintained their elite status but also expanded their consumer base. The key is in crafting a brand identity that appeals to the aspirations of a broader audience while ensuring quality remains uncompromised.",
+          "question": "According to the passage, how have some luxury brands expanded their consumer base?",
+          "options": [
+            "A. By lowering the prices of their products",
+            "B. By collaborating with other mass-market brands",
+            "C. By maintaining exclusivity while being accessible",
+            "D. By selling their goods through online retailers",
+            "E. By largely focusing on digital marketing strategies"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explains that some luxury brands have expanded their consumer base by 'merging exclusivity with accessibility.' This strategy allows them to maintain their exclusive status while appealing to a wider audience. Option C captures this concept, whereas the other options introduce ideas not mentioned in the passage."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Recent studies in neuroscience suggest that the human brain is remarkably plastic. Contrary to the long-held belief that brain cells do not regenerate, evidence now shows that the brain can adapt and even grow new neurons throughout a person's life. This ability is most active during development, but it can be enhanced through activities like learning new skills and engaging in regular physical exercise.",
+          "question": "What is the main finding of recent neuroscience studies as presented in the passage?",
+          "options": [
+            "A. Brain cells can regenerate throughout a person's life.",
+            "B. The human brain is fully developed by the age of 25.",
+            "C. Physical exercise is more beneficial for the brain than mental exercises.",
+            "D. Brain plasticity is important only during early childhood.",
+            "E. Learning new skills is not linked to brain growth."
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage highlights the main finding that the human brain is remarkably plastic, with the ability to regenerate neurons throughout life, which counters the previous belief. Option A captures this finding accurately."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In recent years, the conversation about sustainability has broadened to include not just environmental well-being, but social and economic dimensions. This holistic approach acknowledges the interconnectedness of various factors affecting the planet's health and seeks to address them in an integrated manner.",
+          "question": "What does the passage suggest about the modern approach to sustainability?",
+          "options": [
+            "A. It focuses solely on environmental issues.",
+            "B. It considers both environmental and economic aspects.",
+            "C. It emphasizes social issues at the expense of other factors.",
+            "D. It integrates environmental, social, and economic dimensions.",
+            "E. It ignores economic and social factors entirely."
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The passage describes a holistic approach to sustainability that includes environmental, social, and economic dimensions. Option D accurately reflects this integration, while other options either focus too narrowly or misrepresent the breadth described."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Although it is often assumed that the inhabitants of ancient civilizations were less intelligent or capable than people today, archaeological findings suggest otherwise. Evidence from various digs reveals that these civilizations possessed complex engineering, sophisticated artistic abilities, and impressive architectural accomplishments.",
+          "question": "What assumption does the passage challenge regarding ancient civilizations?",
+          "options": [
+            "A. They had simple societal structures.",
+            "B. Their artistic abilities were underdeveloped.",
+            "C. They lacked intelligence or capability.",
+            "D. They had no interest in engineering.",
+            "E. They could not construct large buildings."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage challenges the assumption that ancient civilizations were less intelligent or capable by highlighting their complex engineering and sophisticated art. Option C addresses this assumption directly, while other options are either not challenged or not mentioned."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The phenomenon of urban heat islands, where urban areas experience significantly higher temperatures than their rural surroundings, is becoming increasingly prevalent. This can primarily be attributed to factors such as the density of buildings, the materials used in construction, and reduced vegetation.",
+          "question": "What is a primary cause of urban heat islands mentioned in the passage?",
+          "options": [
+            "A. Increased rainfall in cities",
+            "B. High population density",
+            "C. The materials used in construction",
+            "D. Proximity to bodies of water",
+            "E. The geographical location of cities"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage identifies the materials used in construction as a primary cause of urban heat islands, along with other factors. Option C is directly mentioned as a cause, while other options are not supported by the passage."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the book was published to great acclaim, its initial success was largely due to its _____ nature rather than any inherent literary merit.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A. controversial",
+            "B. ordinary",
+            "C. imaginary",
+            "D. exhaustive",
+            "E. meritorious"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests that the book's success was not due to its literary value, indicating that some other factor led to its acclaim. 'Controversial' fits this context, implying attention and discussion that could overshadow its merits."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "In an age when politicians often seem content to mimic problems rather than solve them, there is something refreshing about a candidate who offers a genuine and _____ plan for addressing issues.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A. well-defined",
+            "B. cynical",
+            "C. humorous",
+            "D. enigmatic",
+            "E. dismissive"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context describes a candidate who is refreshing because they offer something genuine and actionable. 'Well-defined' contrasts with merely mimicking problems, suggesting clarity and intention."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The actress's performance in the film was so _____ that it left audiences speechless and earned her several awards.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A. mundane",
+            "B. uninspired",
+            "C. remarkable",
+            "D. predictable",
+            "E. tepid"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The description of audiences being left speechless and the actress earning awards suggests her performance was exceptionally good. 'Remarkable' fits this positive impression, aligning with the outcomes described."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite the professor's strong reputation, his methods were viewed as _____ by his more innovative colleagues.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A. avant-garde",
+            "B. conventional",
+            "C. pioneering",
+            "D. visionary",
+            "E. radical"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast set by 'despite' and the characterization of colleagues as 'more innovative' suggests that the professor's methods were traditional or typical. 'Conventional' reflects that his methods were standard and not innovative."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The novel's protagonist is a _____ figure, struggling to conform to societal expectations while maintaining a sense of individuality.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A. rebellious",
+            "B. conformist",
+            "C. enigmatic",
+            "D. conventional",
+            "E. submissive"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "The dual struggle against conformity while trying to maintain individuality suggests a character who resists societal norms, making 'rebellious' the most appropriate choice."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the manager was initially impressed with Abigail's presentation, her _____ knowledge of the topic soon became apparent.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. extensive",
+            "B. superficial",
+            "C. thorough",
+            "D. limited",
+            "E. profound",
+            "F. rudimentary"
+          ],
+          "correct": [
+            "B",
+            "F"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence's context indicates that Abigail's knowledge was lacking, as it became apparent after initial impressions. 'Superficial' and 'rudimentary' both imply a lack of depth, making them suitable choices."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The researcher's journey through the dense jungle was _____ by frequent rainstorms, making the expedition much longer than anticipated.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. expedited",
+            "B. hindered",
+            "C. accelerated",
+            "D. hampered",
+            "E. facilitated",
+            "F. bolstered"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence conveys a sense of delay or difficulty, suggested by the effect of rainstorms. Both 'hindered' and 'hampered' mean to delay or obstruct, fitting the context of making the expedition longer."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The CEO's announcement was so _____ that it left employees uncertain about the future direction of the company.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. clear",
+            "B. ambiguous",
+            "C. confusing",
+            "D. illuminating",
+            "E. straightforward",
+            "F. perplexing"
+          ],
+          "correct": [
+            "C",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "In sentence equivalence, the two selected words should yield sentences with similar meanings. 'Confusing' and 'perplexing' are close synonyms and fit the negative clarity implied."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Greg's attempts to comply with the regulations were _____ by the complexity of the legal language.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. thwarted",
+            "B. aided",
+            "C. stymied",
+            "D. facilitated",
+            "E. aided",
+            "F. complicated"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Greg's attempts were obstructed by the complex language, suggesting 'thwarted' and 'stymied' as appropriate choices, both implying being blocked or impeded."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "While the political debate began cordially, it soon turned _____ as the participants became increasingly hostile.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. amiable",
+            "B. hostile",
+            "C. contentious",
+            "D. convivial",
+            "E. acrimonious",
+            "F. amicable"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "As the debate escalated to hostility, 'contentious' and 'acrimonious' both convey a combative, hostile tone."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 4 units.",
+          "question": "What is the perimeter of the rectangle?",
+          "options": [
+            "A. 14 units",
+            "B. 28 units",
+            "C. 40 units",
+            "D. 44 units",
+            "E. 100 units"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The perimeter of a rectangle is calculated as 2 times the sum of length and width. Here, Perimeter = 2 × (10 + 4) = 28 units."
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "stimulus": "If x^2 = 16, which of the following is a possible value of x?",
+          "question": "Select the correct answer(s).",
+          "options": [
+            "A. -16",
+            "B. -4",
+            "C. 0",
+            "D. 2",
+            "E. 4"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "x^2 = 16 implies x = ±4; therefore both -4 and 4 are possible, so options B and E are correct."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "In a sequence of numbers, each term after the first is obtained by adding 4 to the preceding one. If the first term is 7, what is the 6th term?",
+          "question": "Select the correct answer.",
+          "options": [
+            "A. 19",
+            "B. 23",
+            "C. 27",
+            "D. 31",
+            "E. 35"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Arithmetic sequence: T1 = 7 and each term increases by 4. T6 = 7 + 5×4 = 27, which is option C."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "Solve for y: 3y + 4 = 19.",
+          "question": "What is the value of y?",
+          "options": [
+            "A. 3",
+            "B. 5",
+            "C. 6",
+            "D. 7",
+            "E. 8"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Subtract 4 from both sides: 3y = 15; divide by 3: y = 5."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A car travels at a speed of 60 miles per hour. How far does it travel in 3 hours?",
+          "question": "Select the correct distance.",
+          "options": [
+            "A. 120 miles",
+            "B. 150 miles",
+            "C. 180 miles",
+            "D. 200 miles",
+            "E. 210 miles"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Distance = Speed × Time. Therefore, Distance = 60 miles/hour × 3 hours = 180 miles."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Select all numbers that are prime:",
+          "question": "Which of the following numbers are prime?",
+          "options": [
+            "A. 3",
+            "B. 4",
+            "C. 5",
+            "D. 6",
+            "E. 7"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Prime numbers only have divisors of 1 and themselves. Here, 3, 5, and 7 are prime."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Select all solutions for the inequality: 2x - 5 < 9.",
+          "question": "Which of the following values of x satisfy the inequality?",
+          "options": [
+            "A. 0",
+            "B. 3",
+            "C. 5",
+            "D. 7",
+            "E. 10"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Solving the inequality: 2x - 5 < 9 ➔ 2x < 14 ➔ x < 7. So, any number less than 7 is a solution. Options A (0), B (3), and C (5) satisfy this condition."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider the function f(x) = x^2 - 1. Select all integers x for which f(x) is divisible by 3.",
+          "question": "For which values of x is f(x) divisible by 3?",
+          "options": [
+            "A. -3",
+            "B. -1",
+            "C. 0",
+            "D. 1",
+            "E. 2"
+          ],
+          "correct": [
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "f(x) = x^2 - 1 is divisible by 3 when x ≡ ±1 (mod 3); among the given integers, −1, 1, and 2 make f(x) a multiple of 3."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "A spinner is divided into 5 equal sectors, numbered 1 through 5.",
+          "question": "Select all numbers that have a 1 in 5 chance of being landed on during a spin.",
+          "options": [
+            "A. 1",
+            "B. 2",
+            "C. 3",
+            "D. 4",
+            "E. 5"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Each number 1 through 5 has an equal 1 in 5 chance of being landed on, as the spinner is divided into 5 equal parts."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A rectangle is defined by the vertices (0,0), (0,3), (4,0), and (4,3).",
+          "question": "Select all points that lie inside or on the boundary of the rectangle.",
+          "options": [
+            "A. (0,0)",
+            "B. (2,2)",
+            "C. (4,3)",
+            "D. (5,1)",
+            "E. (3,0)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Points (0,0), (2,2), (4,3), and (3,0) lie inside or on the boundary (0 ≤ x ≤ 4, 0 ≤ y ≤ 3). Point (5,1) is outside because x > 4."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Let x be a positive number.",
+          "question": "Which is greater?",
+          "options": [
+            "A. Quantity A: 2x",
+            "B. Quantity B: x + 2",
+            "C. The two quantities are equal.",
+            "D. The relationship cannot be determined from the information given."
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Try x = 1 ⇒ 2x = 2 and x + 2 = 3 (B > A); try x = 3 ⇒ 2x = 6 and x + 2 = 5 (A > B). The relationship varies with x."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Consider a right triangle with legs of length 3 and 4.",
+          "question": "Which is greater?",
+          "options": [
+            "A. Quantity A: The length of the hypotenuse of the triangle",
+            "B. Quantity B: 5",
+            "C. The two quantities are equal.",
+            "D. The relationship cannot be determined from the information given."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Hypotenuse = √(3^2 + 4^2) = √25 = 5, so the quantities are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "A store sells apples at $2 each and bananas at $1.50 each.",
+          "question": "Which is greater?",
+          "options": [
+            "A. Quantity A: The total cost of 5 apples",
+            "B. Quantity B: The total cost of 7 bananas",
+            "C. The two quantities are equal.",
+            "D. The relationship cannot be determined from the information given."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Cost of 5 apples = $10; cost of 7 bananas = $10.50 → B > A."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Find the value of x if 3x - 4 = 11.",
+          "question": "Enter the value of x.",
+          "correct": 5,
+          "difficulty": "medium",
+          "explanation": "Add 4 to both sides: 3x = 15; divide by 3: x = 5."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Calculate the median of the following set of numbers: 12, 15, 11, 18, 14.",
+          "question": "Enter the median value.",
+          "correct": 14,
+          "difficulty": "medium",
+          "explanation": "Order the numbers: 11, 12, 14, 15, 18. The median is 14."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should place few, if any, restrictions on scientific research and development. Write a response that examines your views on this issue, considering the potential benefits and drawbacks of unrestricted scientific research and development."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "A recent survey found that more students prefer online classes to traditional on-campus classes. Based on this survey, the University of Smithtown plans to increase its offerings of online classes, believing it will boost enrollment. Write a response that evaluates the argument, considering assumptions, potential implications, and possible alternatives."
+        }
+      ]
+    }
+  }
+}

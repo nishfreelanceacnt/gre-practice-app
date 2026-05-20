@@ -1,0 +1,540 @@
+{
+  "exam": "GRE",
+  "version_id": "70675c78-802e-440f-8fda-12431331b025",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic",
+      "data interpretation",
+      "arithmetic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The growth of machine learning as a discipline is transforming various sectors by providing tools that can analyze data more efficiently. Prospects in medicine, finance, and marketing seem promising, as computational models can now predict trends and outcomes with increasing accuracy. However, ethical concerns such as data privacy and algorithmic bias need to be addressed to harness these benefits responsibly.",
+          "question": "What is the primary concern related to the growth of machine learning as mentioned in the passage?",
+          "options": [
+            "Insufficient accuracy compared with human experts",
+            "A lack of promising applications in major sectors",
+            "Ethical issues such as data privacy and algorithmic bias",
+            "Diminishing amounts of data to analyze"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage highlights ethical concerns, specifically data privacy and algorithmic bias, as primary issues that need addressing alongside the development and application of machine learning."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In an era where natural resources are becoming increasingly scarce, sustainable energy sources are vital. Solar and wind power, due to their renewable nature, are actively being promoted. However, the initial cost and infrastructure required can be prohibitive, slowing widespread adoption.",
+          "question": "What is the main challenge to adopting solar and wind power, according to the passage?",
+          "options": [
+            "Environmental harm caused by solar and wind power",
+            "High upfront costs and infrastructure requirements",
+            "Lack of public interest in renewable energy",
+            "Limited opportunities for idea sharing"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage points to high initial costs and required infrastructure as barriers to widespread adoption."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Though often disregarded, fungi play a crucial ecological role. They decompose dead organic material, returning essential nutrients to the soil, and form symbiotic relationships with most plant species, aiding in water and nutrient absorption.",
+          "question": "What ecological role do fungi primarily play, as mentioned in the passage?",
+          "options": [
+            "Decomposing organic matter and recycling nutrients",
+            "Producing oxygen through photosynthesis",
+            "Controlling insect populations by predation",
+            "Pollinating flowering plants"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Fungi are important for decomposing dead organic material, which helps recycle nutrients back into the soil."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The Renaissance was marked by a surge of artistic and scientific innovations. Figures such as Leonardo da Vinci exemplified this period, contributing advancements in both art and anatomy. However, this era was also characterized by intense political upheaval, which often overshadowed these cultural gains.",
+          "question": "According to the passage, what was one downside of the Renaissance?",
+          "options": [
+            "A decline in artistic quality",
+            "An absence of scientific advancement",
+            "Intense political upheaval that sometimes overshadowed cultural gains",
+            "Universal peace across Europe"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Despite cultural advancements, the Renaissance was also a period of political upheaval, which sometimes overshadowed its achievements in art and science."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The development of the internet has redefined communication. Information exchange is almost instantaneous, allowing for rapid dissemination of ideas. However, the challenge lies in verifying the credibility of online content, as misinformation spreads just as rapidly.",
+          "question": "What is the main issue with internet communication identified in the passage?",
+          "options": [
+            "Higher costs of communication",
+            "Limited speed of information exchange",
+            "Reduced opportunities for idea sharing",
+            "Difficulty verifying credibility due to the rapid spread of misinformation"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage indicates that while the internet allows rapid communication, a significant issue is the spread of misinformation alongside credible content."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the teacher was (i) _______, the students found her lectures to be captivating due to her insightful commentary on modern art.",
+          "question": "Select one entry for the blank.",
+          "options": [
+            "loquacious",
+            "reticent",
+            "monotonous",
+            "enigmatic",
+            "animated"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'reticent' fits best as it contrasts with the idea that students found the lectures captivating. Reticent means reserved or not prone to talking, enhancing the interest in her insightful lectures."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The lawmaker's proposal, though __________, managed to gain support because it addressed a long-standing issue that resonated with many citizens.",
+          "question": "Select one entry for the blank.",
+          "options": [
+            "unpopular",
+            "innovative",
+            "visionary",
+            "contentious",
+            "predictable"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests a paradox where a controversial (contentious) proposal gained support because it addressed important issues, indicating that 'contentious' is the appropriate choice."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite the committee's __________ debate, no consensus was reached on the policy, highlighting the differing priorities of its members.",
+          "question": "Select one entry for the blank.",
+          "options": [
+            "exhaustive",
+            "amicable",
+            "cursory",
+            "fractious",
+            "harmonious"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "The clue 'no consensus was reached' suggests division or conflict. 'Fractious,' meaning tending to be troublesome or divisive, fits this context best."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The professor's explanation was so _______, many students found it obfuscating rather than enlightening.",
+          "question": "Select one entry for the blank.",
+          "options": [
+            "eloquent",
+            "convoluted",
+            "clear",
+            "concise",
+            "simplistic"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence contrasts obfuscating with enlightening, suggesting that the explanation was confusing. 'Convoluted,' meaning complex and difficult to follow, fits appropriately."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Though the novel was greeted with __________ reviews, its popularity among readers suggests a deeper resonance with contemporary issues.",
+          "question": "Select one entry for the blank.",
+          "options": [
+            "scathing",
+            "rave",
+            "moderate",
+            "negligible",
+            "laudatory"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast between 'scathing reviews' and 'popularity among readers' suggests that critics may have been harsh, while the book still resonated with the public."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The ancient manuscript was so __________ that it took scholars years of dedicated work to decipher even a few pages.",
+          "question": "Select two words that complete the sentence and are equivalent in meaning.",
+          "options": [
+            "illuminated",
+            "pristine",
+            "deteriorated",
+            "obscure",
+            "readable"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'deteriorated' and 'obscure' convey that the manuscript was in poor or unclear condition, matching the context that scholars found it challenging to decipher."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Although initially viewed as a _______, the new software system soon proved indispensable to the company's operations.",
+          "question": "Select two words that complete the sentence and are equivalent in meaning.",
+          "options": [
+            "boon",
+            "menace",
+            "novelty",
+            "illusion",
+            "fad"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'novelty' and 'fad' suggest something new or trendy, indicating that initially, the software seemed like a temporary craze."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Her approach to management was so _______, employees often expressed their concerns without fear of retribution.",
+          "question": "Select two words that complete the sentence and are equivalent in meaning.",
+          "options": [
+            "draconian",
+            "lenient",
+            "autocratic",
+            "permissive",
+            "restrictive"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'lenient' and 'permissive' fit the idea of a management style that allows for open expression without fear, suggesting a more relaxed approach."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The commitment to public service can often appear __________, given the considerable personal sacrifices required.",
+          "question": "Select two words that complete the sentence and are equivalent in meaning.",
+          "options": [
+            "arduous",
+            "glamorous",
+            "noble",
+            "onerous",
+            "critical"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'arduous' and 'onerous' suggest something demanding or burdensome, fitting the context of considerable personal sacrifices."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's theory was initially regarded as __________, but later experiments provided robust evidence supporting its predictions.",
+          "question": "Select two words that complete the sentence and are equivalent in meaning.",
+          "options": [
+            "groundbreaking",
+            "implausible",
+            "uncontroversial",
+            "speculative",
+            "banal"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'implausible' and 'speculative' suggest that the theory was not initially credible or accepted, which aligns with the sentence context where later evidence supported it."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 cm and a width of 4 cm.",
+          "question": "What is the perimeter of the rectangle?",
+          "options": [
+            "14 cm",
+            "20 cm",
+            "28 cm",
+            "40 cm",
+            "50 cm"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The perimeter of a rectangle is calculated as 2(length + width). Thus, for this rectangle: 2(10 + 4) = 2(14) = 28 cm."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "If a train travels at a constant speed of 60 miles per hour, how many miles does it travel in 3.5 hours?",
+          "options": [
+            "180 miles",
+            "200 miles",
+            "210 miles",
+            "220 miles",
+            "240 miles"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Distance = Speed × Time. Therefore, the distance = 60 miles/hour × 3.5 hours = 210 miles."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A box contains 8 red balls and 12 blue balls.",
+          "question": "If one ball is selected at random from the box, what is the probability that it is blue?",
+          "options": [
+            "1/5",
+            "3/10",
+            "2/5",
+            "3/5",
+            "4/5"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Total number of balls = 8 red + 12 blue = 20. The probability of selecting a blue ball = number of blue balls / total balls = 12/20 = 3/5."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "",
+          "question": "The average (arithmetic mean) of four numbers is 7. If three of the numbers are 5, 7, and 10, what is the fourth number?",
+          "options": [
+            "4",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let x be the fourth number. (5 + 7 + 10 + x)/4 = 7 => 22 + x = 28 => x = 6. The correct option is B."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The equation of a line is given as 3x + 4y = 12.",
+          "question": "What is the y-intercept of this line?",
+          "options": [
+            "3",
+            "4",
+            "6",
+            "-3",
+            "-4"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "To find the y-intercept, set x = 0 in the equation 3x + 4y = 12. Then 4y = 12, so y = 12/4 = 3."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the following expressions: (i) x^2 - 1, (ii) x^2 + x, (iii) x(x + 1), (iv) x^2 - x.",
+          "question": "Which expressions are equivalent to each other for all values of x?",
+          "options": [
+            "(i) and (ii)",
+            "(ii) and (iii)",
+            "(ii) and (iv)",
+            "(iii) and (iv)",
+            "(i) and (iii)"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "Only (ii) and (iii) are equivalent for all x; (iv) = x(x-1) and is not equivalent to any other listed expression."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "If a number is divisible by both 6 and 8, which of the following must also divide that number?",
+          "options": [
+            "12",
+            "24",
+            "36",
+            "48",
+            "72"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The least common multiple (LCM) of 6 and 8 is 24. Any number divisible by both is thus divisible by 24. It will also be divisible by any divisor of 24, meaning 12 is also a factor."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following sets of integers are factors of 96?",
+          "options": [
+            "{2, 3, 4}",
+            "{3, 6, 8}",
+            "{4, 8, 12}",
+            "{2, 4, 5}",
+            "{1, 3, 32}"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "96 = 2^5 * 3. Valid sets from options are: A (2, 3 are factors, and 4 = 2^2 is a factor), B (3, 6 = 2×3, 8 = 2^3), C (4, 8 with 12 = 2^2×3), E (factors are present with 32 = 2^5). D is incorrect because 5 is not a factor of 96."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "",
+          "question": "When simplified, which of the following expressions have a value of 9?",
+          "options": [
+            "3^2",
+            "81/9",
+            "√81",
+            "(3^2) + 3",
+            "√(3^4)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "3^2 = 9, √81 = 9, and 81/9 = 9 are all correct. √(3^4) = √81 = 9. However, (3^2) + 3 = 9 + 3 = 12, so it's not correct."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Consider the different polygons with given side lengths.",
+          "question": "Which of the following could be the side lengths of a triangle?",
+          "options": [
+            "2, 5, 7",
+            "3, 4, 5",
+            "6, 8, 15",
+            "5, 8, 12",
+            "7, 24, 25"
+          ],
+          "correct": [
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "B: 3+4>5, 4+5>3, 5+3>4; D: 5+8>12, 8+12>5, 12+5>8; E: 7+24>25, 24+25>7, 25+7>24."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 2x + 3, where x = 4\nQuantity B: 11",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "For x = 4, Quantity A = 2(4) + 3 = 8 + 3 = 11, which is equal to Quantity B. Thus, the two quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Triangles PQR and XYZ are similar.",
+          "question": "Quantity A: The length of side PQ\nQuantity B: The length of side XY",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Without specific length ratios or measurements, one cannot determine the exact relationship just from the similarity. Therefore, the relationship cannot be determined from the given information."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "A classroom has twice as many boys as girls. If there are 18 boys, how many girls are there?",
+          "question": "Enter a number.",
+          "correct": 9,
+          "difficulty": "easy",
+          "explanation": "Let the number of girls be G. Since there are twice as many boys, 2G = 18. Solving for G, we get G = 9."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "Evaluate 3/4 + 5/12.",
+          "correct": 1.1666666666666667,
+          "difficulty": "medium",
+          "explanation": "3/4 + 5/12 = 9/12 + 5/12 = 14/12 = 7/6."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "The total revenue from selling products priced at $15 each was $720.",
+          "question": "How many products were sold?",
+          "correct": 48,
+          "difficulty": "easy",
+          "explanation": "The number of products sold is found by dividing the total revenue by the price per product: 720 / 15 = 48."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In modern society, the implementation of technology in education has transformed the way students learn and engage with information. Discuss the impacts of technology on education, emphasizing both the positive and negative aspects."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "A letter to the editor: Recent reports have indicated a rise in the use of electric scooters in urban environments. While supporters argue that these scooters provide an efficient mode of transport with environmental benefits, critics claim that they have led to increased accidents and clutter in public spaces. Evaluate the argument and propose what factors should be considered in determining the role of electric scooters in transportation."
+        }
+      ]
+    }
+  }
+}

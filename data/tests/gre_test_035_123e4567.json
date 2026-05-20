@@ -1,0 +1,538 @@
+{
+  "exam": "GRE",
+  "version_id": "45238387-0b27-46d4-a1e0-74224c2c2a8b",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "arithmetic",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In a recent study on consumer behavior, it was discovered that individuals are more likely to purchase a product if it is placed at eye level rather than on a higher or lower shelf. This suggests that the strategic placement of products on shelves can significantly influence consumer purchasing decisions.",
+          "question": "What does the passage primarily suggest about consumer behavior?",
+          "options": [
+            "A. Consumers are influenced by visual perception.",
+            "B. Consumers make purchases randomly.",
+            "C. Shelf position has no impact on purchasing.",
+            "D. High-quality products are always placed on higher shelves."
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage discusses how placing a product at eye level influences purchasing decisions, indicating an influence of visual perception. Other options are not supported by the passage."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The rapid advancement of technology over the past decades has brought significant changes to several industries, including healthcare, finance, and education. These changes have improved efficiency but have also introduced new ethical challenges.",
+          "question": "According to the passage, what is one consequence of technological advancement?",
+          "options": [
+            "A. A decrease in employment rates.",
+            "B. The improvement of industry efficiency.",
+            "C. The reduction of ethical challenges.",
+            "D. A decline in technological research."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that technological advancements have improved efficiency, making option B the correct answer. Other options are not mentioned in the passage."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Recent archaeological finds suggest that early human societies placed significant importance on communal living and shared resources as a means to enhance their survival. Such structures allowed them to be better prepared for adversities like food scarcity and predation.",
+          "question": "What can be inferred about early human societies based on the passage?",
+          "options": [
+            "A. They were primarily nomadic.",
+            "B. They preferred solitary living.",
+            "C. They valued individual ownership of resources.",
+            "D. They relied on communal living for survival."
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage highlights the significance of communal living and shared resources, implying that these were critical for survival. Other options contradict the information provided."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Recent climate models indicate a significant rise in global temperatures over the next century. As a result, there is an increased urgency among scientists to develop adaptive strategies for potential changes in local and global ecosystems.",
+          "question": "What is the main concern expressed in the passage?",
+          "options": [
+            "A. The ineffectiveness of climate models.",
+            "B. The potential impact of temperature rise.",
+            "C. The reduction of ecosystem diversity.",
+            "D. The need for more global warming research."
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "The passage emphasizes the rising temperatures and the need to develop strategies, indicating concern about the potential impacts, making option B correct. Other options don't capture the main concern."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "In her lecture, Dr. Emily Tran presented data showing a direct correlation between regular physical activity and improved mental health outcomes. Her findings align with numerous studies which demonstrate that exercise can reduce symptoms of depression and anxiety.",
+          "question": "What conclusion can be drawn from Dr. Tran's lecture?",
+          "options": [
+            "A. Exercise has no effect on mental health.",
+            "B. Physical activity negatively impacts mental health.",
+            "C. There is a beneficial relationship between exercise and mental health.",
+            "D. Mental health issues cause an increase in physical activity."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Dr. Tran's data supports the concept that exercise improves mental health, suggesting a beneficial relationship. The passage's content does not support the other options."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Renowned for her (i) ______, the scientist remained unwilling to (ii) ______ any definitive conclusions until all the data had been thoroughly examined.",
+          "question": "",
+          "options": [
+            "A. arrogance",
+            "B. impatience",
+            "C. meticulousness",
+            "D. ignore",
+            "E. withhold",
+            "F. affirm"
+          ],
+          "correct": [
+            "C",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "The scientist's unwillingness to draw conclusions early suggests careful attention to detail, hence 'meticulousness.' She did not want to affirm conclusions early, hence 'affirm.'"
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite the scientist's original skepticism, the theory gained traction and ultimately achieved widespread (i) ______ in the scientific community.",
+          "question": "",
+          "options": [
+            "A. recognition",
+            "B. obscurity",
+            "C. derision",
+            "D. notoriety",
+            "E. acceptance",
+            "F. neglect"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The phrase 'gained traction and ultimately achieved' implies that the theory gained 'recognition.' Other options, like 'obscurity' or 'derision', indicate negative attention which is incompatible with the context."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The novel's plot is not only intriguing but also (i) ______; with every chapter, it challenges readers to rethink their views on morality.",
+          "question": "",
+          "options": [
+            "A. predictable",
+            "B. commonplace",
+            "C. provocative",
+            "D. tedious",
+            "E. controversial",
+            "F. dull"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Since the plot challenges readers to rethink views on morality, it suggests the novel is 'provocative.' Options like 'predictable' or 'dull' do not fit the context of challenging views."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "His arguments, far from being (i) ______, were so (ii) ______ that they seemed to define the issue entirely, leaving his opponents with no room for rebuttal.",
+          "question": "",
+          "options": [
+            "A. incisive",
+            "B. cogent",
+            "C. obscure",
+            "D. ambiguous",
+            "E. compelling",
+            "F. ineffective"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The arguments left opponents with no rebuttal space, suggesting they were 'compelling.' Contrarily, if they were not 'incisive,' they were likely 'obscure.'"
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "While the new policy was implemented with good intentions, its (i) ______ nature led to considerable confusion and inconsistent outcomes within the organization.",
+          "question": "",
+          "options": [
+            "A. comprehensive",
+            "B. nebulous",
+            "C. transparent",
+            "D. clear",
+            "E. ambiguous",
+            "F. structured"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The confusion described suggests that the nature of the policy was unclear or 'nebulous.' Options like 'comprehensive' and 'transparent' do not create confusion."
+        },
+        {
+          "id": "v11",
+          "type": "single",
+          "stimulus": "Despite the teacher's reputation for being quite (i) ______, students often found her classes surprisingly engaging and fun.",
+          "question": "",
+          "options": [
+            "A. strict",
+            "B. lenient",
+            "C. dogmatic",
+            "D. inflexible",
+            "E. lively",
+            "F. approachable"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Convert to single-blank item; the best completion is 'strict' (A). The two-letter claimed_correct and the 'two blanks' assumption are incorrect for this stimulus."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Her attempts to remain (i) ______ in the office dispute were unsuccessful; she eventually had to take a stand.",
+          "question": "",
+          "options": [
+            "A. impartial",
+            "B. engaged",
+            "C. indifferent",
+            "D. passive",
+            "E. hostile",
+            "F. neutral"
+          ],
+          "correct": [
+            "A",
+            "F"
+          ],
+          "difficulty": "easy",
+          "explanation": "Attempting to stay out of a dispute suggests aiming for neutrality. Hence, 'impartial' and 'neutral' fit. Options like 'engaged' or 'hostile' do not fit with avoiding involvement."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The artist's latest work is a (i) ______ piece that shuns conventional aesthetics yet captivates audiences with its raw energy.",
+          "question": "",
+          "options": [
+            "A. conventional",
+            "B. radical",
+            "C. avant-garde",
+            "D. mundane",
+            "E. progressive",
+            "F. traditional"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The description of shunning convention suggests the work is non-traditional, hence 'radical' and 'avant-garde.' Options like 'conventional' or 'traditional' imply opposite meanings."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Although he was a talented musician, his (i) ______ personality often overshadowed his artistry.",
+          "question": "",
+          "options": [
+            "A. charismatic",
+            "B. reticent",
+            "C. boorish",
+            "D. charming",
+            "E. abrasive",
+            "F. amiable"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "An overshadowing personality in this context suggests a negative trait. Thus, 'boorish' and 'abrasive' fit. Positive traits like 'charismatic' or 'amiable' contradict the overshadowing nature."
+        },
+        {
+          "id": "v15",
+          "type": "single",
+          "stimulus": "The scientist was known for his (i) ______ approach to research, never accepting conclusions without substantial evidence.",
+          "question": "",
+          "options": [
+            "A. scrupulous",
+            "B. hasty",
+            "C. conscientious",
+            "D. reckless",
+            "E. exacting",
+            "F. careless"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Change to a single-answer item with one correct option. 'scrupulous' fits the single blank; the original claim of two correct options is not applicable for a 'single' type."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "",
+          "question": "If 5x - 3 = 2, what is the value of x?",
+          "options": [
+            "A. 1",
+            "B. 1.2",
+            "C. 1.4",
+            "D. 1.6",
+            "E. 1.8"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "5x - 3 = 2; add 3 to both sides to get 5x = 5; divide by 5 to obtain x = 1."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "The radius of a circle is 3 units.",
+          "question": "What is the circumference of the circle?",
+          "options": [
+            "A. 6π",
+            "B. 9π",
+            "C. 12π",
+            "D. 18π",
+            "E. 27π"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Circumference = 2πr. Here, r = 3, so Circumference = 2π(3) = 6π."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "Consider the set S = {2, 3, 5, 7, 11}.",
+          "question": "Which of the following numbers is a factor of every element in S?",
+          "options": [
+            "A. 1",
+            "B. 2",
+            "C. 3",
+            "D. 5",
+            "E. 7"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The number 1 is a factor of all integers, hence it is the only common factor for all elements in S."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "A group of friends go to a restaurant and order three appetizers, two main courses, and one dessert.",
+          "question": "Which of the following statements about their order are true? Select all that apply.",
+          "options": [
+            "A. 3 appetizers and 3 main courses",
+            "B. 2 main courses and 1 dessert",
+            "C. 1 appetizer and 2 desserts",
+            "D. 2 appetizers and 1 side dish",
+            "E. 3 appetizers and 1 dessert"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Given the order includes exactly 3 appetizers, 2 mains, and 1 dessert, the statements “2 main courses and 1 dessert” (B) and “3 appetizers and 1 dessert” (E) are true; the others are not."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "Which of the following numbers is closest to the value of √30?",
+          "options": [
+            "A. 4.8",
+            "B. 5.3",
+            "C. 5.5",
+            "D. 5.6",
+            "E. 5.7"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "√30 ≈ 5.477. Among the options, 5.5 is the closest approximation."
+        },
+        {
+          "id": "q6",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The area of a triangle with base 4 and height 3.\n\nQuantity B: 6",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Area = 1/2 * base * height = 1/2 * 4 * 3 = 6. Thus, both quantities are equal."
+        },
+        {
+          "id": "q7",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 3 raised to the 4th power.\n\nQuantity B: 4 raised to the 3rd power.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "3^4 = 81 and 4^3 = 64. Thus, Quantity A is greater."
+        },
+        {
+          "id": "q8",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "Find the sum of the first five positive integers.",
+          "correct": 15,
+          "difficulty": "easy",
+          "explanation": "The first five positive integers are 1, 2, 3, 4, and 5.\nTheir sum is 1 + 2 + 3 + 4 + 5 = 15."
+        },
+        {
+          "id": "q9",
+          "type": "single",
+          "stimulus": "A box contains 4 red, 5 blue, and 6 green marbles. Two marbles are drawn at random.",
+          "question": "What is the probability that both marbles are green?",
+          "options": [
+            "A. \\(\\frac{1}{2}\\)",
+            "B. \\(\\frac{1}{7}\\)",
+            "C. \\(\\frac{1}{5}\\)",
+            "D. \\(\\frac{1}{6}\\)",
+            "E. \\(\\frac{1}{3}\\)"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Number of green pairs / total pairs = C(6,2)/C(15,2) = 15/105 = 1/7."
+        },
+        {
+          "id": "q10",
+          "type": "single",
+          "stimulus": "",
+          "question": "If a car travels 60 miles in 2 hours, what is its average speed in miles per hour?",
+          "options": [
+            "A. 25",
+            "B. 30",
+            "C. 35",
+            "D. 40",
+            "E. 45"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Average speed = Total distance / Total time = 60 miles / 2 hours = 30 miles per hour."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The sum of the angles of a triangle\n\nQuantity B: 180 degrees",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "By definition, the sum of angles in a triangle is always 180 degrees."
+        },
+        {
+          "id": "q12",
+          "type": "numeric",
+          "stimulus": "The price of a shirt was reduced by 20% in a sale.",
+          "question": "If the original price was $50, what is the sale price?",
+          "correct": 40,
+          "difficulty": "easy",
+          "explanation": "The discount is 20% of $50 = $10. Therefore, the sale price is $50 - $10 = $40."
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "stimulus": "A school has 10 male teachers and 5 female teachers.",
+          "question": "In how many ways can a committee of 3 teachers be formed if it must include 2 male teachers?",
+          "options": [
+            "A. 60",
+            "B. 75",
+            "C. 100",
+            "D. 120",
+            "E. 225"
+          ],
+          "correct": "E",
+          "difficulty": "hard",
+          "explanation": "Choose 2 of the 10 males and 1 of the 5 females: C(10,2) × C(5,1) = 45 × 5 = 225."
+        },
+        {
+          "id": "q14",
+          "type": "multi",
+          "stimulus": "A bookstore offers 5 different magazines and 7 different newspapers.",
+          "question": "How many combinations are possible if you purchase 3 magazines and 2 newspapers?",
+          "options": [
+            "A. 140",
+            "B. 210",
+            "C. 350",
+            "D. 420",
+            "E. 560"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Choose 3 magazines from 5: C(5,3) = 10.\nChoose 2 newspapers from 7: C(7,2) = 21.\nTotal combinations = 10 × 21 = 210."
+        },
+        {
+          "id": "q15",
+          "type": "single",
+          "stimulus": "",
+          "question": "The average of four consecutive numbers is 27. What is the smallest of these numbers?",
+          "options": [
+            "A. 24",
+            "B. 25",
+            "C. 26",
+            "D. 27",
+            "E. 28"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let the numbers be x, x+1, x+2, x+3. Their average is 27.\n4x + 6 = 108, therefore x = 26."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people believe that in today’s modern world, the only measure of success is the amount of wealth one accumulates. Do you agree or disagree with this statement? Develop your position with reasons and/or specific examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memorandum from the manager of KNOW radio station: 'Our recent listener survey indicated that over 90% of the respondents prefer classical music. Classical music makes up less than 30% of our playlist, so we should increase the amount of classical music we play to attract more listeners.' Discuss how well reasoned you find this argument. Consider what questions would need to be answered to determine whether the argument is sound."
+        }
+      ]
+    }
+  }
+}

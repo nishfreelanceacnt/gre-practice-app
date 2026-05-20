@@ -1,0 +1,548 @@
+{
+  "exam": "GRE",
+  "version_id": "49aa909f-7249-4f1f-bf54-399fac966ded",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "reading",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The discovery of penicillin marked a significant breakthrough in medical science. Discovered by Alexander Fleming in 1928, this antibiotic was not widely used until the 1940s when it was mass-produced for use in World War II. Penicillin's ability to effectively combat bacterial infections changed the course of medicine, leading to the development of many other antibiotics.",
+          "question": "What was the main impact of penicillin on medicine?",
+          "options": [
+            "A. It led to the eradication of all diseases.",
+            "B. It was immediately used after its discovery in 1928.",
+            "C. It marked a significant advancement in treating bacterial infections.",
+            "D. It was used primarily in the late 1900s."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that penicillin 'changed the course of medicine, leading to the development of many other antibiotics,' indicating its significant impact on treating bacterial infections."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The ancient Greeks are often credited with inventing drama, including both tragedy and comedy. These dramatic forms were not merely for entertainment but also served as a means of exploring human nature and providing commentary on societal norms. Tragedies often depicted the downfall of noble figures, emphasizing moral lessons, while comedies were light-hearted and satirical.",
+          "question": "According to the passage, what was unique about Greek dramas?",
+          "options": [
+            "A. They were exclusively tragedies.",
+            "B. They served only as entertainment.",
+            "C. They explored human nature and societal norms.",
+            "D. They did not influence modern drama."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states that Greek dramas 'served as a means of exploring human nature and providing commentary on societal norms,' highlighting what was unique about them."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Climate change poses a significant risk to biodiversity. Rising temperatures and shifting precipitation patterns alter habitats, making them unsuitable for many species. As a result, some species are forced to migrate, adapt, or face extinction. Conservation efforts aim to mitigate these effects by preserving critical habitats and reducing carbon emissions.",
+          "question": "What is one effect of climate change on species according to the passage?",
+          "options": [
+            "A. Species have began to thrive due to warmer weather.",
+            "B. Animal populations are stabilizing.",
+            "C. Some species are forced to migrate or face extinction.",
+            "D. Species are adapting without any external help."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage specifically mentions that 'some species are forced to migrate, adapt, or face extinction' as a result of climate change."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The practice of mindfulness meditation has been shown to reduce stress, improve emotional health, and enhance overall well-being. Mindfulness involves maintaining a moment-by-moment awareness of thoughts, feelings, bodily sensations, and surrounding environment, typically through a gentle and nurturing lens.",
+          "question": "Which of the following is NOT a benefit of mindfulness mentioned in the passage?",
+          "options": [
+            "A. Enhancing overall well-being",
+            "B. Improving emotional health",
+            "C. Increasing moment-by-moment awareness",
+            "D. Reducing stress"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage describes increasing 'moment-by-moment awareness' as a characteristic of mindfulness meditation, not a benefit. The benefits mentioned are reducing stress, improving emotional health, and enhancing overall well-being."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The invention of the printing press in the 15th century by Johannes Gutenberg was revolutionary. It greatly increased the dissemination of literature and information, allowing for the rapid spread of new ideas. This innovation played a central role in the Protestant Reformation and the Scientific Revolution by making books more accessible to the public.",
+          "question": "How did the invention of the printing press affect society according to the passage?",
+          "options": [
+            "A. It limited access to literature.",
+            "B. It hindered the spread of new ideas.",
+            "C. It facilitated the Protestant Reformation and the Scientific Revolution.",
+            "D. It was less significant than oral tradition."
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The passage states that the printing press allowed for 'the rapid spread of new ideas,' playing a central role in 'the Protestant Reformation and the Scientific Revolution,' showing its societal impact."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite initially appearing ________, the theory was eventually accepted as groundbreaking science.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. obsolete",
+            "B. plausible",
+            "C. dubious",
+            "D. anticipated",
+            "E. sophisticated"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'dubious' fits best as it means doubtful, which contrasts nicely with the eventual acceptance as groundbreaking science."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The scientist's reputation was ________ by the evidence that later proved her theory correct, after initially being dismissed.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. tarnished",
+            "B. vindicated",
+            "C. impaired",
+            "D. bolstered",
+            "E. eroded"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Vindicated' means justified or confirmed, which logically fits with the evidence proving her theory correct."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "With a keen sense of justice and a compassion for others, she approached the task with a ________ mindset.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. belligerent",
+            "B. prejudiced",
+            "C. benevolent",
+            "D. ambivalent",
+            "E. skeptical"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The traits 'justice' and 'compassion' suggest a positive outlook, making 'benevolent,' meaning kind-hearted, the appropriate choice."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Although the technology appears _______, many experts believe it is only a temporary solution to a complex problem.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. outdated",
+            "B. promising",
+            "C. vulnerable",
+            "D. impractical",
+            "E. obsolete"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Promising' indicates initial success, aligning with it being seen as only a temporary solution despite appearances."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Her approach was considered ________ by critics who preferred more conventional methods of addressing the issue.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. innovative",
+            "B. outdated",
+            "C. derivative",
+            "D. painstaking",
+            "E. meticulous"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "The critics' preference for 'more conventional methods' suggests that 'innovative,' meaning introducing new ideas, is the correct choice."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The ancient ruins were a(n) ________ testament to the grandeur of a bygone era, an incomplete but evocative reminder of history.",
+          "question": "Select two words that best complete this sentence.",
+          "options": [
+            "A. enduring",
+            "B. ephemeral",
+            "C. fleeting",
+            "D. lasting",
+            "E. transient"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'enduring' and 'lasting' fit the context of something that continues through time, aligning with 'testament' and 'evocative reminder of history.'"
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's lectures were so ________ that even those who were initially drowsy found themselves awestruck by the end.",
+          "question": "Select two words that best complete this sentence.",
+          "options": [
+            "A. tedious",
+            "B. captivating",
+            "C. informative",
+            "D. enthralling",
+            "E. monotonous"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Captivating' and 'enthralling' mean deeply engaging, which matches with 'awestruck,' indicating the listeners' captivated state."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Though the solution seemed ________ at first, it managed to effectively address the problem in unexpected ways.",
+          "question": "Select two words that best complete this sentence.",
+          "options": [
+            "A. implausible",
+            "B. unconventional",
+            "C. predictable",
+            "D. innovative",
+            "E. unoriginal"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'implausible' and 'unconventional' indicate initial skepticism towards the solution, consistent with it being unexpected yet effective."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her argument was made more ________ by the inclusion of recent data, lending credibility to her claims.",
+          "question": "Select two words that best complete this sentence.",
+          "options": [
+            "A. convincing",
+            "B. ambiguous",
+            "C. persuasive",
+            "D. misleading",
+            "E. unclear"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Convincing' and 'persuasive' both suggest that the argument was strengthened by recent data, adding 'credibility.'"
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Even in the face of adversity, the team remained ________, refusing to abandon their mission.",
+          "question": "Select two words that best complete this sentence.",
+          "options": [
+            "A. resolute",
+            "B. steadfast",
+            "C. wavering",
+            "D. hesitant",
+            "E. faltering"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Resolute' and 'steadfast' both denote firm determination and persistence, aligning with 'refusing to abandon their mission.'"
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x + y = 12 and y - x = 4, what is the value of y?",
+          "question": "Solve for y.",
+          "options": [
+            "A. 4",
+            "B. 5",
+            "C. 6",
+            "D. 8",
+            "E. 10"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "From the equations, x + y = 12 and y - x = 4, we can add them to eliminate x: 2y = 16, so y = 8."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A committee of 5 people is to be formed from a group of 8 people. How many different committees can be formed?",
+          "question": "Calculate the number of committees possible.",
+          "options": [
+            "A. 56",
+            "B. 48",
+            "C. 70",
+            "D. 28",
+            "E. 40"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The number of combinations of 8 people taken 5 at a time is calculated using C(8,5) = 8!/(5!(8-5)!) = 56."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A rectangular garden has a length of 10 meters and a width of 6 meters. What is the perimeter of the garden?",
+          "question": "Find the perimeter.",
+          "options": [
+            "A. 26 meters",
+            "B. 30 meters",
+            "C. 32 meters",
+            "D. 34 meters",
+            "E. 40 meters"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Perimeter of a rectangle is 2(l + w). Thus, 2(10 + 6) = 32 meters."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "The function f(x) = 2x² - 4x + 1 has its minimum value at x = a. What is the value of a?",
+          "question": "Solve for a.",
+          "options": [
+            "A. 1",
+            "B. 2",
+            "C. -1",
+            "D. -2",
+            "E. 0"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "For a quadratic function ax² + bx + c, the minimum or maximum occurs at x = -b/2a. Here, a = 2 and b = -4, so x = -(-4)/(2·2) = 1."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "A box contains 3 red, 5 green, and 7 blue disks. Two disks are drawn at random without replacement. What is the probability that both are red?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 1/15",
+            "B. 1/35",
+            "C. 2/91",
+            "D. 1/14",
+            "E. 1/13"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "Total disks = 15. P(both red) = (3/15) × (2/14) = 6/210 = 1/35. Thus option B."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "In a sequence, each term after the first is 3 more than twice the previous term. If the first term is 2, which of the following could be a term in the sequence?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 5",
+            "B. 7",
+            "C. 11",
+            "D. 8",
+            "E. 20"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Recurrence a1 = 2; a_{n+1} = 2·a_n + 3. Sequence: 2, 7, 17, 37, 77, ...; among options, only 7 (B) is a term."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "On a certain road, the speed limit is 60 mph. A car travels at a constant speed and covers the 180-mile distance in less than 3 hours. Which of the following speeds could the car have traveled at?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 55 mph",
+            "B. 60 mph",
+            "C. 61 mph",
+            "D. 62 mph",
+            "E. 65 mph"
+          ],
+          "correct": [
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "To cover 180 miles in less than 3 hours, the car must travel faster than 60 mph. Thus, possible speeds are: 61, 62, 65."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A jar contains 100 marbles: 60 are red, 30 are blue, and 10 are green. If 10 marbles are removed at random, which of the following could be the number of red marbles removed?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 5",
+            "B. 6",
+            "C. 7",
+            "D. 8",
+            "E. 9"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Any number of red marbles from 0 to 10 could be removed; thus 5, 6, 7, 8, and 9 are all possible."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Consider the functions f(x) = x^2 + 2x + 1 and g(x) = x^2 - 3x + 2.",
+          "question": "For which values of x are f(x) and g(x) equal?",
+          "options": [
+            "A. x = 1",
+            "B. x = -1",
+            "C. x = 2",
+            "D. x = 1/5",
+            "E. x = -2"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Set f(x) = g(x): x^2 + 2x + 1 = x^2 - 3x + 2 ⇒ 5x = 1 ⇒ x = 1/5. Hence option D."
+        },
+        {
+          "id": "q10",
+          "type": "single",
+          "stimulus": "A class of 30 students has an average score of 75. Then, 5 new students join the class, and the average score becomes 78. What could be the average of the new students?",
+          "question": "What is the average score of the 5 new students?",
+          "options": [
+            "A. 90",
+            "B. 92",
+            "C. 95",
+            "D. 96",
+            "E. 100"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Original total = 30 × 75 = 2250. After adding 5 students with average x, new total = 35 × 78 = 2730. So 5x = 480 ⇒ x = 96. Therefore, D."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: √16\nQuantity B: 4",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Quantity A = √16 = 4. Quantity B = 4. Therefore, both quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 8^2 - 6^2\nQuantity B: 20",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Quantity A: 8^2 - 6^2 = 64 - 36 = 28. Quantity B: 20. Therefore, Quantity A is greater."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: Average of 5, 7, 9, 11, 13\nQuantity B: 9",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The average is (5+7+9+11+13)/5 = 45/5 = 9, so the quantities are equal."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: (3/4)^2\nQuantity B: 1/2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Quantity A = (3/4)^2 = 9/16 = 0.5625, which is greater than Quantity B = 1/2 = 0.5."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "If 5x + 3 = 28, what is the value of x?",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "Subtract 3 from both sides to get 5x = 25, then divide by 5 to find x = 5."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In an increasingly interconnected world, one's success is more impacted by social networks and personal relationships than by individual merit. Discuss the extent to which you agree or disagree with the statement. Include examples from history, current events, or personal experience to support your stance."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the marketing director of Aurora Company: \"In order to increase sales and overall customer satisfaction, we should consider extending our store hours. Our competitors who have longer hours have reported a 20% increase in sales. Therefore, by adopting similar hours, we can expect to gain similar results.\" Discuss how well-reasoned you find this argument. In your essay, examine the assumptions behind the argument and suggest what additional evidence might strengthen or challenge it."
+        }
+      ]
+    }
+  }
+}

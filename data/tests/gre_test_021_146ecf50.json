@@ -1,0 +1,508 @@
+{
+  "exam": "GRE",
+  "version_id": "e7459a42-0222-4bb1-9a6c-3a3013b96d98",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "text_completion",
+      "sentence_equivalence"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Despite widespread recognition of the need for better water management policies, the current approach remains fragmented and inefficient. Efforts to enforce stricter regulations have been met with resistance due to economic interests intertwined with public resource management.",
+          "question": "What is the primary concern highlighted in the passage regarding water management?",
+          "options": [
+            "A) Lack of public awareness",
+            "B) Fragmented and inefficient policies",
+            "C) Inadequate funding",
+            "D) Technological limitations"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage states that the current approach to water management is 'fragmented and inefficient,' which is the primary concern discussed."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Giraffes, native to Africa, are best known for their long necks, which are perfectly adapted for feeding on tree leaves. This specialization, along with their unique lymphatic system, allows them to maintain blood flow to the brain despite the considerable distance.",
+          "question": "What adaptation helps giraffes maintain blood flow to the brain?",
+          "options": [
+            "A) Their long neck",
+            "B) Their native habitat",
+            "C) Their unique lymphatic system",
+            "D) Their feeding habits"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that giraffes' 'unique lymphatic system' allows them to maintain blood flow to the brain."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Economic models predicting market trends can never fully account for human irrationality and emotional influences. As such, while they are useful tools, relying solely on these models can lead to misguided decisions.",
+          "question": "According to the passage, what is a limitation of economic models?",
+          "options": [
+            "A) They are too complex",
+            "B) They rely too heavily on technology",
+            "C) They cannot account for human irrationality",
+            "D) They are not available to the public"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage indicates that a limitation of economic models is their inability to 'account for human irrationality and emotional influences.'"
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The fundamental principles of classical physics, while effective in describing everyday phenomena, fall short in explaining behaviors of very small particles, which are better described by quantum mechanics.",
+          "question": "What does the passage imply about classical physics?",
+          "options": [
+            "A) It is necessary for all scientific study",
+            "B) It is superior to quantum mechanics",
+            "C) It effectively explains all physical phenomena",
+            "D) It cannot fully explain very small particle behaviors"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that classical physics 'fall[s] short in explaining behaviors of very small particles,' implying that it cannot fully explain these phenomena and that quantum mechanics is more applicable."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Many leaders in the tech industry believe that artificial intelligence will transform the workplace by automating routine tasks, thus allowing human workers to focus on more creative and strategic roles.",
+          "question": "What transformation do tech leaders expect from artificial intelligence?",
+          "options": [
+            "A) Reduction in creative roles",
+            "B) Elimination of all jobs",
+            "C) Automation of routine tasks",
+            "D) Decrease in workplace efficiency"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that artificial intelligence is expected to 'transform the workplace by automating routine tasks.'"
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Though initially _______ as mere fads, certain culinary trends have demonstrated surprising staying power.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A) dismissed",
+            "B) embraced",
+            "C) intensified",
+            "D) stunted",
+            "E) glorified"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'dismissed' fits the context of something being initially underestimated that then proved durable."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Robert's plans for the new park are _______; they integrate both recreational and educational components, providing a space that is both fun and informative.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A) austere",
+            "B) visionary",
+            "C) unclear",
+            "D) mundane",
+            "E) superficial"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The plans are described as integrating various components, indicating they are forward-thinking or 'visionary.'"
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite its increasing ubiquity, the mainframe computer is frequently regarded as _______ technology, useful but cumbersome.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A) cutting-edge",
+            "B) obsolete",
+            "C) sophisticated",
+            "D) antiquated",
+            "E) ubiquitous"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "The contrast in the sentence suggests that while mainframes are common, they are seen as outdated or 'antiquated.'"
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Jane's colleagues found her unapproachable due to her _______ manner, which many misinterpreted as arrogance rather than shyness.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A) unfriendly",
+            "B) aloof",
+            "C) encouraging",
+            "D) charming",
+            "E) abrasive"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence implies that Jane's manner is reserved or 'aloof,' which can be misinterpreted as arrogance."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The author’s latest book, though _______, promises to be as engaging as her earlier works.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A) ambivalent",
+            "B) newsworthy",
+            "C) unwritten",
+            "D) unreleased",
+            "E) verbose"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The book is described as 'unreleased,' meaning it is not yet available, but it is expected to be engaging like prior works."
+        },
+        {
+          "id": "v11",
+          "type": "single",
+          "stimulus": "Thomas Paine was known for his _______ style of writing, which made complex ideas accessible to the common man.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) esoteric",
+            "B) lucid",
+            "C) convoluted",
+            "D) concise",
+            "E) clear",
+            "F) opaque"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Both 'lucid' and 'clear' mean easy to understand, which fits the description of Paine's style as making complex ideas accessible. For a single-blank item, 'lucid' is a canonical fit."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The CEO's speech was intended to _______ the concerns of the shareholders, reassuring them of the company's strong future prospects.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) exacerbate",
+            "B) mollify",
+            "C) allay",
+            "D) bolster",
+            "E) agitate",
+            "F) placate"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Mollify and allay most precisely reduce concerns."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The judge's decision was deemed _______ by legal experts, cited for its ability to challenge prevailing assumptions.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) controversial",
+            "B) innovative",
+            "C) unprecedented",
+            "D) orthodox",
+            "E) conventional",
+            "F) groundbreaking"
+          ],
+          "correct": [
+            "B",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'innovative' and 'groundbreaking' suggest the decision was new and challenged prevailing assumptions."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "While some found the philosopher's theories _______ and difficult to understand, others praised them for their depth and insight.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) inaccessible",
+            "B) enlightening",
+            "C) abstruse",
+            "D) straightforward",
+            "E) transparent",
+            "F) arcane"
+          ],
+          "correct": [
+            "C",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Abstruse' and 'arcane' both mean difficult to understand, fitting the description."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The expansion of the highway was seen as a _______ by local wildlife activists, who feared the impact on the surrounding ecosystem.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) catastrophe",
+            "B) triumph",
+            "C) boon",
+            "D) disaster",
+            "E) windfall",
+            "F) debacle"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'catastrophe' and 'disaster' would be seen as negative outcomes concerning the ecosystem."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "question": "If 3x + 2 = 14, what is the value of x?",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 6"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Solving for x gives: 3x + 2 = 14 -> 3x = 12 -> x = 4."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "question": "Which of the following is the quadratic formula?",
+          "options": [
+            "A) x = (-b ± sqrt(b² - 4ac)) / (2a)",
+            "B) x = a ± b² - c",
+            "C) x = ab ± c",
+            "D) x² = a ± b/c",
+            "E) x = (a + b)/c"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The standard form is x = [-b ± √(b² − 4ac)] / (2a). Option A is written with parentheses around the entire numerator."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "question": "Select all the prime numbers below.",
+          "options": [
+            "A) 2",
+            "B) 14",
+            "C) 17",
+            "D) 22",
+            "E) 19"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The prime numbers from the choices given are 2, 17, and 19."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "question": "Which of the following triangles are right triangles?",
+          "options": [
+            "A) A triangle with sides 3, 4, 5",
+            "B) A triangle with sides 5, 12, 13",
+            "C) A triangle with sides 8, 15, 17",
+            "D) A triangle with sides 7, 24, 25",
+            "E) A triangle with sides 6, 6, 6"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "A triangle is a right triangle if it satisfies the Pythagorean theorem (a² + b² = c²). A–D satisfy this condition."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "question": "Select all the elements that are solutions to the inequality 2x - 3 < 7.",
+          "options": [
+            "A) x = 4",
+            "B) x = 5",
+            "C) x = 3",
+            "D) x = 7",
+            "E) x = -1"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Solving the inequality 2x - 3 < 7 yields x < 5. Choices A, C, and E satisfy this."
+        },
+        {
+          "id": "q6",
+          "type": "quant_compare",
+          "stimulus": "A = 25% of 160\nB = 40",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "A = 0.25 × 160 = 40; B = 40; therefore A and B are equal."
+        },
+        {
+          "id": "q7",
+          "type": "quant_compare",
+          "stimulus": "A = 7x + 5 for x = 3\nB = 26",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Substitute x = 3 into A: A = 7(3) + 5 = 26. Thus, the two quantities are equal."
+        },
+        {
+          "id": "q8",
+          "type": "numeric",
+          "question": "What is the least common multiple of 4 and 6?",
+          "correct": 12,
+          "difficulty": "easy",
+          "explanation": "The multiples of 4 are 4, 8, 12, 16, etc. The multiples of 6 are 6, 12, 18, etc. The smallest common multiple is 12."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "question": "If y = 3x - 2 and y = 4, find the value of x.",
+          "correct": 2,
+          "difficulty": "medium",
+          "explanation": "Substitute y = 4 into the equation: 4 = 3x - 2 -> 3x = 6 -> x = 2."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "question": "If the sum of x and twice x is 90, what is the value of x?",
+          "correct": 30,
+          "difficulty": "medium",
+          "explanation": "Write the equation: x + 2x = 90 -> 3x = 90 -> x = 30."
+        },
+        {
+          "id": "q11",
+          "type": "single",
+          "question": "Which of these numbers is not a perfect square?",
+          "options": [
+            "A) 16",
+            "B) 25",
+            "C) 30",
+            "D) 49",
+            "E) 64"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "16 (4²), 25 (5²), 49 (7²), and 64 (8²) are perfect squares. 30 is not."
+        },
+        {
+          "id": "q12",
+          "type": "single",
+          "question": "What is the area of a rectangle with length 8 and width 5?",
+          "options": [
+            "A) 30",
+            "B) 35",
+            "C) 40",
+            "D) 45",
+            "E) 50"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Area of a rectangle = length × width = 8 × 5 = 40."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "The expression 3x^2 - 3(x-1)^2 is given.",
+          "question": "Simplify the expression and find its value when x = 2.",
+          "correct": 9,
+          "difficulty": "hard",
+          "explanation": "The expression simplifies to 6x - 3. For x = 2, value = 12 - 3 = 9."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The average of 5, 10, and 15.\nQuantity B: 10",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The average of 5, 10, and 15 is (5 + 10 + 15) / 3 = 10. Quantities are equal."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "question": "A number is multiplied by 5 and then reduced by 3 to give 47. What is the number?",
+          "correct": 10,
+          "difficulty": "hard",
+          "explanation": "Let the number be x. Then, 5x - 3 = 47 -> 5x = 50 -> x = 10."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to dissuade students from pursuing fields of study in which they are unlikely to succeed."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memorandum from the board of directors of a regional transit company: 'Increased investments in commuter rail systems are necessary to address traffic congestion in metropolitan areas. Current data shows a direct correlation between increased rail usage and reduced road traffic. Therefore, expanding our rail network will surely alleviate current congestion problems and improve access to urban centers.' Discuss how well-reasoned you find this argument."
+        }
+      ]
+    }
+  }
+}

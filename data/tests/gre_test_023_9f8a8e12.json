@@ -1,0 +1,545 @@
+{
+  "exam": "GRE",
+  "version_id": "9da0d4b0-1ca8-4ea7-bf14-41ff90cfd87a",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "arithmetic",
+      "data interpretation",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Although the origin of the shoebill stork's name might seem straightforward, it is actually surrounded by a history of misunderstanding. Initially thought to be related to storks, scientific studies have shown that shoebills are more closely related to pelicans, a fact underscored by their peculiar feeding habits, which involve ambushing prey by moonlight.",
+          "question": "The passage suggests that the shoebill stork's name is...",
+          "options": [
+            "A) Based on its feeding habits",
+            "B) Evidence of its evolutionary lineage",
+            "C) Derived from a misleading assumption",
+            "D) Indicative of its pelican relatives"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explains that the shoebill stork's name is 'surrounded by a history of misunderstanding,' and later clarifies that it was initially assumed to be related to storks, which was incorrect."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The advent of digital technology has revolutionized the way we consume media. With the proliferation of smartphones and tablets, traditional broadcast television is steadily being edged out. However, this shift also raises concerns about information overload and the potential erosion of in-depth journalism.",
+          "question": "Which of the following is most supported by the passage?",
+          "options": [
+            "A) Digital technology has completely replaced television.",
+            "B) Smartphones and tablets are now the primary sources of media consumption.",
+            "C) The rise of new media forms may endanger thorough journalism.",
+            "D) Traditional media is expected to make a strong comeback."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage discusses the concerns regarding 'information overload' and 'potential erosion of in-depth journalism,' supporting option C as the most aligned with the passage content."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Recent studies indicate that a plant-based diet can significantly reduce an individual's carbon footprint. The production of plant-based foods necessitates fewer resources compared to meat. Moreover, transitioning to a diet high in fruits and vegetables can contribute to better health outcomes.",
+          "question": "The primary purpose of the passage is to...",
+          "options": [
+            "A) Argue for a change in agricultural practices",
+            "B) Highlight the environmental and health benefits of plant-based diets",
+            "C) Discuss the challenges of adopting a plant-based diet",
+            "D) Explore the historical context of dietary changes"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage focuses on the benefits of plant-based diets, both environmentally and health-wise, without delving into agriculture, challenges, or historical context."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "For centuries, the enigmatic behavior of monarch butterflies has intrigued scientists. These butterflies undertake an arduous migration to the mountains of Mexico. Their journey, spanning thousands of miles, is made even more remarkable by the fact that no single butterfly completes the entire round trip; it takes several generations to complete the migration cycle.",
+          "question": "What does the passage indicate about monarch butterfly migration?",
+          "options": [
+            "A) It is a solitary journey completed by a single butterfly.",
+            "B) It occurs only within the boundaries of Mexico.",
+            "C) It is a journey that spans multiple generations of butterflies.",
+            "D) It happens annually in the spring months."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly states 'no single butterfly completes the entire round trip; it takes several generations to complete the migration cycle,' clearly supporting option C."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The field of renewable energy is expanding rapidly, driven by increasing environmental concerns and technological advancements. While solar and wind are the most widely deployed, other sources such as geothermal and tidal energy are gaining momentum. These developments promise not only to alleviate the environmental burden but also to offer new economic opportunities in green technology.",
+          "question": "According to the passage, one effect of the expansion in renewable energy is...",
+          "options": [
+            "A) A complete transition from fossil fuels within the next decade.",
+            "B) The introduction of new environmental challenges.",
+            "C) The creation of economic opportunities in green technology.",
+            "D) An increase in the cost of traditional energy sources."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage mentions 'new economic opportunities in green technology,' which aligns directly with option C. There is no mention of a complete transition, new challenges, or traditional energy cost increases."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite the chef's earlier success with more traditional recipes, her recent experiments in molecular gastronomy have been met with considerable ______ from her usual clientele.",
+          "question": "Select the best option to complete the sentence.",
+          "options": [
+            "A) acclaim",
+            "B) indifference",
+            "C) skepticism",
+            "D) enthusiasm",
+            "E) excitement"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The use of 'despite' suggests a contrast between earlier success and recent reactions. 'Skepticism' contrasts with 'success,' implying that her experiments were met with doubt rather than positive reception."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "In an era of rampant misinformation, the director's insistence on ______ documentary filmmaking is both rare and commendable.",
+          "question": "Select the best option to complete the sentence.",
+          "options": [
+            "A) partisan",
+            "B) objective",
+            "C) sensational",
+            "D) subjective",
+            "E) conventional"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "In contrast to 'misinformation,' the director's insistence on being 'objective' is indeed 'rare and commendable' in the given context."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist was accused of ______ data in his latest study; however, further investigation revealed that he had simply made an error in computation.",
+          "question": "Select the best option to complete the sentence.",
+          "options": [
+            "A) fabricating",
+            "B) interpreting",
+            "C) scrutinizing",
+            "D) gathering",
+            "E) highlighting"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The passage implies a serious accusation followed by an explanation of an error. 'Fabricating' fits the context of a serious accusation more than mere 'interpreting' or 'scrutinizing.'"
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Although the athlete's performance deteriorated towards the end of the year, his ______ early season was enough to secure him a place on the national team.",
+          "question": "Select the best option to complete the sentence.",
+          "options": [
+            "A) underwhelming",
+            "B) inconsistent",
+            "C) stellar",
+            "D) disappointing",
+            "E) erratic"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence indicates a positive outcome ('secured him a place'), so a positive descriptor like 'stellar' for his early season makes sense."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The politician's speech was a masterful exercise in rhetoric, as he deftly handled the hostile questions from the audience and left even his most ______ critics momentarily speechless.",
+          "question": "Select the best option to complete the sentence.",
+          "options": [
+            "A) ardent",
+            "B) impartial",
+            "C) apathetic",
+            "D) supportive",
+            "E) uncritical"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests overcoming opposition, so 'ardent critics' indicates those who are most strongly opposed, making their silence significant."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The author's latest book is a ______ exploration of the human psyche, revealing the complexities and depth of emotions.",
+          "question": "Select two words that both complete the sentence and produce sentences with equivalent meanings.",
+          "options": [
+            "A) superficial",
+            "B) profound",
+            "C) concise",
+            "D) insightful",
+            "E) reductive"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'profound' and 'insightful' appropriately describe a deep exploration. 'Superficial' and 'concise' suggest a lack of depth, and 'reductive' implies oversimplification."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The committee found the proposal so ______ that they immediately approved it without any amendments.",
+          "question": "Select two words that both complete the sentence and produce sentences with equivalent meanings.",
+          "options": [
+            "A) flawed",
+            "B) unconvincing",
+            "C) persuasive",
+            "D) compelling",
+            "E) ambiguous"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'persuasive' and 'compelling' mean the proposal was convincing and strong enough to be instantly approved."
+        },
+        {
+          "id": "v13",
+          "type": "single",
+          "stimulus": "She found her colleague's constant chatter ______, often interfering with her ability to focus on her work.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) trivial",
+            "B) invigorating",
+            "C) distracting",
+            "D) soothing",
+            "E) annoying"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The sentence has one blank; 'distracting' best captures interference with focus. (The original two-word instruction was mismatched with the single blank.)"
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's explanation of the phenomenon was so ______ that even the most complex aspects were elucidated with remarkable clarity.",
+          "question": "Select two words that both complete the sentence and produce sentences with equivalent meanings.",
+          "options": [
+            "A) convoluted",
+            "B) sophisticated",
+            "C) transparent",
+            "D) impenetrable",
+            "E) lucid"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'transparent' and 'lucid' indicate explanations that are clear and easy to understand, which aligns with the sentence's context of clarity."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The ______ comments by the reviewer were surprisingly positive, considering the previous harsh criticism of the author's work.",
+          "question": "Select two words that both complete the sentence and produce sentences with equivalent meanings.",
+          "options": [
+            "A) effusive",
+            "B) laudatory",
+            "C) restrained",
+            "D) critical",
+            "E) incisive"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'effusive' and 'laudatory' describe comments that are enthusiastic and positive, contrasting with the previous criticism mentioned."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If 3x - 2 = 13, what is the value of x?",
+          "question": "What is x?",
+          "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6",
+            "E) 7"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Solve the equation: 3x - 2 = 13. Add 2 to both sides to get 3x = 15. Divide both sides by 3 to find x = 5."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 4 units. What is the area of the rectangle?",
+          "question": "Calculate the area.",
+          "options": [
+            "A) 14",
+            "B) 28",
+            "C) 36",
+            "D) 40",
+            "E) 44"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The area of a rectangle is length × width. Here, it is 10 × 4 = 40."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The sum of two numbers is 12, and their product is 32. What are the numbers?",
+          "question": "What are the numbers?",
+          "options": [
+            "A) 4 and 8",
+            "B) 6 and 6",
+            "C) 3 and 9",
+            "D) 2 and 10",
+            "E) 5 and 7"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Let the numbers be x and y. Then x + y = 12 and xy = 32. The pair (4, 8) satisfies both conditions because 4 + 8 = 12 and 4 × 8 = 32."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A sequence of numbers begins 2, 4, 8, 16, ... What is the 6th term in this sequence?",
+          "question": "What is the 6th term?",
+          "options": [
+            "A) 32",
+            "B) 64",
+            "C) 128",
+            "D) 256",
+            "E) 512"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "This is a geometric sequence where each term is multiplied by 2. The 6th term is 2 × 2^5 = 64."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The line y = 2x + 3 passes through the point (a, 5). What is the value of a?",
+          "question": "Find the value of a.",
+          "options": [
+            "A) 1",
+            "B) 0",
+            "C) -1",
+            "D) 2",
+            "E) -2"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Substitute y = 5 into the equation: 5 = 2a + 3. Solve for a: 2a = 2 -> a = 1."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Which of the following are factors of 72?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 5",
+            "D) 8",
+            "E) 9"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Factors of 72 are numbers that divide 72 without a remainder. 72 = 2^3 × 3^2, so factors include 2, 3, 8 (2^3), and 9 (3^2). 5 is not a factor."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Select all the prime numbers.",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 2",
+            "B) 4",
+            "C) 11",
+            "D) 15",
+            "E) 17"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Prime numbers are those with only two divisors: 1 and itself. 2, 11, and 17 are primes. 4 and 15 are not (4 = 2x2, 15 = 3x5)."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A company's revenue for three consecutive years was $90,000, $95,000, and $100,000. Which of the following statistics can be determined from these values?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) Mean",
+            "B) Median",
+            "C) Mode",
+            "D) Range",
+            "E) Pythagorean Mean"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "All listed statistics are determinable from the given data: mean and median are straightforward; range is max−min; the mode is determinable (there is no mode here); and the Pythagorean (quadratic) mean is sqrt((90,000^2+95,000^2+100,000^2)/3) ≈ $95,100."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are perfect squares?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 16",
+            "B) 20",
+            "C) 36",
+            "D) 49",
+            "E) 60"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Perfect squares are numbers that can be expressed as the square of an integer. 16 (4^2), 36 (6^2), and 49 (7^2) are perfect squares."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A circle has a circumference of 30π. Which of the following are possible radii?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 5",
+            "B) 7.5",
+            "C) 10",
+            "D) 15",
+            "E) 30"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Since C = 2πr and C = 30π, we get r = 15. Therefore only radius 15 (option D) is possible."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "x > 0 and y > 0",
+          "question": "Compare Quantity A: x/y + y/x, and Quantity B: 2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "By AM-GM, x/y + y/x ≥ 2, with equality when x = y. Thus Quantity A is sometimes equal to and sometimes greater than Quantity B; no single relation holds in all cases."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "A box contains only red and blue marbles. The proportion of red marbles is 3 out of 5.",
+          "question": "Compare Quantity A: The number of red marbles, and Quantity B: The number of blue marbles",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Let total marbles = 5. Red marbles = 3 and blue marbles = 2. Thus Quantity A is greater because 3 > 2."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Compare Quantity A: (2^4)^3 and Quantity B: 2^12",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Simplify Quantity A: (2^4)^3 = 2^(4*3) = 2^12, which is equal to Quantity B: 2^12."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "The average age of a group of 4 people is 30 years. After one person who is 50 years old joins the group, what is the new average age?",
+          "question": "Calculate the new average age.",
+          "correct": 34,
+          "difficulty": "medium",
+          "explanation": "Initial total age: 4 * 30 = 120. Adding the new person: 120 + 50 = 170. New average: 170 / 5 = 34."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "If the volume of a cube is 64 cubic units, what is the length of its sides?",
+          "question": "Find the side length of the cube.",
+          "correct": 4,
+          "difficulty": "easy",
+          "explanation": "Volume of a cube = side^3. So, x^3 = 64. Solving gives x = cube root of 64 = 4."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In the modern world, privacy is a luxury most cannot afford. Discuss the extent to which you agree or disagree with this statement. Be sure to consider specific examples and reasoning in your explanation."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the director of Trifecta, a company that sells exercise equipment: 'Last quarter, Alex reported a 25% increase in sales from his territory, while Kim reported only a 10% increase from hers. It is clear that Alex's marketing strategies, which include weekly in-store demonstrations and a vigorous social media campaign, are more effective than Kim's. Therefore, all company representatives should adopt Alex's techniques.' Write a response that evaluates the argument's logic and evidence. Discuss how well-reasoned you find the argument. Consider any questionable assumptions or ways to improve the argument."
+        }
+      ]
+    }
+  }
+}

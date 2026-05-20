@@ -1,0 +1,566 @@
+{
+  "exam": "GRE",
+  "version_id": "871b8704-8180-4991-9ab8-56da7a826a43",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "arithmetic",
+      "data interpretation",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The rapid advances in technology have profoundly changed multiple aspects of human life. Over the past few decades, fields such as medicine, communications, and transportation have been transformed by technological innovations. However, these developments have also raised many ethical and environmental concerns. While some believe that technology is the key to solving the world's problems, others warn that excessive dependence on it may lead to unforeseen consequences.",
+          "question": "Which of the following best describes the author's attitude toward technological advances?",
+          "options": [
+            "A. Completely supportive",
+            "B. Completely opposed",
+            "C. Balanced with caution",
+            "D. Indifferent",
+            "E. Unknown"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage presents a balanced view, acknowledging both the benefits and concerns of technological advances. This suggests a cautious but not entirely oppositional attitude."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Historically, the development of major cities has been closely linked to their geographic location. Cities that flourished were often situated near water sources or trade routes, which facilitated commerce and mobility. In contrast, regions lacking these features had slower growth rates.",
+          "question": "Based on the passage, which factor most contributed to the historical development of major cities?",
+          "options": [
+            "A. Geographic location",
+            "B. Military power",
+            "C. Political systems",
+            "D. Educational institutions"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage states that geographic location, due to proximity to water sources or trade routes, was a crucial factor in the development of major cities."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Despite the increasing incursion of digital media into everyday life, books, especially fiction, remain a staple for leisure, suggesting that the appeal of narratives transcends their mode of delivery. This phenomenon raises fascinating questions about the nature of storytelling and its intrinsic human value.",
+          "question": "What is the primary focus of the passage?",
+          "options": [
+            "A. The decline of digital media",
+            "B. The enduring appeal of fiction",
+            "C. The evolution of storytelling",
+            "D. The business model of publishing"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage discusses how books, particularly fiction, continue to be popular despite digital media, indicating a focus on the enduring appeal of fiction narratives."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "One of the most enduring debates in the field of education concerns the impact of standardized testing on learning outcomes. Proponents argue that tests ensure accountability and foster a uniform standard of education. Critics, however, suggest that the focus on testing can hinder creativity and limit educational breadth.",
+          "question": "What does the passage identify as a benefit of standardized testing?",
+          "options": [
+            "A. Promotes creativity",
+            "B. Ensures accountability",
+            "C. Limits educational breadth",
+            "D. Reduces stress"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage mentions that proponents of standardized testing argue it ensures accountability, presenting this as a benefit."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "With the rise of remote work, companies are redesigning workplaces to be more flexible and adaptable to employee needs. This shift not only affects office layouts but also impacts workplace culture and management practices. The hybrid work model includes remote and in-person options, providing a new paradigm for productivity and collaboration.",
+          "question": "How has remote work influenced office environments according to the passage?",
+          "options": [
+            "A. Made them obsolete",
+            "B. Integrated technology less",
+            "C. Increased adaptability",
+            "D. Restricted collaboration"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states that workplaces are being redesigned to be more flexible and adaptable due to the rise of remote work, indicating increased adaptability."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the board of directors initially welcomed the proposal, their enthusiasm soon ____ as they considered the potential implications for the company's long-term strategy.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. stellar",
+            "B. mediocre",
+            "C. commendable",
+            "D. exemplary",
+            "E. impressive"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests a change from initial enthusiasm to a reduced interest or concern as they thought about implications, thus 'waned' (i.e., a negative assessment such as 'mediocre' performance) fits; only a negative-quality choice like 'mediocre' makes the contrast natural."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Given the ____ nature of the project, it was surprising to see how quickly the team reached a consensus on the main issues involved.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. straightforward",
+            "B. convoluted",
+            "C. exuberant",
+            "D. vigorous",
+            "E. rigid"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence contrasts expectation vs. reality: for something complex (convoluted), reaching consensus quickly is surprising."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist's theory, albeit ____ by some, has provided significant insights into the mechanics of the previously misunderstood phenomenon.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. lauded",
+            "B. derided",
+            "C. understood",
+            "D. bolstered",
+            "E. orthodox"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The word 'albeit' suggests contrast; the theory provides insights despite being 'derided' or criticized by some individuals."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite the ____ challenges, the new policy was swiftly implemented across the board to ensure immediate compliance.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. overwhelming",
+            "B. trivial",
+            "C. logistical",
+            "D. supportive",
+            "E. irrefutable"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests practical, possibly technical challenges that accompany implementation; 'logistical' fits well here."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The book was an immediate bestseller, thanks in part to its ____ take on contemporary issues, which resonated with a wide audience.",
+          "question": "Select the best word to complete the sentence.",
+          "options": [
+            "A. innovative",
+            "B. derivative",
+            "C. ambiguous",
+            "D. archaic",
+            "E. provocative"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "A 'provocative' take would spark interest and discussion, helping the book resonate widely and become a bestseller."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The company's CEO was known for making ____ remarks at public events; his spontaneous humor was both celebrated and feared.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. candid",
+            "B. scripted",
+            "C. unpremeditated",
+            "D. cautious",
+            "E. impromptu",
+            "F. reserved"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "C (unpremeditated) and E (impromptu) both describe spontaneous, unplanned remarks; A (candid) denotes frankness but not necessarily spontaneity, so it is not among the two best completions."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Her explanation was so ____ that even the skeptics in the audience were convinced of its validity.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. convoluted",
+            "B. persuasive",
+            "C. protracted",
+            "D. compelling",
+            "E. implausible",
+            "F. tedious"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Persuasive' and 'compelling' both suggest that the explanation was clear and convincing, which aligns with convincing skeptics."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The new guidelines were designed to be ____ to varying circumstances, allowing for flexibility in how they were applied across different regions.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. rigid",
+            "B. adaptable",
+            "C. inflexible",
+            "D. supple",
+            "E. unyielding",
+            "F. stringent"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Adaptable' and 'supple' both imply flexibility, which is consistent with being suitable for varying circumstances."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The artist's work is often described as ____; it evolves continuously, reflecting a dynamic and ever-changing style.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. stagnant",
+            "B. kinetic",
+            "C. dynamic",
+            "D. static",
+            "E. evolving",
+            "F. inert"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Kinetic' and 'dynamic' both convey motion and change, fitting the description of the artist's evolving style."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The politician’s ____ promises during the campaign were met with optimism by the electorate, eager for change.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. genuine",
+            "B. hyperbolic",
+            "C. empty",
+            "D. hopeful",
+            "E. sincere",
+            "F. bombastic"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'genuine' and 'sincere' describe the promises as authentic; 'hopeful' is plausible but less natural as a direct descriptor of the promises themselves."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length that is twice its width. If the area of the rectangle is 128 square units, what is its width?",
+          "question": "What is the width of the rectangle?",
+          "options": [
+            "A. 8",
+            "B. 10",
+            "C. 12",
+            "D. 16",
+            "E. 20"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Let the width be x. Then the length is 2x. Therefore, x * 2x = 128, or 2x^2 = 128. Solving this gives x^2 = 64, thus x = 8."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "If x is a number such that 3x + 7 = 2x + 10, what is the value of x?",
+          "question": "What is the value of x?",
+          "options": [
+            "A. 1",
+            "B. 2",
+            "C. 3",
+            "D. -3",
+            "E. 7"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Solve 3x + 7 = 2x + 10. Subtract 2x: x + 7 = 10, so x = 3. This corresponds to option C."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The profit from selling a product is given by the expression 5q - q^2, where q represents the quantity sold. What is the maximum profit?",
+          "question": "What is the maximum profit?",
+          "options": [
+            "A. 10",
+            "B. 12.5",
+            "C. 16",
+            "D. 25",
+            "E. None of the above"
+          ],
+          "correct": "E",
+          "difficulty": "medium",
+          "explanation": "Rewrite: 5q - q^2 = -[(q - 2.5)^2 - 6.25] = - (q - 2.5)^2 + 6.25. The maximum is 6.25 at q = 2.5, so none of A–D match."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A total of 20% of the students in a class of 50 are supposed to receive merit scholarships. If 4 additional students are awarded scholarships, what percentage of the class receives scholarships?",
+          "question": "What percentage of the class receives scholarships?",
+          "options": [
+            "A. 24%",
+            "B. 28%",
+            "C. 30%",
+            "D. 32%",
+            "E. 36%"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Initially 10 of 50 (20%) were to receive scholarships. With 4 more, 14 of 50 is 28%."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The equation of a line is 3y + 2x = 6. What is the y-intercept of the line?",
+          "question": "What is the y-intercept of the line?",
+          "options": [
+            "A. -2",
+            "B. 0",
+            "C. 1",
+            "D. 2",
+            "E. 3"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "3y = -2x + 6 ⇒ y = (-2/3)x + 2. The y-intercept is 2."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A jar contains 3 red, 4 green, and 5 blue marbles. Two marbles are drawn without replacement. Which of the following could be true about the two marbles drawn?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. Both marbles are red",
+            "B. One marble is red, and the other is green",
+            "C. One marble is red, and the other is blue",
+            "D. Both marbles are green",
+            "E. Both marbles are blue"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "All listed color combinations are possible given the counts (RR, RG, RB, GG, GB, BB)."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Consider the number line. If a point is to be randomly placed on the number line between 0 and 10, which of the following intervals contains 50% of the possible points?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 0 to 5",
+            "B. 2.5 to 7.5",
+            "C. 5 to 10",
+            "D. 3 to 8",
+            "E. 0 to 7"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "In [0,10], a 50% interval has length 5. Intervals of length 5 within [0,10] include [0,5], [2.5,7.5], [5,10], and [3,8]."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A function f(x) is defined as f(x) = x^2 - 3x + 2. For which values of x is f(x) equal to zero?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 0",
+            "B. 1",
+            "C. 2",
+            "D. 3",
+            "E. -1"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Solve x^2 - 3x + 2 = 0 ⇒ (x - 1)(x - 2) = 0 ⇒ x = 1 or 2."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "If a fair six-sided die is rolled twice, what are the ordered outcomes where the sum is greater than 10?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. (5, 6)",
+            "B. (6, 6)",
+            "C. (4, 6)",
+            "D. (3, 5)",
+            "E. (6, 5)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Sums > 10 are 11 and 12. Ordered pairs yielding these sums are (5,6), (6,5), and (6,6)."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "The arithmetic mean of a dataset with elements {2, 4, 6, 8, x} is 6. Which of the following could be the value of x?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 8",
+            "B. 10",
+            "C. 12",
+            "D. 14",
+            "E. 16"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "(20 + x)/5 = 6 ⇒ 20 + x = 30 ⇒ x = 10."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The perimeter of a square with side length 4\nQuantity B: 16",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 4·4 = 16. The quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 2^5 \nQuantity B: 4^3",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "2^5 = 32; 4^3 = 64 ⇒ Quantity B is greater."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The number of even integers from 1 to 9, inclusive\nQuantity B: The number of odd integers from 1 to 9, inclusive",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Evens: 2,4,6,8 (4 numbers). Odds: 1,3,5,7,9 (5 numbers). Quantity B is greater."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "The sum of three consecutive integers is 45. What is the smallest of these integers?",
+          "question": "What is the smallest integer?",
+          "correct": 14,
+          "difficulty": "medium",
+          "explanation": "Let the integers be x, x+1, x+2. 3x + 3 = 45 ⇒ 3x = 42 ⇒ x = 14."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A car travels a distance of 240 miles in 4 hours. What is the average speed of the car in miles per hour?",
+          "question": "What is the average speed?",
+          "correct": 60,
+          "difficulty": "easy",
+          "explanation": "Average speed = distance/time = 240/4 = 60 mph."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to dissuade students from pursuing fields of study in which they are unlikely to succeed. Discuss the extent to which you agree or disagree with the statement. Support your views with reasons and/or examples from your own experience, observations, or reading."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The Parkside High School policy allowing students to use their own devices in the classroom has boosted student engagement and learning. However, a recent report shows an increase in distractions in class since the policy’s implementation. Write a response in which you examine the stated and/or unstated assumptions of the argument. Be sure to explain how the argument depends on these assumptions and what the implications are if the assumptions prove unwarranted."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 4,
+    "total_checked": 30,
+    "timestamp": "2025-09-03T00:00:00Z",
+    "notes": [
+      "v6: FIX -> Removed duplicate option ('stellar'); replaced C with 'commendable' to avoid synonym collision; key unchanged.",
+      "v8: FIX -> Removed duplicate 'conventional'; replaced option E with 'orthodox'; key unchanged.",
+      "q9: FIX -> Clarified outcomes as ordered pairs and instruction; previously ambiguous '5 and 6' vs '6 and 5'.",
+      "q13: FIX -> Specified inclusivity ('from 1 to 9, inclusive') to align with key B."
+    ]
+  }
+}

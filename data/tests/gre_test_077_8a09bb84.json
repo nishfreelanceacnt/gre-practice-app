@@ -1,0 +1,569 @@
+{
+  "exam": "GRE",
+  "version_id": "cc251e86-2b5e-4679-9f08-5e4703471dc0",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "arithmetic",
+      "data interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The ancient philosopher Socrates is widely considered the father of Western philosophy. He developed a method of inquiry known as the Socratic method, which he used to explore complex ideas by asking a series of questions designed to stimulate critical thinking and illuminate ideas. Despite his significant contributions to philosophy, Socrates himself wrote nothing. Our understanding of his ideas comes primarily from the accounts of his students, such as Plato and Xenophon.",
+          "question": "According to the passage, how did Socrates primarily contribute to philosophy?",
+          "options": [
+            "By writing extensive philosophic texts.",
+            "Through the Socratic method of inquiry.",
+            "By founding a philosophic institution.",
+            "Through extensive travel and lecture tours.",
+            "Through military conquests that expanded Greek culture."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage states that Socrates contributed to philosophy through the Socratic method, a method of inquiry. The passage mentions he wrote nothing, contradicting option A."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The impact of climate change on polar bear habitats has been significant. Melting ice caps have reduced their hunting grounds, leading to a decrease in available prey, such as seals. As a result, polar bears are increasingly moving southward in search of food, often coming into contact with human settlements.",
+          "question": "What is one direct consequence of the reduced hunting grounds for polar bears?",
+          "options": [
+            "Increase in polar bear population.",
+            "Less interaction with human settlements.",
+            "Migration southward.",
+            "Increase in their prey populations."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that reduced hunting grounds due to melting ice caps lead polar bears to move southward in search of food, which is option C."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Despite the advancements in digital communication, many businesses still rely heavily on traditional marketing techniques. This reliance is exemplified by the continued use of direct mail, printed brochures, and in-person events. While these strategies may seem outdated, they offer distinct advantages such as personal interaction and tangible materials that digital methods may lack.",
+          "question": "Which of the following is NOT mentioned as a traditional marketing technique used by businesses?",
+          "options": [
+            "Direct mail",
+            "Printed brochures",
+            "In-person events",
+            "Social media campaigns"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The passage mentions direct mail, printed brochures, and in-person events as traditional marketing techniques. Social media campaigns, option D, are not mentioned."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "In recent studies, researchers have found a significant correlation between sleep duration and cognitive function. Individuals who regularly slept less than six hours a night showed a decline in attention and memory performance. Conversely, those who slept between seven and nine hours exhibited improved cognitive outcomes.",
+          "question": "What relationship between sleep duration and cognitive function is suggested in the passage?",
+          "options": [
+            "Less sleep leads to improved memory performance.",
+            "More sleep directly causes decreased cognitive function.",
+            "Adequate sleep correlates with better cognitive function.",
+            "Sleep has no significant impact on attention."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage suggests a correlation where sleeping between seven and nine hours (adequate sleep) is associated with improved cognitive outcomes, fitting option C."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The practice of fracking to extract natural gas and oil has been a topic of intense debate among environmentalists and industry experts. Proponents argue that it boosts local economies and reduces energy dependency, while opponents cite concerns over environmental degradation and the contamination of water supplies.",
+          "question": "According to the passage, which of the following is a concern of fracking opponents?",
+          "options": [
+            "Increased local economic growth",
+            "Boost in natural gas availability",
+            "Water supply contamination",
+            "Reduction in energy dependency"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Opponents of fracking are concerned about environmental issues, specifically the contamination of water supplies, mentioned in option C."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The scientist was known for her ________ approach to research; she believed that rigid adherence to methodology could occasionally stifle innovation.",
+          "question": "Select the correct option for the blank.",
+          "options": [
+            "dogmatic",
+            "pragmatic",
+            "conventional",
+            "flexible",
+            "meticulous"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "A flexible approach is opposite to rigid adherence, which aligns with the context that such adherence stifles innovation."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The novel is not merely an entertaining story but also a ________ commentary on the societal changes of the time.",
+          "question": "Select the correct option for the blank.",
+          "options": [
+            "trivial",
+            "insightful",
+            "dismissive",
+            "superficial",
+            "opaque"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "Insightful commentary aligns with providing deep understanding, not just entertainment, suggested by the context."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The politician's speech was filled with ________; his promises, though appealing, were unlikely to be fulfilled.",
+          "question": "Select the correct option for the blank.",
+          "options": [
+            "platitudes",
+            "sincerity",
+            "candor",
+            "fabrications",
+            "clarity"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Platitudes are empty or clichéd statements, fitting the context of unlikely promises."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Although initially ________ by the complexity of the task, she gradually became more adept and confident.",
+          "question": "Select the correct option for the blank.",
+          "options": [
+            "daunted",
+            "encouraged",
+            "intrigued",
+            "fascinated",
+            "emboldened"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "Being daunted means feeling intimidated, which aligns with the complexity causing initial hesitation."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The company's decision to increase its prices was met with a ________ of criticism from both consumers and market analysts.",
+          "question": "Select the correct option for the blank.",
+          "options": [
+            "deluge",
+            "trickle",
+            "paucity",
+            "silence",
+            "ripple"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Deluge means a large amount of something, appropriate here for criticism following a price increase."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Because the initial information was sparse, the researcher made only a ________ hypothesis about the outcome of the experiment.",
+          "question": "Select the two options that complete the sentence and give it a similar meaning.",
+          "options": [
+            "cautious",
+            "plausible",
+            "provisional",
+            "definitive",
+            "conspicuous",
+            "emphatic"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Cautious and provisional both imply a tentative and non-final approach, which matches making a hypothesis with sparse information."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Known for her taciturnity, Jane was ________ only when discussing aspects of classical music, a subject she was passionate about.",
+          "question": "Select the two options that complete the sentence and give it a similar meaning.",
+          "options": [
+            "effusive",
+            "reticent",
+            "garrulous",
+            "laconic",
+            "succinct",
+            "loquacious"
+          ],
+          "correct": [
+            "C",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "Garrulous and loquacious both mean very talkative, contrasting with her usual taciturn nature."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Her approach to problem-solving was highly ________; she often found unconventional solutions that others overlooked.",
+          "question": "Select the two options that complete the sentence and give it a similar meaning.",
+          "options": [
+            "innovative",
+            "traditional",
+            "meticulous",
+            "novel",
+            "derivative",
+            "pedestrian"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Innovative and novel both imply new or creative approaches, matching the description of unconventional solutions."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the apparent ________ of the candidate, voters remained skeptical of his ability to enact real change.",
+          "question": "Select the two options that complete the sentence and give it a similar meaning.",
+          "options": [
+            "charisma",
+            "ineptitude",
+            "charm",
+            "clumsiness",
+            "awkwardness",
+            "allure"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Charisma and charm both denote appealing personal qualities; despite this positive appeal, voters were still skeptical."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "His demeanor was so ________ that even the most somber occasions seemed uplifting in his presence.",
+          "question": "Select the two options that complete the sentence and give it a similar meaning.",
+          "options": [
+            "glum",
+            "cheery",
+            "affluent",
+            "jovial",
+            "dreary",
+            "morose"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Cheery and jovial both suggest a positive and uplifting presence."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A car travels 150 miles on 5 gallons of gas.",
+          "question": "What is the car's average miles per gallon?",
+          "options": [
+            "20",
+            "25",
+            "30",
+            "35",
+            "40"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "To find miles per gallon, divide the distance by the gallons used: 150 miles / 5 gallons = 30 miles per gallon."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "If x^2 - 4x + 4 = 0, what is the value of x?",
+          "options": [
+            "0",
+            "2",
+            "4",
+            "-2",
+            "-4"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The equation x^2 - 4x + 4 = 0 can be factored to (x - 2)^2 = 0. Solving yields x = 2."
+        },
+        {
+          "id": "q3",
+          "type": "numeric",
+          "stimulus": "A rectangle has a width of 4 units and a length 3 times its width.",
+          "question": "What is the perimeter of the rectangle?",
+          "options": null,
+          "correct": 32,
+          "difficulty": "medium",
+          "explanation": "Width = 4; length = 3 × width = 12; perimeter = 2(w + l) = 2(4 + 12) = 32."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "",
+          "question": "Solve for y: 3y - 9 = 0.",
+          "options": [
+            "0",
+            "3",
+            "6",
+            "-3",
+            "9"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Rearrange the equation: 3y = 9, then divide each side by 3 to get y = 3."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The store offers a 20% discount on all items.",
+          "question": "If an item's original price is $50, what is the discount amount?",
+          "options": [
+            "$5",
+            "$10",
+            "$15",
+            "$20",
+            "$25"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "20% of $50 is 0.2 × 50 = $10."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Select all integers x such that x^2 < 10.",
+          "options": [
+            "-3",
+            "-2",
+            "-1",
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "difficulty": "medium",
+          "explanation": "x^2 < 10 for integers x with |x| < √10 ≈ 3.162..., so x ∈ {-3,-2,-1,0,1,2,3} corresponding to options A–G."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Consider the inequality 2x - 5 < 9. Which of the following values satisfy the inequality?",
+          "options": [
+            "6",
+            "5",
+            "0",
+            "-1",
+            "7",
+            "8"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "2x - 5 < 9 ⇒ 2x < 14 ⇒ x < 7. Values less than 7 satisfy the inequality: 6, 5, 0, -1; 7 and 8 do not."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following are solutions to the equation x^2 - 5x + 6 = 0?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Factor the equation to (x - 2)(x - 3) = 0, giving solutions x = 2 and x = 3."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Each of the following numbers is an integer value. Select all numbers that are factors of 24.",
+          "question": "Select all that apply.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "8",
+            "12"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "F",
+            "G",
+            "H"
+          ],
+          "difficulty": "easy",
+          "explanation": "Factors of 24 include 1, 2, 3, 4, 6, 8, 12, and 24. Option E (5) is not a factor."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Select all points (x, y) that lie on the line described by y = 2x - 3.",
+          "options": [
+            "(1, -1)",
+            "(0, -3)",
+            "(3, 3)",
+            "(-1, -5)",
+            "(2, 1)",
+            "(-2, -7)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "All six points satisfy y = 2x - 3: (1,-1): -1; (0,-3): -3; (3,3): 3; (-1,-5): -5; (2,1): 1; (-2,-7): -7."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The sum of the angles in a triangle.\nQuantity B: 180 degrees.",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The sum of angles in a triangle is always 180 degrees, making quantities A and B equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Let n be a positive integer.",
+          "question": "Quantity A: The remainder when 2n is divided by 2.\nQuantity B: 0.",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "2n is always even, so dividing by 2 leaves no remainder. Thus, the quantities are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "x = -3 and y = 4",
+          "question": "Quantity A: x + y\nQuantity B: y - x",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Quantity A: -3 + 4 = 1. Quantity B: 4 - (-3) = 7. Quantity B is greater."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Let a and b be integers such that a = 3 and b = -5.",
+          "question": "What is the value of a - b?",
+          "options": null,
+          "correct": 8,
+          "difficulty": "easy",
+          "explanation": "a - b = 3 - (-5) = 8."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "The radius of a circle is 5 units.",
+          "question": "What is the area of the circle? Use π = 3.14.",
+          "options": null,
+          "correct": 78.5,
+          "difficulty": "medium",
+          "explanation": "Area = πr^2 = 3.14 × 25 = 78.5."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people believe that in order to advance society, we should rely on scientific knowledge and technological innovation, while others argue that tradition and cultural heritage still play a vital role. In your view, which approach is more beneficial to society and why?"
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from a vice president of a leading watch manufacturer: \"We should discontinue the production of our traditional analog watches and focus solely on producing digital watches. Recently, our major competitor stopped producing analog watches, and their profits have increased. Furthermore, a recent survey indicated that the majority of young adults prefer digital over analog watches. Therefore, focusing on digital watches will likely increase our profits as well.\" Evaluate the argument."
+        }
+      ]
+    }
+  }
+}

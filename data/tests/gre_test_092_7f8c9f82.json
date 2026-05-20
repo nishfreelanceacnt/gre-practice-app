@@ -1,0 +1,543 @@
+{
+  "exam": "GRE",
+  "version_id": "adaeeef3-6762-4024-b7da-85c0a86fb68d",
+  "meta": {
+    "topic_mix": [
+      "reading",
+      "text_completion",
+      "sentence_equivalence",
+      "algebra",
+      "arithmetic",
+      "geometry",
+      "data interpretation",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Advancements in renewable energy technology have shown great promise in reducing global carbon emissions. Wind and solar power, in particular, have become more cost-effective, outpacing traditional fossil fuels. However, the transition to renewable energy sources is hindered by inconsistent energy supply and the need for improved energy storage solutions.",
+          "question": "According to the passage, which of the following is a challenge faced by the transition to renewable energy?",
+          "options": [
+            "A) Increasing costs",
+            "B) Energy supply consistency",
+            "C) Decreasing carbon emissions",
+            "D) Lack of technological advancements"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage mentions that 'the transition to renewable energy sources is hindered by inconsistent energy supply,' indicating that consistency of energy supply is a challenge."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Although some critics argue that early exposure to difficult concepts can overwhelm students, a growing body of research suggests that introducing complex material at a younger age helps develop critical thinking skills. These skills not only improve academic performance across various subjects but also enhance problem-solving abilities in everyday situations.",
+          "question": "The author's attitude towards early exposure to difficult concepts is best described as:",
+          "options": [
+            "A) Supportive",
+            "B) Skeptical",
+            "C) Disinterested",
+            "D) Critical"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The author presents positive outcomes of early exposure to difficult concepts, such as improved critical thinking and academic performance, indicating a supportive attitude."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In recent years, the depiction of artificial intelligence (AI) in popular culture has shifted from a focus on dystopian futures to more balanced narratives. This change reflects a broader societal acceptance of AI technologies as an integral part of modern life, influencing sectors ranging from healthcare to finance.",
+          "question": "What change in the depiction of AI in popular culture does the passage describe?",
+          "options": [
+            "A) From balanced to dystopian",
+            "B) From cautionary to neutral",
+            "C) From dystopian to balanced",
+            "D) From integral to threatening"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage notes a shift from 'dystopian futures to more balanced narratives,' so the correct answer is 'from dystopian to balanced.'"
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The economic policies implemented during the last decade have led to significant changes in international trade. Although these policies aimed to encourage foreign investment and enhance economic growth, they also increased the vulnerability of domestic industries to global competition, which, in some cases, led to job losses.",
+          "question": "What was one consequence of the economic policies mentioned in the passage?",
+          "options": [
+            "A) Decreased foreign investment",
+            "B) Enhanced protectionism",
+            "C) Increased job losses",
+            "D) Decreased economic growth"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The passage states that the policies 'increased the vulnerability of domestic industries to global competition, which, in some cases, led to job losses,' making increased job losses a direct consequence."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Environmental conservation efforts have increasingly relied on technology to monitor and manage ecosystems. Drones, satellite imaging, and data analytics enable more precise tracking of wildlife populations and environmental changes. However, the successful integration of these technologies requires substantial funding and skilled personnel.",
+          "question": "What is a requirement for the successful integration of technology in environmental conservation, according to the passage?",
+          "options": [
+            "A) Increased wildlife populations",
+            "B) More diverse ecosystems",
+            "C) Substantial funding and skilled personnel",
+            "D) Larger reserves and protected areas"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states that successful integration of technology in conservation 'requires substantial funding and skilled personnel,' making C the correct choice."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite the professor's considerable efforts to explain the theory clearly, many students found the concept ____ and asked for further clarification.",
+          "question": "Select the appropriate word to complete the sentence.",
+          "options": [
+            "A) illuminating",
+            "B) opaque",
+            "C) tenable",
+            "D) convoluted",
+            "E) simple"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The clue in the sentence is 'asked for further clarification,' indicating the students found the concept unclear or hard to understand, making 'opaque' the best choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Known for his ____ wit, the comedian could find humor in the most serious situations and had a remarkable ability to make light of challenges.",
+          "question": "Select the appropriate word to complete the sentence.",
+          "options": [
+            "A) caustic",
+            "B) morose",
+            "C) irreverent",
+            "D) burdensome",
+            "E) monotonous"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests the comedian made humor out of serious situations, which aligns with an 'irreverent' sense of humor, not taking things too seriously or respecting formalities."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist was able to remain ____ in the face of criticism, keeping her focus on her research rather than on the opinions of her detractors.",
+          "question": "Select the appropriate word to complete the sentence.",
+          "options": [
+            "A) apathetic",
+            "B) resolute",
+            "C) indifferent",
+            "D) evasive",
+            "E) defensive"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Remain resolute' suggests maintaining determination or firmness, which fits staying focused despite criticism."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "His ____ approach to negotiations often disarmed opponents, creating opportunities for unexpected collaboration and compromise.",
+          "question": "Select the appropriate word to complete the sentence.",
+          "options": [
+            "A) confrontational",
+            "B) abrasive",
+            "C) conciliatory",
+            "D) indifferent",
+            "E) aggressive"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "A 'conciliatory' approach suggests aiming to placate or pacify, which aligns with disarming opponents and fostering collaboration."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Although her novel is filled with ____ descriptions, it ultimately lacks a coherent plot structure, causing some readers to lose interest.",
+          "question": "Select the appropriate word to complete the sentence.",
+          "options": [
+            "A) vivid",
+            "B) minimalist",
+            "C) mundane",
+            "D) haphazard",
+            "E) dull"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence contrasts strong descriptive writing with weak structure; 'vivid' descriptions can still fail to sustain interest if the plot is incoherent."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although she is often praised for her ____ demeanor, those closest to her know that she can be quite forceful when the situation demands it.",
+          "question": "Choose the two words that complete the sentence in a meaningfully similar way.",
+          "options": [
+            "A) placid",
+            "B) turbulent",
+            "C) assertive",
+            "D) serene",
+            "E) timid",
+            "F) resolute"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'placid' and 'serene' suggest calmness, contrasting with the ability to be forceful, thus maintaining similar meaning in the sentence."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Her art is often described as ____ because it challenges viewers to reconsider their conventional perspectives.",
+          "question": "Choose the two words that complete the sentence in a meaningfully similar way.",
+          "options": [
+            "A) provocative",
+            "B) innocuous",
+            "C) uncontroversial",
+            "D) stimulating",
+            "E) derivative",
+            "F) dull"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Provocative' and 'stimulating' both align with art that 'challenges viewers,' suggesting that it incites new or challenging thoughts, fitting the context."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "As the deadline approached, the team worked at a ____ pace, ensuring that they met the expectations of their demanding client.",
+          "question": "Choose the two words that complete the sentence in a meaningfully similar way.",
+          "options": [
+            "A) sluggish",
+            "B) leisurely",
+            "C) breakneck",
+            "D) unhurried",
+            "E) frantic",
+            "F) methodical"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "A 'breakneck' or 'frantic' pace indicates a very fast, hurried manner of working to meet demanding expectations, fitting the sentence's context."
+        },
+        {
+          "id": "v14",
+          "type": "single",
+          "stimulus": "Unlike his predecessor, who was noted for his ____ as a public speaker, the new senator is often criticized for his hesitant delivery.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) eloquence",
+            "B) ineptitude",
+            "C) awkwardness",
+            "D) charisma",
+            "E) verbosity",
+            "F) reticence"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "With a single blank, the sentence best fits 'eloquence' (A) as the predecessor's notable public-speaking quality."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite her apparent success, she never seemed truly ____ and often expressed dissatisfaction with her own accomplishments.",
+          "question": "Choose the two words that complete the sentence in a meaningfully similar way.",
+          "options": [
+            "A) complacent",
+            "B) despondent",
+            "C) relinquished",
+            "D) content",
+            "E) unsatisfied",
+            "F) indifferent"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Complacent' and 'content' both convey a sense of being satisfied or settled with oneself, which contrasts with expressing dissatisfaction."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x + 5 = 12 and y = x - 3, what is the value of y?",
+          "question": "Find the value of y.",
+          "options": [
+            "A) 4",
+            "B) 5",
+            "C) 6",
+            "D) 7",
+            "E) 8"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Solve: x + 5 = 12 => x = 7; y = x - 3 = 7 - 3 = 4. The correct option is A) 4."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length that is twice its width. If the perimeter is 36, what is the width?",
+          "question": "Calculate the width of the rectangle.",
+          "options": [
+            "A) 3",
+            "B) 4",
+            "C) 6",
+            "D) 8",
+            "E) 9"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Let the width be w. Then the length is 2w. The perimeter is 2(width + length) = 2(w + 2w) = 6w. 36 = 6w, so w = 6."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A train travels 60 miles per hour for 2 hours and then 80 miles per hour for 1.5 hours. What is the average speed of the train?",
+          "question": "Calculate the average speed of the train for the entire trip.",
+          "options": [
+            "A) 65 mph",
+            "B) 68 mph",
+            "C) 70 mph",
+            "D) 72 mph",
+            "E) 75 mph"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Total distance = 60×2 + 80×1.5 = 240 miles. Total time = 2 + 1.5 = 3.5 h. Average speed = 240/3.5 ≈ 68.57 mph. The closest option is B) 68 mph."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A jar has a mixture of 20 red, 30 blue, and 50 green marbles. If one marble is randomly selected, what is the probability the marble is green?",
+          "question": "Find the probability of selecting a green marble.",
+          "options": [
+            "A) 0.2",
+            "B) 0.3",
+            "C) 0.4",
+            "D) 0.5",
+            "E) 0.6"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Probability of green = 50/100 = 0.5, which corresponds to option D."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "A survey of a high school shows that 60% of students are enrolled in math, 50% in science, and 30% in both. If a student is selected at random, what is the probability that the student is enrolled in either math or science?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 0.80",
+            "B) 0.60",
+            "C) 0.70",
+            "D) 0.90",
+            "E) 1.0"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Use the formula for the union of two sets. P(Math or Science) = 0.60 + 0.50 − 0.30 = 0.80."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "An event planner needs to choose a color theme from 4 different colors and a music theme from 3 different genres. How many different combinations of color and music themes are possible?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 7",
+            "B) 10",
+            "C) 12",
+            "D) 15",
+            "E) 16"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The total number of combinations is 4 × 3 = 12."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A company plans to distribute bonus shares to its employees. Each employee will get either 5, 10, or 15 shares. If the total number of shares to be distributed is 300, what is the least number of employees that could receive shares?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 10",
+            "B) 15",
+            "C) 20",
+            "D) 30",
+            "E) 60"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "To minimize the number of employees, maximize shares per employee: 300/15 = 20."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "In a class of 30 students, each student knows either French or Spanish or both. If 18 students know French and 15 know Spanish, how many students know both languages?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 5",
+            "D) 8",
+            "E) 15"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "18 + 15 − x = 30 ⇒ x = 3."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "A bakery makes 3 different types of cookies: chocolate, vanilla, and strawberry. The daily production limit is 100 cookies, and each type must be produced in multiples of 10. How many different combinations of quantities can be made if at least one of each type is produced?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 15",
+            "B) 12",
+            "C) 18",
+            "D) 9",
+            "E) 24"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "Let the quantities be 10a, 10b, and 10c with a, b, c ≥ 1 and a + b + c = 10. The number of positive integer solutions is C(9, 2) = 36. None of the listed options matches 36."
+        },
+        {
+          "id": "q10",
+          "type": "quant_compare",
+          "stimulus": "If a and b are positive integers, and a is 2 units greater than b. Compare Quantity A and Quantity B.",
+          "question": "Quantity A: a + b \nQuantity B: 2b + 1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Let a = b + 2. Then Quantity A = 2b + 2 and Quantity B = 2b + 1, so Quantity A > Quantity B."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "x is a real number such that x^2 - 3x + 2 = 0. Compare the roots of the equation.",
+          "question": "Quantity A: x (one root) \nQuantity B: x (another root)",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The roots are x = 1 and x = 2; the comparison depends on which root is chosen, so the relationship cannot be determined."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "n is an integer prime number greater than 2. Compare Quantity A and Quantity B.",
+          "question": "Quantity A: Number of even prime numbers\nQuantity B: Number of odd prime numbers",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Only 2 is even and prime; all primes greater than 2 are odd. Thus Quantity B (infinitely many) is greater."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "A circle has a circumference of 157 cm. Calculate the diameter of the circle.",
+          "question": "Find the diameter (use π ≈ 3.14).",
+          "correct": 50,
+          "difficulty": "medium",
+          "explanation": "Circumference C = πd ⇒ d = C/π = 157/3.14 = 50."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A right triangle has legs of length 3 cm and 4 cm. What is the length of the hypotenuse?",
+          "question": "Calculate the hypotenuse length.",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "By the Pythagorean theorem, hypotenuse = √(3² + 4²) = √25 = 5 cm."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "The average of four numbers is 15. Three of the numbers are 12, 18, and 20. What is the fourth number?",
+          "question": "Calculate the fourth number.",
+          "correct": 10,
+          "difficulty": "medium",
+          "explanation": "Total sum is 4 × 15 = 60; 60 − (12 + 18 + 20) = 10."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In our rapidly evolving world, adapting to change is more important than preserving past traditions. Discuss the extent to which you agree or disagree with this statement. Use relevant examples to support your stance."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the board of directors at a food manufacturing company: 'Our current strategy involves focusing on producing low-cost snacks, which has been highly successful. However, a recent industry survey indicates that consumers are increasingly interested in organic products. To capture this growing market, we should shift our production towards organic snacks. Write a response in which you discuss what questions would need to be answered to decide whether shifting to organic snacks would lead to increased profitability. Be sure to consider alternative explanations and the risks involved.'"
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "manual_review",
+    "model": "gpt-5-nano",
+    "fixed": 2,
+    "total_checked": 30,
+    "timestamp": "2025-09-11T00:00:00Z",
+    "notes": [
+      "v14: Adjusted the prompt text to reflect a single-blank item.",
+      "q9: Correct count is 36; none of the options match—set correct to [] and updated explanation accordingly."
+    ]
+  }
+}

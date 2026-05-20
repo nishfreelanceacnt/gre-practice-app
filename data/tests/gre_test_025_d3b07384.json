@@ -1,0 +1,553 @@
+{
+  "exam": "GRE",
+  "version_id": "f673ed1e-28b2-4ca6-86ad-82dd1a0eb024",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "logic",
+      "vocab-in-context",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, the practice of mindfulness has gained significant attention in the field of psychology. Studies suggest that mindfulness can lead to reductions in stress and improvements in well-being. Moreover, it has been found that regular mindfulness practice can enhance cognitive flexibility, aiding individuals in adapting to new and changing situations more effectively.",
+          "question": "What does the passage primarily discuss?",
+          "options": [
+            "A) The origins of mindfulness",
+            "B) Psychological benefits of mindfulness",
+            "C) Criticisms of mindfulness",
+            "D) Mindfulness compared to other practices",
+            "E) The potential negative effects of mindfulness"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage mainly discusses the psychological benefits of mindfulness, including stress reduction and improved cognitive flexibility."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Anthropology, the study of human societies and cultures, encompasses an array of subfields and methodologies. One subfield, linguistic anthropology, focuses on how language influences social life. Another, biological anthropology, examines the biological and evolutionary aspects of humans. Additionally, cultural anthropology looks at the cultural norms and values that shape societies.",
+          "question": "What is the primary focus of linguistic anthropology according to the passage?",
+          "options": [
+            "A) The biological aspects of language",
+            "B) The evolution of language",
+            "C) The influence of language on social life",
+            "D) The cultural heritage of societies",
+            "E) The archaeological evidence of language use"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Linguistic anthropology, as defined in the passage, focuses on how language influences social life."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Aristotle, the ancient Greek philosopher, wrote extensively on numerous topics including metaphysics, ethics, and politics. His work laid the foundation for much of Western philosophy. However, many of his theories were initially met with skepticism during his lifetime. Despite this, his contributions have been recognized as some of the most influential in history.",
+          "question": "According to the passage, what is the significance of Aristotle's work?",
+          "options": [
+            "A) It was widely accepted during his lifetime",
+            "B) It was primarily focused on political theory",
+            "C) It laid the foundation for Western philosophy",
+            "D) It was limited to metaphysical inquiries",
+            "E) It went largely unrecognized until recently"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage indicates that Aristotle's work laid the foundation for much of Western philosophy."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Over the past decades, research in renewable energy technology has shown remarkable advances. Solar panels, for instance, have become significantly more efficient and affordable. As technology progresses, it is expected that the integration of renewable energy sources into the existing infrastructure will continue to expand, thus reducing reliance on fossil fuels.",
+          "question": "What can be inferred about the future of renewable energy based on the passage?",
+          "options": [
+            "A) It will become less efficient over time",
+            "B) It will likely replace fossil fuels entirely",
+            "C) Its integration into infrastructure will likely grow",
+            "D) The cost of adopting it will remain prohibitive",
+            "E) It will be limited to solar energy developments"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that with ongoing technological advances, the integration of renewable energy sources into current infrastructure will likely increase."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "In a groundbreaking study on animal behavior, researchers discovered that dolphins exhibit complex problem-solving skills and a high level of social intelligence. These findings challenge previous theories that such advanced social behaviors were unique to humans and some primates, suggesting that the cognitive abilities of dolphins are more sophisticated than previously thought.",
+          "question": "What is the primary implication of the study mentioned in the passage?",
+          "options": [
+            "A) Dolphins are not as socially intelligent as humans",
+            "B) Dolphins exhibit unique problem-solving skills compared to primates",
+            "C) Dolphins may possess cognitive abilities akin to humans and primates",
+            "D) Social behaviors are limited to humans and certain primates",
+            "E) Previous theories on animal intelligence remain undisputed"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The passage implies that the study suggests dolphins may have cognitive abilities similar to humans and primates, which challenges previous beliefs."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite his _____ performance on the field last season, the coach decided to offer him a new contract, suggesting a belief in his untapped potential.",
+          "question": "Choose the most appropriate word to fill the blank.",
+          "options": [
+            "A) stellar",
+            "B) mediocre",
+            "C) lackluster",
+            "D) exemplary",
+            "E) impressive"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Mediocre” indicates the performance was not outstanding, fitting the contrast with the coach’s belief in future potential."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The committee's report was so _____ that it left readers with a clear understanding of the issues at hand and a strong sense of what steps to take next.",
+          "question": "Choose the most appropriate word to fill the blank.",
+          "options": [
+            "A) ambiguous",
+            "B) concise",
+            "C) dense",
+            "D) enlightening",
+            "E) perplexing"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "“Enlightening” suggests clarity and understanding, matching the description."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist’s findings were considered _____ because they fundamentally challenged the established paradigms that had been accepted for decades.",
+          "question": "Choose the most appropriate word to fill the blank.",
+          "options": [
+            "A) revolutionary",
+            "B) mundane",
+            "C) conventional",
+            "D) predictable",
+            "E) orthodox"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Revolutionary” fits findings that overturn long-accepted paradigms."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "While initially _____ to the new policy, many employees began to embrace it once the benefits became apparent.",
+          "question": "Choose the most appropriate word to fill the blank.",
+          "options": [
+            "A) resistant",
+            "B) receptive",
+            "C) indifferent",
+            "D) enthusiastic",
+            "E) suspicious"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "“Resistant” captures initial opposition before later acceptance."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The book’s protagonist was a _____ character, caught in a struggle between good and evil, which kept readers engaged throughout.",
+          "question": "Choose the most appropriate word to fill the blank.",
+          "options": [
+            "A) predictable",
+            "B) one-dimensional",
+            "C) complex",
+            "D) monotonous",
+            "E) static"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "A moral struggle implies depth; “complex” best fits."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the musician was known for her electrifying performances, she was remarkably _____ in her private life.",
+          "question": "Select the two words that each fit the sentence and produce equivalent meanings.",
+          "options": [
+            "A) flamboyant",
+            "B) restrained",
+            "C) uninhibited",
+            "D) modest",
+            "E) dazzling",
+            "F) subdued"
+          ],
+          "correct": [
+            "B",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "“Restrained” and “subdued” both describe a quiet, controlled private demeanor."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "In stark contrast to his public persona as a _____ man of action, the CEO was privately reflective and deliberate in decision-making.",
+          "question": "Select the two words that each fit the sentence and produce equivalent meanings.",
+          "options": [
+            "A) decisive",
+            "B) hesitant",
+            "C) impulsive",
+            "D) judicious",
+            "E) rash",
+            "F) thoughtful"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Impulsive” and “rash” align as a public persona contrasted with private deliberation."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The author’s _____ portrayal of the protagonist rendered the character more relatable and endearing to the readers.",
+          "question": "Select the two words that each fit the sentence and produce equivalent meanings.",
+          "options": [
+            "A) sentimental",
+            "B) abstract",
+            "C) nuanced",
+            "D) vivid",
+            "E) multifaceted",
+            "F) superficial"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "“Nuanced” and “multifaceted” both convey depth and complexity."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Even though the task seemed _____ at first, with persistent effort, it became surprisingly manageable.",
+          "question": "Select the two words that each fit the sentence and produce equivalent meanings.",
+          "options": [
+            "A) daunting",
+            "B) tedious",
+            "C) easy",
+            "D) formidable",
+            "E) straightforward",
+            "F) trivial"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both “daunting” and “formidable” indicate intimidating difficulty."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The politician's speech was marked by a _____ style that captivated the audience throughout the lengthy address.",
+          "question": "Select the two words that each fit the sentence and produce equivalent meanings.",
+          "options": [
+            "A) tedious",
+            "B) lackluster",
+            "C) eloquent",
+            "D) articulate",
+            "E) monotonous",
+            "F) clumsy"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "“Eloquent” and “articulate” both describe fluent, compelling speech."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "Calculate the value of x in the equation 3x + 7 = 22.",
+          "question": "What is the value of x?",
+          "options": [
+            "A) 3",
+            "B) 5",
+            "C) 7",
+            "D) 8",
+            "E) 9"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Subtract 7: 3x = 15; divide by 3: x = 5."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A right circular cone has a height of 6 cm and a volume of 32π cm³.",
+          "question": "What is the radius of the base of the cone?",
+          "options": [
+            "A) 2 cm",
+            "B) 3 cm",
+            "C) 4 cm",
+            "D) 5 cm",
+            "E) 6 cm"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "V=(1/3)πr²h ⇒ 32π=(1/3)πr²·6=2πr² ⇒ r²=16 ⇒ r=4 cm."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The function f(x) = x² - 3x + 2.",
+          "question": "What are the roots of f(x)?",
+          "options": [
+            "A) -2 and 1",
+            "B) 1 and 2",
+            "C) 0 and 2",
+            "D) 1 and 3",
+            "E) -1 and 2"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "x²-3x+2=(x-1)(x-2) ⇒ roots 1 and 2."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "Consider the arithmetic sequence where the first term is 5 and the common difference is 3.",
+          "question": "What is the 10th term of the sequence?",
+          "options": [
+            "A) 25",
+            "B) 27",
+            "C) 29",
+            "D) 30",
+            "E) 32"
+          ],
+          "correct": "E",
+          "difficulty": "medium",
+          "explanation": "a₁₀ = 5 + (10−1)·3 = 32."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "Let a and b be integers such that a * b = 42.",
+          "question": "Which of the following could NOT be the sum of a and b?",
+          "options": [
+            "A) 43",
+            "B) 13",
+            "C) 14",
+            "D) 42",
+            "E) -1"
+          ],
+          "correct": [
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Possible factor sums for ab=42 are ±43, ±23, ±17, ±13. The sums 14, 42, and −1 do not occur."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Select all integers x such that -3 < x ≤ 3.",
+          "question": "Select all correct values for x.",
+          "options": [
+            "A) -2",
+            "B) 0",
+            "C) 3",
+            "D) 4",
+            "E) -4"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Integers satisfying −3 < x ≤ 3 are −2, −1, 0, 1, 2, 3; among options: −2, 0, 3."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "The following numbers are given: 2.1, 3.4, 5.0, 7.1, 8.9.",
+          "question": "Select all the integers.",
+          "options": [
+            "A) 2.1",
+            "B) 3.4",
+            "C) 5.0",
+            "D) 7.1",
+            "E) 8.9"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Only 5.0 is an integer (equal to 5). The others are non-integers."
+        },
+        {
+          "id": "q8",
+          "type": "numeric",
+          "stimulus": "A box contains 2 red, 3 blue, and 4 green marbles.",
+          "question": "How many distinct two-marble selections contain exactly one blue marble?",
+          "correct": 18,
+          "difficulty": "medium",
+          "explanation": "Choose 1 blue (C(3,1)=3) and 1 non-blue (C(6,1)=6): 3×6=18 unordered pairs."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Let x and y be integers such that x < y and x² > y².",
+          "question": "Which of the following could be true?",
+          "options": [
+            "A) x = -3, y = -2",
+            "B) x = 3, y = 4",
+            "C) x = -4, y = -3",
+            "D) x = 2, y = 3",
+            "E) x = -5, y = -4"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "We need |x| > |y| with x < y. True for (−3,−2), (−4,−3), (−5,−4)."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "You are given the points (1, 2), (3, 4), (5, 6), and (7, 8).",
+          "question": "Select all points on the line y = x + 1.",
+          "options": [
+            "A) (1, 2)",
+            "B) (3, 4)",
+            "C) (5, 6)",
+            "D) (7, 8)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Each given point satisfies y = x + 1."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The circumference of a circle with radius 4.\nQuantity B: 25",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Circumference = 2πr = 8π ≈ 25.13 > 25 ⇒ Quantity A is greater."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The sum of the angles of a triangle\nQuantity B: 180 degrees",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Sum of interior angles in any triangle is 180° ⇒ equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The square of 9.\nQuantity B: 80",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "9² = 81 > 80."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The average of 8, 12, and 16\nQuantity B: 12",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "(8+12+16)/3 = 36/3 = 12 ⇒ equal."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "What is the area of a triangle with base 8 and height 5?",
+          "question": "Enter the area in square units.",
+          "correct": 20,
+          "difficulty": "medium",
+          "explanation": "Area = ½·base·height = ½·8·5 = 20."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should focus on solving the immediate problems of today rather than trying to anticipate the problems of the future. Write a response in which you discuss the extent to which you agree or disagree with the statement and explain your reasoning. Provide specific examples to support your position."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a newsletter for a local advocacy group:\n\n\"It has recently come to our attention that the number of bicycles on city streets has significantly dropped in the past year. However, data shows that there have been no changes in the city's cycling infrastructure or safety measures. It seems improbable that cyclist safety is a contributing factor to this decline. Therefore, our city should focus on promoting the benefits of cycling to the public to increase cyclist numbers.\"\n\nWrite a response in which you examine the stated and/or unstated assumptions of the argument. Be sure to explain how the argument depends on these assumptions and what the implications are for the argument if the assumptions prove unwarranted."
+        }
+      ]
+    }
+  }
+}

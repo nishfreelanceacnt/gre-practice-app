@@ -1,0 +1,538 @@
+{
+  "exam": "GRE",
+  "version_id": "fd2ee6a7-8c06-4af1-a0cb-1350fb8335dd",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, researchers have discovered that the longevity of animals is linked to their metabolic rates. Unlike what was previously believed, animals that have high metabolic rates tend to live shorter lives, while those with slower metabolisms tend to live longer. Conversely, when researchers decreased the metabolic rate of certain animals, their lifespan increased significantly. Thus, by understanding and possibly influencing metabolic rates, life sciences could make substantial progress in extending healthy lifespan.",
+          "question": "What is the main point of the passage?",
+          "options": [
+            "A) High metabolic rates are a sign of poor health.",
+            "B) Modifying metabolic rates can extend the lifespan of animals.",
+            "C) Metabolic rates have no influence on animal lifespan.",
+            "D) Animals with low metabolic rates tend to be less active."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage discusses how metabolic rates are linked to longevity, specifically that lower metabolic rates can lead to a longer lifespan. The passage suggests that by influencing metabolic rates, scientists might extend lifespan. Option B captures this idea."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The concept of public art has evolved significantly over time. Initially, public art was more associated with monuments, memorials, and sculptures that commemorated historical figures or events. Today, public art includes a diverse array of forms and embraces themes of community engagement, social justice, and environmental concerns. This shift reflects a broader understanding of the role art can play in public spaces.",
+          "question": "According to the passage, how has the concept of public art changed?",
+          "options": [
+            "A) It has become less popular.",
+            "B) It now includes a wider variety of forms and themes.",
+            "C) It focuses solely on historical events.",
+            "D) It is restricted to traditional sculptures."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that public art has evolved from traditional monuments to include a variety of forms that address community, social justice, and environmental themes, which aligns with option B."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Despite the turbulent economic conditions of the past decade, the renewable energy sector has experienced an unprecedented boom. This growth is attributed to policy incentives, technological advancements, and increasing public awareness of environmental issues. As a result, renewable energy sources like solar and wind have become more cost-competitive with traditional fossil fuels, helping to drive the transition to a more sustainable energy future.",
+          "question": "What factors have contributed to the growth of renewable energy?",
+          "options": [
+            "A) Decreasing interest in environmental issues.",
+            "B) Increased reliance on fossil fuels.",
+            "C) Policy incentives and technological advancements.",
+            "D) Economic stability."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage attributes the growth of the renewable energy sector to policy incentives, technological advancements, and public awareness. Therefore, option C is correct as it encompasses these contributors."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Botanical gardens are not only places of beauty but also serve a critical role in conservation. By supporting plant research and protecting endangered plant species, these gardens contribute to biodiversity and educate the public about the importance of maintaining various plant life. Through their various initiatives, botanical gardens help address the global challenge of habitat loss.",
+          "question": "What role do botanical gardens play, according to the passage?",
+          "options": [
+            "A) They focus solely on aesthetic appeal.",
+            "B) They are primarily tourist attractions.",
+            "C) They contribute to plant conservation and education.",
+            "D) They have no impact on biodiversity."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage highlights the conservation and educational roles of botanical gardens, emphasizing their importance in biodiversity and combating habitat loss. Option C captures these roles."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Modern architecture, with its emphasis on function over form, reflects pragmatic values and the technological capabilities of the era. This movement prioritizes utility, efficiency, and simplicity and often employs advanced materials like steel and glass. The minimalist aesthetic of modern architecture embodies a rejection of ornamentation and an embrace of structural innovation.",
+          "question": "Which characteristic is NOT associated with modern architecture as described in the passage?",
+          "options": [
+            "A) Emphasis on ornamentation",
+            "B) Use of advanced materials",
+            "C) Emphasis on functionality",
+            "D) Rejection of ornamentation"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage states that modern architecture rejects ornamentation and focuses on function, efficiency, and simplicity, using materials like steel and glass. Therefore, option A, which implies the use of ornamentation, is the correct answer as it is not associated with modern architecture."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Though initially _______, the new regulations gradually gained widespread acceptance due to their evident benefits.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) contentious",
+            "B) beneficial",
+            "C) effortless",
+            "D) accepted",
+            "E) unnecessary"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The passage suggests that the regulations were initially met with opposition but were eventually accepted. 'Contentious' meaning controversial or debatable, fits this context, indicating that there was initial debate before acceptance."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The scientist's theories were initially met with skepticism, but her latest experiment provided _______ evidence that convinced many of her critics.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) speculative",
+            "B) incontrovertible",
+            "C) inconsequential",
+            "D) vague",
+            "E) controversial"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence indicates that the evidence needed to be convincing enough to change skeptics' minds. 'Incontrovertible', meaning undeniable, is the correct choice as it implies strong evidence."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The artist's work, though initially perceived as _______, is now seen as pioneering and innovative.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) derivative",
+            "B) impressive",
+            "C) mediocre",
+            "D) traditional",
+            "E) groundbreaking"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence contrasts the initial perception with the current view. 'Mediocre' fits as it signifies work considered unremarkable at first, which aligns with being later recognized as innovative."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite its _______ nature, the book provides profound insights into the complexities of human relationships.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) escapist",
+            "B) intricate",
+            "C) simplistic",
+            "D) technical",
+            "E) convoluted"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The phrase 'despite its _______ nature' suggests a contrast between the book's plainness and the depth of insights it offers. 'Simplistic' aligns well with this contrast."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The climate of the region is so _______ that it attracts both summer vacationers and winter sports enthusiasts.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) temperate",
+            "B) extreme",
+            "C) unpredictable",
+            "D) versatile",
+            "E) harsh"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The phrase 'attracts both summer vacationers and winter sports enthusiasts' implies that the climate must have qualities suitable for both activities. 'Versatile' accurately indicates that it can support a range of seasonal activities."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite their _______ designs, the architects sought to create a cohesive look for the entire complex.",
+          "question": "Choose the two words that complete the sentence with similar meanings.",
+          "options": [
+            "A) innovative",
+            "B) eclectic",
+            "C) diverse",
+            "D) standardized",
+            "E) uniform"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence describes designs that vary, yet there is an effort to unify the look of a complex. 'Eclectic' and 'diverse' both suggest variation and differing styles, making them the correct pair with a similar meaning."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's lectures were often so _______ that students were left more confused than informed.",
+          "question": "Choose the two words that complete the sentence with similar meanings.",
+          "options": [
+            "A) acclaimed",
+            "B) befuddling",
+            "C) coherent",
+            "D) perplexing",
+            "E) enlightening"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Befuddling' and 'perplexing' both suggest confusion or a lack of clarity and fit the context where students were left confused by the lectures."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Her approach to coaching was unusually _______, pushing her athletes to achieve beyond their perceived limitations.",
+          "question": "Choose the two words that complete the sentence with similar meanings.",
+          "options": [
+            "A) conventional",
+            "B) strenuous",
+            "C) innovative",
+            "D) demanding",
+            "E) lenient"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'strenuous' and 'demanding' convey a sense of pushing or challenging, which aligns with the idea of pushing athletes beyond perceived limits."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The new policy was so poorly _______ that it ended up causing more problems than it solved.",
+          "question": "Choose the two words that complete the sentence with similar meanings.",
+          "options": [
+            "A) executed",
+            "B) constructed",
+            "C) enforced",
+            "D) conceived",
+            "E) implemented"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Executed' and 'implemented' both refer to how the policy was carried out, and both fit the context of the policy's poor application."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's hypothesis was not only _______ but also grounded in extensive empirical research.",
+          "question": "Choose the two words that complete the sentence with similar meanings.",
+          "options": [
+            "A) speculative",
+            "B) plausible",
+            "C) doubtful",
+            "D) credible",
+            "E) absurd"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Plausible' and 'credible' both suggest that the hypothesis is reasonably believable or convincing, supported by empirical evidence, which makes them the correct pair."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A right triangle has legs of lengths 3 and 4. What is the length of the hypotenuse?",
+          "question": "Calculate the length of the hypotenuse.",
+          "options": [
+            "A) 5",
+            "B) 6",
+            "C) 7",
+            "D) 4",
+            "E) 3"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Use the Pythagorean theorem: a^2 + b^2 = c^2. For legs 3 and 4, 3^2 + 4^2 = 9 + 16 = 25, so c^2 = 25, thus c = 5."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length that is twice its width. If the perimeter of the rectangle is 60, what is the width of the rectangle?",
+          "question": "Find the width of the rectangle.",
+          "options": [
+            "A) 10",
+            "B) 12",
+            "C) 14",
+            "D) 16",
+            "E) 18"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Let the width be x, then the length is 2x. Perimeter is 2(length + width) = 60, so 2(2x + x) = 60, 6x = 60, x = 10."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "If x and y are positive integers such that (x^2 * y^3) = 64, what is a possible value of x?",
+          "question": "Select the possible value for x.",
+          "options": [
+            "A) 2",
+            "B) 4",
+            "C) 6",
+            "D) 8",
+            "E) 16"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Prime factorize: 64 = 2^6. Let x = 2^a and y = 2^b with a,b ≥ 0 integers, so 2a + 3b = 6. Solutions include (a,b) = (3,0) → x = 8, y = 1 and (a,b) = (0,2) → x = 1, y = 4. Among the choices, 8 is the valid value for x."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "The average (arithmetic mean) of five numbers is 24. If four of the numbers are 18, 20, 22, and 30, what is the fifth number?",
+          "question": "Determine the value of the fifth number.",
+          "options": [
+            "A) 28",
+            "B) 30",
+            "C) 32",
+            "D) 34",
+            "E) 36"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Total sum = 5 × 24 = 120. Sum of four known numbers = 18 + 20 + 22 + 30 = 90. Fifth number = 120 − 90 = 30, which is option B."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A bag contains 3 red, 4 blue, and 5 green marbles. If a marble is selected at random, what is the probability that it is green?",
+          "question": "Calculate the probability of selecting a green marble.",
+          "options": [
+            "A) 1/3",
+            "B) 1/4",
+            "C) 5/12",
+            "D) 5/10",
+            "E) 3/12"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Total marbles = 3 + 4 + 5 = 12. Probability of green = number of green marbles/total marbles = 5/12."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the quadratic equation x^2 - 5x + 6 = 0.",
+          "question": "Which of the following are solutions to the equation?",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 5",
+            "D) 6",
+            "E) 1"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Factoring gives (x - 2)(x - 3) = 0, so solutions are x = 2 and x = 3. Thus, options A and B are correct."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "In a sequence of numbers, each term after the first is 3 more than twice the previous term. If the first term is 2, which of the following are the next three terms?",
+          "question": "Select all correct terms.",
+          "options": [
+            "A) 7",
+            "B) 10",
+            "C) 19",
+            "D) 22",
+            "E) 40"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "T1 = 2; T2 = 2·2 + 3 = 7; T3 = 2·7 + 3 = 17; T4 = 2·17 + 3 = 37. Of the options, only 7 appears among the next three terms."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A number is divisible by 2 and 3. Which of the following must also divide the number?",
+          "question": "Select all divisors that must apply.",
+          "options": [
+            "A) 5",
+            "B) 6",
+            "C) 10",
+            "D) 12",
+            "E) 15"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "If a number is divisible by both 2 and 3, it must be divisible by their least common multiple, which is 6. Thus, option B (6) is correct."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Which of the following are prime numbers?",
+          "question": "Select all the prime numbers from the options.",
+          "options": [
+            "A) 9",
+            "B) 11",
+            "C) 13",
+            "D) 15",
+            "E) 17"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Prime numbers are numbers greater than 1 with no divisors other than 1 and themselves. 11, 13, and 17 are primes. 9 = 3*3, 15 = 3*5."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A cylinder has a radius of 4 cm and a height of 10 cm. Which of the following are possible for the volume of the cylinder?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 160π cm³",
+            "B) 200π cm³",
+            "C) 320π cm³",
+            "D) 400π cm³",
+            "E) 640π cm³"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "Volume of a cylinder = π r^2 h = π(4)^2(10) = 160π cm^3. Therefore only option A (160π cm^3) is correct."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a circle with radius 5\nQuantity B: 75",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Area of a circle = πr². For radius 5, area = π(5)² = 25π ≈ 78.5, which is greater than 75."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "k = 3n + 2\nQuantity A: k when n = 5\nQuantity B: 17",
+          "question": "Compare Quantity A and Quantity B.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Substitute n = 5 into k = 3n + 2: k = 3*5 + 2 = 17. Hence, Quantity A equals Quantity B, making the answer C."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "x is an integer such that 2x < 10\nQuantity A: x\nQuantity B: 4",
+          "question": "Compare the quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "From 2x < 10, we have x < 5 (with no lower bound given). Relative to 4, Quantity A can be less than 4 (e.g., x = 0 or negative) or equal to 4 (x = 4). Because the relationship is not fixed, choose D."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Simplify the expression: 3/4 + 5/8",
+          "question": "Enter the sum.",
+          "correct": 1.375,
+          "difficulty": "easy",
+          "explanation": "Convert fractions to have a common denominator: 3/4 = 6/8 and 5/8 = 5/8. Add them to get 11/8 = 1.375."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Suppose you spend $250 on a TV and sales tax is 8%. How much is the total cost?",
+          "question": "Calculate the total cost.",
+          "correct": 270,
+          "difficulty": "easy",
+          "explanation": "The sales tax on $250 is 0.08 * 250 = 20. Add the tax to the original price: 250 + 20 = 270."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions should prioritize the teaching of practical skills over theoretical knowledge. Discuss the extent to which you agree or disagree with this statement. Use relevant examples to support your reasoning."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the manager of a small metropolitan restaurant:\n\"In order to boost profits and draw in more customers, we should implement a loyalty program offering discounts on future purchases to frequent diners. A nearby restaurant implemented a similar program and reported an increase in customer visits. Therefore, we can expect an increase in our customer base if we implement a loyalty program similar to theirs.\"\nDiscuss how well reasoned you find this argument. What unstated assumptions would have to be addressed to improve the argument?"
+        }
+      ]
+    }
+  }
+}

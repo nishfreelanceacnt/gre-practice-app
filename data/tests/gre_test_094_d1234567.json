@@ -1,0 +1,559 @@
+{
+  "exam": "GRE",
+  "version_id": "dcda39c2-cffd-43a6-95f1-3675d8608642",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "statistics",
+      "vocabulary"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The city council has proposed a new ordinance banning the use of disposable plastic bags. Proponents argue that this measure will significantly reduce litter and pollution, while opponents claim it will unfairly burden consumers with additional costs for alternatives such as reusable bags or paper bags.",
+          "question": "What is the main point of contention regarding the proposed ordinance?",
+          "options": [
+            "A) Its effectiveness in reducing pollution",
+            "B) Its potential economic impact on consumers",
+            "C) The feasibility of implementation",
+            "D) The potential environmental benefits"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage identifies the opposition's concern about the economic impact on consumers as the main point of contention."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Recent studies have shown that the cognitive development of children is significantly influenced by the environment in which they are raised. Children exposed to a rich variety of stimuli, such as books, music, and social interaction, tend to develop more advanced cognitive skills compared to those who are not.",
+          "question": "What conclusion can be drawn from the passage?",
+          "options": [
+            "A) Children naturally develop cognitive skills without external influence",
+            "B) Cognitive development is solely determined by genetics",
+            "C) The environment plays a crucial role in cognitive development",
+            "D) Social interactions have no impact on cognitive abilities"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly states that the environment significantly influences cognitive development, pointing to option C as the correct answer."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Though the new tech gadget offers numerous innovative features, its high cost and steep learning curve may deter potential users from adopting it. The manufacturer claims it will revolutionize the industry, but consumer reception has been lukewarm at best.",
+          "question": "What is the author's likely perspective on the new tech gadget?",
+          "options": [
+            "A) Optimistic due to its innovative features",
+            "B) Skeptical of its market success",
+            "C) Indifferent to the consumer reception",
+            "D) Convinced of its industry impact"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "The author highlights the barriers to adoption such as high cost and steep learning curve, suggesting skepticism about its market success."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "In the late 19th century, the impressionist art movement marked a departure from traditional techniques, emphasizing light and color over detail and form. Critics were initially dismissive, but the movement eventually gained popularity and influenced countless modern artists.",
+          "question": "How did the perception of impressionist art change over time?",
+          "options": [
+            "A) It was consistently celebrated",
+            "B) It gradually gained admiration",
+            "C) It remained unpopular",
+            "D) It was quickly disregarded"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage indicates that impressionism was first dismissed by critics but eventually became popular, indicating a gradual gain in admiration."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "While many historians focus on the political aspects of the Civil War, examining the social changes during this period can provide a more comprehensive understanding of its impact. For instance, the war led to significant shifts in gender roles and the abolition of slavery, which reshaped American society.",
+          "question": "What does the author suggest about studying the Civil War?",
+          "options": [
+            "A) Political aspects are the most important",
+            "B) Social changes offer valuable insights",
+            "C) Economic impacts have been neglected",
+            "D) Gender roles were unaffected"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The author advocates for examining social changes, indicating these offer valuable insights into the Civil War's impact."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite the ______ nature of the lecture, the audience remained engaged throughout.",
+          "question": "Choose the correct word to fill in the blank.",
+          "options": [
+            "A) tedious",
+            "B) compelling",
+            "C) spontaneous",
+            "D) succinct",
+            "E) animated"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'despite' implies a contrast; thus, 'tedious' fits best as lectures generally considered tedious would usually not keep an audience engaged."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The new policy, while intended to foster innovation, may inadvertently ______ creativity by imposing too many regulations.",
+          "question": "Choose the correct word to fill in the blank.",
+          "options": [
+            "A) stifle",
+            "B) enhance",
+            "C) eliminate",
+            "D) inspire",
+            "E) justify"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'inadvertently' implies an unintended consequence, so 'stifle' is appropriate as it suggests limiting or hindering creativity, contrasting with the aim to foster."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Though her performance was ______ at the start, her later achievements far exceeded expectations.",
+          "question": "Choose the correct word to fill in the blank.",
+          "options": [
+            "A) mediocre",
+            "B) exceptional",
+            "C) disastrous",
+            "D) commendable",
+            "E) promising"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The use of 'though' implies a contrast; therefore, 'mediocre' fits as it indicates a performance that was not highly regarded at first."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "His ______ attitude towards the project discouraged others from participating wholeheartedly.",
+          "question": "Choose the correct word to fill in the blank.",
+          "options": [
+            "A) supportive",
+            "B) dismissive",
+            "C) indifferent",
+            "D) enthusiastic",
+            "E) understanding"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "A 'dismissive' attitude would likely discourage participation, aligning with the context of the sentence."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The novel's protagonist is ______, leading readers to constantly question his motives and reliability.",
+          "question": "Choose the correct word to fill in the blank.",
+          "options": [
+            "A) unreliable",
+            "B) steadfast",
+            "C) transparent",
+            "D) predictable",
+            "E) meticulous"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "An 'unreliable' character causes readers to question motives and reliability, matching the description given."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the ______ of scientific evidence, climate change skeptics continue to question its validity.",
+          "question": "Choose the two words that best complete the sentence meaningfully.",
+          "options": [
+            "A) dearth",
+            "B) abundance",
+            "C) plethora",
+            "D) scarcity",
+            "E) paucity"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Abundance' and 'plethora' both indicate a large amount, which aligns with the idea of substantial scientific evidence discussed."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The ______ decor of the room reflected his eccentric personality, characterized by vivid colors and a mix of unique artifacts.",
+          "question": "Choose the two words that best complete the sentence meaningfully.",
+          "options": [
+            "A) eclectic",
+            "B) traditional",
+            "C) standardized",
+            "D) varied",
+            "E) homogeneous"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'eclectic' and 'varied' suggest a mix of different styles, matching the description of an eccentric and colorful room."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's findings were so ______ that they prompted numerous studies to confirm their accuracy.",
+          "question": "Choose the two words that best complete the sentence meaningfully.",
+          "options": [
+            "A) groundbreaking",
+            "B) routine",
+            "C) controversial",
+            "D) unremarkable",
+            "E) innovative"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'groundbreaking' and 'innovative' suggest that the findings were new and significant, causing further investigation."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The director's latest film, known for its ______ narrative structure, challenges viewers' expectations.",
+          "question": "Choose the two words that best complete the sentence meaningfully.",
+          "options": [
+            "A) conventional",
+            "B) experimental",
+            "C) unorthodox",
+            "D) linear",
+            "E) straightforward"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Experimental' and 'unorthodox' both indicate a non-traditional approach, aligning with a narrative that challenges expectations."
+        },
+        {
+          "id": "v15",
+          "type": "single",
+          "stimulus": "His approach to problem-solving was so ______ that it often yielded solutions others had overlooked.",
+          "question": "Choose the word that best completes the sentence meaningfully.",
+          "options": [
+            "A) systematic",
+            "B) radical",
+            "C) conventional",
+            "D) imaginative",
+            "E) innovative"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "Convert item to single-answer format; with the given stimulus, 'radical' (B) best fits the sentence."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x = 2 and y = 3, what is the value of 3x^2 + 2y?",
+          "question": "Calculate the value.",
+          "options": [
+            "A) 18",
+            "B) 22",
+            "C) 20",
+            "D) 24",
+            "E) 16"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Compute: 3*(2^2) + 2*3 = 3*4 + 6 = 12 + 6 = 18. Therefore, the correct choice is A (18)."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "Which of the following is the square root of 49?",
+          "options": [
+            "A) 5",
+            "B) 6",
+            "C) 7",
+            "D) 8",
+            "E) 9"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The square root of 49 is the number that when multiplied by itself gives 49. 7 * 7 = 49, so the answer is C: 7."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 and a width of 4. What is the perimeter of the rectangle?",
+          "question": "Calculate the perimeter.",
+          "options": [
+            "A) 26",
+            "B) 28",
+            "C) 14",
+            "D) 20",
+            "E) 32"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The perimeter of a rectangle is 2 times the sum of its length and width. P = 2(l + w) = 2(10 + 4) = 2(14) = 28. So the answer is B: 28."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "",
+          "question": "Simplify the expression: 5a + 2a - 3a.",
+          "options": [
+            "A) 4a",
+            "B) 7a",
+            "C) 6a",
+            "D) 2a",
+            "E) 15a"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Combine like terms: 5a + 2a = 7a, then subtract 3a: 7a - 3a = 4a. So the answer is A: 4a."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "If a^2 = 81, what is one possible value of a?",
+          "options": [
+            "A) 10",
+            "B) -10",
+            "C) 9.1",
+            "D) -9",
+            "E) 8"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "a^2 = 81 implies a = ±9; both 9 and -9 are possible values. Among the options, -9 (D) is a valid choice. Since the item is single-answer, D should be marked as the correct option."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Select all the prime numbers.",
+          "options": [
+            "A) 11",
+            "B) 14",
+            "C) 17",
+            "D) 20",
+            "E) 21"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "A prime number is a number greater than 1 that cannot be formed by multiplying two smaller positive integers. 11 and 17 only have divisors 1 and themselves, so the correct options are A: 11 and C: 17."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following are factors of 30?",
+          "options": [
+            "A) 2",
+            "B) 4",
+            "C) 5",
+            "D) 6",
+            "E) 9"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Factors are numbers you can multiply together to get another number. For 30: 2 x 15, 3 x 10, 5 x 6. Hence, the multiples 2, 5, and 6 are factors of 30. The correct answers are A, C, and D."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following triangles are right triangles if the side lengths in units are given?",
+          "options": [
+            "A) 6, 8, 10",
+            "B) 5, 12, 13",
+            "C) 9, 12, 15",
+            "D) 7, 24, 25",
+            "E) 8, 15, 20"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "6-8-10, 5-12-13, 9-12-15, and 7-24-25 are Pythagorean triples, so A, B, C, and D are right triangles; E (8,15,20) is not."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following inequalities correctly describe 'x > 2 and x < 5'?",
+          "options": [
+            "A) x ≥ 3",
+            "B) x ≤ 5",
+            "C) 2 < x < 5",
+            "D) x > 0",
+            "E) x < 7"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "x > 2 and x < 5 is exactly 2 < x < 5; only C describes this range. B describes a broader set, x ≤ 5, which is not equivalent."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following values satisfy the equation: (x - 3)(x + 4) = 0?",
+          "options": [
+            "A) -4",
+            "B) 3",
+            "C) 4",
+            "D) -3",
+            "E) 0"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "For the equation (x - 3)(x + 4) = 0, solutions are x = 3 or x = -4 because any number multiplied by zero yields zero. Correct answers are A: -4 and B: 3."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a circle with radius 3.\nQuantity B: 28",
+          "question": "Compare the quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Area of a circle: πr^2 = 3.14(3)^2 = 28.26 (approx). Therefore, Quantity A is greater. Answer is A."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "x = 4, y = 7\nQuantity A: x + y\nQuantity B: y - x",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Substitute the values into the expressions: Quantity A: 4 + 7 = 11. Quantity B: 7 - 4 = 3. Hence Quantity A > Quantity B. So answer is A."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 50% of 200\nQuantity B: 75% of 100",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Calculate percent values: Quantity A: 0.50 * 200 = 100; Quantity B: 0.75 * 100 = 75. Hence, Quantity A is greater. Answer is A."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "The sum of three consecutive even numbers is 48. Find the smallest number.",
+          "question": "Enter your answer.",
+          "correct": 14,
+          "difficulty": "medium",
+          "explanation": "Let numbers be x, x+2, x+4. Then, x + x+2 + x+4 = 48 simplifies to 3x + 6 = 48; 3x = 42; x = 14."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "What is the product of the zeros of the quadratic equation 3x^2 - 6x + 2 = 0?",
+          "correct": 0.6666666666666666,
+          "difficulty": "hard",
+          "explanation": "For ax^2+bx+c, product of zeros = c/a. Here a=3, c=2, so product = 2/3 ≈ 0.6666666667."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "To understand the most important characteristics of a society, one must study its major cities."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared as part of a letter to the editor of a local newspaper: 'In order to improve the quality of education in our community, everyone in the community must support the public library. Not only will the library provide books and other resources for teachers and students, but it will also strengthen the sense of community by serving as a meeting place and focal point for various community activities.' Discuss how well reasoned you find this argument."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 6,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T20:41:00.565460Z",
+    "notes": [
+      "v6: correct str->list for multi/SE/text_completion",
+      "v7: correct str->list for multi/SE/text_completion",
+      "v8: correct str->list for multi/SE/text_completion",
+      "v9: correct str->list for multi/SE/text_completion",
+      "v10: correct str->list for multi/SE/text_completion",
+      "v15: FIX -> Malformed: sentence_equivalence item requires two blanks and two correct letters, but the stimulus has one blank and 'claimed_correct' lists two options.",
+      "q1: FIX -> Incorrect answer key: the value is 18, which corresponds to option A, not B.",
+      "q5: FIX -> Question has two valid values for a (±9) but the item is labeled as a single-answer item.",
+      "q8: FIX -> The provided correct set omits option C (9,12,15), which is also a right triangle (3-4-5 scaled by 3).",
+      "q9: FIX -> The claimed_correct for a multi-answer item is incorrect: only option C matches x > 2 and x < 5. Option B is not equivalent (it's (-∞,5], not (2,5)).",
+      "q15: FIX -> claimed_correct 0.67 is not the exact numeric value for the product; the correct numeric value is 2/3 ≈ 0.6666666667"
+    ]
+  }
+}

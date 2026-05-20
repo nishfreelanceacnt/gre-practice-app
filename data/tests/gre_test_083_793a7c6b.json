@@ -1,0 +1,537 @@
+{
+  "exam": "GRE",
+  "version_id": "fe9bf385-94dc-44d6-b3fd-7a6260a177eb",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "text_completion",
+      "sentence_equivalence",
+      "arithmetic",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The Industrial Revolution was a period of major industrialization that took place during the late 1700s and early 1800s. This period of history is often seen as a turning point in which the majority of the Western world shifted from an agrarian society to an industrialized one. The changes brought about significant economic growth and transformed many areas of daily life, particularly in terms of employment and living conditions.",
+          "question": "According to the passage, what was one significant impact of the Industrial Revolution?",
+          "options": [
+            "A. Expansion of political freedoms across Europe",
+            "B. Increased reliance on agriculture over industry",
+            "C. Significant economic growth",
+            "D. Decline in industrial employment"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly cites “significant economic growth” as an impact."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The Amazon rainforest, a vast ecosystem teeming with an incredible diversity of life, plays a critical role in regulating the Earth's climate. However, deforestation poses a significant threat to this vital region. The removal of trees not only releases stored carbon into the atmosphere but also reduces the rainforest's capacity to absorb carbon dioxide.",
+          "question": "What is one consequence of deforestation in the Amazon rainforest mentioned in the passage?",
+          "options": [
+            "A. Release of stored carbon into the atmosphere",
+            "B. Creation of new farmland through natural flooding",
+            "C. Increase in biodiversity",
+            "D. Decrease in global temperatures"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage states that tree removal releases stored carbon to the atmosphere."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "During the Renaissance, there was a renewed interest in the classical knowledge of ancient Greece and Rome. This period witnessed significant developments in art, science, and philosophy. The Renaissance marked a departure from the medieval worldview, which often emphasized religious and supernatural explanations, towards a more human-centered and empirical approach.",
+          "question": "The passage suggests that the Renaissance differed from the medieval period in what main aspect?",
+          "options": [
+            "A. Greater focus on supernatural explanations",
+            "B. A shift toward a human-centered, empirical approach",
+            "C. Rejection of classical knowledge",
+            "D. Less development in art and science"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "It contrasts a medieval emphasis on the supernatural with a Renaissance turn to humanism and empiricism."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "In recent years, sustainable agriculture has gained attention as a means to counteract the negative effects of industrial farming practices. Sustainable agriculture focuses on maintaining productivity while minimizing environmental impact, often through practices such as crop rotation, reduced pesticide use, and organic farming.",
+          "question": "Which of the following practices is mentioned in the passage as a component of sustainable agriculture?",
+          "options": [
+            "A. Heavy reliance on chemical fertilizers",
+            "B. Clear-cutting forests",
+            "C. Expanding monocultures",
+            "D. Crop rotation"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Crop rotation is explicitly listed among sustainable practices."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Social media platforms have transformed the way people communicate and interact, allowing for real-time sharing of information and personal experiences. However, this has also given rise to concerns about privacy, misinformation, and the mental health impacts of constant connectivity.",
+          "question": "What is one potential negative impact of social media use mentioned in the passage?",
+          "options": [
+            "A. Improved civic participation",
+            "B. Enhanced real-time sharing",
+            "C. Negative mental health impacts",
+            "D. Increased data storage capacity"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage cites mental health impacts as a concern."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The scientist's new theory, while seemingly __________, counterintuitively began to gain traction among some of her colleagues.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. implausible",
+            "B. banal",
+            "C. intricate",
+            "D. plausible",
+            "E. enigmatic"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "“Counterintuitively” implies the theory did not seem credible at first; ‘implausible’ fits."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The politician's statement was criticized for being too __________, avoiding direct answers and lacking substance.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. convoluted",
+            "B. equivocal",
+            "C. transparent",
+            "D. incisive",
+            "E. succinct"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Equivocal’ means ambiguous/undirected, matching the criticism."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite the artist's talent, her work remained __________, known only to a small circle of aficionados.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. celebrated",
+            "B. obscure",
+            "C. ubiquitous",
+            "D. revered",
+            "E. innovative"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "“Known only to a small circle” signals ‘obscure’."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The book provides a __________ analysis of the historical events, offering insights not found in other works.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. superficial",
+            "B. meticulous",
+            "C. deficient",
+            "D. cursory",
+            "E. partial"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "A thorough, detailed analysis is ‘meticulous’."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Until recently, the primary method of communication in remote areas was ________, but the introduction of cellular technology has changed that.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. teleconferencing",
+            "B. face-to-face",
+            "C. satellite radio",
+            "D. letter writing",
+            "E. telepathy"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Traditional communication by post contrasts with cellular technology."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's explanation was so __________ that many students were left with more confusion than clarity.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "A. enlightening",
+            "B. confusing",
+            "C. convoluted",
+            "D. precise",
+            "E. instructive"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both ‘confusing’ and ‘convoluted’ align with students leaving confused."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the medicine was __________, it was not able to completely cure the disease.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "A. effective",
+            "B. useless",
+            "C. powerful",
+            "D. inadequate",
+            "E. potent"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "‘Effective’/‘potent’ imply strong effect short of a complete cure."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Her approach to the problem was so __________ that it impressed even the most skeptical members of the committee.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "A. simplistic",
+            "B. ingenious",
+            "C. uninspired",
+            "D. clever",
+            "E. naive"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Ingenious’ and ‘clever’ both convey impressively original problem-solving."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The candidate's response was deliberately __________ to avoid committing to a specific policy.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "A. vague",
+            "B. evasive",
+            "C. explicit",
+            "D. ambiguous",
+            "E. detailed"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "‘Evasive’ and ‘ambiguous’ both imply non-commitment."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The new regulations were designed to __________ the impact of industrial activities on the environment.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "A. mitigate",
+            "B. exacerbate",
+            "C. lessen",
+            "D. increase",
+            "E. nullify"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "‘Mitigate’ and ‘lessen’ both mean reduce."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 6 cm and a width of 4 cm.",
+          "question": "What is the perimeter of the rectangle?",
+          "options": [
+            "A. 12",
+            "B. 20",
+            "C. 24",
+            "D. 28",
+            "E. 32"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 2(l + w) = 2(6 + 4) = 20."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "The sum of two numbers is 15, and their product is 54.",
+          "question": "What is the difference between the two numbers?",
+          "options": [
+            "A. 1",
+            "B. 3",
+            "C. 5",
+            "D. 7",
+            "E. 9"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Numbers solve t^2 − 15t + 54 = 0 → 9 and 6; difference = 3."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "Consider the following equations:\n1) 2x + 3y = 12\n2) x - y = 1",
+          "question": "Select all values of x and y that satisfy both equations.",
+          "options": [
+            "A. (x = 3, y = 2)",
+            "B. (x = 4, y = 2)",
+            "C. (x = 5, y = 4)",
+            "D. (x = 6, y = 5)",
+            "E. (x = 7, y = 5)"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "x = y + 1 ⇒ 2(y+1)+3y=12 ⇒ 5y=10 ⇒ y=2, x=3."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "In a sample data set of integers: {3, 8, 12, 15, 21, X}, the mean is 13.5.",
+          "question": "Which could be the value of X if the set maintains its mean?",
+          "options": [
+            "A. 12",
+            "B. 13",
+            "C. 15",
+            "D. 17",
+            "E. 18",
+            "F. 22"
+          ],
+          "correct": "F",
+          "difficulty": "medium",
+          "explanation": "Required sum = 6×13.5 = 81. Current sum = 59 ⇒ X = 22."
+        },
+        {
+          "id": "q5",
+          "type": "quant_compare",
+          "stimulus": "Let a and b be two consecutive even integers, and b > a.",
+          "question": "Quantity A: b - a\nQuantity B: 2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Consecutive even integers differ by 2; quantities are equal."
+        },
+        {
+          "id": "q6",
+          "type": "numeric",
+          "stimulus": "The simple interest on a loan is given by I = PRT, where P is the principal, R is the rate of interest per year as a decimal, and T is time in years. Calculate the interest on a $1,000 loan at an annual rate of 5% for 3 years.",
+          "question": "What is the interest?",
+          "correct": 150,
+          "difficulty": "easy",
+          "explanation": "I = 1000 × 0.05 × 3 = 150."
+        },
+        {
+          "id": "q7",
+          "type": "single",
+          "stimulus": "The function f(x) = 2x^2 - 3x + 4 is evaluated at x = 2.",
+          "question": "What is f(2)?",
+          "options": [
+            "A. 6",
+            "B. 8",
+            "C. 10",
+            "D. 12",
+            "E. 14"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "f(2) = 8 − 6 + 4 = 6."
+        },
+        {
+          "id": "q8",
+          "type": "quant_compare",
+          "stimulus": "The speed of car A is 60 mph, while car B travels at a constant speed covering 360 miles in 6 hours.",
+          "question": "Quantity A: The speed of car A\nQuantity B: The speed of car B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Car B’s speed = 360/6 = 60 mph; quantities are equal."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "stimulus": "A circle with radius r has a circumference C given by C = 2πr. If the circumference is 31.4, approximate the radius.",
+          "question": "Approximate the radius r (use π = 3.14).",
+          "correct": 5,
+          "difficulty": "medium",
+          "explanation": "31.4 = 2×3.14×r ⇒ r = 5."
+        },
+        {
+          "id": "q10",
+          "type": "quant_compare",
+          "stimulus": "Let the sequence be defined as a_n = a_(n-1) + 2 for n ≥ 2, with a_1 = 3.",
+          "question": "Quantity A: a_n when n = 5\nQuantity B: 11",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "a_5 = 3 + 4×2 = 11; quantities are equal."
+        },
+        {
+          "id": "q11",
+          "type": "single",
+          "stimulus": "Consider the system of linear equations:\nx + y = 10 and 2x - y = 3.",
+          "question": "Find the values of x and y that satisfy the system.",
+          "options": [
+            "A. x = 4, y = 6",
+            "B. x = 5, y = 5",
+            "C. x = 6, y = 4",
+            "D. x = 7, y = 3",
+            "E. x = 8, y = 2",
+            "F. x = 13/3, y = 17/3"
+          ],
+          "correct": "F",
+          "difficulty": "medium",
+          "explanation": "Solve: add equations ⇒ 3x = 13 ⇒ x = 13/3, then y = 10 − x = 17/3."
+        },
+        {
+          "id": "q12",
+          "type": "single",
+          "stimulus": "A spherical balloon is being inflated such that its volume increases at a rate of 100 cubic cm per minute.",
+          "question": "Determine the radius change rate when the radius is 10 cm (use V = 4/3πr^3 and π = 3.14).",
+          "options": [
+            "A. 0.08",
+            "B. 0.1",
+            "C. 0.2",
+            "D. 0.3",
+            "E. 0.5"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "dV/dt = 4πr^2 dr/dt ⇒ dr/dt = 100/(4π·10^2) = 1/(4π) ≈ 0.0796 ≈ 0.08."
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "stimulus": "A college class consists of 6 freshmen, 5 sophomores, 4 juniors, and 3 seniors.",
+          "question": "What is the probability that a randomly selected student is not a freshman or a senior?",
+          "options": [
+            "A. 0.5",
+            "B. 0.58",
+            "C. 0.64",
+            "D. 0.72",
+            "E. 0.78"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "Not freshman/senior = 5+4=9 of 18 ⇒ 9/18 = 0.5."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A right triangle has legs of lengths 9 and 12 cm. What is the length of the hypotenuse?",
+          "question": "Find the length of the hypotenuse.",
+          "correct": 15,
+          "difficulty": "medium",
+          "explanation": "9^2 + 12^2 = 81 + 144 = 225 ⇒ √225 = 15."
+        },
+        {
+          "id": "q15",
+          "type": "quant_compare",
+          "stimulus": "The cost of 3 apples and 5 bananas is $2.50, while 4 apples and 4 bananas is $2.80.",
+          "question": "Quantity A: Cost of one apple\nQuantity B: $0.30",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "From 4x+4y=2.80 ⇒ x+y=0.70; plug into 3x+5y=2.50 ⇒ x=0.50 > 0.30."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to dissuade students from pursuing fields of study in which they are unlikely to succeed. Discuss the extent to which you agree or disagree with this statement and provide reasoning and examples to support your view."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following letter appeared in a newsletter to homeowners: 'Studies show that owning a dog can have health benefits such as quicker recovery from illness, improved mood, and increased fitness levels. Therefore, we should encourage all homeowners to have at least one dog as part of their household.' Discuss how well-reasoned you find this argument. In your response, consider what assumptions underpin the argument, and what evidence might strengthen or weaken this argument."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "manual_review",
+    "model": "gpt-5-nano",
+    "fixed": 7,
+    "total_checked": 30,
+    "timestamp": "2025-09-10T00:00:00Z",
+    "notes": [
+      "v1–v5: Added full option texts and aligned keys/explanations.",
+      "q4: Converted to single-choice and added correct option (22).",
+      "q11: Converted to single-choice and added correct fractional solution pair.",
+      "Minor wording tweaks to explanations for clarity.",
+      "Verified all remaining answers and item types match prompts."
+    ]
+  }
+}

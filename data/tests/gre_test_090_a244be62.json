@@ -1,0 +1,540 @@
+{
+  "exam": "GRE",
+  "version_id": "76f0b9f4-4c02-4041-9ed4-1cef35acf225",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "logic",
+      "arithmetic",
+      "data interpretation",
+      "vocab-in-context"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, urban agriculture has gained popularity as a way to promote sustainable food systems and increase green space in cities. Proponents argue that it can reduce the carbon footprint associated with food transportation, provide education and community building opportunities, and improve food security in low-income urban areas. Critics, however, point out challenges such as limited space, soil contamination, and regulatory hurdles.",
+          "question": "What is one argument made by proponents of urban agriculture?",
+          "options": [
+            "A) It leads to job losses in rural farming.",
+            "B) It decreases the carbon footprint of food transportation.",
+            "C) It poses health risks due to soil contamination.",
+            "D) It increases the cost of living in urban areas."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that proponents argue urban agriculture 'can reduce the carbon footprint associated with food transportation.' Option B captures this argument, whereas the other options do not reflect points made by proponents."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Cognitive-behavioral therapy (CBT) is a type of psychotherapy that aims to help individuals alter patterns of thinking or behavior that are causing them problems. A key component of CBT is helping patients confront negative thoughts and replace them with more positive and constructive thoughts. Studies have shown that CBT can be effective in treating a range of issues including depression, anxiety disorders, and even severe mental illnesses like schizophrenia.",
+          "question": "According to the passage, what is a primary aim of cognitive-behavioral therapy?",
+          "options": [
+            "A) To increase medication use",
+            "B) To help patients confront and alter negative thoughts",
+            "C) To encourage patients to ignore their problems",
+            "D) To diagnose mental illnesses"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage explains that a key component of CBT is helping patients confront negative thoughts and replace them. Option B correctly identifies this aim, while the other options do not match the passage's description of CBT."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The concept of 'time poverty' refers to situations in which individuals feel they do not have sufficient time for relaxation, leisure, and personal pursuits due to demanding work schedules and the pressures of modern life. Time poverty can contribute to stress and reduce overall life satisfaction. Some researchers argue that time poverty should be considered alongside economic poverty, as it affects wellbeing and quality of life.",
+          "question": "Which of the following could be a consequence of time poverty, based on the passage?",
+          "options": [
+            "A) Increased stress",
+            "B) Greater financial wealth",
+            "C) More free time for personal pursuits",
+            "D) Enhanced job performance"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage states that time poverty can contribute to stress, making Option A the correct answer. The other options either contradict the passage or are not mentioned as consequences."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "In her study of primate behavior, Jane Goodall made significant observations about chimpanzees, which challenged previous scientific assumptions. She discovered that chimpanzees engage in complex social behaviors, use tools, and have distinct personalities. These findings suggested that the differences between humans and primates are less pronounced than previously thought.",
+          "question": "What was one significant finding from Jane Goodall's study?",
+          "options": [
+            "A) Chimpanzees have a simple social structure.",
+            "B) Primates and humans have no common behaviors.",
+            "C) Chimpanzees use tools and have distinct personalities.",
+            "D) Differences between chimpanzees and gorillas are minimal."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "According to the passage, Goodall found that chimpanzees 'engage in complex social behaviors, use tools, and have distinct personalities,' which makes Option C the correct answer. The other options either contradict her findings or are not mentioned."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The Industrial Revolution marked a significant turning point in history; almost every aspect of daily life was influenced in some way. Among the many contributing inventions were the steam engine, which powered machinery, and the telegraph, which facilitated faster communication across long distances. This period also saw profound changes in social structures and urban development.",
+          "question": "Which invention from the Industrial Revolution is noted for improving long-distance communication?",
+          "options": [
+            "A) The steam engine",
+            "B) The telegraph",
+            "C) The powered loom",
+            "D) The internal combustion engine"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage specifically mentions the telegraph as an invention that 'facilitated faster communication across long distances.' Therefore, Option B is correct. The other inventions mentioned are related to different aspects of the Industrial Revolution."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The ancient ruins were remarkably well preserved, thanks to the ---------- environment that had shielded them from the ravages of time.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) temperate",
+            "B) inhospitable",
+            "C) humid",
+            "D) destructive",
+            "E) unpredictable"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "A temperate environment would preserve ruins by providing mild conditions; 'inhospitable' suggests harsh conditions and is not the standard phrasing to describe protective preservation."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Though initially seeming ----------, the project turned out to be surprisingly straightforward once all the requirements were clearly outlined.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) enigmatic",
+            "B) complex",
+            "C) menacing",
+            "D) nuanced",
+            "E) trivial"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence contrasts the initial appearance of the project with how it was once clarified. 'Complex' fits as an initial impression that changes upon learning more. The other options do not capture the essence of initially perceiving a project as difficult."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "As a master of both the microphone and pen, the poet delivered performances that were as ---------- as they were thought-provoking, leaving audiences captivated.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) mundane",
+            "B) uninspired",
+            "C) harrowing",
+            "D) riveting",
+            "E) tedious"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Riveting' matches the context of keeping audiences captivated and engaged. The other options suggest dullness or lack of interest, which would not be fitting given the description of the performances."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Scientists remain skeptical about the new theoretical model, largely because it lacks empirical ---------- to substantiate its bold claims.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) speculation",
+            "B) evidence",
+            "C) distrust",
+            "D) anecdote",
+            "E) dissent"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Evidence' is the appropriate word here because empirical evidence provides the data needed to support scientific models. The other options do not fit the scientific context of confirming claims."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Seeking to inspire creativity, the artist encouraged her students to explore the ---------- areas of their imagination, those untouched by convention.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) uncharted",
+            "B) superficial",
+            "C) predictable",
+            "D) delineated",
+            "E) refined"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Uncharted' is most fitting as it describes areas not yet explored, aligning with the idea of imagination unbounded by conventional norms. The other options imply limitations or boundaries."
+        },
+        {
+          "id": "v11",
+          "type": "single",
+          "stimulus": "The novel's protagonist is depicted as a ----------- character; unpredictably changing in mood and opinion, he is difficult to understand.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) mercurial",
+            "B) steadfast",
+            "C) capricious",
+            "D) consistent",
+            "E) placid"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Item adjusted to single-answer format; 'mercurial' directly captures unpredictably changing moods and opinions."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The research was not as --------- as it first appeared; many of the conclusions were based on questionable assumptions and inadequate data.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) insightful",
+            "B) flawed",
+            "C) rigorous",
+            "D) superficial",
+            "E) precise"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence indicates the work looked strong but wasn't; 'not as rigorous' and 'not as precise' are parallel, near-synonymous positives whose negation fits the evidence of weakness."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "His dedication to the project was apparent, as he was always the last one to leave the office, working ---------- even when others had gone home.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) diligently",
+            "B) sporadically",
+            "C) assiduously",
+            "D) negligently",
+            "E) inattentively"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'diligently' and 'assiduously' imply a consistent, focused effort, matching the dedication described. The other options suggest inconsistency or lack of attention which contradicts the context."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the manager's attempts to remain ---------, it was clear from her demeanor that the decision deeply affected her.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) controlled",
+            "B) neutral",
+            "C) distraught",
+            "D) indifferent",
+            "E) unaffected"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "She tried to appear unemotional; 'controlled' and 'unaffected' are the closest pair conveying a composed, unmoved exterior."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "By the end of the lecture, the concept that initially seemed complex was rendered ---------- and easier for the audience to grasp.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) opaque",
+            "B) lucid",
+            "C) transparent",
+            "D) complicated",
+            "E) enigmatic"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'lucid' and 'transparent' suggest clarity, fitting the context of a concept becoming easier to understand. The other options suggest difficulty and are contrary to what the sentence describes after the lecture."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If 5x - 3 = 2x + 9, what is the value of x?",
+          "question": "Calculate the value of x.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 6"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Solve: 5x - 3 = 2x + 9 -> 3x - 3 = 9 -> 3x = 12 -> x = 4. Hence, the correct option is C) 4."
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "stimulus": "Consider the following expressions:\n1. 2(x + 3)\n2. x^2 + 6\n3. 3x + x\nWhich expressions are equal when x=0?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 1",
+            "B) 2",
+            "C) 3"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Substitute x = 0 into each expression: 1 -> 2(0+3) = 6; 2 -> 0^2 + 6 = 6; 3 -> 3(0) + 0 = 0. Expressions 1 and 2 share the same value (6); expression 3 has a different value (0)."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "The corners of a rectangular plot of land are labeled A, B, C, and D in sequence. If AB = 8 meters and BC = 6 meters, which of the following statements must be true?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) AD = 8 meters",
+            "B) CD = 6 meters",
+            "C) Area of plot = 48 square meters",
+            "D) AB + BC = AD + CD"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "In a rectangle, opposite sides are equal: AD = BC = 6 and CD = AB = 8. Area = AB×BC = 8×6 = 48. Also AB+BC = 8+6 = 14 equals AD+CD = 6+8 = 14; hence C and D are true."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A set T contains the numbers {1, 2, 3, 4, 5, 6, 7}. If a number is selected at random from T, what is the probability that the number selected is a prime number?",
+          "question": "Calculate the probability.",
+          "options": [
+            "A) 1/7",
+            "B) 2/7",
+            "C) 3/7",
+            "D) 4/7",
+            "E) 5/7"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Primes in {1,2,3,4,5,6,7} are {2,3,5,7} (4 numbers); probability = 4/7, which is option D."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "In how many different ways can the letters of the word 'GREEN' be arranged?",
+          "question": "Select all correct options.",
+          "options": [
+            "A) 60",
+            "B) 120",
+            "C) 240",
+            "D) 360",
+            "E) 720"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "The word 'GREEN' consists of 5 letters, where one letter 'E' is repeated. The number of arrangements = 5!/2! = 60. If 'E' were not repeated, the arrangements = 5! = 120."
+        },
+        {
+          "id": "q6",
+          "type": "quant_compare",
+          "stimulus": "Let x and y be integers such that x + 2y = 10. Quantity A: Value of x if y = 4.\nQuantity B: 2",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Substitute y = 4 into x + 2y = 10 gives x + 8 = 10, so x = 2. Therefore, Quantity A equals Quantity B, thus the answer is C."
+        },
+        {
+          "id": "q7",
+          "type": "numeric",
+          "stimulus": "Find the sum of all prime numbers less than 10.",
+          "question": "Enter your answer in the box:",
+          "correct": 17,
+          "difficulty": "medium",
+          "explanation": "Prime numbers less than 10 are 2, 3, 5, and 7. The sum is 2 + 3 + 5 + 7 = 17."
+        },
+        {
+          "id": "q8",
+          "type": "quant_compare",
+          "stimulus": "Let a and b be numbers such that a = 5 and b > 5. Quantity A: a * b; Quantity B: 25",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Since a = 5 > 0 and b > 5, multiplying both sides of b > 5 by a gives ab > 25; hence Quantity A > Quantity B."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "stimulus": "A right triangle has legs of lengths 3 and 4. What is the length of the hypotenuse?",
+          "question": "Write the answer as a whole number:",
+          "correct": 5,
+          "difficulty": "medium",
+          "explanation": "Using the Pythagorean theorem: a² + b² = c²; 3² + 4² = c²; 9 + 16 = c²; c² = 25; so c = 5."
+        },
+        {
+          "id": "q10",
+          "type": "single",
+          "stimulus": "In a group of 45 students, 18 are taking mathematics, 24 are taking science, and 9 are taking both subjects. How many students are not taking either subject?",
+          "question": "Calculate the number of students not enrolled in either subject.",
+          "options": [
+            "A) 3",
+            "B) 9",
+            "C) 12",
+            "D) 18",
+            "E) 21"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "Using the principle of inclusion-exclusion: Total = Math + Science - Both + Neither. 45 = 18 + 24 - 9 + Neither; 45 = 33 + Neither; Neither = 45 - 33; Neither = 12."
+        },
+        {
+          "id": "q11",
+          "type": "multi",
+          "stimulus": "A train travels from A to B at a speed of 60 km/h and returns at 40 km/h. Which statements about the journey are true?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) The average speed for the entire journey is 48 km/h.",
+            "B) The average speed is the arithmetic mean of 60 and 40.",
+            "C) The time taken for the return journey is longer.",
+            "D) The speed on the forward journey is not relevant to the calculation of average speed."
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Average speed = Total distance/Total time. For equal distances, it is the harmonic mean: 2ab/(a+b) = 48. Since 40 < 60, the return trip takes longer. The arithmetic mean (50) is not correct, and both legs matter for the average."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Triangle ABC has sides of length 7, 24, and 25. Quantity A: Perimeter of triangle ABC; Quantity B: 56",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Perimeter = 7 + 24 + 25 = 56, which equals Quantity B (56); therefore A = B and the correct choice is C."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "How many different ways can four different books be arranged on a shelf?",
+          "question": "Enter your response as a whole number:",
+          "correct": 24,
+          "difficulty": "easy",
+          "explanation": "The number of arrangements of four books is 4! (factorial), i.e., 4 × 3 × 2 × 1 = 24."
+        },
+        {
+          "id": "q14",
+          "type": "single",
+          "stimulus": "If the ratio of red balls to blue balls is 3:5 and there are 20 more blue balls than red balls, how many red balls are there?",
+          "question": "Find the number of red balls.",
+          "options": [
+            "A) 15",
+            "B) 20",
+            "C) 25",
+            "D) 30",
+            "E) 35"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Let the number of red balls = 3x and blue balls = 5x; 5x - 3x = 20; 2x = 20; x = 10; number of red balls = 3*10 = 30."
+        },
+        {
+          "id": "q15",
+          "type": "multi",
+          "stimulus": "In a box of candies, the ratio of chocolate to vanilla candies is 2:3. Which of the following could be the total number of candies?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 30",
+            "B) 60",
+            "C) 75",
+            "D) 90"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "A ratio of 2:3 means total = 5k for some positive integer k, giving chocolate = 2k and vanilla = 3k. Each option (30, 60, 75, 90) is a multiple of 5, so all four could be the total number of candies."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people argue that advances in technology disrupt traditional ways of life and cultural values, while others believe that technology enhances and enriches human experiences. To what extent do you agree or disagree with these views? Provide reasons and examples to support your answer."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a major metropolitan newspaper: 'In our city, the number of people commuting by bicycle has increased significantly over the past year. The city should capitalize on this trend by increasing the number of bike lanes and bike-sharing programs to support the growing number of cyclists. Doing so will reduce traffic congestion and improve air quality.' Analyze the argument presented. Discuss how well reasoned you find it, considering any assumptions, evidence, or alternative explanations."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "manual_review",
+    "model": "gpt-5-nano",
+    "fixed": 3,
+    "total_checked": 30,
+    "timestamp": "2025-09-11T00:00:00Z",
+    "notes": [
+      "v11: Prompt updated to single-answer format; kept correct -> 'A' (mercurial).",
+      "v12: Corrected SE key to ['C','E'] (rigorous/precise) and explanation to reflect synonymy under negation.",
+      "v14: Corrected SE key to ['A','E'] (controlled/unaffected) as closest synonymous pair conveying a composed exterior."
+    ]
+  }
+}

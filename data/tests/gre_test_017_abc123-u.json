@@ -1,0 +1,526 @@
+{
+  "exam": "GRE",
+  "version_id": "67005866-e75c-4313-969d-49786021cbee",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocab",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, research into the human brain has made significant advances. Scientists have discovered that the brain is far more plastic than previously thought. Neuroplasticity allows for dramatic changes in brain function and structure, enabling adaptation to new information and environments.",
+          "question": "According to the passage, what is one significant attribute of the brain that has recently been discovered?",
+          "options": [
+            "A. Its ability to process emotions",
+            "B. Its plasticity",
+            "C. Its size",
+            "D. Its energy consumption"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that one recent discovery is the brain's neuroplasticity, which allows for changes in function and structure."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The economic policies of the last decade have led to increased income disparity. While some have seen significant financial gains, a larger portion of the population has experienced stagnant wages, leading to a widening gap between the wealthy and the poor.",
+          "question": "The passage suggests that the economic policies of the last decade have primarily benefited which group?",
+          "options": [
+            "A. The poor",
+            "B. The middle class",
+            "C. The wealthy",
+            "D. Students"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage indicates that some have seen significant financial gains, which implies that the wealthy have mostly benefited from these policies."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Despite the initial excitement surrounding the announcement of a new high-speed rail project, citizens soon began to express concerns about the environmental impact. Experts warned that the construction could disrupt local ecosystems and harm wildlife, leading to a debate about the project's merits.",
+          "question": "What is the primary concern about the high-speed rail project mentioned in the passage?",
+          "options": [
+            "A. Its cost effectiveness",
+            "B. Its environmental impact",
+            "C. Its technological feasibility",
+            "D. Its speed compared to airplanes"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage specifically mentions concerns about the environmental impact as the primary issue associated with the rail project."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Many argue that traditional education systems are outdated and fail to prepare students for the modern workforce. They contend that schools should focus more on developing skills such as critical thinking, adaptability, and digital literacy, which are crucial in today's job market.",
+          "question": "Which skill is NOT mentioned in the passage as crucial for today's job market?",
+          "options": [
+            "A. Critical thinking",
+            "B. Adaptability",
+            "C. Digital literacy",
+            "D. Public speaking"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage mentions critical thinking, adaptability, and digital literacy as crucial skills, but does not mention public speaking."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The phenomenon of urban heat islands causes cities to become significantly warmer than their rural surroundings. This is due to human activities and alterations in land surfaces. Scientists have been studying ways to mitigate this effect, including increasing vegetation and using reflective building materials.",
+          "question": "What is one proposed method to mitigate urban heat islands mentioned in the passage?",
+          "options": [
+            "A. Increasing air conditioning",
+            "B. Reducing human activities",
+            "C. Increasing vegetation",
+            "D. Removing buildings"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage suggests increasing vegetation and using reflective materials as methods to mitigate urban heat island effects."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the scientist was initially _____ about the experiment’s success, further testing led him to cautiously predict a positive outcome.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. pessimistic",
+            "B. optimistic",
+            "C. indiscriminate",
+            "D. fervent",
+            "E. determined"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The use of 'although' suggests a contrast, indicating the scientist initially had doubts, making 'pessimistic' the correct choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The novel’s plot is so ____ that most readers find it hard to follow the intricate storyline without frequent re-reading.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. convoluted",
+            "B. simplistic",
+            "C. incorrect",
+            "D. thrilling",
+            "E. predictable"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The use of 'intricate' and 'hard to follow' suggests that the plot is complicated, making 'convoluted' the correct choice."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Her _____ approach to problem-solving often resulted in innovative solutions that others overlooked.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. unorthodox",
+            "B. conventional",
+            "C. cautious",
+            "D. meticulous",
+            "E. sluggish"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "An 'unorthodox' approach contrasts with established methods and aligns with producing innovative solutions that others overlooked."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "While some see the glass as half full, others, more____ inclined, always perceive it as half empty.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. pessimistically",
+            "B. optimistically",
+            "C. realistically",
+            "D. uncertainly",
+            "E. thoughtfully"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The phrase 'half empty' suggests a negative view, thus 'pessimistically' is the correct choice."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The critic was ____ in his view that the director’s new film was overly derivative, lacking any original thought.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. equivocal",
+            "B. merciful",
+            "C. scathing",
+            "D. indulgent",
+            "E. tactful"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The phrase 'lacking any original thought' indicates harshness, making 'scathing' the best fit."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "While the inventor’s early experiments were deemed ____, her perseverance eventually led to groundbreaking discoveries.",
+          "question": "Choose two words that complete the sentence with similar meanings.",
+          "options": [
+            "A. banal",
+            "B. innovative",
+            "C. futile",
+            "D. promising",
+            "E. unsuccessful",
+            "F. pioneering"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Futile' and 'unsuccessful' both suggest that the early experiments were not promising, matching the expectation of needing perseverance for success."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite numerous attempts, the elusive problem remained ____ and ____ to the researchers, evading a definitive solution.",
+          "question": "Choose two words that complete the sentence with similar meanings.",
+          "options": [
+            "A. apparent",
+            "B. enigmatic",
+            "C. transparent",
+            "D. insolvable",
+            "E. inscrutable",
+            "F. lucid"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'enigmatic' and 'inscrutable' convey that the problem was difficult to interpret or understand."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Though initially ____ by the complex assignment, once she broke it into smaller tasks, it became manageable.",
+          "question": "Choose two words that complete the sentence with similar meanings.",
+          "options": [
+            "A. daunted",
+            "B. encouraged",
+            "C. puzzled",
+            "D. enthused",
+            "E. overwhelmed",
+            "F. intrigued"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'daunted' and 'overwhelmed' suggest a feeling of intimidation by the assignment's complexity."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her response to the unwarranted criticism was so ____, it left her critics speechless.",
+          "question": "Choose two words that complete the sentence with similar meanings.",
+          "options": [
+            "A. vociferous",
+            "B. measured",
+            "C. vitriolic",
+            "D. composed",
+            "E. restrained",
+            "F. acerbic"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Measured' and 'restrained' both indicate a calm and controlled response to criticism."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The author’s writing style is so ____, even a small number of pages can convey profound meaning.",
+          "question": "Choose two words that complete the sentence with similar meanings.",
+          "options": [
+            "A. verbose",
+            "B. succinct",
+            "C. intricate",
+            "D. terse",
+            "E. loquacious",
+            "F. concise"
+          ],
+          "correct": [
+            "B",
+            "D",
+            "F"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Succinct', 'terse', and 'concise' all describe brevity; any pair yields a similar completed sentence."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangular garden has a length that is 3 times its width. If the perimeter of the garden is 48 meters, what is the width of the garden?",
+          "question": "What is the width of the garden?",
+          "options": [
+            "A. 6 meters",
+            "B. 8 meters",
+            "C. 9 meters",
+            "D. 12 meters",
+            "E. 16 meters"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Let width = x; length = 3x. Perimeter = 2(x + 3x) = 8x = 48, so x = 6. The width is 6 meters; option A."
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "stimulus": "Consider the numbers 2, 3, 5, 7, 11. From these numbers, select those that are factors of 2310.",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 2",
+            "B. 3",
+            "C. 5",
+            "D. 7",
+            "E. 11"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The prime factorization of 2310 is 2 × 3 × 5 × 7 × 11. Therefore, all listed numbers are factors of 2310."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "A survey was conducted among 100 people to find out which social media platform they use. 45 people use Instagram, 60 use Facebook, and 30 use Twitter. If 10 people use all three platforms, select all that apply based on logical deductions.",
+          "question": "Select all that apply based on possible scenarios.",
+          "options": [
+            "A. More people use only Instagram than only Facebook.",
+            "B. At least 15 people use exactly two platforms.",
+            "C. No one uses Twitter exclusively.",
+            "D. At least 5 people use only Facebook."
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "With 10 using all three, the number who use exactly two platforms must be at least 15 in any feasible distribution; A, C, and D are not guaranteed."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "If a car travels 60 miles in 1.5 hours, what is its average speed in miles per hour?",
+          "question": "What is the average speed?",
+          "options": [
+            "A. 30",
+            "B. 40",
+            "C. 45",
+            "D. 60",
+            "E. 90"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Average speed = Total distance / Total time = 60 miles / 1.5 hours = 40 miles per hour."
+        },
+        {
+          "id": "q5",
+          "type": "quant_compare",
+          "stimulus": "x + y = 10\nx^2 + y^2 = 58",
+          "question": "Compare x and y.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "From x+y=10 and x^2+y^2=58, 2xy = (x+y)^2 - (x^2+y^2) = 100 - 58 = 42, so xy = 21. The roots are 7 and 3; thus x > y."
+        },
+        {
+          "id": "q6",
+          "type": "numeric",
+          "stimulus": "What is the sum of the first 10 positive integers?",
+          "question": "Enter your answer as a number.",
+          "correct": 55,
+          "difficulty": "easy",
+          "explanation": "The formula for the sum of the first n integers is n(n+1)/2. For n = 10, the sum is 10(10+1)/2 = 55."
+        },
+        {
+          "id": "q7",
+          "type": "single",
+          "stimulus": "In a class of 30 students, the ratio of boys to girls is 3:2. How many boys are in the class?",
+          "question": "Find the number of boys in the class.",
+          "options": [
+            "A. 12",
+            "B. 15",
+            "C. 18",
+            "D. 20",
+            "E. 22"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let the number of boys be 3x and the number of girls be 2x. Then, 3x + 2x = 30. Solving gives x = 6, so boys = 18."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "The set S = {2, 4, 6, 8}. Select all numbers that are squares of integers from this set.",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 4",
+            "B. 6",
+            "C. 8",
+            "D. 16",
+            "E. 64"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "From S, only 4 is a perfect square that is also in S (2^2). 16 and 64 are squares but not elements of S."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "Let x be a positive integer, and let y = 2x. Compare x and y.",
+          "question": "Compare Quantity A: x and Quantity B: y.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "For positive integer x, y = 2x is always greater, so Quantity B is greater."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "stimulus": "The area of a circle is given by A = πr^2. If the area of the circle is 16π, what is the radius of the circle?",
+          "question": "Enter the radius as a number.",
+          "correct": 4,
+          "difficulty": "easy",
+          "explanation": "Set πr^2 = 16π → r^2 = 16 → r = 4."
+        },
+        {
+          "id": "q11",
+          "type": "multi",
+          "stimulus": "In a deck of 52 playing cards, there are 4 aces and 4 kings. Select all cards that have a higher face value than aces.",
+          "question": "Select all that apply.",
+          "options": [
+            "A. King",
+            "B. Queen",
+            "C. Jack",
+            "D. Ace",
+            "E. 10"
+          ],
+          "correct": [],
+          "difficulty": "medium",
+          "explanation": "Under standard high-card ranking, an Ace is the highest card; no card ranks higher. Therefore, no options apply."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "If a and b are positive numbers such that a > b, compare a^2 and b^2.",
+          "question": "Compare Quantity A: a^2 and Quantity B: b^2.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "For positive numbers, squaring preserves the inequality: a^2 > b^2."
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "stimulus": "A piece of string is cut into three parts in the ratio 1:2:4. If the total length is 35 meters, what is the length of the longest part?",
+          "question": "What is the length of the longest part?",
+          "options": [
+            "A. 5 meters",
+            "B. 10 meters",
+            "C. 15 meters",
+            "D. 20 meters",
+            "E. 25 meters"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Total parts = 1+2+4 = 7. Longest part = 4/7 × 35 = 20 meters."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "If a triangle has sides of lengths 5, 12, and x, where x is a positive integer, what is the largest possible integer value for x?",
+          "question": "Enter your answer as a number.",
+          "correct": 16,
+          "difficulty": "medium",
+          "explanation": "Triangle inequality: |12−5| < x < 12+5 ⇒ 7 < x < 17. Largest integer x is 16."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "The mean of five numbers is 14. If another number, 24, is added to the set, find the new mean.",
+          "question": "Enter your answer as a number.",
+          "correct": 15.6666666667,
+          "difficulty": "easy",
+          "explanation": "Original sum = 5×14 = 70. New sum = 70 + 24 = 94. New mean = 94/6 = 47/3 ≈ 15.6667."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "The extent to which technology has transformed human society is often debated. Discuss whether technological advancement has generally had a positive or negative impact on society. Provide reasons and examples to support your views."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a corporate newsletter: 'Our recent survey shows that strong customer service is the most important factor in repeat business. Therefore, we should redirect funds from advertising to improving customer service.' Discuss how well-reasoned this argument is and what assumptions it makes. Suggest ways to improve the argument."
+        }
+      ]
+    }
+  }
+}

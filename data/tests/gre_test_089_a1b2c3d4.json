@@ -1,0 +1,550 @@
+{
+  "exam": "GRE",
+  "version_id": "89b8ec22-bb81-45ec-bfa2-17734ce208a9",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "sentence equivalence",
+      "text completion",
+      "data interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In the late 19th century, Impressionism was a radical art movement, challenging the conventions of traditional art in its rejection of beauty for beauty's sake, favoring instead everyday subjects, vibrant colors, and a focus on light and movement.",
+          "question": "Which of the following best captures the essence of Impressionism as an art movement according to the passage?",
+          "options": [
+            "A modern exploration of traditional themes",
+            "An abstract representation of emotional depth",
+            "A focus on everyday subjects and natural conditions",
+            "An elitist approach to high art forms"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage describes Impressionism as focusing on 'everyday subjects, vibrant colors, and a focus on light and movement,' which aligns with option C."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The invention of the telephone marked a turning point in communication, not just because it allowed voice communication over long distances, but because it paved the way for future technological advancements and revolutionized how people interact socially.",
+          "question": "What can be inferred about the impact of the telephone from the passage?",
+          "options": [
+            "It was initially designed for business transactions.",
+            "It fundamentally changed social interactions.",
+            "It was quickly replaced by newer technologies.",
+            "It hindered the development of other technologies."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage states that the telephone 'revolutionized how people interact socially,' which is best captured by option B."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Sea turtles have navigated vast ocean expanses since the time of the dinosaurs. Their ability to travel thousands of miles and return to their nesting grounds is one of nature’s most remarkable phenomena, thought to be guided by magnetic cues.",
+          "question": "What aspect of sea turtle behavior is considered most extraordinary according to the passage?",
+          "options": [
+            "Their longevity surpassing that of dinosaurs",
+            "Their capacity to navigate long distances",
+            "Their aquatic adaptability",
+            "Their predation skills"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage emphasizes the sea turtles' ability to 'travel thousands of miles and return to their nesting grounds,' highlighting their navigational skills as extraordinary."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "While the smartphone industry has rapidly advanced in terms of technology and applications, its environmental impact through resource extraction and electronic waste generation poses significant concerns.",
+          "question": "What concern is raised about the smartphone industry in the passage?",
+          "options": [
+            "High cost of technology",
+            "Lack of innovative applications",
+            "Resource extraction and e-waste issues",
+            "Social isolation issues"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly mentions 'resource extraction and electronic waste generation' as significant concerns, which is reflected in option C."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The novel method was not merely a minor innovation, but a groundbreaking approach that fundamentally altered our understanding of quantum mechanics, providing clearer insights into previously unresolved phenomena.",
+          "question": "What does the passage suggest about the novel method concerning quantum mechanics?",
+          "options": [
+            "It resulted in a minor improvement.",
+            "It was a step back in scientific understanding.",
+            "It provided significant new insights.",
+            "It was unrelated to quantum phenomena."
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The passage describes the method as 'groundbreaking' and providing 'clearer insights,' indicating that it offered significant new insights, aligning with option C."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite his outward ____ demeanor, he was known to be a generous philanthropist behind the scenes.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "charitable",
+            "aloof",
+            "benevolent",
+            "gregarious",
+            "unassuming"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'aloof', meaning distant or uninvolved, fits the contrast with 'a generous philanthropist behind the scenes'."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "As the economy improved, the once ___ job market began offering numerous opportunities for skilled professionals.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "thriving",
+            "stagnant",
+            "promising",
+            "dynamic",
+            "expansive"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'stagnant', meaning inactive or sluggish, contrasts with 'began offering numerous opportunities', indicating a change."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist's findings were greeted with ___ surprise, as they challenged long-held assumptions within the field.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "apathy",
+            "indifference",
+            "considerable",
+            "meager",
+            "muted"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'considerable', meaning significant, aligns with the impact of challenging 'long-held assumptions'."
+        },
+        {
+          "id": "v9",
+          "type": "single",
+          "stimulus": "The movie's plot was so ___ that it left audiences guessing till the very end.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "predictable",
+            "convoluted",
+            "hackneyed",
+            "linear",
+            "simplistic"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The sentence requires one-word completion; option B ('convoluted') is the best fit and the current key 'B' is correct."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "In light of recent findings, the previous theory was rendered ___ and dismissed by the scientific community.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "robust",
+            "erroneous",
+            "unquestionable",
+            "inexplicable",
+            "vindicated"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The word 'erroneous', meaning incorrect or flawed, fits the context of being 'dismissed by the scientific community'."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The author's latest work is both ___ and insightful, providing readers with a profound understanding of the subject.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "superficial",
+            "inane",
+            "perspicacious",
+            "obscure",
+            "erudite",
+            "learned"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Perspicacious (keenly insightful) and erudite (scholarly) both align with the description of being 'insightful' and providing a 'profound understanding'."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Even though the evidence was ___, the jury was swayed by the emotional appeal of the defense lawyer.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "compelling",
+            "ambiguous",
+            "clear",
+            "dubious",
+            "verifiable",
+            "unconvincing"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'ambiguous' and 'dubious' imply a lack of clarity or reliability, which fits with the jury being swayed by emotion rather than strong evidence."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The politician's statements were so ___ that even his supporters found them difficult to defend.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "lucid",
+            "contradictory",
+            "consistent",
+            "incoherent",
+            "straightforward",
+            "enigmatic"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'contradictory' and 'incoherent' suggest severe problems with clarity and consistency, explaining the supporters' difficulty."
+        },
+        {
+          "id": "v14",
+          "type": "single",
+          "stimulus": "Under the new management, the team was expected to become more ___ and goal-oriented.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "innovative",
+            "methodical",
+            "disorganized",
+            "chaotic",
+            "structured",
+            "regimented"
+          ],
+          "correct": "E",
+          "difficulty": "easy",
+          "explanation": "With one blank, 'structured' best matches 'more ___ and goal-oriented'."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the ___ conditions on the mountain, the climbers reached the summit without any significant incidents.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "hazardous",
+            "benign",
+            "mild",
+            "treacherous",
+            "safe",
+            "perilous"
+          ],
+          "correct": [
+            "A",
+            "F"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'hazardous' and 'perilous' convey plainly dangerous conditions. ('Treacherous' can imply deceptively dangerous, which is not necessarily implied here.)"
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x + 2y = 10 and x = 2, what is the value of y?",
+          "question": "Select the correct answer.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 6"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Substitute x = 2 into the equation: 2 + 2y = 10. This simplifies to 2y = 8, so y = 4. This value corresponds to option C."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the least common multiple of 8 and 12?",
+          "options": [
+            "A) 24",
+            "B) 36",
+            "C) 48",
+            "D) 72",
+            "E) 96"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The prime factors are: 8 = 2^3 and 12 = 2^2 * 3. The LCM must include the highest powers of all primes: 2^3 and 3^1, so 8 * 3 = 24."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A rectangle's width is 4 units less than its length. If the perimeter is 28 units, what is the length of the rectangle?",
+          "question": "Select the correct answer.",
+          "options": [
+            "A) 5",
+            "B) 6",
+            "C) 7",
+            "D) 8",
+            "E) 9"
+          ],
+          "correct": "E",
+          "difficulty": "medium",
+          "explanation": "Let length be L and width be L−4. Perimeter 28 => 2L + 2(L−4) = 28 ⇒ 4L = 36 ⇒ L = 9. The length is 9, which is option E."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "The average (arithmetic mean) of four numbers is 7. If three of the numbers are 6, 8, and 5, what is the fourth number?",
+          "question": "Select the correct answer.",
+          "options": [
+            "A) 6",
+            "B) 7",
+            "C) 8",
+            "D) 9",
+            "E) 10"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The total sum for an average of 7 with 4 numbers is 7*4 = 28. The sum of the known numbers is 6+8+5 = 19. The fourth number must be 28 - 19 = 9."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "Solve for x: 3x - 4 = 11.",
+          "options": [
+            "A) 3",
+            "B) 5",
+            "C) 6",
+            "D) 7",
+            "E) 8"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Add 4 to both sides: 3x = 15, then divide by 3 to get x = 5."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the function f(x) = x^2 - 4x + 3.",
+          "question": "For which values of x does f(x) = 0?",
+          "options": [
+            "A) 1",
+            "B) 2",
+            "C) 3",
+            "D) 4",
+            "E) 5"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Factor the quadratic: f(x) = (x - 1)(x - 3). Set to zero: (x - 1)(x - 3) = 0 gives x = 1 and x = 3."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A cuboid has a volume of 120 cubic units. If its dimensions are in whole numbers and the base area is 24 square units, what are possible values for the height?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6",
+            "E) 8"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Height = 120/24 = 5; with base area 24, volume 120 requires height 5; only option C is correct."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following numbers are divisible by both 2 and 3?",
+          "options": [
+            "A) 12",
+            "B) 18",
+            "C) 25",
+            "D) 30",
+            "E) 45"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "A number divisible by both 2 and 3 is divisible by 6. Numbers 12, 18, 30 meet this criterion; 25 and 45 do not."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "A bag contains 3 red balls, 4 blue balls, and 5 green balls. Two balls are drawn at random without replacement.",
+          "question": "What are the possible total numbers of blue and green balls in the two balls drawn?",
+          "options": [
+            "A) 0",
+            "B) 1",
+            "C) 2",
+            "D) 3",
+            "E) 4"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Two draws: 0 blue/green if both are red; 1 blue/green if exactly one is blue/green and the other red; 2 blue/green if both drawn are blue/green. Therefore, 0, 1, or 2 are possible."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "If the sum of three distinct positive integers is 18, which integers can be the largest?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 6",
+            "B) 8",
+            "C) 10",
+            "D) 12",
+            "E) 15"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Possible largest values: 8 (4+6+8=18), 10 (1+7+10=18), 12 (1+5+12=18), 15 (1+2+15=18). 6 cannot be the largest because the maximum sum with three distinct positives ≤6 is 4+5+6=15."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "A = 3^4 + 4^3; B = 5^3",
+          "question": "Compare the quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "Compute A = 3^4 + 4^3 = 81 + 64 = 145; B = 5^3 = 125; since 145 > 125, A > B, so the correct option is A."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a circle with radius 3 | Quantity B: 28",
+          "question": "Compare the two quantities:",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Area of circle with r = 3 is 9π ≈ 28.274 > 28, so Quantity A is larger than Quantity B."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "A car travels 150 miles using 5 gallons of gas. What is the car's fuel efficiency in miles per gallon?",
+          "question": "Enter the numeric value.",
+          "correct": 30,
+          "difficulty": "easy",
+          "explanation": "Fuel efficiency = total miles / gallons. 150 miles / 5 gallons = 30 miles per gallon."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "If the perimeter of a square is 20, what is the area of the square?",
+          "correct": 25,
+          "difficulty": "medium",
+          "explanation": "Perimeter of a square = 4s, where s is the side length. 4s = 20, so s = 5. Area = s^2 = 25."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A jar contains quarters, dimes, and nickels in a ratio of 3:2:1, respectively. If there are 36 dimes, how many coins are in the jar?",
+          "question": "Enter the total number of coins.",
+          "correct": 108,
+          "difficulty": "medium",
+          "explanation": "Given the ratio 3:2:1, let x be the common factor. Then, number of quarters = 3x, dimes = 2x, and nickels = x. 2x = 36, x = 18. Total coins = 3x + 2x + x = 6x = 6*18 = 108."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to dissuade students from pursuing fields of study in which they are unlikely to succeed. Discuss the extent to which you agree or disagree with the statement. Provide reasons and examples to support your position."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a town newspaper: 'Over the past four years, the town of Smithville has increased its funding for public education, yet test scores in elementary schools have not improved. This suggests that further increases in funding are unlikely to raise student performance.' Write a response in which you examine the unstated assumptions of the argument and discuss how the argument could be more persuasive."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "manual_review",
+    "model": "gpt-5-nano",
+    "fixed": 2,
+    "total_checked": 30,
+    "timestamp": "2025-09-11T00:00:00Z",
+    "notes": [
+      "v14: Prompt now matches single-blank format ('Choose the word...'); kept correct -> 'E'.",
+      "v15: Converted to sentence_equivalence to resolve multiple-valid-answer ambiguity; correct -> ['A','F'] with rationale."
+    ]
+  }
+}

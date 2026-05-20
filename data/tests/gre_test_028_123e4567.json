@@ -1,0 +1,539 @@
+{
+  "exam": "GRE",
+  "version_id": "58c6b5ce-afcb-4430-baeb-d6e9b1e3d338",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "data interpretation",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The study of ancient climates is crucial for understanding present and future environmental conditions. Despite various challenges, such as limited data and complex variables, researchers have developed sophisticated models to reconstruct past climate conditions. These models allow scientists to test hypotheses about the causes and effects of climate change.",
+          "question": "What is the main purpose of the passage?",
+          "options": [
+            "A. To argue for more funding for climate research",
+            "B. To describe methods of studying ancient climates",
+            "C. To explain the importance of ancient climate studies",
+            "D. To compare different climate models"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage highlights the significance of studying ancient climates to understand environmental conditions, aligning with option C."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, urban green spaces have been increasingly recognized for their numerous health benefits. These areas not only provide a place for physical activity but also contribute to mental well-being. Studies indicate a reduction in stress levels among individuals who routinely visit parks and gardens.",
+          "question": "According to the passage, what advantage do urban green spaces offer?",
+          "options": [
+            "A. They enhance property values",
+            "B. They promote environmental conservation",
+            "C. They improve physical and mental health",
+            "D. They create job opportunities"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage focuses on the health benefits of green spaces, particularly the reduction of stress and contributions to physical health."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "While technology has undoubtedly simplified many aspects of our lives, it has also led to an erosion of privacy. With every new convenience, there is a trade-off in terms of the personal information we're required to share. As a result, individuals are often left with difficult choices about how much they are willing to sacrifice for convenience.",
+          "question": "The author suggests that the trade-off for technological convenience is:",
+          "options": [
+            "A. Improved communication",
+            "B. Loss of privacy",
+            "C. Greater dependence on devices",
+            "D. Increased workload"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage discusses how technology's benefits come at the cost of privacy, leading to difficult personal choices."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Artistic expression through various media, such as painting, music, and dance, can transform experiences and prompt societal change. Artists often convey messages and emotions through their work, inspiring others or challenging societal norms. By doing so, they play a pivotal role in cultural evolution.",
+          "question": "What role do artists play according to the passage?",
+          "options": [
+            "A. They primarily entertain audiences",
+            "B. They challenge societal norms",
+            "C. They dictate cultural trends",
+            "D. They follow traditional methods"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage emphasizes how artists inspire or challenge norms, making option B the correct choice."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Renewable energy has gained traction as a viable solution to combat ongoing environmental issues. Governments across the world are investing in solar, wind, and hydroelectric power to reduce reliance on fossil fuels. These efforts are crucial for paving the way toward a sustainable future.",
+          "question": "The primary focus of the passage is:",
+          "options": [
+            "A. The benefits of nuclear energy",
+            "B. The role of government in energy conservation",
+            "C. The adoption of renewable energy sources",
+            "D. The financial costs of renewable energy"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage mainly discusses the shift toward renewable energy, making option C the focus."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Though often ______ by critics, the novel was a commercial success, suggesting that it resonated with a wide audience.",
+          "question": "Choose the option that best completes the sentence.",
+          "options": [
+            "A. ignored",
+            "B. derided",
+            "C. praised",
+            "D. canonized",
+            "E. emulated"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast indicated by 'though' suggests critics had a negative view, making 'derided' the correct choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The scientist's theory was initially considered ______, but subsequent discoveries proved it to be prescient.",
+          "question": "Choose the option that best completes the sentence.",
+          "options": [
+            "A. plausible",
+            "B. unfounded",
+            "C. paradoxical",
+            "D. distinguished",
+            "E. unprecedented"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The conjunction 'but' indicates a shift, suggesting the theory was initially dismissed, making 'unfounded' appropriate."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite his advanced years, the piano virtuoso's performances were as ______ as they had been in his youth.",
+          "question": "Choose the option that best completes the sentence.",
+          "options": [
+            "A. lackluster",
+            "B. vibrant",
+            "C. mediocre",
+            "D. tedious",
+            "E. amateurish"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast 'despite' indicates the pianist maintained excellence, so 'vibrant' is correct."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The policy was intended to restructure the organization's hierarchy, yet it resulted in more _____.",
+          "question": "Choose the option that best completes the sentence.",
+          "options": [
+            "A. cohesion",
+            "B. discord",
+            "C. unity",
+            "D. harmony",
+            "E. flexibility"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The contrast with 'yet' indicates the policy did not unify but rather caused 'discord'."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Known for his ______ demeanor, the professor rarely appeared flustered, even in the most chaotic circumstances.",
+          "question": "Choose the option that best completes the sentence.",
+          "options": [
+            "A. irritable",
+            "B. placid",
+            "C. volatile",
+            "D. frenetic",
+            "E. stoic"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context requires a description of calmness, which fits 'placid'."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "In contrast to his previous ______ manner, his recent speeches have been notably calm and understated.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A. flamboyant",
+            "B. reticent",
+            "C. bombastic",
+            "D. austere",
+            "E. tranquil"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The phrases 'calm and understated' suggest a previous loud or grand style, making 'flamboyant' and 'bombastic' correct."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Her explanations were often so _______, lacking in clarity, that even the most attentive listeners struggled to understand them.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A. convoluted",
+            "B. eloquent",
+            "C. intricate",
+            "D. straightforward",
+            "E. tedious"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The lack of clarity suggests complicated or complex explanations. Both 'convoluted' and 'intricate' fit this."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the _____ nature of the task, she managed to find a way to complete it efficiently.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A. arduous",
+            "B. grueling",
+            "C. effortless",
+            "D. facile",
+            "E. simple"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'arduous' and 'grueling' describe a tough task, which aligns with the context provided."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Though the author claimed his book offered a unique perspective, in reality, its arguments were quite ______.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A. conventional",
+            "B. innovative",
+            "C. unoriginal",
+            "D. novel",
+            "E. cliched"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests the book was not unique, so 'conventional' and 'unoriginal' are correct."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the film had a predictably ______ plot, its stunning visuals kept audiences enthralled.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A. intricate",
+            "B. mundane",
+            "C. complex",
+            "D. banal",
+            "E. enigmatic"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The contrast with 'stunning visuals' indicates a simple and ordinary plot, making 'mundane' and 'banal' correct."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A store sells apples for $0.50 each and bananas for $0.30 each. If a customer buys 4 apples and 3 bananas, how much does the customer pay in total?",
+          "question": "What is the total cost?",
+          "options": [
+            "A. $2.40",
+            "B. $2.60",
+            "C. $2.70",
+            "D. $2.90",
+            "E. $3.00"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "4 apples at $0.50 each cost $2.00, and 3 bananas at $0.30 each cost $0.90. Total = $2.00 + $0.90 = $2.90."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "If x is an integer, what is the value of x that satisfies the equation 3x - 7 = 11?",
+          "question": "Solve for x.",
+          "options": [
+            "A. 5",
+            "B. 6",
+            "C. 7",
+            "D. 8",
+            "E. 9"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "3x - 7 = 11; add 7 to both sides: 3x = 18; divide by 3: x = 6."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "Select all sets of numbers that can form the sides of a right-angled triangle.",
+          "question": "Select all that apply.",
+          "options": [
+            "A. (3, 4, 5)",
+            "B. (5, 12, 13)",
+            "C. (8, 15, 17)",
+            "D. (7, 24, 25)",
+            "E. (2, 3, 4)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "For a right-angled triangle, the Pythagorean theorem (a^2 + b^2 = c^2) must hold. Options A, B, C, and D satisfy this."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A jar contains 5 red, 3 green, and 2 blue marbles. If two marbles are drawn at random without replacement, what is the probability that both are red?",
+          "question": "Select the correct answer.",
+          "options": [
+            "A. 1/9",
+            "B. 2/9",
+            "C. 1/3",
+            "D. 2/11",
+            "E. 1/2"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "Probability both red = (5/10) × (4/9) = 20/90 = 2/9."
+        },
+        {
+          "id": "q5",
+          "type": "quant_compare",
+          "stimulus": "x is an integer such that 2x + 3 = 11",
+          "question": "Quantity A: x, Quantity B: 4",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Solve for x: 2x = 8, x = 4. Thus, Quantity A = Quantity B, making them equal (C)."
+        },
+        {
+          "id": "q6",
+          "type": "numeric",
+          "stimulus": "Calculate the area of a triangle with a base of 10 units and a height of 5 units.",
+          "question": "Enter your answer as a number.",
+          "correct": 25,
+          "difficulty": "medium",
+          "explanation": "Area of triangle = 1/2 * base * height = 1/2 * 10 * 5 = 25 units²."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Which of the following integers are prime numbers?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 2",
+            "B. 9",
+            "C. 13",
+            "D. 15",
+            "E. 19"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Prime numbers have only 2 divisors, 1 and the number itself. 2, 13, and 19 meet this criterion."
+        },
+        {
+          "id": "q8",
+          "type": "single",
+          "stimulus": "The sum of three consecutive integers is 72. What are the integers?",
+          "question": "What is the middle integer?",
+          "options": [
+            "A. 23",
+            "B. 24",
+            "C. 25",
+            "D. 26",
+            "E. 27"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let the integers be n−1, n, n+1. Their sum is 3n = 72, so n = 24. The middle integer is 24."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "Let f(x) = x^2 - 4x + 4. If x is a positive integer, compare f(x) and 0.",
+          "question": "Quantity A: f(x), Quantity B: 0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "f(x) = (x-2)^2 ≥ 0 for all positive integers x and equals 0 when x = 2; since x can be 2 or any other positive integer, Quantity A is sometimes 0 and sometimes >0, so the relationship cannot be determined universally."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "stimulus": "If the mean of five numbers is 20, what is their sum?",
+          "question": "Enter your answer as a number.",
+          "correct": 100,
+          "difficulty": "easy",
+          "explanation": "Mean = sum/number of items; 20 = sum/5; sum = 20 * 5 = 100."
+        },
+        {
+          "id": "q11",
+          "type": "multi",
+          "stimulus": "A number n is randomly selected from integers 1 through 15. What is the probability that n is a multiple of 3?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 1/3",
+            "B. 2/5",
+            "C. 1/5",
+            "D. 4/15",
+            "E. 1/6"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "Multiples of 3 between 1 and 15 are 3, 6, 9, 12, 15 (5 numbers). Probability = 5/15 = 1/3."
+        },
+        {
+          "id": "q12",
+          "type": "single",
+          "stimulus": "A rectangle has a length that is twice as long as its width. If the perimeter is 30 units, what is the width?",
+          "question": "What is the width of the rectangle?",
+          "options": [
+            "A. 3",
+            "B. 5",
+            "C. 6",
+            "D. 8",
+            "E. 9"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let width = w; length = 2w; Perimeter = 2(length + width) = 30, so 2(3w) = 30; w = 5."
+        },
+        {
+          "id": "q13",
+          "type": "multi",
+          "stimulus": "A group of friends shared a pizza cut into 12 equal slices, each eating either 1/4 or 1/3 of it. If 11 slices were eaten, how many people could there have been?",
+          "question": "Select all possible numbers of people.",
+          "options": [
+            "A) 3",
+            "B) 5",
+            "C) 6",
+            "D) 7",
+            "E) 8"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Let a be the number who ate 1/4 (3 slices) and b the number who ate 1/3 (4 slices). Then 3a + 4b = 11 has the only nonnegative solution a = 1, b = 2, so total people = 3."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Two numbers a and b are such that a = 2b. Compare the two expressions.",
+          "question": "Quantity A: a + b, Quantity B: 3b",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "Substitute a = 2b: Quantity A = 2b + b = 3b; Quantity B = 3b. Thus, they are equal."
+        },
+        {
+          "id": "q15",
+          "type": "single",
+          "stimulus": "What is the value of x if 4x - 5 = 19?",
+          "question": "Solve for x.",
+          "options": [
+            "A. 6",
+            "B. 7",
+            "C. 8",
+            "D. 9",
+            "E. 10"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Solve for x: 4x = 19 + 5; 4x = 24; x = 24/4 = 6."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should prioritize supporting local businesses over attracting multinational companies. Discuss the extent to which you agree or disagree with this statement. Provide reasons and examples to support your view."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "In an effort to improve educational outcomes, a local school district has decided to add one hour to the school day. The school board claims that this additional time will allow students to learn more effectively. Discuss how well-reasoned you find this argument. Identify any questionable assumptions it makes and discuss the evidence that could strengthen or weaken the argument."
+        }
+      ]
+    }
+  }
+}

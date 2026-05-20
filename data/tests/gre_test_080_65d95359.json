@@ -1,0 +1,572 @@
+{
+  "exam": "GRE",
+  "version_id": "da0290d5-d60d-4eec-acdd-424efdd8f0ee",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "text completion",
+      "sentence equivalence",
+      "data interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The history of astronomy is a story of successive transitions from one model of the universe to a more refined model. The transition from the Ptolemaic model to the Copernican model was a monumental change in the understanding of Earth's place in the cosmos.",
+          "question": "What was the significance of the transition from the Ptolemaic model to the Copernican model in astronomy?",
+          "options": [
+            "It demonstrated the geocentric model.",
+            "It confirmed Earth's motion around the sun.",
+            "It established the heliocentric model as primary.",
+            "It refuted astronomical observations."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The transition introduced the heliocentric model, placing the Sun at the center rather than the Earth."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Although some critics argue that the proliferation of e-books will render physical libraries obsolete, others assert that libraries will continue to serve essential community functions, such as providing access to technology and creating a sense of community.",
+          "question": "What is one function of libraries that is expected to persist despite the rise of e-books?",
+          "options": [
+            "Distributing e-books",
+            "Serving as community hubs",
+            "Cataloguing ancient manuscripts",
+            "Hosting literary events"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Libraries will continue to provide access to technology and foster community."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In recent years, the increase in global temperatures has been accompanied by extreme weather patterns. These changes emphasize the need for a global approach to climate policy and environmental protection.",
+          "question": "What is the main idea of the passage?",
+          "options": [
+            "Local climate policies are sufficient.",
+            "Global warming has led to more extreme weather.",
+            "Climate policy should be addressed globally.",
+            "Environmental changes are unpredictable."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage argues for a unified global approach to climate policy."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Art movements often reflect the changing values and ideologies of society. For instance, the shift from Renaissance classicism to Baroque dynamism marked a cultural transition towards volume, movement, and tension.",
+          "question": "Which of the following best describes the transition from Renaissance to Baroque art?",
+          "options": [
+            "From subtlety to flamboyance",
+            "From monotheism to polytheism",
+            "From realism to abstraction",
+            "From static formality to dynamic action"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Baroque emphasized dynamism, movement, and tension versus Renaissance formality."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Current research suggests that emotional intelligence, the ability to understand and manage one's own emotions as well as the emotions of others, plays a crucial role in leadership effectiveness.",
+          "question": "According to the passage, what contributes significantly to leadership effectiveness?",
+          "options": [
+            "Technical expertise",
+            "Emotional intelligence",
+            "Physical appearance",
+            "Team size"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Emotional intelligence is identified as crucial for leadership effectiveness."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The governor’s attempt to balance the budget was __________ by unforeseen tax revenue shortfalls, which exacerbated the state’s financial crisis.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "enhanced",
+            "complicated",
+            "diluted",
+            "expedited",
+            "applauded"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "Shortfalls created difficulties; 'complicated' fits."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The new manager demanded improvements in performance, citing a __________ lack of innovation that could not continue if the company was to succeed.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "moderate",
+            "negligible",
+            "chronic",
+            "fleeting",
+            "sporadic"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Chronic' indicates a persistent problem."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Although he denied any intention to deceive investors, the CEO’s explanation was so __________ that few could believe his lack of ulterior motive.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "perspicuous",
+            "convoluted",
+            "heartfelt",
+            "succinct",
+            "consistent"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "A 'convoluted' explanation invites suspicion."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "As a renowned scientist and educator, she has a __________ ability to explain complex concepts in simple terms.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "unique",
+            "negligible",
+            "pedantic",
+            "fortuitous",
+            "ambiguous"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Unique' matches the notable teaching ability described."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "He approached the investments with a __________ attitude, carefully considering every option before making a decision.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "reckless",
+            "superficial",
+            "meticulous",
+            "indifferent",
+            "apathetic"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Meticulous' aligns with careful consideration."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The artist's work was generally considered __________, possessing a style that was simultaneously unconventional and striking.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "mundane",
+            "innovative",
+            "banal",
+            "offbeat",
+            "unoriginal"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Innovative' and 'offbeat' both capture unconventional, striking style."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Unlike his typically patient demeanor, the conductor grew increasingly __________ during the rehearsal, frustrated by the orchestra’s lack of progress.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "complacent",
+            "irate",
+            "serene",
+            "agitated",
+            "placid"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Irate' and 'agitated' indicate loss of patience."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The presentation was praised not only for its content but also for its __________, allowing complex subjects to be understood effortlessly.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "clarity",
+            "vagueness",
+            "obscurity",
+            "lucidity",
+            "opacity"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Clarity' and 'lucidity' both mean easy to understand."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The explorer’s tales were regarded as __________, blending factual accounts with imaginative embellishments that captivated audiences.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "realistic",
+            "imaginative",
+            "factual",
+            "fanciful",
+            "authentic"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Imaginative' and 'fanciful' match embellished storytelling."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Faced with an ethical dilemma, she provided a __________ response, carefully considering the implications of each possible course of action.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "impulsive",
+            "deliberate",
+            "reckless",
+            "measured",
+            "hasty"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Deliberate' and 'measured' both indicate careful thought."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 4 units.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "14",
+            "40",
+            "28",
+            "20",
+            "36"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Area = length × width = 10 × 4 = 40."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": null,
+          "question": "If 5x = 3y and x = 2, what is the value of y?",
+          "options": [
+            "1.2",
+            "3",
+            "3.3",
+            "5",
+            "5.3"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "5(2) = 3y ⇒ 10 = 3y ⇒ y = 10/3 ≈ 3.33…, which rounds to 3.3 to the nearest tenth."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": null,
+          "question": "A train travels 60 miles in 1.5 hours. What is its average speed in miles per hour?",
+          "options": [
+            "40",
+            "45",
+            "50",
+            "55",
+            "60"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Speed = distance ÷ time = 60 ÷ 1.5 = 40 mph."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": null,
+          "question": "If the sum of a number and twice itself is 51, what is the number?",
+          "options": [
+            "15",
+            "17",
+            "19",
+            "21",
+            "23"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "x + 2x = 51 ⇒ 3x = 51 ⇒ x = 17."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": null,
+          "question": "If 10% of a number is 25, what is the number?",
+          "options": [
+            "200",
+            "250",
+            "300",
+            "350",
+            "400"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "0.10x = 25 ⇒ x = 25 / 0.10 = 250."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider a set of numbers: {2, 4, 6, 8, 10}.",
+          "question": "Which of the following statements are true? (Select all that apply.)",
+          "options": [
+            "The mean of the set is 6.",
+            "The median of the set is 6.",
+            "The sum of the set is 30.",
+            "The range of the set is 8.",
+            "The mode of the set is 6."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Mean = 6; median = 6; sum = 30; range = 10 − 2 = 8; there is no mode."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": null,
+          "question": "Which of the following numbers are even natural numbers? (Select all that apply.)",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "10"
+          ],
+          "correct": [
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Even natural numbers listed are 2, 4, and 10."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": null,
+          "question": "Suppose x is an integer. Which of the following could be true if x is negative? (Select all that apply.)",
+          "options": [
+            "x is an odd number.",
+            "x is a prime number.",
+            "The absolute value of x is greater than x.",
+            "x^2 > x.",
+            "x + 5 > 0."
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Negative integers can be odd; |x| > x when x < 0; x^2 > x for x < 0; and x + 5 > 0 when x > −5."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": null,
+          "question": "In a class there are 20 students. Which of the following could be true based on this information? (Select all that apply.)",
+          "options": [
+            "The class can be split into groups of 5.",
+            "At least one student is left-handed.",
+            "All students are above the age of 10.",
+            "Half the class can be female.",
+            "The average age of the class is 12."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "All statements are possible and do not contradict the given class size."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Consider the arithmetic sequence where the first term is 3 and the common difference is 4.",
+          "question": "Which of the following terms belong to the sequence? (Select all that apply.)",
+          "options": [
+            "11",
+            "15",
+            "19",
+            "23",
+            "27"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Sequence: 3, 7, 11, 15, 19, 23, 27, … so all listed terms appear."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: 3x + 7 when x = 2\nQuantity B: 13",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "3(2) + 7 = 13, so the quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: The perimeter of a square with side length 5\nQuantity B: 20",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 4 × 5 = 20; equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: The value of (10^2 − 90)\nQuantity B: 10",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "10^2 − 90 = 100 − 90 = 10; equal."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: The average of 9, 15, and 21\nQuantity B: 15",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "(9 + 15 + 21)/3 = 45/3 = 15; equal."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "If a car travels 150 miles in 2 hours, what is the car's average speed in miles per hour?",
+          "question": "Enter your answer.",
+          "correct": 75,
+          "difficulty": "easy",
+          "explanation": "Average speed = 150 ÷ 2 = 75 mph."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to dissuade students from pursuing fields of study in which they are unlikely to succeed."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in the editorial section of a local newspaper: \"In an attempt to improve highway safety, the state has recently increased the speed limit from 55 to 65 miles per hour on major highways. However, this change has led to a drop in traffic-related fatalities. Therefore, the speed limit should be increased on all state highways to further decrease accidents.\""
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 6,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T19:50:52.360409Z",
+    "notes": [
+      "Normalized option text (removed lettered prefixes).",
+      "q2: Clarified rounding to 3.3 (nearest tenth) for 10/3.",
+      "q3, q4, q6, q10, q13: Keys and explanations verified to match.",
+      "Quant Compare items standardized to textual choices A–D."
+    ]
+  }
+}

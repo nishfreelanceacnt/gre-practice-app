@@ -1,0 +1,543 @@
+{
+  "exam": "GRE",
+  "version_id": "e21e61aa-d7ce-4b36-99db-ba1eb2f949a4",
+  "meta": {
+    "topic_mix": [
+      "reading",
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The Amazon rainforest is the largest tropical rainforest in the world, spanning over two million square miles across nine countries. It is home to diverse species of flora and fauna, many of which are endemic to the region.",
+          "question": "Which of the following statements best summarizes the passage?",
+          "options": [
+            "A. The Amazon rainforest is the largest and is home to diverse, unique species.",
+            "B. The Amazon is in multiple countries but lacks diversity.",
+            "C. The rainforest covers a small area and is not diverse.",
+            "D. It is one of the many rainforests with common species."
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage highlights the size and biodiversity of the Amazon rainforest, making option A the best summary."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Advances in artificial intelligence have implications for various sectors, including healthcare, where AI can assist in early diagnosis and personalized treatment plans, offering both challenges and opportunities.",
+          "question": "What is the main focus of the passage?",
+          "options": [
+            "A. The history of artificial intelligence.",
+            "B. The impact of AI on the healthcare industry.",
+            "C. Challenges of AI in manufacturing.",
+            "D. The future of AI in agriculture."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage discusses AI's impact specifically on the healthcare sector."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In recent years, the field of renewable energy has seen substantial growth, with solar and wind power leading the charge due to their decreasing cost and increasing efficiency.",
+          "question": "What does the passage suggest about solar and wind power?",
+          "options": [
+            "A. They have become more expensive.",
+            "B. They are no longer leading energy sources.",
+            "C. Their efficiency and cost-effectiveness have improved.",
+            "D. They are less reliable than fossil fuels."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states solar and wind power are more efficient and cost-effective, leading to substantial growth."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The decline in bee populations has become a critical environmental issue. Bees play a key role in pollination, vital for agriculture and maintaining biodiversity.",
+          "question": "What is the main environmental concern mentioned in the passage?",
+          "options": [
+            "A. Overpopulation of bees.",
+            "B. Increased pollination rates.",
+            "C. Decline in bee populations.",
+            "D. Bee populations relocating to cities."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage highlights the decline in bee populations as a critical issue."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Though often overshadowed by dragons and unicorns in legend, griffons have maintained a steady presence in folklore. These creatures, part lion and part eagle, symbolize strength and vigilance.",
+          "question": "What does the passage imply about griffons?",
+          "options": [
+            "A. They are more renowned than dragons.",
+            "B. They symbolize weakness.",
+            "C. They are a consistent element in folklore.",
+            "D. They have disappeared from myths."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states griffons have a steady presence in folklore, indicating their consistency."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The novelist's latest work is considered her magnum opus, a novel that expertly __________ the complexities of human emotion.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. undermines",
+            "B. elucidates",
+            "C. negates",
+            "D. complicates",
+            "E. trivializes"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The phrase 'magnum opus' suggests a skillful work; therefore, 'elucidates,' which means to make clear, fits best."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite their __________ size, microbes serve crucial roles in global ecosystems, particularly in nutrient cycling and energy flow.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. prodigious",
+            "B. infinitesimal",
+            "C. formidable",
+            "D. massive",
+            "E. unwieldy"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The clue 'despite' suggests a contrast, with 'infinitesimal,' meaning extremely small, being appropriate for microbes."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist's controversial theory was initially met with __________ from the academic community but eventually gained acceptance.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. accolades",
+            "B. apathy",
+            "C. derision",
+            "D. emulation",
+            "E. indifference"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests initial skepticism or scorn, for which 'derision' is the best fit."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The film's plot was so __________ that it left the audience perplexed rather than entertained.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. predictable",
+            "B. convoluted",
+            "C. poignant",
+            "D. inspiring",
+            "E. simplistic"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Perplexed' suggests confusion; hence, 'convoluted' is the appropriate choice."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Her attempts to __________ the family tradition of storytelling were met with enthusiasm and appreciation.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. subvert",
+            "B. extinguish",
+            "C. continue",
+            "D. parody",
+            "E. undermine"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The positive reaction ('enthusiasm and appreciation') suggests she continued the tradition."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite their divergent paths in life, the twins remained __________ in their mutual devotion.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. uninterested",
+            "B. unwavering",
+            "C. ambivalent",
+            "D. steadfast",
+            "E. vacillating",
+            "F. indifferent"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Unwavering' and 'steadfast' both mean firm and steady, fitting the context of constant devotion."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The politician's attempts to __________ the media's attention backfired, resulting in even more scrutiny.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. deflect",
+            "B. attract",
+            "C. divert",
+            "D. focus",
+            "E. amplify",
+            "F. garner"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Deflect' and 'divert' both mean to cause to change direction, matching the attempt to redirect attention."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Anna's __________ interest in the topic was evident by her extensive research and long conversations.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. tepid",
+            "B. profound",
+            "C. cursory",
+            "D. intense",
+            "E. minimal",
+            "F. overt"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Profound' and 'intense' both suggest deep and significant interest, supported by her extensive research."
+        },
+        {
+          "id": "v14",
+          "type": "single",
+          "stimulus": "Marie is known for her __________ insights, often providing observations that others find eye-opening.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. superficial",
+            "B. penetrating",
+            "C. irrelevant",
+            "D. shrewd",
+            "E. simplistic",
+            "F. astute"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "Single-blank item: 'penetrating insights' is the most natural and precise collocation."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The committee's decision was both __________ and necessary, balancing innovation with practicality.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. brash",
+            "B. reckless",
+            "C. judicious",
+            "D. prudent",
+            "E. impetuous",
+            "F. rash"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Judicious' and 'prudent' both mean showing good judgment, aligning with a decision seen as necessary."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If 3x + 2 = 14, what is the value of x?",
+          "question": "Find x.",
+          "options": [
+            "A. 3",
+            "B. 4",
+            "C. 5",
+            "D. 6",
+            "E. 7"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Subtract 2 from both sides: 3x = 12. Divide by 3: x = 4."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 4 units.",
+          "question": "What is the perimeter of the rectangle?",
+          "options": [
+            "A. 20",
+            "B. 24",
+            "C. 28",
+            "D. 32",
+            "E. 36"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 2(length + width) = 2(10 + 4) = 28 units."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "In a class of 30 students, 12 prefer tea, 18 prefer coffee, and 5 like both.",
+          "question": "How many students like either tea or coffee or both?",
+          "options": [
+            "A. 25",
+            "B. 30",
+            "C. 35",
+            "D. 40",
+            "E. 45"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Using inclusion-exclusion: 12 + 18 − 5 = 25; hence 25 students like tea or coffee or both; option A."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "The sum of three consecutive integers is 51.",
+          "question": "What is the largest of these integers?",
+          "options": [
+            "A. 16",
+            "B. 17",
+            "C. 18",
+            "D. 19",
+            "E. 20"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let the integers be x, x+1, x+2. Their sum is 3x+3 = 51, so 3x = 48 and x = 16. The largest is x+2 = 18, which corresponds to option C."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A train travels 180 miles in 4 hours.",
+          "question": "What is the average speed of the train in miles per hour?",
+          "options": [
+            "A. 30",
+            "B. 40",
+            "C. 45",
+            "D. 50",
+            "E. 55"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Average speed = total distance / total time = 180 miles / 4 hours = 45 mph."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A bag contains 5 red, 3 blue, and 2 green balls.",
+          "question": "If a ball is randomly drawn, what color could it be?",
+          "options": [
+            "A. Red",
+            "B. Blue",
+            "C. Green",
+            "D. Yellow",
+            "E. Purple"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The bag only contains red, blue, and green balls, so those are the possible colors."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "In an arithmetic sequence, the first term is 2, and the common difference is 3.",
+          "question": "Which of the following could be terms in the sequence?",
+          "options": [
+            "A. 5",
+            "B. 8",
+            "C. 11",
+            "D. 13",
+            "E. 17"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sequence is 2, 5, 8, 11, 14, 17,... so 5, 8, 11, and 17 are terms; 13 is not."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "For a certain job, a company is considering applicants who have experience in any two of the following three languages: Java, Python, and C++.",
+          "question": "Which of the following applicant profiles meet the criteria?",
+          "options": [
+            "A. Java only",
+            "B. Java and Python",
+            "C. Python and C++",
+            "D. C++ only",
+            "E. Java and C++"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Applicants must have experience in two out of three languages, covering options B, C, and E."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "A number is divisible by both 4 and 5.",
+          "question": "Which of the following numbers is divisible by both 4 and 5?",
+          "options": [
+            "A. 12",
+            "B. 15",
+            "C. 20",
+            "D. 30",
+            "E. 40"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 20 and 40 are divisible by 4 and 5 (LCM of 4 and 5 is 20, making these numbers multiples)."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A cylindrical can has a radius of 3 cm and a height of 10 cm.",
+          "question": "If the can is filled with water, which statements must be true? (Assume π ≈ 3.14)",
+          "options": [
+            "A. Volume > 200 cm³",
+            "B. Volume = 282.6 cm³",
+            "C. Surface area > 150 cm²",
+            "D. Volume < 300 cm³",
+            "E. Surface area = 245.6 cm²"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Volume = πr^2h = 3.14 × 3^2 × 10 = 282.6 cm³ (so A, B, D true). Surface area = 2πr^2 + 2πrh = 244.92 cm² (so C true, E false)."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Let x be a non-zero real number.",
+          "question": "Quantity A: x^2\nQuantity B: x",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "For x > 1 or x < 0, x^2 > x; for 0 < x < 1, x^2 < x; for x = 1, they’re equal. Relationship cannot be determined."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Given y > 0 and z < 0.",
+          "question": "Quantity A: y + z\nQuantity B: 0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Depending on magnitudes, y + z could be positive, negative, or zero; cannot be determined."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "The average of three numbers is 15. Two of the numbers are 12 and 18.",
+          "question": "What is the third number?",
+          "correct": 15,
+          "difficulty": "medium",
+          "explanation": "Let the third number be x. (12 + 18 + x)/3 = 15 ⇒ x = 15."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "The area of a square is 81 square units.",
+          "question": "What is the length of one side of the square?",
+          "correct": 9,
+          "difficulty": "easy",
+          "explanation": "If area = side², side = √81 = 9."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "If a rectangle has an area of 48 square units and one side is 8 units long,",
+          "question": "what is the length of the adjacent side?",
+          "correct": 6,
+          "difficulty": "easy",
+          "explanation": "Area = length × width ⇒ 48 = 8 × width ⇒ width = 6."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Discuss the extent to which you agree or disagree with the following statement:\n\n\"To solve today’s most pressing problems, more emphasis should be placed on creativity and innovation than on knowledge and facts.\""
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a national newspaper:\n\n\"In an effort to reduce highway traffic on the roads leading to central town, the state has proposed adding a bike-sharing program. However, similar programs in neighboring towns have not significantly reduced traffic. Therefore, implementing a similar program in our town will not decrease traffic on the roads.\""
+        }
+      ]
+    }
+  }
+}

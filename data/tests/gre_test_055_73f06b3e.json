@@ -1,0 +1,551 @@
+{
+  "exam": "GRE",
+  "version_id": "e1ac10ff-c941-46ff-bf58-d18aadbdf227",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "logic",
+      "arithmetic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, there has been an increasing awareness of the importance of sustainable living. Many people are adopting more eco-friendly habits, such as reducing waste and utilizing renewable energy sources. Governments also play a crucial role in promoting sustainability through legislation and incentives.",
+          "question": "What is the main idea of the passage?",
+          "options": [
+            "A. People are reducing waste.",
+            "B. Governments should provide incentives.",
+            "C. Sustainable living is gaining attention and action from individuals and governments.",
+            "D. Renewable energy sources are used by many."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage primarily discusses the growing attention to sustainable living by both individuals and governments, which is summarized well in option C."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Despite the advancements in technology, rural communities continue to face challenges in accessing reliable internet. Lack of infrastructure and investment in these areas results in a digital divide, impacting education and economic opportunities for residents.",
+          "question": "Which of the following issues is highlighted in the passage?",
+          "options": [
+            "A. Economic development",
+            "B. Technology advancements",
+            "C. The digital divide",
+            "D. Education systems"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage focuses on the issue of the digital divide due to lack of reliable internet access, making option C the correct answer."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Some historians argue that the Renaissance was a period characterized more by continuity with the Middle Ages than by change. They point to the persistence of certain cultural and social structures as evidence that the Renaissance was not as radical a departure from the past as traditionally thought.",
+          "question": "The author's perspective on the Renaissance is best described as:",
+          "options": [
+            "A. Extremely innovative",
+            "B. Largely continuous with the past",
+            "C. Radically different from the Middle Ages",
+            "D. Largely influenced by the Enlightenment"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The author describes the Renaissance as having continuity with the Middle Ages, which is addressed by option B."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Research suggests that exercise can greatly improve mental health. Studies have shown that consistent physical activity helps reduce symptoms of depression and anxiety. However, the precise mechanisms through which exercise alleviates these symptoms are still being understood.",
+          "question": "According to the passage, what is still unknown about exercise?",
+          "options": [
+            "A. Whether it reduces depression and anxiety",
+            "B. How often one should exercise",
+            "C. The exact mechanisms by which it impacts mental health",
+            "D. Whether it benefits physical health"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states that the exact mechanisms through which exercise impacts mental health are still being explored, which corresponds to option C."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The novel’s extensive use of colloquial language was initially criticized as inappropriate for serious literature. However, over time, it came to be appreciated as a revolutionary approach, adding authenticity and depth to the characters’ voices.",
+          "question": "How did perceptions of the novel's use of language change over time?",
+          "options": [
+            "A. It was always praised.",
+            "B. It was never criticized.",
+            "C. Initial criticism turned into appreciation.",
+            "D. It became less popular."
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The passage describes an evolution in how the novel’s language was received: from criticism to appreciation, which is reflected in option C."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The committee's report was initially greeted with skepticism; however, its predictions have been largely ___ by recent events.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. discredited",
+            "B. corroborated",
+            "C. undermined",
+            "D. contradicted",
+            "E. dismissed"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'corroborated' (B) means confirmed or supported, which fits with the idea that recent events have supported the report's predictions."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Because he was never challenged intellectually, the student's mind grew ___ and inactive.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. agile",
+            "B. dormant",
+            "C. alert",
+            "D. incisive",
+            "E. astute"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests the mind became inactive, making 'dormant' (B), which means inactive or sluggish, the correct choice."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite her show's success, the host's manner was so ___ that many viewers found it insufferable.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. engaging",
+            "B. amiable",
+            "C. abrasive",
+            "D. captivating",
+            "E. charismatic"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The context indicates viewers found the manner difficult to tolerate, which aligns with 'abrasive' (C) meaning harsh and irritating."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Though the scientist was known for his ___ contributions to the field, he remained modest about his achievements.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. trivial",
+            "B. inconsequential",
+            "C. landmark",
+            "D. negligible",
+            "E. obscure"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'landmark' (C) fits with the idea of significant contributions, contrasting with his modesty."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The director was known for his ___ attention to detail, ensuring every scene was perfectly executed.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. lax",
+            "B. meticulous",
+            "C. superficial",
+            "D. uninterested",
+            "E. cursory"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'meticulous' (B) suggests careful attention to detail, which aligns with the context of executing scenes perfectly."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the biography is peppered with ___ anecdotes, some critics find them distracting rather than enlightening.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. trivial",
+            "B. illuminating",
+            "C. entertaining",
+            "D. tedious",
+            "E. minor"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests that the anecdotes are not seen as serious contributions, making 'trivial' (A) and 'minor' (E) correct."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The manager's decision seemed ___, as there was no explanation provided for why the strategy was altered.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. impulsive",
+            "B. calculated",
+            "C. arbitrary",
+            "D. justified",
+            "E. capricious"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'arbitrary' (C) and 'capricious' (E) suggest a lack of thought, aligning with a decision made without explanation."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist was renowned for her ___ approach, which ultimately led to a groundbreaking discovery that many others had missed.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. methodical",
+            "B. innovative",
+            "C. systematic",
+            "D. casual",
+            "E. lackadaisical"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "A 'methodical' (A) and 'systematic' (C) approach suggests careful thought, supporting groundbreaking work."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "While initial findings were promising, further investigation revealed the results to be ___, thus disappointing the research community.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. inconsequential",
+            "B. revolutionary",
+            "C. substantial",
+            "D. insignificant",
+            "E. groundbreaking"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'inconsequential' (A) and 'insignificant' (D) convey the idea of results not having the expected impact."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The governor's address was met with ___ derision, as most found his policies outdated and ineffectual.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. mild",
+            "B. widespread",
+            "C. muted",
+            "D. universal",
+            "E. scant"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Widespread' (B) and 'universal' (D) suggest that the derision was extensive, matching the public's negative perception of his policies."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a width of 5 units and an area of 40 square units.",
+          "question": "What is the length of the rectangle?",
+          "options": [
+            "A. 5",
+            "B. 8",
+            "C. 9",
+            "D. 10",
+            "E. 12"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The area of a rectangle is given by length × width. Here, 40 = length × 5. Solving for length gives length = 40/5 = 8."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "Solve for x in the equation: 2x + 5 = 17.",
+          "question": "What is the value of x?",
+          "options": [
+            "A. 5",
+            "B. 6",
+            "C. 7",
+            "D. 8",
+            "E. 9"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Solve the equation by isolating x: 2x + 5 = 17. Subtract 5 from both sides to get 2x = 12. Divide by 2 to get x = 6."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A car traveled 150 miles using 5 gallons of gas. What is its miles per gallon (MPG)?",
+          "question": "Calculate the MPG.",
+          "options": [
+            "A. 25",
+            "B. 30",
+            "C. 35",
+            "D. 40",
+            "E. 45"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Miles per gallon is calculated by dividing total miles by total gallons. So, 150 miles / 5 gallons = 30 MPG."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are factors of 36?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 3",
+            "B. 7",
+            "C. 9",
+            "D. 12",
+            "E. 15"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The factors of 36 are numbers that divide 36 without a remainder: 3, 9, and 12 all divide 36 evenly."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "A number is increased by 10% and then decreased by 10%. Which of the following statements are true?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. The final number is greater than the original.",
+            "B. The final number is less than the original.",
+            "C. The final number is equal to the original.",
+            "D. The final number is decreased by 1%.",
+            "E. The final number is increased by 1%."
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Increasing a number by 10% then decreasing it by 10% results in a net decrease. If the original number is 100, increasing by 10% results in 110. Decreasing 110 by 10% gives 99, which is 1% less than the original."
+        },
+        {
+          "id": "q6",
+          "type": "single",
+          "stimulus": "If the perimeter of a square is 24, what is the length of one side?",
+          "question": "Calculate the side length.",
+          "options": [
+            "A. 4",
+            "B. 5",
+            "C. 6",
+            "D. 7",
+            "E. 8"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The perimeter of a square is 4 times one side length. Thus, 4 × side = 24, so the side = 24 / 4 = 6."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Consider the quadratic equation x^2 - 5x + 6 = 0.",
+          "question": "Select all solutions for x.",
+          "options": [
+            "A. 1",
+            "B. 2",
+            "C. 3",
+            "D. 4",
+            "E. 5"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Factor the quadratic as (x - 2)(x - 3) = 0. This gives solutions x = 2 and x = 3."
+        },
+        {
+          "id": "q8",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The product of the roots of the equation x^2 - 7x + 10 = 0. \nQuantity B: 10",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "By Vieta's formulas, the product of the roots of x^2 - 7x + 10 = 0 is the constant term, 10. Thus, Quantity A = Quantity B, so the answer is C."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "stimulus": "Solve for x if 3(x + 4) = 27.",
+          "question": "What is the value of x?",
+          "correct": 5,
+          "difficulty": "medium",
+          "explanation": "Start by expanding: 3(x + 4) = 27 gives 3x + 12 = 27. Subtract 12 from both sides: 3x = 15, then divide by 3 to find x = 5."
+        },
+        {
+          "id": "q10",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The sum of the interior angles of a hexagon. \nQuantity B: 720 degrees",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "A = (6-2)×180 = 720 degrees; B = 720 degrees; hence A = B, so the correct option is C."
+        },
+        {
+          "id": "q11",
+          "type": "multi",
+          "stimulus": "Given the function f(x) = x^2 - x - 6, for which values of x does f(x) = 0?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. -2",
+            "B. -3",
+            "C. 1",
+            "D. 2",
+            "E. 3"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Factor the function as (x - 3)(x + 2) = 0, giving solutions x = 3 and x = -2 for f(x) = 0."
+        },
+        {
+          "id": "q12",
+          "type": "numeric",
+          "stimulus": "What is 20% of 150?",
+          "question": "Calculate the value.",
+          "correct": 30,
+          "difficulty": "easy",
+          "explanation": "20% of 150 is calculated as (20/100) × 150 = 30."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "Find x if 4x - 3 = 2x + 5.",
+          "question": "What is the value of x?",
+          "correct": 4,
+          "difficulty": "medium",
+          "explanation": "Rearrange the equation: 4x - 3 = 2x + 5, subtract 2x from both sides to get 2x - 3 = 5. Add 3 to both sides: 2x = 8, then divide by 2 to find x = 4."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The number of edges on a cube.\nQuantity B: 12",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "A cube has 12 edges. Thus, Quantity A equals Quantity B, making the answer C."
+        },
+        {
+          "id": "q15",
+          "type": "single",
+          "stimulus": "If the ratio of a to b is 4:5 and a = 16, what is the value of b?",
+          "question": "Determine b.",
+          "options": [
+            "A. 10",
+            "B. 15",
+            "C. 20",
+            "D. 25",
+            "E. 30"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "With ratio 4:5 = a:b and a=16, solve for b using 4/5 = 16/b. Cross-multiply to get 4b = 80, thus b = 80/4 = 20."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Discuss how technological advancements have impacted social interactions and the sense of community."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "A recent study suggests that students who attend smaller schools perform better academically than those at larger institutions. Evaluate the effectiveness of this study's argument."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 3,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T18:27:44.864563Z",
+    "notes": [
+      "v6: correct str->list for multi/SE/text_completion",
+      "v7: correct str->list for multi/SE/text_completion",
+      "v8: correct str->list for multi/SE/text_completion",
+      "v9: correct str->list for multi/SE/text_completion",
+      "v10: correct str->list for multi/SE/text_completion",
+      "q2: FIX -> The claimed_correct letter does not match the actual solution for a single-answer item.",
+      "q9: numeric correct str->number",
+      "q10: FIX -> Incorrect answer key: Quantity A and Quantity B are both 720 degrees for a hexagon; correct choice is C (A = B).",
+      "q11: FIX -> Claimed correct options do not match the actual zeros; -3 is not a root; correct roots are -2 and 3 (options A and E).",
+      "q12: numeric correct str->number",
+      "q13: numeric correct str->number"
+    ]
+  }
+}

@@ -1,0 +1,560 @@
+{
+  "exam": "GRE",
+  "version_id": "2f7ff4c9-f6d0-4337-8c47-1f5897642406",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "arithmetic",
+      "data interpretation",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, there has been a significant shift in public opinion regarding the use of alternative energy sources. Solar and wind power, once considered fringe technologies, have now moved into the mainstream. This transition is partly driven by the decreasing costs associated with producing energy from these sources, as well as growing concern over climate change. However, challenges remain, particularly in terms of integrating these sources into existing energy grids.",
+          "question": "Which factor is cited in the passage as contributing to the shift toward alternative energy sources?",
+          "options": [
+            "Decreasing costs",
+            "Increasing costs",
+            "Improved storage technology",
+            "Concerns over nuclear safety",
+            "Government subsidies"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly states that the shift is partly driven by decreasing costs associated with alternative energy sources."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Biologist E.O. Wilson has argued that humanity has entered a new epoch, which he terms the 'Eremocene,' or the 'Age of Loneliness.' According to Wilson, the driving force behind this period is the rapid and dramatic loss of species caused by human activity. This loss contributes to a sense of loneliness as the biologically rich tapestry of life shrinks.",
+          "question": "What does Wilson suggest is the main driver of the 'Eremocene'?",
+          "options": [
+            "Climate change",
+            "Urban development",
+            "Loss of species",
+            "Overpopulation",
+            "Space exploration"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Wilson attributes the 'Age of Loneliness' primarily to the loss of species caused by human activity."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The debate over the use of prescription medications for mental health disorders is multifaceted. Proponents argue that these medications are essential for managing symptoms and improving quality of life. Critics, however, contend that there is an over-reliance on pharmacological solutions, often to the detriment of alternative therapies.",
+          "question": "What do critics of prescription medication for mental health primarily believe?",
+          "options": [
+            "Medications improve quality of life",
+            "Medications are essential",
+            "There is an over-reliance on medications",
+            "Medications have no side effects",
+            "Alternative therapies are ineffective"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The critics argue against an over-reliance on medications, favoring greater consideration of alternatives."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Advancements in artificial intelligence (AI) have led to significant changes in various industries, notably in healthcare and manufacturing. AI has streamlined operations, minimized errors, and improved diagnostic accuracy. However, ethical concerns arise regarding data privacy and job displacement.",
+          "question": "What is one ethical concern mentioned in the passage regarding the use of AI?",
+          "options": [
+            "High cost of implementation",
+            "Decreased diagnostic accuracy",
+            "Increased operations time",
+            "Data privacy",
+            "Inefficient workflows"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Data privacy is directly cited as an ethical concern."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Historically, art has served as a means of expression and societal commentary. During the Renaissance, art flourished as artists explored realistic representation and humanist themes. In contrast, the modern art movement embraced abstraction and sought to challenge traditional aesthetics.",
+          "question": "How did modern art differ from Renaissance art according to the passage?",
+          "options": [
+            "It focused more on humanist themes",
+            "It was more faithful to realistic representation",
+            "It embraced abstraction",
+            "It utilized religious iconography",
+            "It was primarily concerned with beauty"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Modern art is described as embracing abstraction, unlike the Renaissance focus on realistic representation."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the project seemed _____, the team leader assured everyone that with adequate resources and collaboration, success was within reach.",
+          "question": "Select the best word to fill in the blank.",
+          "options": [
+            "innovative",
+            "trivial",
+            "straightforward",
+            "challenging",
+            "impossible"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Because success is said to be within reach with sufficient support, the project is best described as 'challenging' rather than 'impossible.'"
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The scientist's hypothesis was met with great skepticism; however, the subsequent data proved to be remarkably _____.",
+          "question": "Select the best word to fill in the blank.",
+          "options": [
+            "inconclusive",
+            "flawed",
+            "supportive",
+            "speculative",
+            "obscure"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast signaled by 'however' indicates the data supported the hypothesis."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Her attempts to _____ the findings were met with resistance from the committee, which had already formed a consensus.",
+          "question": "Select the best word to fill in the blank.",
+          "options": [
+            "corroborate",
+            "dismiss",
+            "disseminate",
+            "encapsulate",
+            "challenge"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "If a consensus existed, attempting to 'challenge' the findings would draw resistance."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite the professor's _____ tone, the lecture was far from stimulating, causing many students to lose interest quickly.",
+          "question": "Select the best word to fill in the blank.",
+          "options": [
+            "monotonous",
+            "enthusiastic",
+            "pedantic",
+            "incoherent",
+            "somber"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The concessive 'Despite' signals a contrast: an enthusiastic tone but an unengaging lecture."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "While the artist's early work was considered _____ by the public, it is now appreciated for its bold approach.",
+          "question": "Select the best word to fill in the blank.",
+          "options": [
+            "revolutionary",
+            "pedestrian",
+            "controversial",
+            "inscrutable",
+            "derivative"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence describes a reevaluation over time; 'controversial' fits a work later praised for boldness."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The novel, once undervalued and nearly forgotten, has recently enjoyed a renaissance of readership, ____ its position among the classics.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "solidifying",
+            "confirming",
+            "undermining",
+            "questioning",
+            "cementing",
+            "marginalizing"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'solidifying' and 'cementing' denote strengthening its status."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite his calculating demeanor, many were drawn to his charismatic ____ and supportive nature.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "austerity",
+            "personality",
+            "facade",
+            "demeanor",
+            "image",
+            "mien"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'personality' and 'demeanor' fit with 'charismatic' and pair naturally with 'supportive nature.'"
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The politician's statement was intended to mollify public concern, but it was so ____ that it only intensified speculation.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "vague",
+            "cryptic",
+            "candid",
+            "forthright",
+            "oblique",
+            "unequivocal"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Vague' and 'oblique' both indicate a lack of clarity that would fuel speculation."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Though ____ in appearance, the building was noted for its exceptionally innovative design features, hidden from plain sight.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "grandiose",
+            "ostentatious",
+            "unassuming",
+            "modest",
+            "florid",
+            "simple"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Unassuming' and 'modest' both contrast with the hidden innovation."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Her presentation was so ____ that it swayed even the most skeptical of the audience members.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "compelling",
+            "lackluster",
+            "persuasive",
+            "tepid",
+            "fervent",
+            "uninspired"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Compelling' and 'persuasive' both explain why skeptics were swayed."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x = 3 and y = 4, what is the value of x^2 + y^2?",
+          "question": "Choose the correct value.",
+          "options": [
+            "7",
+            "16",
+            "25",
+            "49",
+            "81"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "x^2 + y^2 = 9 + 16 = 25."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 5 units. What is the perimeter of the rectangle?",
+          "question": "Choose the correct value.",
+          "options": [
+            "15",
+            "30",
+            "35",
+            "25",
+            "50"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 2(10 + 5) = 30."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The sum of three consecutive integers is 63. What is the middle integer?",
+          "question": "Choose the correct value.",
+          "options": [
+            "20",
+            "21",
+            "22",
+            "23",
+            "24"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let the integers be x, x+1, x+2. Then 3x + 3 = 63 ⇒ x = 20; middle is 21."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "In a class of 50 students, 60% are females. How many students are females?",
+          "question": "Choose the correct value.",
+          "options": [
+            "20",
+            "25",
+            "30",
+            "35",
+            "40"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "0.60 × 50 = 30."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "If a and b are positive integers such that a > b, what is the value of a/b if a = 3b?",
+          "question": "Choose the correct value.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "a/b = 3b/b = 3."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "If x is an even integer and y is an odd integer, which of the following are odd integers?",
+          "question": "Select all that apply.",
+          "options": [
+            "x + y",
+            "x − y",
+            "xy",
+            "x^2 + y",
+            "y^2"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Even ± odd = odd; even×odd = even; even^2 + odd = odd; odd^2 = odd."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are factors of 60?",
+          "question": "Select all that apply.",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "9"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "60 is divisible by 2, 3, 4, and 5; not by 9."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A box contains 3 red balls, 4 blue balls, and 5 green balls. If a ball is randomly selected, what are the odds against drawing a blue ball?",
+          "question": "Select all that apply.",
+          "options": [
+            "2 to 1",
+            "1 to 2",
+            "5 to 7",
+            "8 to 4",
+            "11 to 4"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Non-blue:blue = (3 + 5):4 = 8:4, which simplifies to 2:1. Both '2 to 1' and '8 to 4' are correct."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "If x is a positive integer and 3x < 20, which values could x be?",
+          "question": "Select all that apply.",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "7"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "x < 20/3 ≈ 6.67; valid positive integers: 2, 3, 4, 5."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A company's costs are fixed costs of $200 plus variable costs of $5 per unit produced.",
+          "question": "Select all true statements.",
+          "options": [
+            "If no units are produced, total cost is $200.",
+            "Total cost for 10 units is $250.",
+            "Total cost for 50 units is $450.",
+            "Total cost for 100 units is $700.",
+            "Each unit costs $6 to produce."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Total cost TC = 200 + 5n. For n = 0,10,50,100: 200, 250, 450, 700. The per-unit variable cost is $5, not $6."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Let x be an odd integer.\n\nQuantity A: −2(x + 1)\nQuantity B: −2x",
+          "question": "Compare the two quantities.",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "−2(x + 1) = −2x − 2 < −2x for any real x; thus Quantity B is greater."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Let a be the area of a circle with radius 2.\n\nQuantity A: a\nQuantity B: 12.56",
+          "question": "Compare the two quantities.",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "a = πr^2 = 4π ≈ 12.566 > 12.56."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Given y = x^2 and x > 0.\n\nQuantity A: y\nQuantity B: x",
+          "question": "Compare the two quantities.",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "If 0 < x < 1, then y < x; if x > 1, then y > x. The relationship depends on x."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Solve for x: 5x + 3 = 2x + 18.",
+          "question": "Enter the correct number.",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "3x + 3 = 18 ⇒ 3x = 15 ⇒ x = 5."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A cylindrical tank with base radius 3 meters is filled to a height of 4 meters. (Use π = 3.14.)",
+          "question": "Enter the volume in cubic meters.",
+          "correct": 113.04,
+          "difficulty": "medium",
+          "explanation": "V = πr^2h = 3.14 × 9 × 4 = 113.04."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Discuss the extent to which you agree or disagree with the following statement.\nGovernments should focus on solving the immediate problems of today rather than trying to anticipate the problems of the future."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from a manager at ABC Manufacturing Company:\n\"Our main competitor, XYZ Manufacturing, recently raised their prices by 10 percent, and their sales volume dropped by 5 percent. To avoid a similar drop in sales, we should refrain from raising our prices at this time.\""
+        }
+      ]
+    }
+  }
+}

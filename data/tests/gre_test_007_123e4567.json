@@ -1,0 +1,536 @@
+{
+  "exam": "GRE",
+  "version_id": "4e92beb7-12b2-4bb3-85e9-bacfee28468d",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "text completion",
+      "sentence equivalence",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The introduction of the printing press had a profound impact on the spread of information during the Renaissance. Books became more accessible, allowing ideas to disseminate quickly and widely, which in turn accelerated cultural and intellectual progress.",
+          "question": "What is the main idea of the passage?",
+          "options": [
+            "A. The printing press was invented in the Renaissance.",
+            "B. The printing press greatly facilitated the spread of information.",
+            "C. Books were expensive and rare before the printing press.",
+            "D. The Renaissance was a period of cultural stagnation."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage emphasizes the impact of the printing press on the spread of information, making option B the correct choice."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In many species, motherhood is a time of reduced resources and increased energy requirements. Mothers must provide not only for themselves but also for their offspring. The strategies they employ can vary significantly across species.",
+          "question": "According to the passage, which of the following is true about motherhood in many species?",
+          "options": [
+            "A. Mothers require less energy.",
+            "B. Mothers must support both themselves and their offspring.",
+            "C. Energy requirements generally decrease.",
+            "D. Resources are usually abundant."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly states that mothers must provide for themselves and their offspring, which matches option B."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The novel's protagonist is a symbol of resilience and hope. Despite facing numerous challenges, she remains steadfast and optimistic, inspiring those around her to believe in a better future.",
+          "question": "Which word best describes the protagonist?",
+          "options": [
+            "A. Cynical",
+            "B. Resilient",
+            "C. Apathetic",
+            "D. Indifferent"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage describes the protagonist as a symbol of resilience and hope, making option B the correct choice."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Some economists argue that a universal basic income (UBI) could reduce poverty and simplify the welfare system. Critics, however, question the sustainability of funding such a program and its true effectiveness in stimulating economic growth.",
+          "question": "Which of the following best summarizes the passage?",
+          "options": [
+            "A. UBI will end poverty.",
+            "B. UBI's effectiveness and sustainability are debated.",
+            "C. Economists agree on the benefits of UBI.",
+            "D. Universal basic income is already widely implemented."
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "The passage presents both potential benefits and criticisms of UBI, indicating that its effectiveness and sustainability are topics of debate."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The discovery of antibiotics was a turning point in medical history. By effectively treating bacterial infections, they have saved countless lives and paved the way for advancements in surgery and overall public health.",
+          "question": "What significant impact did antibiotics have according to the passage?",
+          "options": [
+            "A. They delayed advancements in surgery.",
+            "B. They increased bacterial resistance.",
+            "C. They improved public health by treating infections.",
+            "D. They were ineffective against bacterial infections."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage clearly states that antibiotics have treated bacterial infections effectively and improved public health."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "While some see the artist's new work as a __________ departure from traditional forms, others view it as a return to the themes she explored in her earliest essays.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. radical",
+            "B. minimal",
+            "C. cautious",
+            "D. derivative",
+            "E. disruptive"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'departure' suggests a significant change, making 'radical' the most fitting choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The theory, though largely __________, offers a fascinating insight into human behavior for those willing to suspend disbelief.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. supported",
+            "B. repudiated",
+            "C. ignored",
+            "D. accepted",
+            "E. misinterpreted"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The phrase 'suspend disbelief' implies that the theory is not widely believed or is rejected, thus 'repudiated' fits best."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Her presentation was so __________, no one doubted she was the expert in the room.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. convincing",
+            "B. misleading",
+            "C. confusing",
+            "D. incomplete",
+            "E. rudimentary"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The positive reception indicates that the presentation was persuasive or convincing."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite the __________ nature of the evidence, the detective pieced together an accurate account of events.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. comprehensive",
+            "B. abundant",
+            "C. fragmented",
+            "D. coherent",
+            "E. detailed"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The detective's ability to piece together an account suggests the evidence was incomplete or fragmented."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Known for their ambitious projects, the architects were __________ in their designs.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. pragmatic",
+            "B. conservative",
+            "C. visionary",
+            "D. dogmatic",
+            "E. traditional"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Ambitious projects align with being forward-thinking or 'visionary'."
+        },
+        {
+          "id": "v11",
+          "type": "single",
+          "stimulus": "The scientist's theory, initially ridiculed, eventually gained __________ in the academic community.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. disregard",
+            "B. acknowledgment",
+            "C. merit",
+            "D. scrutiny",
+            "E. support",
+            "F. ambiguity"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "As a single-blank completion, 'acknowledgment' most precisely captures acceptance/recognition in the community."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the politician's remarks were initially thought to be __________, they were later understood to carry significant meaning.",
+          "question": "Choose the pair of words that, when inserted into the sentence, create sentences that are alike in meaning.",
+          "options": [
+            "A. profound",
+            "B. trivial",
+            "C. mundane",
+            "D. consequential",
+            "E. pithy",
+            "F. verbose"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Trivial' and 'mundane' both suggest that the remarks were initially perceived as unimportant."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "His decision to leave the company appeared __________, surprising both colleagues and family.",
+          "question": "Choose the pair of words that, when inserted into the sentence, create sentences that are alike in meaning.",
+          "options": [
+            "A. abrupt",
+            "B. anticipated",
+            "C. capricious",
+            "D. deliberate",
+            "E. impulsive",
+            "F. redundant"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'abrupt' and 'impulsive' imply that the decision was sudden and unplanned."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The novel, written decades ago, is often described as __________ for its time.",
+          "question": "Choose the pair of words that, when inserted into the sentence, create sentences that are alike in meaning.",
+          "options": [
+            "A. antiquated",
+            "B. pioneering",
+            "C. avant-garde",
+            "D. dated",
+            "E. shocking",
+            "F. obscure"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Pioneering' and 'avant-garde' both indicate that the novel was ahead of its time."
+        },
+        {
+          "id": "v15",
+          "type": "single",
+          "stimulus": "Despite her protests to the contrary, the celebrity was known to be __________ to public opinion.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. immune",
+            "B. indifferent",
+            "C. susceptible",
+            "D. attentive",
+            "E. oblivious",
+            "F. responsive"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "As a single-blank completion, 'susceptible' most directly captures being influenced by public opinion."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 8 cm and a width of 6 cm.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "A. 14",
+            "B. 24",
+            "C. 48",
+            "D. 56",
+            "E. 64"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The area of a rectangle is found by multiplying the length by the width: 8 cm * 6 cm = 48 cm²."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "Simplify: (3x + 2)(x - 5)",
+          "question": "What is the expanded form of the expression?",
+          "options": [
+            "A. 3x² - 15x + 2",
+            "B. 3x² - 15x - 10",
+            "C. 3x² + 17x - 10",
+            "D. 3x² - 13x - 10",
+            "E. 3x² + 10x - 10"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The expansion (3x+2)(x-5) = 3x^2 - 13x - 10, so option D is correct."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "Find the value of x if 2x + 3 = 4x - 1.",
+          "question": "What is the solution to the equation?",
+          "options": [
+            "A. x = 2",
+            "B. x = -1",
+            "C. x = 1",
+            "D. x = -2",
+            "E. x = 3"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Subtract 2x from both sides: 3 = 2x - 1. Add 1 to both sides: 4 = 2x. Divide by 2: x = 2."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "The probability of an event is 0.2.",
+          "question": "What is the probability that the event does not occur?",
+          "options": [
+            "A. 0.2",
+            "B. 0.4",
+            "C. 0.6",
+            "D. 0.8",
+            "E. 0.9"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The probability that an event does not occur is 1 minus the probability that it does occur: 1 - 0.2 = 0.8."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "In a geometric sequence, the first term is 3 and the common ratio is 2.",
+          "question": "What is the fourth term in the sequence?",
+          "options": [
+            "A. 6",
+            "B. 12",
+            "C. 24",
+            "D. 48",
+            "E. 96"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Fourth term = a1 * r^(4-1) = 3 * 2^3 = 24, which is option C."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A set of data has the following numbers: 2, 4, 6, 8, 10.",
+          "question": "Which of the following are measures of central tendency for the data? Choose all that apply.",
+          "options": [
+            "A. Mode",
+            "B. Median",
+            "C. Mean",
+            "D. Range",
+            "E. Variance"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The median is 6, the mean is also 6. Mode does not apply as no number repeats. Range and variance are not measures of central tendency."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Consider the inequality: x² - 5x + 6 < 0.",
+          "question": "Which of the following are solutions to the inequality? Choose all that apply.",
+          "options": [
+            "A. x = 0",
+            "B. x = 2",
+            "C. x = 3",
+            "D. x = 4",
+            "E. x = 5"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "Since x^2 - 5x + 6 = (x-2)(x-3) < 0, the solution set is (2,3). None of A–E are in (2,3), so no options are correct."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A train travels from city A to city B at a speed of 60 km/h and returns at 90 km/h.",
+          "question": "Which of the following statements are true about the travel? Choose all that apply.",
+          "options": [
+            "A. The trip to city B takes longer than the return trip.",
+            "B. The average speed for the round trip is 75 km/h.",
+            "C. The train is faster returning.",
+            "D. The total distance traveled is additive of individual distances."
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "A and C are true; D is also true because the total distance is the sum of the two legs (D + D = 2D). The round-trip average speed is 72 km/h, not 75 km/h."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Calculate the values in the following expression: |x - 2| = 3.",
+          "question": "What are the possible values of x? Choose all that apply.",
+          "options": [
+            "A. -1",
+            "B. 5",
+            "C. 2",
+            "D. 3",
+            "E. 1"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "|x - 2| = 3 leads to two equations: x - 2 = 3 or x - 2 = -3. Solutions are x = 5 and x = -1."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "If the function f(x) = 2x² - 8x + 5,",
+          "question": "What are the intercepts of the function? Choose all that apply.",
+          "options": [
+            "A. (0,5)",
+            "B. (4,0)",
+            "C. (5,0)",
+            "D. (0,-3)",
+            "E. (2,-3)"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The y-intercept is (0,5). The x-intercepts solve 2x^2 - 8x + 5 = 0 to x = 2 ± √6/2 ≈ 0.775 and 3.225; none of B, C, D, or E match."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The perimeter of a square with side 4 cm.\nQuantity B: The circumference of a circle with radius 2 cm.",
+          "question": "Which is greater?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Quantity A = 16 cm. Quantity B = 4π ≈ 12.57 cm. Therefore, Quantity A > Quantity B."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The product of two positive even integers.\nQuantity B: The sum of the same two integers.",
+          "question": "Which is greater?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "For (2,2): product = sum = 4; for larger even pairs, product > sum. Since no single relationship always holds strictly, choose D."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Let x be a positive integer.",
+          "question": "Quantity A: x^2\nQuantity B: 2x",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "x=1 gives B>A; x=2 gives A=B; x≥3 gives A>B. No single relationship."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A car traveled 150 miles using 5 gallons of gasoline.",
+          "question": "What was the car's average gas mileage in miles per gallon?",
+          "correct": 30,
+          "difficulty": "easy",
+          "explanation": "150 ÷ 5 = 30 mpg."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "An object in free fall near the surface of the Earth falls 16t² feet in t seconds.",
+          "question": "How far does it fall in 3 seconds?",
+          "correct": 144,
+          "difficulty": "medium",
+          "explanation": "d = 16t² = 16×9 = 144 feet."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people believe that technological advancements will lead to a better future for all, while others argue that they may result in greater inequality. Discuss which view you agree with and explain why."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a local newspaper: 'In order to increase the chances of winning the upcoming election, the town should implement new recycling regulations that reflect the environmental concerns of its residents.' Discuss how well reasoned you find this argument, pointing out its strengths and weaknesses."
+        }
+      ]
+    }
+  }
+}

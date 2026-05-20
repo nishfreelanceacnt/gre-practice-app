@@ -1,0 +1,568 @@
+{
+  "exam": "GRE",
+  "version_id": "d610f03e-5b71-4e06-9047-55ffa93edc1e",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Many scientists are seeking to understand the complex relationship between oceanic salinity and climate change. Recent studies suggest that as the planet warms, polar ice melts causing a dilution in ocean salinity which in turn affects ocean currents. These currents influence global weather patterns, potentially leading to more extreme weather events.",
+          "question": "What is the main idea of the passage?",
+          "options": [
+            "A. Ocean salinity is decreasing due to polar ice melting.",
+            "B. The study of oceanic salinity is essential to understanding climate change.",
+            "C. Scientists have conclusively linked ocean salinity to global weather patterns.",
+            "D. Recent studies on salinity could lead to breakthroughs in weather prediction.",
+            "E. Polar ice melting has the most significant impact on climate change."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage discusses the importance of understanding the relationship between ocean salinity and climate change, making option B the most comprehensive summary. Other options focus on specific details without capturing the main idea."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The art of origami has evolved from simple paper folding into a complex form of artistic expression. Contemporary origami often incorporates mathematical theories to design intricate structures, showcasing the synergy between art and science.",
+          "question": "According to the passage, how has origami changed over time?",
+          "options": [
+            "A. It has become more accessible to the general public.",
+            "B. It now incorporates advanced mathematical concepts.",
+            "C. It requires less skill than it did historically.",
+            "D. It has stayed largely the same despite new insights.",
+            "E. It has evolved to be purely decorative rather than functional."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage clearly states that contemporary origami incorporates mathematical theories. This makes option B correct. Other options are not mentioned or contradicted by the passage."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Despite being one of the most visited landmarks in the world, the Eiffel Tower was originally met with disdain by many Parisians who viewed it as an eyesore. However, over time, it has become a symbol of Paris and a masterpiece of architectural design.",
+          "question": "How did Parisians initially react to the Eiffel Tower?",
+          "options": [
+            "A. They saw it as a triumph of modern engineering.",
+            "B. They were indifferent to its construction.",
+            "C. They disliked it and considered it an eyesore.",
+            "D. They instantly embraced it as a new city symbol.",
+            "E. They were unaware of its significance until later."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that the Eiffel Tower was initially met with disdain and viewed as an eyesore, making option C correct. The other options misinterpret the initial reaction described."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "In a recent study on work-life balance, researchers found that flexible work hours and remote working options significantly increase job satisfaction. Interestingly, the study also noted that while technology facilitates remote work, it often blurs the boundaries between personal and professional life.",
+          "question": "What does the study suggest about technology's role in work-life balance?",
+          "options": [
+            "A. It exclusively improves work-life balance.",
+            "B. It makes work-life balance easier to maintain.",
+            "C. It does not affect work-life balance.",
+            "D. It can both help and hinder work-life balance.",
+            "E. It simplifies the separation between work and personal time."
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage mentions that technology facilitates remote work but also blurs the boundaries between work and personal life, suggesting both positive and negative impacts. Option D captures this duality."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Recent advancements in genetic research have raised important ethical questions regarding genetic modification. While such technologies hold the promise of eradicating hereditary diseases, they also pose risks of unintended consequences and ethical dilemmas, including the possibility of eugenics.",
+          "question": "What is one potential ethical concern related to genetic modification mentioned in the passage?",
+          "options": [
+            "A. The high cost of genetic technologies.",
+            "B. Lack of technological advancement.",
+            "C. The risk of eugenics.",
+            "D. Eradication of hereditary diseases.",
+            "E. The limited understanding of genetics."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly mentions the possibility of eugenics as a potential ethical dilemma, making option C correct. The other options are either not mentioned or are positive outcomes (not ethical concerns)."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The scientist’s reputation was so ______________ that, even after reports of his misconduct were made public, several colleagues refused to believe he was capable of unethical behavior.",
+          "question": "Choose the correct word to fill the blank.",
+          "options": [
+            "A. unblemished",
+            "B. dubious",
+            "C. notorious",
+            "D. rakish",
+            "E. unsteady"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence indicates that the scientist's reputation was so strong that others refused to believe wrongdoing, making \"unblemished\" the most suitable choice, as it suggests a perfect or flawless reputation."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Although __________ in its study of the Earth’s natural backbone—the spine of mountains—we do know that they play a crucial role in regulating climatic and hydrological systems.",
+          "question": "Choose the correct word to fill the blank.",
+          "options": [
+            "A. exhaustive",
+            "B. complete",
+            "C. introductory",
+            "D. rudimentary",
+            "E. profound"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "The contrast in the sentence suggests that the study is not fully developed, and \"rudimentary\" means basic or undeveloped rather than comprehensive. This makes it the appropriate choice."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The new CEO’s __________ approach managed to tackle the company’s debt within a remarkably short period.",
+          "question": "Select a word that best fits the blank.",
+          "options": [
+            "A. conservative",
+            "B. lethargic",
+            "C. robust",
+            "D. unimaginative",
+            "E. lackadaisical"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Given that the approach successfully managed something challenging like tackling debt quickly, \"robust\" (meaning strong and effective) is the appropriate choice over weaker or irrelevant options."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "His speech was so __________ that it left many of the listeners feeling lost and struggling to follow his line of reasoning.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. clear",
+            "B. convoluted",
+            "C. succinct",
+            "D. eloquent",
+            "E. mundane"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context mentions that the listeners were left feeling lost, which indicates the speech was complicated or complex to understand, making \"convoluted\" the appropriate word."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The director’s __________ manner alienated many stakeholders in the organization.",
+          "question": "Select a word that best fits the sentence.",
+          "options": [
+            "A. amiable",
+            "B. cordial",
+            "C. abrupt",
+            "D. genial",
+            "E. lively"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "An 'abrupt' manner, which is sudden or curt, can result in alienating people, unlike the positive connotations of 'amiable', 'cordial', 'genial', or 'lively'."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor’s lectures were so __________ that most students found themselves confused and eventually stopped attending class.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. enigmatic",
+            "B. captivating",
+            "C. perplexing",
+            "D. lucid",
+            "E. inscrutable",
+            "F. engaging"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The context suggests that the lectures were difficult to understand ('confused students'), making both 'enigmatic' and 'inscrutable', which imply mysteriousness and difficulty to interpret, appropriate choices."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the committee __________ the proposed budget, it required several amendments before it could be finalized.",
+          "question": "Choose two words that will fit in the blank to give the sentence the same meaning.",
+          "options": [
+            "A. rejected",
+            "B. approved",
+            "C. endorsed",
+            "D. highlighted",
+            "E. publicized",
+            "F. negated"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The need for 'amendments' implies that the budget was initially agreed upon but not perfect, so 'approved' and 'endorsed' are coherent; both imply giving preliminary consent."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite their __________ origins, the elaborate gardens exemplify the owners’ refined aesthetic sense.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. intricate",
+            "B. ornate",
+            "C. humble",
+            "D. simple",
+            "E. grandiose",
+            "F. modest"
+          ],
+          "correct": [
+            "C",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast between 'humble/modest origins' and 'elaborate gardens' highlights the transformation or surprising nature, thus 'humble' and 'modest' fit this semantic field."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "His approach to solving the problem was as __________ as it was effective, leading to solutions that were not only immediate but also innovative.",
+          "question": "Choose two words that will fill the blank with similar meanings.",
+          "options": [
+            "A. novel",
+            "B. hackneyed",
+            "C. conventional",
+            "D. unorthodox",
+            "E. captivating",
+            "F. mundane"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Since the sentence highlights ’innovative solutions’, it suggests solutions that were new or out of the ordinary, matching 'novel' and 'unorthodox'."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The __________ politician, known for his sharp wit and quick thinking, would often leave opponents in tatters during debates.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. astute",
+            "B. bumbling",
+            "C. inept",
+            "D. discerning",
+            "E. maladroit",
+            "F. clueless"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Sharp wit and quick thinking imply intelligence and perceptiveness; hence 'astute' and 'discerning' both appropriately describe someone with those characteristics."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": null,
+          "question": "If x is an integer and 1 ≤ x < 5, what is the mean of all possible values of x?",
+          "options": [
+            "A. 2",
+            "B. 2.5",
+            "C. 3",
+            "D. 3.5",
+            "E. 4"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The possible integer values of x are 1, 2, 3, and 4. The mean is (1 + 2 + 3 + 4) / 4 = 10 / 4 = 2.5."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": null,
+          "question": "A store sells notebooks at $1.50 each. If a customer buys 10 notebooks and uses a coupon for a 20% discount, what is the total cost?",
+          "options": [
+            "A. $12",
+            "B. $11",
+            "C. $15",
+            "D. $13.50",
+            "E. $10"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The original cost for 10 notebooks is 10 * $1.50 = $15. A 20% discount on $15 is 0.20 * $15 = $3. Therefore, the total cost is $15 - $3 = $12."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": null,
+          "question": "The sum of three consecutive even integers is 54. What is the middle integer?",
+          "options": [
+            "A. 16",
+            "B. 18",
+            "C. 20",
+            "D. 14",
+            "E. 22"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let the three consecutive even integers be x, x+2, and x+4. Their sum is x + (x+2) + (x+4) = 54, which simplifies to 3x + 6 = 54. Solving for x gives x = 16. Therefore, the middle integer is x+2 = 18."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": null,
+          "question": "If y = 3x^2 + 4, then what is the value of y when x = 2?",
+          "options": [
+            "A. 12",
+            "B. 16",
+            "C. 20",
+            "D. 22",
+            "E. 26"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Evaluate y = 3x^2 + 4 at x = 2: y = 3*(2)^2 + 4 = 3*4 + 4 = 12 + 4 = 16. So the correct choice is B."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "Consider triangle ABC which is a right triangle with angle C = 90 degrees.",
+          "question": "If angle A is 45 degrees, which of the following are true? Select all that apply.",
+          "options": [
+            "A. Triangle ABC is an isosceles triangle.",
+            "B. The hypotenuse is longer than both legs.",
+            "C. The length of leg AC is equal to the length of leg BC.",
+            "D. Triangle ABC is a scalene triangle."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "For a right triangle with angles of 45 degrees, the other non-right angles are also 45 degrees, making it an isosceles triangle (two equal sides). The hypotenuse in any right triangle is always longer than either leg. The legs are equal because it's an isosceles triangle, making option D incorrect."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the equation x^2 - 5x + 6 = 0.",
+          "question": "Which values of x satisfy the equation? Select all that apply.",
+          "options": [
+            "A. 1",
+            "B. 2",
+            "C. 3",
+            "D. 5",
+            "E. 6"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The equation can be factored to (x-2)(x-3) = 0. Therefore, the values of x that satisfy the equation are x = 2 and x = 3."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "ABCD is a rectangle with length 8 and width 5.",
+          "question": "Select all statements that are true about rectangle ABCD.",
+          "options": [
+            "A. The perimeter of the rectangle is 26.",
+            "B. The area of the rectangle is 40.",
+            "C. The length and width of the rectangle are equal.",
+            "D. The diagonal of the rectangle is 10."
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Perimeter is calculated by 2*(length + width) = 2*(8+5) = 26. Area is length*width = 8*5 = 40. Length and width are not equal, hence C is incorrect. The diagonal is √(8^2 + 5^2) = √89, thus not 10."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider the following functions: f(x) = 2x + 3 and g(x) = x^2.",
+          "question": "Which statements are true? Select all that apply.",
+          "options": [
+            "A. f(2) = g(2)",
+            "B. f(x) is always greater than or equal to g(x) for x ≥ 0.",
+            "C. f(x) and g(x) intersect at x = 1.",
+            "D. g(x) is always increasing for x > 0."
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "A is false since f(2)=7 ≠ g(2)=4. B is false because x=4 gives f(4)=11 < g(4)=16. C is false since intersections occur at x=-1 and x=3, not x=1. D is true since g'(x)=2x>0 for x>0, so g is increasing on x>0."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Consider a set of numbers: {2, 4, 6, 8}.",
+          "question": "Select all true statements about the set.",
+          "options": [
+            "A. The average of the set is 5.",
+            "B. The median of the set is 5.",
+            "C. The range of the set is 6.",
+            "D. The sum of the set's elements is 20."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "All statements are true: average 5; median 5; range 6; sum 20."
+        },
+        {
+          "id": "q10",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: The area of a circle with radius 3.\nQuantity B: The area of a rectangle with length 6 and width 3.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Quantity A: π(3^2) = 9π ≈ 28.27. Quantity B: 6×3 = 18. Since 9π > 18, Quantity A is greater; correct answer is A."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: 7^2 + 7^1\nQuantity B: 7^3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Quantity A is 49 + 7 = 56 while Quantity B is 343. Since 343 > 56, Quantity B is greater. Therefore, option B is correct."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "x is a positive integer.",
+          "question": "Quantity A: x + 5\nQuantity B: 2x",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "For small values of x (less than 5), x + 5 is greater. For values equal to or larger than 5, 2x is greater. Without knowing x, we can't always determine one is always greater. So, the relationship cannot be determined."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Let r be a real number.",
+          "question": "Quantity A: r^2\nQuantity B: |r|",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Let x = |r| >= 0. Then compare x^2 and x. If 0 <= x < 1, x^2 < x; if x = 0 or 1, x^2 = x; if x > 1, x^2 > x. Thus there is no single comparison between r^2 and |r| for all real r."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": null,
+          "question": "What is the value of x if 3x + 4 = 19?",
+          "options": null,
+          "correct": 5,
+          "difficulty": "medium",
+          "explanation": "To solve for x, first subtract 4 from both sides: 3x = 15. Then divide both sides by 3: x = 5."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": null,
+          "question": "Solve for y in the equation: 2y = 3y - 8.",
+          "options": null,
+          "correct": 8,
+          "difficulty": "easy",
+          "explanation": "Subtract 2y from both sides: 0 = y - 8. Therefore, y = 8."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In today’s rapidly evolving world, it is more important to be able to adapt to changes than to hold onto traditional practices. Discuss the extent to which you agree or disagree with this statement. Use relevant reasons and/or examples to support your view."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the president of Clarke Manufacturing: \"In order to help balance the company’s finances, Clarke Manufacturing should consider shifting a portion of its production overseas where labor costs are significantly cheaper. This move could reduce our overall operational expenses while still maintaining the quality of our products.\" Analyze the argument and discuss what evidence, if any, would make the argument more sound or justify its conclusion."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 5,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T20:47:57.272355Z",
+    "notes": [
+      "v6: correct str->list for multi/SE/text_completion",
+      "v7: correct str->list for multi/SE/text_completion",
+      "v8: correct str->list for multi/SE/text_completion",
+      "v9: correct str->list for multi/SE/text_completion",
+      "v10: correct str->list for multi/SE/text_completion",
+      "q4: FIX -> Claimed_correct (E) does not match the calculation; the correct answer is B (16).",
+      "q8: FIX -> The claimed_correct list is incorrect; only statement D is true.",
+      "q9: FIX -> The provided claimed_correct omits A and B, which are also true for the set.",
+      "q10: FIX -> Quantitative comparison shows Quantity A > Quantity B; claimed_correct 'C' (equal) is incorrect.",
+      "q13: FIX -> Quantitative comparison incorrect: Correct answer is D; the relation between r^2 and |r| depends on |r| (equal at 0 and 1; greater for |r|>1; smaller for |r|<1)."
+    ]
+  }
+}

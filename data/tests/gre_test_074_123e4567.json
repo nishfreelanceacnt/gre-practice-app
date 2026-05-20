@@ -1,0 +1,536 @@
+{
+  "exam": "GRE",
+  "version_id": "adab8083-d4be-4436-9cd7-9543bffefe7a",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocab",
+      "logic",
+      "data interpretation",
+      "arithmetic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The process of photosynthesis in plants is a complex chemical reaction involving water, carbon dioxide, and sunlight. Plants convert light energy into chemical energy, which is stored in glucose molecules. This process not only provides energy for the plant itself but also oxygen as a byproduct, which is essential for the survival of many organisms.",
+          "question": "What is the primary purpose of photosynthesis in plants?",
+          "options": [
+            "To produce energy for the plant",
+            "To provide oxygen for humans",
+            "To convert oxygen into glucose",
+            "To support root growth"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The primary purpose of photosynthesis is to produce energy for the plant by storing it in glucose molecules. Oxygen production is a byproduct."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Historians note that the industrial revolution brought about profound socio-economic changes. The transformation from agrarian economies to industrialized ones led to a migration of populations from rural to urban areas. This shift significantly altered family structures, living conditions, and work environments.",
+          "question": "According to the passage, what was a major consequence of the industrial revolution?",
+          "options": [
+            "Decrease in urban populations",
+            "Improvement in agricultural techniques",
+            "Migration from rural to urban areas",
+            "Decline in industrial production"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage describes a migration from rural to urban areas as a major consequence, while other options are not supported by the text."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Artificial Intelligence (AI) is advancing rapidly, with applications in various fields such as healthcare, finance, and transportation. However, concerns about ethical implications, data privacy, and job displacement continue to rise as AI becomes more integrated into society.",
+          "question": "Which of the following concerns about AI is NOT mentioned in the passage?",
+          "options": [
+            "Ethical implications",
+            "Data privacy issues",
+            "Job displacement",
+            "Environmental impact"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage mentions ethical implications, data privacy, and job displacement, but not environmental impact."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Recent studies have shown that a diet high in processed foods is linked to numerous health issues such as obesity, heart disease, and diabetes. The focus is shifting toward promoting whole, unprocessed foods as part of a healthy lifestyle to mitigate these health risks.",
+          "question": "The passage implies that processed foods are primarily associated with:",
+          "options": [
+            "Improved health outcomes",
+            "Increased energy levels",
+            "Enhanced nutrient absorption",
+            "Health problems"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The passage clearly associates processed foods with health issues like obesity, heart disease, and diabetes."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "In recent developments within the field of renewable energy, solar panels have become more affordable and efficient, leading to increased adoption worldwide. This trend signifies a promising shift toward sustainable energy sources and a reduction in reliance on fossil fuels.",
+          "question": "The passage suggests that the affordability and efficiency of solar panels will most likely lead to:",
+          "options": [
+            "Less emphasis on energy efficiency",
+            "Increased reliance on fossil fuels",
+            "Greater use of renewable energy",
+            "Decline in technological research"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage indicates that cheaper and more efficient solar panels lead to higher adoption, promoting renewable energy over fossil fuels."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the book is primarily an exploration of the author's childhood experiences, it is NOT entirely _______; it also delves deeply into the mechanisms of human memory.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "nostalgic",
+            "objective",
+            "trivial",
+            "subjective",
+            "analytical"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The text indicates that while the book explores personal experiences, it also examines memory rigorously; thus it is not entirely subjective."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The politician's statement was a masterpiece of ______ rhetoric: it was aimed at convincing the public without actually saying anything concrete.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "candid",
+            "vacuous",
+            "inflammatory",
+            "verbose",
+            "persuasive"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The context implies the rhetoric was empty: convincing in tone but content-free."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite the county's substantial economic growth, many residents remain ______ about the potential for future investment in local infrastructure.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "buoyant",
+            "thrilled",
+            "skeptical",
+            "optimistic",
+            "adamant"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Skeptical fits the doubt implied despite growth."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "While some find the artist's work ______, many critics remark that it lacks depth and content, appealing only to the superficial senses.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "transcendent",
+            "superficial",
+            "avant-garde",
+            "captivating",
+            "banal"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Some viewers may find it captivating, even if critics find it shallow."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The report was meant to be a(n) ______ analysis of the current economic conditions, but it ended up being a merely cursory overview.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "detailed",
+            "perfunctory",
+            "erroneous",
+            "biased",
+            "comprehensive"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Intended to be comprehensive, but turned out cursory."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's theory was initially considered ______ by her peers, but she was eventually vindicated when further experiments confirmed her predictions.",
+          "question": "Select the two choices that each complete the sentence in a way that produces a similar meaning.",
+          "options": [
+            "cogent",
+            "implausible",
+            "visionary",
+            "dubious",
+            "prescient"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both imply skeptical reception."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The new regulation was so ______ that even seasoned industry experts were perplexed by its implications.",
+          "question": "Select the two choices that each complete the sentence in a way that produces a similar meaning.",
+          "options": [
+            "novel",
+            "convoluted",
+            "archaic",
+            "opaque",
+            "transparent"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Convoluted and opaque both mean hard to understand."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The director's style is so ______ that any actor who works with her is likely to succeed.",
+          "question": "Select the two choices that each complete the sentence in a way that produces a similar meaning.",
+          "options": [
+            "rigorous",
+            "lax",
+            "supportive",
+            "demanding",
+            "nurturing"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Supportive/nurturing styles help actors succeed."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the new policy seemed ______ at first, further analysis revealed numerous unforeseen consequences.",
+          "question": "Select the two choices that each complete the sentence in a way that produces a similar meaning.",
+          "options": [
+            "beneficial",
+            "promising",
+            "ambiguous",
+            "detrimental",
+            "innocuous"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "Initially positive appearances, later problems."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Her explanation was so ______ that it left everyone even more confused than before.",
+          "question": "Select the two choices that each complete the sentence in a way that produces a similar meaning.",
+          "options": [
+            "clear",
+            "convoluted",
+            "complicated",
+            "insightful",
+            "succinct"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Convoluted/complicated → confusing."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "numeric",
+          "stimulus": "If x = 3 and y = 2, what is the value of 2x^2 - 5y?",
+          "question": "Enter a number.",
+          "correct": 8,
+          "difficulty": "easy",
+          "explanation": "2*(3^2) - 5*2 = 18 - 10 = 8."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a width of 4 units and a length twice the width.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "4",
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Length = 8; area = 8*4 = 32."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The average of four numbers is 10. Three of the numbers are 9, 12, and 8.",
+          "question": "What is the fourth number?",
+          "options": [
+            "11",
+            "10",
+            "9",
+            "8",
+            "7"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Total 40; known sum 29; fourth = 11."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A wheel with a diameter of 2 meters makes 50 revolutions. (Use π = 3.14.)",
+          "question": "What distance does it cover?",
+          "options": [
+            "157 meters",
+            "314 meters",
+            "628 meters",
+            "942 meters",
+            "1256 meters"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Circumference = 3.14*2 = 6.28; distance = 6.28*50 = 314 m."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A shop sells pens at $1.50 each and notebooks at $2.50 each. If Alice buys 4 pens and 3 notebooks, how much does she spend?",
+          "question": "Calculate the total expense.",
+          "options": [
+            "$10",
+            "$11.50",
+            "$12",
+            "$13.50",
+            "$14"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "4(1.50) + 3(2.50) = 6 + 7.5 = 13.50."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider functions f(x) = x^2 and g(x) = 2x. Find x if f(x) = g(x) for x > 0.",
+          "question": "Select all values that satisfy the equation.",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "x^2 = 2x ⇒ x(x−2)=0; with x>0, x=2."
+        },
+        {
+          "id": "q7",
+          "type": "single",
+          "stimulus": "In a recent survey, 60% of people like chocolate, 50% like vanilla, and 20% like neither. Assume 100 people were surveyed.",
+          "question": "How many people like both chocolate and vanilla?",
+          "options": [
+            "30",
+            "40",
+            "50",
+            "60",
+            "70"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Like ≥1 = 80; 60 + 50 − both = 80 ⇒ both = 30."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider a data set: [3, 5, 7, 8, 10].",
+          "question": "Select possible measures of the median of this data set.",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The ordered set’s middle value is 7."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "The profit (P) in dollars from producing x units is given by P = 100x - x^2.",
+          "question": "Select all possible values of x that make P negative.",
+          "options": [
+            "10",
+            "50",
+            "100",
+            "101",
+            "150"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "P = x(100 − x) < 0 when x > 100 (for x ≥ 0)."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A cylindrical container with radius 2 meters and height 5 meters is filled with water. If up to half of the water may evaporate, which remaining volumes are possible?",
+          "question": "Select all that apply.",
+          "options": [
+            "12π",
+            "20π",
+            "31π",
+            "40π",
+            "100π"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "Initial volume V = π(2)^2(5) = 20π. Remaining volume can be any value from 10π to 20π inclusive; 12π and 20π qualify."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Let x = 5 and y = 3.",
+          "question": "Quantity A: x^2 − y\nQuantity B: 16",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Quantity A = 25 − 3 = 22 > 16."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Let a = 4 and b = −4.",
+          "question": "Quantity A: |2a| + |b|\nQuantity B: 3a + 2b",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "A = 8 + 4 = 12; B = 12 − 8 = 4; so A > B."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Let m = 12 and n = 5.",
+          "question": "Quantity A: (m + n)^2\nQuantity B: m (n + 7)",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "A = 17^2 = 289; B = 12*12 = 144; thus A > B."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Consider triangles with the same base and the same height.",
+          "question": "Quantity A: Area of triangle P\nQuantity B: Area of triangle Q",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Triangles with equal base and height have equal areas."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Solve for x: 2x − 3 = 7.",
+          "question": "Enter a number.",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "2x = 10 ⇒ x = 5."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In modern society, individuals should prioritize their personal needs and ambitions over the needs of their community."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "A recent study claims that students who study with music playing in the background retain less information than those who study in silence. To support this claim, data was collected from a group of 100 students. Evaluate the argument, addressing any weaknesses or assumptions."
+        }
+      ]
+    }
+  }
+}

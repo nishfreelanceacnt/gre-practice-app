@@ -1,0 +1,550 @@
+{
+  "exam": "GRE",
+  "version_id": "15438270-8ff3-460f-b1c3-9ea3b3b035d0",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "multi",
+          "stimulus": "Some historians argue that the rise of the middle class during the early 19th century was facilitated by a decrease in the price of consumer goods. Others suggest that this period was marked more by increased opportunities for education and vocational training, enabling upward mobility.",
+          "question": "According to the passage, what factor contributed to the rise of the middle class during the early 19th century?",
+          "options": [
+            "A) Decrease in the price of consumer goods",
+            "B) Increased opportunities for education",
+            "C) Technological advancements",
+            "D) Expansion of the military"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The passage mentions both a decrease in the price of consumer goods and increased opportunities for education as factors contributing to the rise of the middle class; therefore both A and B are correct."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In a peculiar behavioral trait, the penguins of the Antarctic region often share incubation duties. One partner devotes time away from the nest to feed, while the other remains to keep the eggs warm and safe.",
+          "question": "What is the primary behavior described regarding Antarctic penguins in the passage?",
+          "options": [
+            "A) Migration patterns",
+            "B) Hunting techniques",
+            "C) Incubation role-sharing",
+            "D) Vocal communication"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage specifically describes the sharing of incubation duties between penguin partners. Option C accurately reflects this behavior."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Researchers examining linguistic diversity have determined that the variety of languages spoken in a country is closely related to environmental factors and geography. These factors contribute to the isolation of communities, leading to distinct language evolution.",
+          "question": "What factor is said to influence linguistic diversity according to the passage?",
+          "options": [
+            "A) Government policies",
+            "B) Environmental factors",
+            "C) Economic development",
+            "D) Social media presence"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that linguistic diversity is closely related to environmental factors and geography, making B the correct answer."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "During the late 20th century, globalization began altering the business landscape. Companies expanded across borders, leading to increased competition and innovation. Many argue that this transformation benefited consumers by providing more choices and better prices.",
+          "question": "What is one positive consequence of globalization mentioned in the passage?",
+          "options": [
+            "A) Decreased competition",
+            "B) Increased consumer choice",
+            "C) Reduction in innovation",
+            "D) Decline in local businesses"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage notes that globalization led to increased competition and innovation, which, in turn, benefited consumers by providing more choices. Option B correctly identifies this consequence."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Agricultural improvements during the Green Revolution significantly increased food production, thereby alleviating hunger in many parts of the world. However, critics argue that these technologies have led to environmental degradation and loss of biodiversity.",
+          "question": "What is one criticism of the Green Revolution noted in the passage?",
+          "options": [
+            "A) Increased food scarcity",
+            "B) Loss of traditional farming methods",
+            "C) Environmental degradation",
+            "D) Decrease in food quality"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "While the passage acknowledges the Green Revolution's role in increasing food production, it also mentions criticisms related to environmental degradation. Option C captures this aspect of the critique."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although widely respected for her talents, the artist was known for her _______ lifestyle, often choosing simplicity over luxury.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) austere",
+            "B) opulent",
+            "C) lavish",
+            "D) extravagant",
+            "E) indulgent"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests a contrast between respect for the artist's talents and her lifestyle, characterized by simplicity. 'Austere', meaning simple and unadorned, fits best."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The theory was considered _______, as it contradicted well-established scientific principles and lacked sufficient empirical evidence.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) plausible",
+            "B) revolutionary",
+            "C) controversial",
+            "D) orthodox",
+            "E) unsubstantiated"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The phrase 'lacked sufficient empirical evidence' suggests that the theory was unproven. 'Unsubstantiated' captures this meaning accurately."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "To the ___________ of the scientists, the experiment produced a result that was entirely unexpected.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) delight",
+            "B) chagrin",
+            "C) satisfaction",
+            "D) consternation",
+            "E) indifference"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence suggests that the result was not just unexpected, but troubling or alarming to the scientists. 'Consternation' reflects this reaction."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The new policy is intended to _______ the influx of spam emails, minimizing their presence in users' inboxes.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) facilitate",
+            "B) exacerbate",
+            "C) curtail",
+            "D) perpetuate",
+            "E) ignore"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context suggests a need to limit or reduce spam emails. 'Curtail', meaning to limit, is the appropriate choice."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Given the _______ circumstances, the committee decided to adjourn the meeting until a more opportune time.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) favorable",
+            "B) adverse",
+            "C) ideal",
+            "D) auspicious",
+            "E) promising"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The decision to adjourn suggests negative conditions. 'Adverse' describes unfavorable or harmful circumstances, providing the best fit."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite his well-publicized _______ stance on environmental issues, the politician has implemented policies that have significantly benefited the green cause.",
+          "question": "Select the two words that complete the sentence so that the meanings are similar and the sentence is coherent.",
+          "options": [
+            "A) apathetic",
+            "B) indifferent",
+            "C) passionate",
+            "D) proactive",
+            "E) detached",
+            "F) involved"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The words 'apathetic' and 'indifferent' both mean lacking interest or concern, fitting the described stance. Though the politician has enacted beneficial policies, the sentence notes this contrast between publicly stated and actual behavior."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's lecture was so _______, providing every minute detail of the complex process, that many students struggled to keep up.",
+          "question": "Select the two words that complete the sentence so that the meanings are similar and the sentence is coherent.",
+          "options": [
+            "A) comprehensive",
+            "B) concise",
+            "C) detailed",
+            "D) rudimentary",
+            "E) superficial",
+            "F) exhaustive"
+          ],
+          "correct": [
+            "A",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'comprehensive' and 'exhaustive' mean thorough and include all details. The context of an overwhelming lecture supports this interpretation."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "She approached the unfamiliar situation with her usual _______, clearly unperturbed by the challenges that lay ahead.",
+          "question": "Select the two words that complete the sentence so that the meanings are similar and the sentence is coherent.",
+          "options": [
+            "A) trepidation",
+            "B) apprehension",
+            "C) equanimity",
+            "D) composure",
+            "E) agitation",
+            "F) nervousness"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context implies calmness and self-control. 'Equanimity' and 'composure' both accurately capture this demeanor, making them the correct choices."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "After examining the ancient artifact, the archaeologist concluded it was ______, an object made in modern times to mimic a historical relic.",
+          "question": "Select the two words that complete the sentence so that the meanings are similar and the sentence is coherent.",
+          "options": [
+            "A) genuine",
+            "B) authentic",
+            "C) spurious",
+            "D) bona fide",
+            "E) counterfeit",
+            "F) fabricated"
+          ],
+          "correct": [
+            "E",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'counterfeit' and 'fabricated' yield the same coherent meaning in the single blank: the artifact is a modern fake intended to mimic a historical relic."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Although initially _______, the new technology quickly became indispensable to the company's day-to-day operations.",
+          "question": "Select the two words that complete the sentence so that the meanings are similar and the sentence is coherent.",
+          "options": [
+            "A) trivial",
+            "B) novel",
+            "C) essential",
+            "D) unimportant",
+            "E) innovative",
+            "F) critical"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'trivial' and 'unimportant' produce the same sense in the single blank—initially not significant—contrasted with quickly becoming indispensable."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "Solve for x in the equation: 2x - 3 = 9",
+          "question": "What is the value of x?",
+          "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6",
+            "E) 7"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "To solve for x, add 3 to both sides of the equation: 2x = 12. Then divide by 2: x = 6, making D the correct answer."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A circle with a radius of 5 cm.",
+          "question": "What is the circumference of the circle, using π = 3.14?",
+          "options": [
+            "A) 15.7 cm",
+            "B) 25.7 cm",
+            "C) 31.4 cm",
+            "D) 35.5 cm",
+            "E) 50 cm"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The circumference, C, of a circle is given by the formula C = 2πr. Substituting the radius 5 cm, C = 2 × 3.14 × 5 = 31.4 cm."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "Frank invests $1,000 at an annual interest rate of 5% compounded yearly.",
+          "question": "What is the total amount of money Frank will have after 2 years?",
+          "options": [
+            "A) $1,050",
+            "B) $1,100",
+            "C) $1,102.50",
+            "D) $1,105",
+            "E) $1,110.25"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "A = P(1 + r)^t = 1000(1 + 0.05)^2 = 1000(1.1025) = $1,102.50. Therefore, the correct option is C."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A right triangle with legs of lengths 3 and 4 cm.",
+          "question": "What is the length of the hypotenuse?",
+          "options": [
+            "A) 4 cm",
+            "B) 5 cm",
+            "C) 6 cm",
+            "D) 7 cm",
+            "E) 8 cm"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Using the Pythagorean theorem: a^2 + b^2 = c^2, where c is the hypotenuse. 3^2 + 4^2 = c^2, hence 9 + 16 = c^2, c = 5."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The cost of producing x units is given by C(x) = 50x + 1200.",
+          "question": "What is the cost of producing 10 units?",
+          "options": [
+            "A) $1700",
+            "B) $1800",
+            "C) $1850",
+            "D) $1900",
+            "E) $2000"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Compute C(10): 50(10) + 1200 = 500 + 1200 = 1700. So the correct option is A."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider sets A = {2, 3, 4, 5} and B = {4, 5, 6, 7}.",
+          "question": "Which of the following numbers are in the intersection of sets A and B?",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 6"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The intersection of two sets contains only elements common to both. For A and B, this includes 4 and 5."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A student must choose 2 different subjects to study from the following: Math, Science, English, History.",
+          "question": "Which of the following are valid combinations?",
+          "options": [
+            "A) Math and Science",
+            "B) Science and Science",
+            "C) English and History",
+            "D) Math and History",
+            "E) Math and Math"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Combinations must include two different subjects. Valid combinations are A, C, and D (e.g., Math and Science, English and History, and Math and History)."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "If 3x - y = 7 and x + 2y = 4, which of the following is true?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) x = 2, y = 1",
+            "B) x = -1, y = 5",
+            "C) x = 3, y = -1",
+            "D) x = 4, y = -2",
+            "E) x = 1, y = 2"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "Solving 3x - y = 7 and x + 2y = 4 gives x = 18/7 and y = 5/7; none of the listed options A–E match this solution, so the correct selection is empty."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "The population of a city increases by 10% every year.",
+          "question": "If the current population is 10,000, which of the following could be the population after 2 years?",
+          "options": [
+            "A) 12,100",
+            "B) 12,000",
+            "C) 11,100",
+            "D) 11,200",
+            "E) 12,210"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Using compound growth: Population after 2 years = 10000 × (1.10)^2 = 12100."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "If x = 2 and y = -3, evaluate the following expressions.",
+          "question": "Which of the following expressions equals 7?",
+          "options": [
+            "A) 3x + 4y",
+            "B) 5x - y",
+            "C) x^2 + y^2",
+            "D) 2x - y",
+            "E) 4x + y"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Substitute x=2 and y=-3: 3x+4y = -6; 5x-y = 13; x^2+y^2 = 13; 2x-y = 7; 4x+y = 5. Only D equals 7."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a circle with radius 3\nQuantity B: The area of a square with side 3",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Area of the circle = πr^2 ≈ 3.14 × 9 = 28.26. Area of the square = s^2 = 9. Thus, Quantity A > Quantity B."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Let a and b be two positive numbers such that a^2 > b^2.",
+          "question": "Quantity A: a\nQuantity B: b",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Since both a and b are positive, a^2 > b^2 implies a > b. Therefore, Quantity A is greater."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Let x = -4 and y = 5.",
+          "question": "Quantity A: |x|\nQuantity B: y",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The absolute value of x is |-4| = 4, and y = 5. Thus Quantity B (5) is greater than Quantity A (4)."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "p and q are two integers such that p = 2q + 1.",
+          "question": "Quantity A: The remainder when p is divided by 2\nQuantity B: 1",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "If p = 2q + 1, p is odd and leaves a remainder of 1 when divided by 2. Therefore, Quantity A equals Quantity B."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A rectangular box has dimensions length 4 cm, width 5 cm, and height 3 cm.",
+          "question": "What is the volume of the box?",
+          "correct": 60,
+          "difficulty": "easy",
+          "explanation": "Volume = length × width × height = 4 × 5 × 3 = 60 cm³."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility not only to educate students but also to instill ethical values in them. Discuss the extent to which you agree or disagree with this assertion. Support your position with reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memorandum from the owner of an automobile dealership: 'In order to increase sales, we need to expand our dealership facilities. This will provide more options for our customers and enhance their buying experience, ultimately leading to higher sales.' Discuss how well-reasoned you find this argument. Consider assumptions, potential strengths or weaknesses, and how evidence might support or challenge the argument."
+        }
+      ]
+    }
+  }
+}

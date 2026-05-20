@@ -1,0 +1,550 @@
+{
+  "exam": "GRE",
+  "version_id": "179f089f-8b51-44cb-8d58-4a799e15cdf1",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "arithmetic",
+      "data interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The discovery of the structure of DNA in the 1950s revolutionized biology by revealing the molecular basis of inheritance. This structural model not only explained how genetic information is stored in the molecule but also how it is duplicated during cell division. Importantly, it paved the way for the field of molecular biology, which has led to advancements such as gene cloning and the Human Genome Project.",
+          "question": "What is the primary impact of the discovery of the structure of DNA according to the passage?",
+          "options": [
+            "A) Explanation of genetic information storage",
+            "B) Advancement in biology",
+            "C) Development of gene cloning",
+            "D) Launch of the Human Genome Project"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that the discovery revolutionized biology by revealing the molecular basis of inheritance, implying that the primary impact was the advancement in biology. Other options are results or developments stemming from the discovery."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, there has been a considerable shift in the role of librarians. Traditionally, librarians were seen primarily as custodians of books and resources. However, with the digital revolution, they have increasingly taken on the role of information navigators, helping patrons find and assess the wealth of information available online.",
+          "question": "How has the role of librarians changed according to the passage?",
+          "options": [
+            "A) They now primarily manage physical books.",
+            "B) They have become more active in teaching digital literacy.",
+            "C) Their role remains largely unchanged despite digital tools.",
+            "D) They are less involved in public services now."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage indicates that librarians have transitioned from managing physical books to becoming 'information navigators' due to the digital revolution, implying an increased role in digital literacy."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The economic stability of a nation is often reflected in its employment rate. When more people have jobs, they tend to spend more, boosting economic growth. Conversely, high unemployment rates can lead to lower consumer spending and may trigger recessive patterns in the economy.",
+          "question": "What does the passage suggest about the relationship between employment rates and economic growth?",
+          "options": [
+            "A) There is no direct relationship.",
+            "B) High employment leads to economic decline.",
+            "C) Employment rates and economic growth are positively correlated.",
+            "D) High unemployment promotes consumer spending."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage suggests a positive correlation between employment rates and economic growth, as it states that more people working leads to more spending and economic growth."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Bioluminescence is the production and emission of light by a living organism. Found in many marine organisms, it serves various functions such as attracting mates, deterring predators, and luring prey. This fascinating ability is due to chemical reactions within the organism that emit light.",
+          "question": "For what purposes do marine organisms use bioluminescence?",
+          "options": [
+            "A) To generate heat",
+            "B) To navigate in dark waters",
+            "C) To attract mates and lure prey",
+            "D) To signal distress"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage specifically mentions that bioluminescence is used for attracting mates, deterring predators, and luring prey, making option C the correct choice."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The internet has become a vast repository of information, but its overwhelming nature often results in users encountering misinformation. Critical thinking and discernment are essential skills for navigating this digital landscape to distinguish credible facts from falsehoods.",
+          "question": "According to the passage, what is necessary for effectively managing information on the internet?",
+          "options": [
+            "A) Ability to identify misinformation",
+            "B) Access to large databases",
+            "C) Advanced technological skills",
+            "D) Fast internet connection"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage highlights the importance of critical thinking and discernment as necessary skills for managing information and distinguishing credible facts from falsehoods, making option A the correct choice."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the new software was praised for its efficiency, some users found it _____, often struggling to navigate its complex interface.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) intuitive",
+            "B) cumbersome",
+            "C) rudimentary",
+            "D) sleek",
+            "E) repetitive"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence contrast implies that despite being praised for efficiency, some users found it difficult or cumbersome, matching option B. Intuitive and sleek would imply ease of use, contrary to the context."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The novel's protagonist is often described as _____, displaying profound resilience and optimism even in the face of seemingly insurmountable challenges.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) stoic",
+            "B) pessimistic",
+            "C) tenacious",
+            "D) apathetic",
+            "E) irresolute"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context describes resilience and optimism, indicating that 'tenacious', which means persistent or determined, is the correct choice. 'Pessimistic' and 'apathetic' do not fit the positive qualities described."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite its apparent _____, the plan was meticulously thought out and executed, ensuring its success.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) intricacy",
+            "B) simplicity",
+            "C) ambiguity",
+            "D) perfection",
+            "E) failure"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests a contrast between appearance and reality; although it seemed simple, the plan was well thought out. Therefore, 'simplicity' is the correct choice."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The artist's work is often termed _____, characterized by abstract forms and a vibrant use of color that defies traditional norms.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) conventional",
+            "B) avant-garde",
+            "C) derivative",
+            "D) mundane",
+            "E) classical"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The description of abstract forms and vibrant color that defies norms suggests something new and unconventional, thus 'avant-garde' is the correct choice."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Many critics argue that the documentary is not entirely objective since the filmmaker's personal bias is occasionally _____ throughout the narrative.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) obscured",
+            "B) evident",
+            "C) mitigated",
+            "D) invalidated",
+            "E) retracted"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The context implies that the bias is apparent, hence 'evident' is the correct choice. 'Obscured' or 'mitigated' would imply the bias is hidden or lessened, contrary to 'not entirely objective'."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although Sarah felt the promotion was well-deserved, she remained _____, acknowledging that her success was, in part, due to the support of her team.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) grateful",
+            "B) proud",
+            "C) humble",
+            "D) indifferent",
+            "E) modest"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests Sarah recognizes her success is shared, indicating humility or modesty. 'Humble' and 'modest' both fit this description."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's theory, once dismissed as _____, is now considered revolutionary, changing the way we understand the universe.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) ground-breaking",
+            "B) implausible",
+            "C) unremarkable",
+            "D) valid",
+            "E) fanciful"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Initially dismissed theories that become revolutionary imply they were once thought improbable or unrealistic. Both 'implausible' and 'fanciful' convey these ideas."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The committee's decision to award the prize to the novel was _____, as it garnered almost unanimous critical acclaim.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) contentious",
+            "B) controversial",
+            "C) predictable",
+            "D) unexpected",
+            "E) anticipated"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Given the novel's near-unanimous acclaim, awarding the prize was obvious or expected. 'Predictable' and 'anticipated' both fit these meanings."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her speech, characterized by an eloquent delivery and astute arguments, was anything but _____; it captivated the audience from start to finish.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) tedious",
+            "B) engaging",
+            "C) dull",
+            "D) fascinating",
+            "E) effective"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Given the captivating nature of the speech, the correct words, implying it was not boring, are 'tedious' and 'dull'."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "While initially overwhelmed by the task, James quickly adapted, showing his _____ ability to handle complex situations.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) debilitating",
+            "B) nimble",
+            "C) incompetent",
+            "D) adroit",
+            "E) cumbersome"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "James's quick adaptation indicates skill and agility, which are best described by 'nimble' and 'adroit'."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "",
+          "question": "If x + 2 = 5, what is the value of x?",
+          "options": [
+            "A) 1",
+            "B) 2",
+            "C) 3",
+            "D) 4",
+            "E) 5"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "To solve for x, subtract 2 from both sides: x + 2 - 2 = 5 - 2, simplifying to x = 3."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "A rectangular box has a length of 6 units, a width of 3 units, and a height of 4 units. What is the volume of the box?",
+          "options": [
+            "A) 36",
+            "B) 48",
+            "C) 72",
+            "D) 84",
+            "E) 96"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The volume of a rectangular box is given by length × width × height: 6 × 3 × 4 = 72 cubic units."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "",
+          "question": "The ratio of the number of apples to the number of oranges is 3:4. If there are 12 apples, how many oranges are there?",
+          "options": [
+            "A) 12",
+            "B) 16",
+            "C) 18",
+            "D) 20",
+            "E) 24"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The ratio 3:4 means for every 3 apples, there are 4 oranges. Set up the proportion: 3/4 = 12/x. Cross-multiply and solve for x: 3x = 48, x = 16."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the slope of the line that passes through the points (2, 3) and (4, 7)?",
+          "options": [
+            "A) 1",
+            "B) 2",
+            "C) 3",
+            "D) 4",
+            "E) 5"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Slope (m) is calculated as (y2 - y1) / (x2 - x1). Here, (7 - 3) / (4 - 2) = 4 / 2 = 2."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "If 5x - 7 = 3x + 9, what is the value of x?",
+          "options": [
+            "A) -8",
+            "B) -1",
+            "C) 4",
+            "D) 8",
+            "E) 16"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "To solve for x, first subtract 3x from both sides: 2x - 7 = 9. Then add 7 to both sides: 2x = 16. Divide both sides by 2: x = 8."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following numbers are prime? Select all that apply.",
+          "options": [
+            "A) 11",
+            "B) 15",
+            "C) 17",
+            "D) 18",
+            "E) 21"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "A prime number has no divisors other than 1 and itself. 11 and 17 are prime. 15, 18, and 21 have additional divisors."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "The following shapes have an area greater than 25 square inches. Select all that apply.",
+          "options": [
+            "A) A square with a side length of 5 inches",
+            "B) A rectangle with length 6 inches and width 5 inches",
+            "C) A circle with radius 3 inches",
+            "D) A triangle with a base of 10 inches and a height of 5 inches",
+            "E) A trapezoid with bases of 5 inches and 7 inches, and a height of 4 inches"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Areas: A = 25 (not greater), B = 6×5 = 30, C = π×3^2 ≈ 28.27, D = 1/2×10×5 = 25, E = 1/2×(5+7)×4 = 24. Thus, only B and C are greater than 25."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following expressions are equivalent to x² + 2x + 1? Select all that apply.",
+          "options": [
+            "A) (x + 1)²",
+            "B) x(x + 1) + 1",
+            "C) x² + 1 + 2x",
+            "D) x(x + 2)",
+            "E) (x + 1)(x + 1)"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Expanding and simplifying: (x+1)² = x² + 2x + 1, x(x+1)+1 = x² + x + 1 (missing one x), x² + 1 + 2x is identical after rearrangement, (x+1)(x+1) = x² + 2x + 1. D is incorrect: x(x+2) = x² + 2x."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Given the inequality 2x - 3 < 7, which of the following are possible integer values of x? Select all that apply.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 6"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Solve the inequality: 2x - 3 < 7, 2x < 10, x < 5. Possible integer values are 4, 3, 2, 1, etc. Therefore, A (2), B (3), and C (4) are possible values."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following are factors of the polynomial x² - 9? Select all that apply.",
+          "options": [
+            "A) x - 3",
+            "B) x + 3",
+            "C) x + 9",
+            "D) x - 9",
+            "E) x² - 3"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "x² - 9 is a difference of squares and factors into (x - 3)(x + 3). Thus, A (x - 3) and B (x + 3) are correct."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "If a = 3 and b = 2, compare the values: Quantity A: a², Quantity B: b³",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Calculate a² = 9 and b³ = 8. Since 9 > 8, Quantity A is greater."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "If x is a positive number, compare the values: Quantity A: √x, Quantity B: x/2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "For 0 < x < 4, √x > x/2, but for x > 4, x/2 > √x. Therefore, the relationship cannot be determined generally for all positive x."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "If the perimeter of a square is 20, compare: Quantity A: The side length of the square, Quantity B: 5",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The perimeter of a square is 4 times its side length. If 4s = 20, then s = 5. Therefore, the side length and Quantity B are equal."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "If n is an integer and n² is even, compare: Quantity A: n, Quantity B: 0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "If n² is even, n must be even. n could be positive or negative (like -2 or 2). Therefore, we cannot determine if n is always greater or less than 0."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "What is the sum of all integers from 1 to 100?",
+          "correct": 5050,
+          "difficulty": "medium",
+          "explanation": "The sum of an arithmetic series is given by n/2 × (first term + last term). Here, n = 100, so it's 100/2 × (1 + 100) = 50 × 101 = 5050."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to dissuade students from pursuing fields of study in which they are unlikely to succeed."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the president of Northtown University: 'To improve the student satisfaction rates at our university, we should increase funding for campus events and activities. Over the past five years, universities that have increased such funding have seen significant improvements in student satisfaction scores.' Discuss how well reasoned you find this argument."
+        }
+      ]
+    }
+  }
+}

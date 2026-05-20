@@ -1,0 +1,549 @@
+{
+  "exam": "GRE",
+  "version_id": "8a1b0115-a1d0-42cd-b4b5-61b154d221ae",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The philosopher's ideas were revolutionary. He posited that human perception is not just passive observation but an active process involving prior knowledge, beliefs, and desires. This belief eventually led to a paradigm shift in how perception was studied and understood.",
+          "question": "What is the main idea of the passage?",
+          "options": [
+            "A. The philosopher's ideas were widely accepted.",
+            "B. Human perception is a passive activity.",
+            "C. Perception involves active processing and prior knowledge.",
+            "D. Philosophers rarely contribute to paradigm shifts."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explains that the philosopher believed perception involves active processing and prior knowledge, which led to a paradigm shift. Thus, option C best captures the main idea."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, biologists have discovered numerous new species of insects in remote areas of the Amazon rainforest. These discoveries underscore the incredible biodiversity of the region, highlighting the importance of preserving such environments.",
+          "question": "According to the passage, what is one implication of discovering new insect species?",
+          "options": [
+            "A. The Amazon has less biodiversity than previously thought.",
+            "B. Biodiversity is declining due to deforestation.",
+            "C. There is significant biodiversity in the Amazon rainforest.",
+            "D. Amazonian insects are well-documented."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage indicates that discovering new species underscores the Amazon’s incredible biodiversity, making C the correct choice."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The economic policies of the early 21st century were characterized by a focus on deregulation. Proponents argued that reducing government intervention would spur growth and innovation. Critics, however, contended that it led to increased inequality and financial instability.",
+          "question": "What does the passage suggest about the 21st-century economic policies?",
+          "options": [
+            "A. They were universally successful.",
+            "B. They primarily focused on regulation.",
+            "C. They sparked debate between proponents and critics.",
+            "D. They resulted in a reduced inequality."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage highlights a debate between proponents and critics regarding the effects of deregulation, thus option C indicates this debate."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Renewable energy sources such as solar and wind have experienced significant growth over the past decade. Investment in these technologies is driven both by policy incentives and by decreasing production costs, which have made them more competitive with traditional energy sources.",
+          "question": "What factor is mentioned as contributing to the competitiveness of renewable energy?",
+          "options": [
+            "A. Lack of policy incentives",
+            "B. Increase in traditional energy costs",
+            "C. Decreasing production costs",
+            "D. Environmental concerns"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states that decreasing production costs have made renewable energy more competitive, making option C correct."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "In an effort to curb urban pollution, city councils worldwide are investing in public transportation improvements. These measures not only reduce the number of cars on the road but also encourage healthier urban lifestyles by promoting walking and cycling.",
+          "question": "What is a secondary benefit of the transportation improvements mentioned in the passage?",
+          "options": [
+            "A. Increased car usage",
+            "B. Healthier urban lifestyles",
+            "C. Decreased public transportation usage",
+            "D. More pollution"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage indicates that promoting walking and cycling is a secondary benefit, thus option B is correct."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The scientist's new theory was regarded with skepticism at first, but over time it became clear that her findings were ______ and well-supported by subsequent studies.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. tenuous",
+            "B. fanciful",
+            "C. robust",
+            "D. implausible",
+            "E. fragile"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests the theory is well-supported, thus 'robust' best completes the sentence, indicating strength and validity."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite the museum's extensive collection, its latest exhibition was ______ received by critics, who found it lacking in coherence and thematic depth.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. warmly",
+            "B. indifferently",
+            "C. enthusiastically",
+            "D. critically",
+            "E. positively"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "The critics found the exhibition lacking; 'critically' received by critics best conveys a negative review."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Although initially deemed ______, the new species of plants quickly proved to be invasive, dominating the native flora and altering the ecosystem.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. benign",
+            "B. harmful",
+            "C. aggressive",
+            "D. elusive",
+            "E. robust"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrastive structure ('although initially') indicates that the appearance of the plant was non-threatening, so 'benign' is correct."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The book's narrative structure is ______, with chapters jumping back and forth in time and space, creating a complex and engaging story.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. sporadic",
+            "B. linear",
+            "C. convoluted",
+            "D. disjointed",
+            "E. intricate"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The description of chapters 'jumping back and forth' suggests complexity, best captured by 'intricate'."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The politician's speech was filled with ______ rhetoric, designed to excite the audience without offering concrete solutions.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. pragmatic",
+            "B. incendiary",
+            "C. insipid",
+            "D. technical",
+            "E. verbose"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The speech aimed to stimulate excitement and not solutions, suggesting it was 'incendiary', designed to provoke rather than inform."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The documentary filmmaker, known for his ______ depictions of rural life, manages to capture the essence of simplicity and tranquility in the countryside.",
+          "question": "Select the two answer choices that, when inserted into the sentence, fit the meaning of the sentence as a whole and produce sentences that are alike in meaning.",
+          "options": [
+            "A. poignant",
+            "B. glamorous",
+            "C. pastoral",
+            "D. bucolic",
+            "E. urban",
+            "F. idyllic"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'pastoral' and 'bucolic' refer to countryside depictions, fitting the context of rural life."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's reputation for rigor was such that even her ______ hypotheses were given serious consideration by her peers.",
+          "question": "Select the two answer choices that, when inserted into the sentence, fit the meaning of the sentence as a whole and produce sentences that are alike in meaning.",
+          "options": [
+            "A. speculative",
+            "B. tentative",
+            "C. robust",
+            "D. definitive",
+            "E. groundbreaking",
+            "F. meticulous"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'speculative' and 'tentative' suggest hypotheses that are not yet fully proven or conclusive, matching the context before peer scrutiny."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The team members, far from being _______, were known for their cooperative and generous spirits.",
+          "question": "Select the two answer choices that, when inserted into the sentence, fit the meaning of the sentence as a whole and produce sentences that are alike in meaning.",
+          "options": [
+            "A. selfish",
+            "B. autonomous",
+            "C. contentious",
+            "D. altruistic",
+            "E. self-serving",
+            "F. affable"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'selfish' and 'self-serving' are close synonyms and contrast with being cooperative and generous."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her ______ approach to the project's challenges ensured that no stone was left unturned in the search for a solution.",
+          "question": "Select the two answer choices that, when inserted into the sentence, fit the meaning of the sentence as a whole and produce sentences that are alike in meaning.",
+          "options": [
+            "A. meticulous",
+            "B. cursory",
+            "C. careless",
+            "D. thorough",
+            "E. hasty",
+            "F. slapdash"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Meticulous' and 'thorough' both imply detailed and careful attention, consistent with ensuring nothing was overlooked."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The lecture was so ______ that many in the audience found it difficult to maintain interest.",
+          "question": "Select the two answer choices that, when inserted into the sentence, fit the meaning of the sentence as a whole and produce sentences that are alike in meaning.",
+          "options": [
+            "A. riveting",
+            "B. inspiring",
+            "C. tedious",
+            "D. monotonous",
+            "E. enlightening",
+            "F. dynamic"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests the lecture lacked engaging qualities, making 'tedious' and 'monotonous' appropriate choices."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 8 units and a width of 3 units.",
+          "question": "What is the perimeter of the rectangle?",
+          "options": [
+            "A. 22",
+            "B. 24",
+            "C. 26",
+            "D. 30",
+            "E. 32"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 2(length + width) = 2(8 + 3) = 2(11) = 22."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A sequence is defined by the formula a_n = 2n + 3.",
+          "question": "What is the 5th term in the sequence?",
+          "options": [
+            "A. 11",
+            "B. 13",
+            "C. 15",
+            "D. 17",
+            "E. 19"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "a_n = 2n + 3; a_5 = 2(5) + 3 = 13, which is option B."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The function f(x) = x^2 - 4x + 4 is given.",
+          "question": "At what value of x does f(x) achieve its minimum?",
+          "options": [
+            "A. 0",
+            "B. 1",
+            "C. 2",
+            "D. 3",
+            "E. 4"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The function is a quadratic in the form of a perfect square: (x-2)^2. The minimum occurs at x = 2."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A mixture contains 30% alcohol by volume.",
+          "question": "How many liters of alcohol are there in 100 liters of this mixture?",
+          "options": [
+            "A. 20",
+            "B. 25",
+            "C. 30",
+            "D. 35",
+            "E. 40"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "30% of 100 liters is 0.3 * 100 = 30 liters."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "If 5x - 7 = 3, what is the value of x?",
+          "question": "What is the value of x when 5x - 7 = 3?",
+          "options": [
+            "A. 0",
+            "B. 1",
+            "C. 2",
+            "D. 3",
+            "E. 4"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Add 7 to both sides: 5x = 10, then divide by 5: x = 2."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the set of numbers: {-3, -1, 0, 1, 3, 5}.",
+          "question": "Which of the following numbers are greater than 0?",
+          "options": [
+            "A. 0",
+            "B. -1",
+            "C. 1",
+            "D. 3",
+            "E. 5"
+          ],
+          "correct": [
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "From the set, the numbers greater than 0 are 1, 3, and 5."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Factor the expression x^2 - 5x + 6.",
+          "question": "What are the factors of the expression?",
+          "options": [
+            "A. (x-1)",
+            "B. (x-2)",
+            "C. (x-3)",
+            "D. (x-4)",
+            "E. (x-6)"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The quadratic factors into (x-2)(x-3). So the factors are (x-2) and (x-3)."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider a set of 5 values: {2, 4, 6, 8, 10}.",
+          "question": "Which values, when multiplied together, give an even product?",
+          "options": [
+            "A. 2",
+            "B. 4",
+            "C. 6",
+            "D. 8",
+            "E. 10"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "All listed numbers are even; any non-empty product of them is even."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "The graph of a linear equation passes through the points (1,2) and (3,6).",
+          "question": "Which of the following could be the equation of the line?",
+          "options": [
+            "A. y = x + 1",
+            "B. y = 2x",
+            "C. y = 2x - 1",
+            "D. y = 3x - 1",
+            "E. y = x - 1"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The slope (m) is (6-2)/(3-1) = 2. Checking the point (1,2), only y = 2x fits as 2 = 2(1)."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A furniture store sells chairs for $50 each and tables for $150 each.",
+          "question": "Which purchases could total exactly $300?",
+          "options": [
+            "A. 2 chairs and 1 table",
+            "B. 4 chairs and 0 tables",
+            "C. 1 chair and 2 tables",
+            "D. 6 chairs and 0 tables",
+            "E. 3 chairs and 1 table"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Totals: D = 6×50 = 300; E = 3×50 + 1×150 = 150 + 150 = 300. Others do not equal 300."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Let x = 4 and y = 2.",
+          "question": "Compare the following: Quantity A: x^2 + y   Quantity B: 2x + y^2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Quantity A = 4^2 + 2 = 18; Quantity B = 2×4 + 2^2 = 12; so A > B."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The area of a triangle with base 5 and height 4  Quantity B: 10",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Area = (1/2)(5)(4) = 10. The quantities are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Consider that m and n are real numbers such that m > n.",
+          "question": "Quantity A: m^n    Quantity B: n^m",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Without specific values, the relationship between m^n and n^m cannot be determined in general."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "If a car travels at a speed of 60 miles per hour for 2.5 hours, what is the total distance traveled?",
+          "question": "Enter the total distance traveled by the car.",
+          "correct": 150,
+          "difficulty": "easy",
+          "explanation": "Distance = speed × time = 60 × 2.5 = 150 miles."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Solve for x in the equation 3x + 5 = 20.",
+          "question": "What is the value of x?",
+          "correct": 5,
+          "difficulty": "medium",
+          "explanation": "Subtract 5 from both sides: 3x = 15; divide by 3: x = 5."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Discuss the extent to which technology is increasing or decreasing the capacity for humanity to solve the world’s biggest problems. Provide reasons and examples to support your stance."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a health magazine: 'A recent study shows that increasing the number of hours spent sleeping each night can lead to decreased stress levels among adults. Therefore, to reduce stress, adults should ensure they sleep at least eight hours every night.' Evaluate the argument and discuss what evidence, if any, would strengthen or weaken it."
+        }
+      ]
+    }
+  }
+}

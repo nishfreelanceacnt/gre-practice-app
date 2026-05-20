@@ -1,0 +1,559 @@
+{
+  "exam": "GRE",
+  "version_id": "d55ea272-0bfe-4a81-8e2e-b2794b7fbb49",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In today's rapidly advancing world, technology has become an integral part of our daily lives, transforming how we communicate, work, and learn. Innovations such as artificial intelligence, blockchain, and renewable energy solutions are revolutionizing industries across the globe. However, with these advancements come challenges, such as concerns over data privacy, the ethical implications of AI, and the environmental impact of new technologies. Striking a balance between progress and responsibility is essential in this digital age.",
+          "question": "What is the primary purpose of the passage?",
+          "options": [
+            "A) To highlight the benefits of technological advancements",
+            "B) To discuss the challenges posed by new technologies",
+            "C) To argue for a balance between technological progress and responsibility",
+            "D) To predict future technological trends",
+            "E) To describe the environmental impact of technology"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage presents both the benefits and challenges of technological advancements and emphasizes the importance of balancing progress with responsibility, which is best captured in option C."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "It is a well-established fact that the global climate is changing at an unprecedented rate. The melting of polar ice caps, increasing sea levels, and more frequent extreme weather events serve as indicators of these changes. While human activity is a significant driver of climate change, natural phenomena also play a role, complicating efforts to mitigate its effects. International agreements and policies seek to address these issues, but cooperation among nations remains a significant challenge.",
+          "question": "Which of the following can be inferred from the passage?",
+          "options": [
+            "A) Climate change is solely caused by human activity",
+            "B) Natural phenomena have no role in climate change",
+            "C) International cooperation is crucial in addressing climate change",
+            "D) Extreme weather events have decreased in frequency",
+            "E) The effects of climate change are limited to polar regions"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage implies that cooperation among nations is essential to address climate change effectively, as indicated in option C."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The field of genetic research is experiencing rapid progress, offering the promise of unprecedented medical breakthroughs. From personalized medicine tailored to an individual's genetic makeup to gene editing technologies that could eradicate hereditary diseases, the potential benefits are enormous. However, these advancements also raise ethical concerns, such as the possibility of genetic discrimination and the moral implications of altering human DNA. As science strides forward, it is crucial to consider both the promising opportunities and the ethical dilemmas they present.",
+          "question": "What is the author's attitude towards genetic research as described in the passage?",
+          "options": [
+            "A) Skeptical and distrustful",
+            "B) Enthusiastic but cautious",
+            "C) Unconcerned and uninterested",
+            "D) Overwhelmingly optimistic",
+            "E) Indifferent and detached"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The author acknowledges the promise of genetic research but also notes the ethical concerns, suggesting an attitude that is enthusiastic yet cautious, as captured in option B."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Throughout history, art has served as a reflection of the culture and values of societies. From the intricate pottery of ancient civilizations to the digital artworks of today, art provides insight into the human experience. It serves as a means of communication, transcending language and allowing individuals to express complex ideas and emotions. Moreover, art has the power to inspire change, challenge societal norms, and foster connections among diverse communities.",
+          "question": "The passage primarily suggests that art is:",
+          "options": [
+            "A) A product of individual expression",
+            "B) An unchanging representation of human history",
+            "C) A useful tool for political propaganda",
+            "D) A dynamic reflection of societal values",
+            "E) A means to preserve traditional cultures"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The passage emphasizes art's role in reflecting cultural and societal values, which is best described in option D."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Many companies are now adopting sustainable business practices to reduce their environmental footprint. These practices include reducing waste, conserving energy, and utilizing renewable resources. While the initial costs of implementing such practices can be high, the long-term benefits—such as reduced operational costs, improved brand image, and a positive impact on the environment—are significant. Stakeholders are increasingly demanding corporate responsibility, pushing companies toward sustainability.",
+          "question": "Which of the following best summarizes the main point of the passage?",
+          "options": [
+            "A) Sustainable practices are too costly for companies to implement.",
+            "B) Companies are ignoring the importance of environmental sustainability.",
+            "C) There are significant long-term benefits to adopting sustainable business practices.",
+            "D) Stakeholders have little influence over corporate sustainability initiatives.",
+            "E) Renewable resources are becoming more expensive."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage discusses the benefits of sustainable business practices despite initial costs, with a focus on long-term advantages, highlighted in option C."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite the _____________ of its critics, the new policy has led to significant improvements in community health outcomes.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) acclaim",
+            "B) censure",
+            "C) dismissal",
+            "D) approval",
+            "E) support"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'despite' indicates a contrast, suggesting that while critics censured the policy (B), it was successful."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The artist's work was not immediately appreciated, but over time it gained ________ and is now celebrated as a masterpiece.",
+          "question": "Fill in the blank with the appropriate option.",
+          "options": [
+            "A) notoriety",
+            "B) acclamation",
+            "C) repudiation",
+            "D) obscurity",
+            "E) indifference"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence describes a progression from initial lack of appreciation to being celebrated, and 'acclamation' (B) aligns with this positive change."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist's latest theory was revolutionary, completely ________ the established paradigms within the field.",
+          "question": "Complete the sentence with the correct option.",
+          "options": [
+            "A) confirming",
+            "B) overthrowing",
+            "C) ignoring",
+            "D) adhering to",
+            "E) boosting"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "A revolutionary theory would overthrow (B) established paradigms, suggesting a major shift rather than confirmation or adherence."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "His approach to problem-solving was at once ________ and methodical, combining creativity with a thorough analysis of the facts.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A) haphazard",
+            "B) innovative",
+            "C) chaotic",
+            "D) predictable",
+            "E) conventional"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence describes a combination of creativity and analysis; 'innovative' (B) fits well with methodical problem-solving."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The biography was full of __________ about the author's life, providing a candid account of both triumphs and tribulations.",
+          "question": "Select the most appropriate word for the blank.",
+          "options": [
+            "A) accolades",
+            "B) candidness",
+            "C) fabrications",
+            "D) insights",
+            "E) mysteries"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The blank needs a word suggesting revelation or depth of understanding, and 'insights' (D) best fits, given the context."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the philosopher's ideas were initially greeted with skepticism, they have since gained acceptance and are now considered _____.",
+          "question": "Choose the two words that complete the sentence in a similar way.",
+          "options": [
+            "A) radical",
+            "B) orthodox",
+            "C) innovative",
+            "D) conventional",
+            "E) mainstream"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'orthodox' (B) and 'mainstream' (E) imply acceptance and establishment within conventional thought, fitting the context of the sentence."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The novel was so _____ that every chapter left readers eager to know what would happen next.",
+          "question": "Pick the two choices that fit the context of the sentence.",
+          "options": [
+            "A) tedious",
+            "B) captivating",
+            "C) banal",
+            "D) gripping",
+            "E) monotonous"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Captivating' (B) and 'gripping' (D) both suggest an engaging quality that aligns with the idea of leaving readers eager for more."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The athlete's career was marked by a series of _____ achievements that were celebrated by fans and critics alike.",
+          "question": "Select the two words that give similar meanings to the sentence.",
+          "options": [
+            "A) lackluster",
+            "B) remarkable",
+            "C) significant",
+            "D) disappointing",
+            "E) ordinary"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'remarkable' (B) and 'significant' (C) indicate noteworthy achievements fitting the context of being celebrated."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Even in the face of imminent danger, her response was surprisingly _____, devoid of panic or fear.",
+          "question": "Choose two words that complete the sentence in a similar way.",
+          "options": [
+            "A) frantic",
+            "B) calm",
+            "C) composed",
+            "D) intense",
+            "E) placid"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Calm' (B) and 'composed' (C) both indicate a lack of panic and fear, which fits the context of the sentence."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The director's newest film is ____; while some scenes are breathtaking, others are painfully slow and poorly executed.",
+          "question": "Select the two words that complete the sentence similarly.",
+          "options": [
+            "A) flawless",
+            "B) inconsistent",
+            "C) uneven",
+            "D) cohesive",
+            "E) tedious"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence describes variability in quality, which is best captured by 'inconsistent' (B) and 'uneven' (C)."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "Solve the inequality for x: 3x - 5 > 7",
+          "question": "What is the solution to the inequality?",
+          "options": [
+            "A) x > 2",
+            "B) x > 4",
+            "C) x < 4",
+            "D) x > 3",
+            "E) x < 3"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "To solve the inequality, add 5 to both sides to get 3x > 12, then divide by 3 to find x > 4, so option B is correct."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "The average (arithmetic mean) of five numbers is 36. If one of the numbers is removed, the new average is 34. What is the value of the number removed?",
+          "question": "Calculate the number that was removed.",
+          "options": [
+            "A) 44",
+            "B) 46",
+            "C) 37",
+            "D) 34",
+            "E) 36"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Sum of five numbers = 5×36 = 180. Sum of remaining four = 4×34 = 136. The removed number is 180 − 136 = 44."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 8 and a width of 5. If the length is increased by 50% and the width is kept constant, what is the new area?",
+          "question": "Calculate the new area of the rectangle.",
+          "options": [
+            "A) 60",
+            "B) 90",
+            "C) 64",
+            "D) 40",
+            "E) 70"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The original length is 8, and increasing by 50% gives 8 × 1.5 = 12. The width remains 5. The new area is 12 × 5 = 60."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "The function f(x) = 2x^2 - 3x + 5 is evaluated at x = 3. What is f(3)?",
+          "question": "Calculate the value of f(3).",
+          "options": [
+            "A) 14",
+            "B) 18",
+            "C) 8",
+            "D) 32",
+            "E) 29"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Compute f(3) = 2(3)^2 − 3(3) + 5 = 18 − 9 + 5 = 14. Thus, f(3) = 14 (option A)."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A circle has a circumference of 18π. What is the radius of the circle?",
+          "question": "Find the radius of the circle.",
+          "options": [
+            "A) 18",
+            "B) 9",
+            "C) 3",
+            "D) 6",
+            "E) 14"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The circumference C = 2πr. Thus, 18π = 2πr implies r = 9."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are divisible by 6?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 18",
+            "B) 22",
+            "C) 30",
+            "D) 44",
+            "E) 12"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "A number is divisible by 6 if it is divisible by both 2 and 3. 18, 30, and 12 meet this criterion. Therefore, A, C, and E are correct."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Identify the prime numbers in the following list.",
+          "question": "Choose all that apply.",
+          "options": [
+            "A) 31",
+            "B) 42",
+            "C) 47",
+            "D) 51",
+            "E) 53"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Prime numbers have no divisors other than 1 and themselves. 31, 47, and 53 are prime; 42 and 51 are composite."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider the sequence: 2, 4, 8, 16, 32, ... Which of the following are members of this sequence?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 64",
+            "B) 48",
+            "C) 128",
+            "D) 100",
+            "E) 256"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "This is a geometric sequence with ratio 2. 64, 128, and 256 are 2^6, 2^7, and 2^8."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Which of the following triangles could be right triangles?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 3, 4, 5",
+            "B) 5, 12, 13",
+            "C) 6, 8, 10",
+            "D) 12, 16, 20",
+            "E) 9, 12, 15"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Each set satisfies the Pythagorean theorem (multiples of primitive triples), so all can be right triangles."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Which of the following fractions are greater than 1/2?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 2/5",
+            "B) 5/8",
+            "C) 3/4",
+            "D) 7/10",
+            "E) 1/3"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "5/8 = 0.625, 3/4 = 0.75, 7/10 = 0.7 > 0.5; 2/5 and 1/3 are less than 0.5."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 3x + 5 when x = 2\nQuantity B: 9",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Quantity A = 3(2) + 5 = 11; since 11 > 9, Quantity A is greater."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "x is a positive number.\nQuantity A: 2^(2x)\nQuantity B: (4^x)",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "2^(2x) = (2^2)^x = 4^x, so the quantities are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "n is a nonzero integer.\nQuantity A: n^2\nQuantity B: |n|",
+          "question": "Compare the quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "For |n| > 1, n^2 > |n|; for n = ±1, n^2 = |n|. Because the relationship varies by n (sometimes A > B, sometimes A = B), no single choice among A/B/C always holds — select D."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "p and q are both positive numbers.\nQuantity A: p + q\nQuantity B: 2√(pq)",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "By AM–GM, p + q ≥ 2√(pq), with equality only when p = q. Since Quantity A is sometimes equal to and otherwise greater than Quantity B, none of A/B/C always applies — choose D."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "The volume of a cube is 27 cubic units. What is the length of one side of the cube?",
+          "question": "Enter your answer as an integer.",
+          "correct": 3,
+          "difficulty": "easy",
+          "explanation": "If s is the side, s^3 = 27 ⇒ s = 3."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In an increasingly interconnected world, it is more important than ever for individuals and nations to learn how to communicate effectively to ensure mutual understanding. Discuss the extent to which you agree or disagree with this statement, providing reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "In response to a recent increase in traffic accidents in the city, the mayor suggests installing more traffic lights and stop signs to reduce accidents. Discuss how well-reasoned you find this argument. Consider aspects like the sufficiency of evidence, other possible explanations for the increase, and potential counterarguments."
+        }
+      ]
+    }
+  }
+}

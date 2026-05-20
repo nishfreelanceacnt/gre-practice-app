@@ -1,0 +1,535 @@
+{
+  "exam": "GRE",
+  "version_id": "81474458-d8e7-4ca6-bfc6-fd204a3eed56",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In an unprecedented move, the city council voted to redesign the downtown area, aiming to enhance its appeal to tourists and businesses. The plan includes expanding pedestrian zones, improving public transportation, and adding green spaces. Proponents argue this will boost the local economy, while opponents worry about potential tax increases and disruption during construction.",
+          "question": "What is the primary goal of the downtown redesign plan?",
+          "options": [
+            "A) Improve public transportation",
+            "B) Increase green spaces",
+            "C) Enhance appeal to tourists and businesses",
+            "D) Expand pedestrian zones"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that the redesign aims to 'enhance its appeal to tourists and businesses,' which is an overarching goal encompassing various changes mentioned."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "While studying the migratory patterns of birds, scientists have discovered that increasing global temperatures are affecting the timing of migrations. Birds now tend to start their journeys earlier in the season. These shifts pose challenges for species that rely on precise timing to access food sources and suitable breeding conditions.",
+          "question": "What challenge do birds face due to the change in migration timing?",
+          "options": [
+            "A) Lack of food sources",
+            "B) Unsuitable breeding conditions",
+            "C) Both A and B",
+            "D) Increased competition"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The text mentions birds face challenges related to 'food sources and suitable breeding conditions,' indicating both factors are challenging due to timing shifts."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Recent studies in marine biology reveal that corals have a complex symbiotic relationship with algae. These algae live inside the coral tissues and perform photosynthesis, providing nutrients to the corals, while the corals offer a protected environment and access to light. This symbiosis is crucial for the survival of coral reefs.",
+          "question": "What is the main benefit that corals receive from algae?",
+          "options": [
+            "A) Protection",
+            "B) Growth nutrients",
+            "C) Temperature regulation",
+            "D) Structural support"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage explains that algae provide 'nutrients to the corals' via photosynthesis, which is crucial for coral survival."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The development of artificial intelligence in healthcare has immense potential to revolutionize the field. AI systems are being designed to diagnose diseases more accurately than human doctors. However, ethical concerns about privacy and the displacement of medical professionals are significant barriers to widespread adoption.",
+          "question": "What is a barrier to the adoption of AI in healthcare?",
+          "options": [
+            "A) Limited diagnostic accuracy",
+            "B) Lack of funding",
+            "C) Ethical concerns",
+            "D) Insufficient technology"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage identifies 'ethical concerns about privacy and displacement of professionals' as key barriers to AI adoption in healthcare."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "At the annual technology conference, the keynote speaker discussed the importance of data security in the digital era. With an increasing number of digital transactions and data storage applications, safeguarding digital information has become critical. Innovative encryption methods and vigilant monitoring are essential strategies.",
+          "question": "According to the passage, what is essential for safeguarding digital information?",
+          "options": [
+            "A) More transactions",
+            "B) Digital era",
+            "C) Encryption methods and monitoring",
+            "D) Annual conferences"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage emphasizes 'innovative encryption methods and vigilant monitoring' as essential for data security."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although many treated the scientist's findings with skepticism initially, over time her ideas gained _________ as they were supported by subsequent research.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A) precedence",
+            "B) renown",
+            "C) credibility",
+            "D) notoriety",
+            "E) disrepute"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence suggests that initial skepticism was replaced by validation or acceptance, making 'credibility' the most suitable choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite the manager's attempts to appear ____, his ____ decisions indicated that he was anything but unruffled.",
+          "question": "Fill in the blanks.",
+          "options": [
+            "A) ineffective",
+            "B) successful",
+            "C) amplified",
+            "D) faded",
+            "E) intensified"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Attempts were 'ineffective' since outrage 'intensified,' each emphasizing failure to downplay (thus options 'A' and 'E')."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite his outward show of _________, the actor was known to suffer from severe stage fright.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A) confidence",
+            "B) humility",
+            "C) bravado",
+            "D) somberness",
+            "E) anxiety"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The tension between an 'outward' appearance and the real fear suggests the actor presented 'bravado' despite his insecurities."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The report was so ________ in nature that it failed to convey any concrete proposals or actionable insights.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A) specific",
+            "B) vague",
+            "C) detailed",
+            "D) prolific",
+            "E) technical"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Vague' fits because it contrasts with 'concrete proposals or actionable insights,' suggesting lack of clarity."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The musician's compositions, though sometimes dismissed as overly _________, are undeniably complex and showcase a mastery of the genre.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A) simplistic",
+            "B) conservative",
+            "C) innovative",
+            "D) ambitious",
+            "E) intricate"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Simplistic' aligns with being 'overly' something critics dismiss though compositions were complex, opposing initial perceptions."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Given his well-known _________, it's hardly surprising that his autobiography turned out to be self-aggrandizing and not entirely factual.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "A) egotism",
+            "B) modesty",
+            "C) humility",
+            "D) narcissism",
+            "E) reticence"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'egotism' and 'narcissism' fit the notion of being self-aggrandizing, which contrasts with humility or reticence."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's latest article, though ostensibly a critique, came across more as a(n) _________ of his own previously held theories.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "A) repudiation",
+            "B) endorsement",
+            "C) confirmation",
+            "D) rebuttal",
+            "E) criticism"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Repudiation and rebuttal both convey negating or countering one's own theories, which aligns with 'ostensibly a critique' that ends up as self-critique."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "While her colleagues were initially ________ about the novel project proposal, they eventually came around once its potential benefits were demonstrated.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "A) enthusiastic",
+            "B) skeptical",
+            "C) cautious",
+            "D) eager",
+            "E) dubious"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'skeptical' and 'dubious' reflect doubt or suspicion matching initial reactions before acceptance, contrasting enthusiasm or eagerness."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The _________ responses to the unexpected announcement indicated not only surprise but also unpreparedness among the attendees.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "A) tranquil",
+            "B) volatile",
+            "C) measured",
+            "D) chaotic",
+            "E) confused"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Chaotic' and 'confused' align with surprise and unpreparedness, highlighting disorder rather than tranquility or measure."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The senator’s ________ remarks during the debate, filled with personal attacks rather than reasoned arguments, rather marred the proceedings.",
+          "question": "Select two words that best complete the sentence.",
+          "options": [
+            "A) acerbic",
+            "B) conciliatory",
+            "C) cordial",
+            "D) scathing",
+            "E) diplomatic"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Acerbic' and 'scathing' both imply harshness fitting personal attacks, contrary to moderation that would be diplomatic or conciliatory."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "",
+          "question": "If x + 3 = 7, what is the value of x?",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 6"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Solve for x by subtracting 3 from both sides: x + 3 - 3 = 7 - 3, resulting in x = 4."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the area of a circle with a radius of 2?",
+          "options": [
+            "A) 4π",
+            "B) 2π",
+            "C) 8π",
+            "D) π",
+            "E) 16π"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The area of a circle is given by A = πr². With r = 2, A = π(2)² = 4π."
+        },
+        {
+          "id": "q3",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "Solve for y: 2y + 5 = 15.",
+          "options": null,
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "Isolate y by subtracting 5 from both sides: 2y + 5 - 5 = 15 - 5, leading to 2y = 10. Divide both sides by 2: y = 10/2 = 5."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following are prime numbers? Select all that apply.",
+          "options": [
+            "A) 4",
+            "B) 7",
+            "C) 8",
+            "D) 11",
+            "E) 14"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Prime numbers have no divisors other than 1 and themselves. 7 and 11 meet these criteria."
+        },
+        {
+          "id": "q5",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 3x + 5, Quantity B: 2x + 10",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Set the expressions equal: 3x + 5 = 2x + 10 ⇒ x = 5. For x > 5, Quantity A > B; for x = 5, they’re equal; for x < 5, Quantity A < B. No single relationship holds."
+        },
+        {
+          "id": "q6",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 25% of 200, Quantity B: 50",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "25% of 200 equals 0.25 × 200 = 50, so both quantities are equal (C)."
+        },
+        {
+          "id": "q7",
+          "type": "single",
+          "stimulus": "",
+          "question": "If f(x) = 2x – 1, what is f(3)?",
+          "options": [
+            "A) 5",
+            "B) 6",
+            "C) 7",
+            "D) 8",
+            "E) 9"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Substitute x with 3 in f(x) = 2x - 1: f(3) = 2(3) - 1 = 6 - 1 = 5."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A bin contains 5 red, 3 blue, and 2 green balls.",
+          "question": "Which of the following are fractions equivalent to 0.5? Select all that apply.",
+          "options": [
+            "A) 1/2",
+            "B) 2/4",
+            "C) 3/6",
+            "D) 4/8",
+            "E) 2/3"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "All options except E reduce to 0.5. For example, 2/4 simplifies to 1/2, 3/6 simplifies to 1/2, etc."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "What is the value of 7! (7 factorial)?",
+          "options": null,
+          "correct": 5040,
+          "difficulty": "medium",
+          "explanation": "7! = 7 × 6 × 5 × 4 × 3 × 2 × 1 = 5040."
+        },
+        {
+          "id": "q10",
+          "type": "single",
+          "stimulus": "",
+          "question": "If the perimeter of a square is 16, what is the length of one side?",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 6"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The perimeter of a square is 4 times a side length. Here, 4s = 16, so s = 16/4 = 4."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a triangle with base = 5 and height = 4, Quantity B: 10",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Area of the triangle = 1/2 × base × height = 1/2 × 5 × 4 = 10, so quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Select the combinations that equal 15 when numbers are added together. Select all that apply.",
+          "options": [
+            "A) 7 + 8",
+            "B) 10 + 5",
+            "C) 12 + 3",
+            "D) 9 + 6",
+            "E) 14 + 1"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "All listed pairs sum to 15; therefore A, B, C, D, and E are correct."
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the least common multiple of 3 and 4?",
+          "options": [
+            "A) 6",
+            "B) 9",
+            "C) 12",
+            "D) 15",
+            "E) 18"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The multiples of 3 are 3, 6, 9, 12, 15, etc. The multiples of 4 are 4, 8, 12, etc. The least common multiple is 12."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "If 2x = 18, what is the value of x?",
+          "options": null,
+          "correct": 9,
+          "difficulty": "easy",
+          "explanation": "Solve the equation by dividing both sides by 2: x = 18/2, resulting in x = 9."
+        },
+        {
+          "id": "q15",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: x^2 - 4, Quantity B: 0, where x = 3",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Substitute x with 3: x^2 - 4 = 3^2 - 4 = 9 - 4 = 5. Hence, Quantity A > Quantity B."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to support and promote the physical and mental well-being of their students, even beyond academic learning. Discuss the extent to which you agree or disagree with this statement. Support your views with relevant examples and reasoning."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a local newspaper: 'In order to improve local air quality, the city should plant more trees in our parks and enforce stricter emissions standards on cars. Studies show that areas with higher tree density have better air quality. Therefore, increasing the number of trees would directly result in cleaner air, and road traffic emissions are a primary source of noticeable air pollution.' Discuss how well reasoned you find this argument. Consider assumptions, evidence, and possible counterarguments."
+        }
+      ]
+    }
+  }
+}

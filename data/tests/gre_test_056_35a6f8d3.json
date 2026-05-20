@@ -1,0 +1,530 @@
+{
+  "exam": "GRE",
+  "version_id": "b7b5c684-38ed-4228-8da6-794b7cdb121c",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, the study of climate change has become increasingly important as scientists and policymakers seek to understand and mitigate the effects of global warming. One key area of research focuses on the role of greenhouse gases in the Earth's atmosphere. These gases trap heat from the sun, which warms the planet. However, human activities, such as the burning of fossil fuels and deforestation, have increased concentrations of greenhouse gases, leading to more heat being trapped and a phenomenon known as the greenhouse effect.",
+          "question": "What is the main focus of the recent research mentioned in the passage?",
+          "options": [
+            "A) The impact of deforestation on ecosystems",
+            "B) The role of greenhouse gases in climate change",
+            "C) Methods to prevent fossil fuel combustion",
+            "D) The policies set by governments to combat climate change",
+            "E) The historical temperature changes over the centuries"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage primarily discusses research on the role of greenhouse gases in climate change. Other options, such as deforestation and policies, are mentioned as part of human activities contributing to the greenhouse effect, but not the main focus."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Marie Curie's pioneering research focused on radioactivity, a field that would lay the foundation for future scientific endeavors in nuclear physics and chemistry. Through her work, she discovered two elements, polonium and radium, each of which contributed to advances in our understanding of atomic structure and radioactive decay.",
+          "question": "What significant contribution did Marie Curie make to science according to the passage?",
+          "options": [
+            "A) Developing the first model of atomic structure",
+            "B) Discovering the elements polonium and radium",
+            "C) Inventing new technology for detecting radioactivity",
+            "D) Establishing nuclear safety protocols",
+            "E) Initiating a new branch of biological studies"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly mentions that Marie Curie discovered the elements polonium and radium, which significantly advanced scientific understanding in the related fields."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The industrial revolution brought about drastic changes in society. One of the most notable was the shift from agrarian economies to industrialized ones. This shift not only altered the economic landscape but also had profound effects on social structures, life expectancies, and global trade practices.",
+          "question": "Which of the following was a direct result of the industrial revolution according to the passage?",
+          "options": [
+            "A) Improved agricultural techniques",
+            "B) A focus on environmental sustainability",
+            "C) Changes in life expectancies",
+            "D) A decline in global trade",
+            "E) The development of global communication"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that the industrial revolution had profound effects on life expectancies; it does not specify direction, so the supported claim is that life expectancies changed."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Researchers have long debated the origins of language in humans. One theory suggests that language developed as a social tool, enabling early humans to collaborate more effectively in hunting and gathering societies. Another proposes that language evolved as a means of preserving and transmitting cultural knowledge across generations.",
+          "question": "According to the passage, what are the two primary theories about the development of language?",
+          "options": [
+            "A) Language as a tool for emotional expression and social bonding",
+            "B) Language as a medium for trade and negotiation",
+            "C) Language for collaboration in hunting and preserving cultural knowledge",
+            "D) Language for scientific discourse and mathematical reasoning",
+            "E) Language as a mechanism for artistic expression"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage outlines two theories: language as a social tool for collaboration in hunting and as a means of preserving cultural knowledge. Thus, option C accurately summarizes these."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The term 'biodiversity' is often used to describe the variety of life on Earth, including the range of species and ecosystems. High biodiversity is frequently associated with ecosystem health, as diverse ecosystems can better withstand environmental stressors and provide a wider array of services to humanity, such as clean water, pollination, and climate regulation.",
+          "question": "Why is high biodiversity considered beneficial according to the passage?",
+          "options": [
+            "A) It simplifies ecosystem management.",
+            "B) It leads to more extensive agricultural output.",
+            "C) It helps ecosystems endure environmental stressors.",
+            "D) It reduces the need for human intervention.",
+            "E) It allows for rapid species evolution."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage clearly states that high biodiversity allows ecosystems to better withstand environmental stressors, thus making option C the correct choice."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The scientist's latest research was notable for its _____; it offered practical solutions to issues that had long been considered purely theoretical.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A) complexity",
+            "B) applicability",
+            "C) abstraction",
+            "D) indecisiveness",
+            "E) uncertainty"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The context indicates the research offered practical solutions, implying it was applicable to real-world problems, making 'applicability' the best choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Although initially _____, the policy soon became a model due to its effectiveness in addressing economic disparities.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A) controversial",
+            "B) redundant",
+            "C) inconsequential",
+            "D) popular",
+            "E) transparent"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'initially' suggests a change over time. 'Controversial' fits because it indicates that the policy was first questioned but later recognized for its efficacy."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The manager's decision was criticized as _____, but it ultimately proved to be wise and necessary.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A) impulsive",
+            "B) decisive",
+            "C) prudent",
+            "D) calculated",
+            "E) predictable"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence sets up a contrast, implying that although the decision seemed 'impulsive' or hasty, it turned out to be wise. Thus, 'impulsive' is most fitting."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The novel's protagonist is known for his _____ wit, often using humor to undercut tense situations.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A) somber",
+            "B) frivolous",
+            "C) disarming",
+            "D) daunting",
+            "E) abrasive"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The use of 'disarming' describes wit that diffuses tension, aligning well with the context of the protagonist using humor effectively in tense situations."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The artist's works are often described as _____; they challenge viewers to question their perceptions of reality.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A) mundane",
+            "B) derivative",
+            "C) provocative",
+            "D) comforting",
+            "E) conventional"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Provocative' is suitable because it suggests stimulating strong reactions and instigating thought, which aligns with the description of the art challenging perceptions."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the initial skepticism that greeted the theory, it has gradually gained _____ among scholars.",
+          "question": "Select the two words that complete the sentence to give it the same meaning.",
+          "options": [
+            "A) acceptance",
+            "B) rejection",
+            "C) cynicism",
+            "D) commendation",
+            "E) traction"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'acceptance' and 'traction' relate to gaining support or recognition over time, fitting with the context of a theory overcoming initial skepticism."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The chef's new recipe was considered _____ by many culinary critics, praised for its bold flavors and innovative techniques.",
+          "question": "Select the two words that complete the sentence to give it the same meaning.",
+          "options": [
+            "A) audacious",
+            "B) tepid",
+            "C) insipid",
+            "D) daring",
+            "E) mundane"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'audacious' and 'daring' imply boldness and innovation, aligning with the praise for bold flavors and techniques in the recipe."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's lectures, while often dense, were full of _____ insights that kept the students engaged.",
+          "question": "Choose the two words to complete the sentence.",
+          "options": [
+            "A) banal",
+            "B) profound",
+            "C) shallow",
+            "D) insightful",
+            "E) tedious"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Profound' and 'insightful' both suggest deep, thought-provoking ideas, matching the context of engaging and informative lectures despite their density."
+        },
+        {
+          "id": "v14",
+          "type": "single",
+          "stimulus": "The politician's stance was not just unpopular, it was widely considered to be _____ by insiders.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) misinformed",
+            "B) enlightened",
+            "C) rudimentary",
+            "D) sophisticated",
+            "E) misguided"
+          ],
+          "correct": "E",
+          "difficulty": "hard",
+          "explanation": "The sentence has one blank; only one option should be deemed correct. 'Misguided' fits best in 'The politician's stance ... was widely considered to be _____ by insiders.'"
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "While the solution seemed _____ at first, it eventually led to several unintended consequences.",
+          "question": "Select the two words that complete the sentence to give it the same meaning.",
+          "options": [
+            "A) promising",
+            "B) perilous",
+            "C) simple",
+            "D) unworkable",
+            "E) effective"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The words 'promising' and 'effective' indicate initial positivity towards the solution, fitting with the surprise element of resulting unintended consequences."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "Solve for x: 3x - 7 = 2x + 5",
+          "question": "What is the value of x?",
+          "options": [
+            "A) 12",
+            "B) -12",
+            "C) 2",
+            "D) -2",
+            "E) 0"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Solving 3x - 7 = 2x + 5 gives x - 7 = 5, so x = 12. The correct option is A) 12."
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "stimulus": "The series of numbers are 3, 6, 9, ..., up to the 20th term.",
+          "question": "Select all that apply: Which of these are in the series?",
+          "options": [
+            "A) 54",
+            "B) 61",
+            "C) 57",
+            "D) 66",
+            "E) 69"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The series is 3n for n = 1..20, i.e., 3,6,...,60. Numbers that are multiples of 3 and ≤60 are 54 (A) and 57 (C); 61, 66, and 69 are not in the series."
+        },
+        {
+          "id": "q3",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The sum of 8 consecutive integers starting from 1. Quantity B: 36",
+          "question": "Which is greater?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The sum is 1+2+3+4+5+6+7+8 = 36. Both quantities are equal, so answer C."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "Consider the quadratic equation x^2 - 7x + 10 = 0.",
+          "question": "Select all that apply: Which of these are roots of the equation?",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 5",
+            "D) 7",
+            "E) 10"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Factoring gives (x-2)(x-5)=0, thus x=2 or x=5."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the product of (–3) and (4)?",
+          "options": [
+            "A) -12",
+            "B) -7",
+            "C) 0",
+            "D) 7",
+            "E) 12"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Multiplying –3 by 4 gives –12."
+        },
+        {
+          "id": "q6",
+          "type": "quant_compare",
+          "stimulus": "Consider the functions where f(x) = 2x + 3 and g(x) = x^2.",
+          "question": "Quantity A: f(2). Quantity B: g(2)",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Compute: f(2)=2(2)+3=7; g(2)=2^2=4; hence Quantity A > Quantity B, so option A is correct."
+        },
+        {
+          "id": "q7",
+          "type": "numeric",
+          "stimulus": "If y varies directly as x and y = 10 when x = 4, what is the value of y when x equals 8?",
+          "question": "Enter the value of y.",
+          "correct": 16,
+          "difficulty": "medium",
+          "explanation": "Since y varies directly with x, y = kx. Given y = 10 when x = 4, k = 2. Therefore y = 2x, so when x = 8, y = 16."
+        },
+        {
+          "id": "q8",
+          "type": "single",
+          "stimulus": "A triangle has sides of lengths 3, 4, and 5.",
+          "question": "What type of triangle is this?",
+          "options": [
+            "A) Equilateral",
+            "B) Isosceles",
+            "C) Right",
+            "D) Isosceles",
+            "E) Obtuse"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "A 3-4-5 triangle follows the Pythagorean theorem, confirming it as a right triangle."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "Calculate the area of a circle with radius 7.",
+          "correct": 154,
+          "difficulty": "medium",
+          "explanation": "Area = πr^2 = π(7)^2 = 49π = approximately 154 (if π ≈ 3.14)."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following numbers are prime? Select all that apply.",
+          "options": [
+            "A) 13",
+            "B) 16",
+            "C) 19",
+            "D) 20",
+            "E) 27"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "13 and 19 are both prime numbers, as they have no divisors other than 1 and themselves."
+        },
+        {
+          "id": "q11",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "What is the least common multiple of 4 and 6?",
+          "correct": 12,
+          "difficulty": "easy",
+          "explanation": "The LCM of 4 and 6 is the smallest number that is a multiple of both, which is 12."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The median of {3, 5, 7, 9, 11}. Quantity B: 7",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The set is already in order; the median (middle number) is 7, equal to Quantity B."
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "stimulus": "A store has a discount sale. If a sweater originally costs $50 and the discount is 20%, how much do you pay?",
+          "question": "What is the final cost?",
+          "options": [
+            "A) $30",
+            "B) $35",
+            "C) $37",
+            "D) $40",
+            "E) $45"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "20% of $50 is $10. Deducting $10 from $50 gives $40."
+        },
+        {
+          "id": "q14",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following are solutions to the inequality 2x - 5 > 3?",
+          "options": [
+            "A) x=1",
+            "B) x=2",
+            "C) x=3",
+            "D) x=4",
+            "E) x=5"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Solve 2x - 5 > 3 => 2x > 8 => x > 4; among the given options, only x = 5 (E) satisfies the inequality."
+        },
+        {
+          "id": "q15",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The perimeter of a square with a side length of 4. Quantity B: The area of the same square.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 4*4 = 16; Area = 4^2 = 16. The quantities are equal."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to produce well-rounded graduates, not just specialists in a field. Discuss the extent to which you agree or disagree with this statement. Support your position with reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the manager of a local bookshop: \"In order to increase our profits, we should add a café to our store. A national survey of similar bookshops showed that those with in-house cafés had a 20% higher average sales revenue than those without one.\" Discuss how well reasoned you find this argument."
+        }
+      ]
+    }
+  }
+}

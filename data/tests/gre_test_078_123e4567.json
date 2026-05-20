@@ -1,0 +1,556 @@
+{
+  "exam": "GRE",
+  "version_id": "8142a945-e85c-4034-8b39-53453fb69806",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "reading",
+      "vocabulary",
+      "data interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The relationship between biodiversity and ecosystem productivity is complex. While higher biodiversity can enhance productivity, certain ecosystems demonstrate similar productivity levels despite species-poor conditions. This discrepancy indicates that other factors, such as nutrient availability, can be equally significant.",
+          "question": "What does the passage suggest about the relationship between biodiversity and productivity?",
+          "options": [
+            "Biodiversity always increases productivity.",
+            "Productivity is solely dependent on biodiversity.",
+            "Similar productivity levels can occur in species-poor ecosystems.",
+            "Biodiversity decreases when nutrient availability is high.",
+            "Nutrient availability has no impact on productivity."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage notes that some ecosystems have similar productivity levels despite fewer species, suggesting other factors like nutrient availability are significant."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Nanotechnology involves manipulating materials on a molecular or atomic scale to achieve new properties. Its applications range from medicine to electronics, offering the potential to revolutionize various fields.",
+          "question": "According to the passage, what is a possible impact of nanotechnology?",
+          "options": [
+            "It will primarily affect the textile industry.",
+            "It offers potential advancements in multiple areas.",
+            "Its primary use is in food production.",
+            "It has no significant impacts on electronics.",
+            "Its benefits are restricted to medical applications."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that nanotechnology has the potential to revolutionize various fields, suggesting wide-ranging impacts."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Understanding consumer behavior is critical for businesses. Factors such as cultural norms, economic conditions, and personal preferences all play a part in shaping purchasing decisions.",
+          "question": "What does the passage imply about consumer behavior?",
+          "options": [
+            "It is only influenced by economic conditions.",
+            "Cultural norms do not affect consumer behavior.",
+            "Personal preferences are insignificant.",
+            "Multiple factors influence consumer behavior.",
+            "Only businesses benefit from understanding consumer behavior."
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The passage lists several factors, including cultural norms, economic conditions, and personal preferences, as influential in consumer behavior."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Despite being politically contentious, renewable energy sources are gaining traction as viable alternatives to fossil fuels. However, challenges such as energy storage and infrastructure development remain significant.",
+          "question": "What challenge related to renewable energy is mentioned in the passage?",
+          "options": [
+            "Lack of political support",
+            "High costs of production",
+            "Energy storage issues",
+            "Fossil fuel scarcity",
+            "Overabundance of renewable resources"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage identifies energy storage and infrastructure development as challenges for renewable energy."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The history of art is replete with examples of how societal changes influence aesthetic trends. Artistic movements often emerge as a response to prevailing political, social, or economic conditions.",
+          "question": "What does the passage suggest about the relationship between art and society?",
+          "options": [
+            "Artistic trends are unaffected by societal changes.",
+            "Political conditions are the sole influence on art.",
+            "Economic conditions rarely affect art.",
+            "Societal changes can influence aesthetic trends.",
+            "Art has no influence on society."
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The passage notes that societal changes, including political, social, or economic conditions, influence artistic movements and trends."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the protests were initially peaceful, they quickly became _____, resulting in numerous arrests and reports of vandalism.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "violent",
+            "harmonious",
+            "jubilant",
+            "orderly",
+            "ephemeral"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The hint of 'numerous arrests and reports of vandalism' suggests the protests became 'violent'."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Given his penchant for _____, it was not surprising that Jared embellished even the most mundane anecdotes.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "brevity",
+            "exaggeration",
+            "clarity",
+            "precision",
+            "understatement"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'embellished' suggests exaggeration, making 'exaggeration' the correct choice."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The author's most recent book is a masterpiece of _____, seamlessly blending skepticism with humor.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "pedantry",
+            "satire",
+            "mystery",
+            "nostalgia",
+            "biology"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context 'blending skepticism with humor' suggests that 'satire' is the right fit."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "His _____ nature often led him to question conventional wisdom, much to the dismay of his more traditional colleagues.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "inquisitive",
+            "apathetic",
+            "conventional",
+            "indifferent",
+            "cynical"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'inquisitive' aligns with questioning conventional wisdom, fitting the context provided."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Her approach to the problem was notably _____, relying more on intuition than on empirical data or logical deduction.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "systematic",
+            "intuitive",
+            "complex",
+            "empirical",
+            "logical"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The part mentioning 'relying more on intuition' indicates that 'intuitive' is the appropriate choice."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The novelist's early works were praised not only for their _____ prose but also for their thought-provoking themes.",
+          "question": "Select the two words that best complete the sentence so that they provide a similar meaning.",
+          "options": [
+            "turgid",
+            "fluid",
+            "verbose",
+            "eloquent",
+            "unintelligible"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'fluid' and 'eloquent' suggest stylistic qualities of prose that are elegant and refined, matching the context of praise."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientific community was _____ by the groundbreaking discovery, which provided new insights into the origins of the universe.",
+          "question": "Select the two words that best complete the sentence so that they provide a similar meaning.",
+          "options": [
+            "baffled",
+            "nonplussed",
+            "thrilled",
+            "horrified",
+            "exhilarated"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'thrilled' and 'exhilarated' convey strong positive excitement consistent with a groundbreaking discovery."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite her public _____, she was privately tormented by the possibility of failure.",
+          "question": "Select the two words that best complete the sentence so that they provide a similar meaning.",
+          "options": [
+            "anxiety",
+            "panic",
+            "confidence",
+            "humility",
+            "bravado"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Confidence' and 'bravado' both imply an outward display of assurance contrasting with internal turmoil."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Due to the leader's _____ stance on environmental issues, his policies were both ambitious and highly controversial.",
+          "question": "Select the two words that best complete the sentence so that they provide a similar meaning.",
+          "options": [
+            "equivocal",
+            "indifferent",
+            "passionate",
+            "apolitical",
+            "fervent"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Passionate' and 'fervent' indicate strong conviction, suitable for ambitious and controversial policies."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The report was intended to be _____, providing solid evidence and thorough analysis.",
+          "question": "Select the two words that best complete the sentence so that they provide a similar meaning.",
+          "options": [
+            "unsubstantiated",
+            "compelling",
+            "superficial",
+            "convincing",
+            "verbose"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Compelling' and 'convincing' both imply the report is well-supported and persuasive, fitting the context of solid evidence and thorough analysis."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If 3x + 5 = 2x - 7, what is the value of x?",
+          "question": "Solve for x.",
+          "options": [
+            "-12",
+            "-11",
+            "-2",
+            "12",
+            "7"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Subtract 2x from both sides to get x + 5 = -7. Subtract 5 from both sides to solve for x: x = -12."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 8 and a width of 3. If its dimensions are doubled, what is the area of the new rectangle?",
+          "question": "Find the area.",
+          "options": [
+            "24",
+            "48",
+            "96",
+            "144",
+            "192"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Doubling the dimensions gives length = 16, width = 6. Area = 16 × 6 = 96."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The sum of the interior angles of a polygon is 1440 degrees. How many sides does the polygon have?",
+          "question": "Determine the number of sides.",
+          "options": [
+            "8",
+            "9",
+            "10",
+            "12",
+            "14"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Using the interior-angle sum formula 180(n−2) = 1440: 180n − 360 = 1440 → 180n = 1800 → n = 10."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A car travels 150 miles using 5 gallons of gasoline. How many miles can the car travel using 8 gallons of gasoline?",
+          "question": "Determine the distance the car can travel.",
+          "options": [
+            "220",
+            "240",
+            "250",
+            "260",
+            "300"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Rate = 150/5 = 30 miles per gallon. With 8 gallons: 30 × 8 = 240 miles."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The product of two numbers is 48, and one of the numbers is 8. What is the other number?",
+          "question": "Find the other number.",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "9"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "If one number is 8 and the product is 48, then the other number is 48 ÷ 8 = 6."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the set of integers from 1 to 20 inclusive. Which of the following are prime numbers?",
+          "question": "Select all that apply.",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "9"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Primes are numbers greater than 1 with no positive divisors other than 1 and itself. Here, 2, 3, and 5 fit this definition."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Which of the following fractions result in a terminating decimal?",
+          "question": "Select all that apply.",
+          "options": [
+            "1/2",
+            "1/3",
+            "1/4",
+            "1/5",
+            "1/6"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "A fraction terminates if its denominator (in simplest form) has only prime factors 2 and/or 5. That holds for 1/2, 1/4, and 1/5."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "In a standard deck of cards, which of the following suits are black?",
+          "question": "Select all that apply.",
+          "options": [
+            "Hearts",
+            "Diamonds",
+            "Clubs",
+            "Spades",
+            "Jokers"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "In a standard deck, Clubs and Spades are black; Hearts and Diamonds are red."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "A box contains red, blue, and green marbles. If the probabilities of drawing a red marble or a green marble are 1/4 and 1/5 respectively, what are possible probabilities of drawing a blue marble?",
+          "question": "Select all that apply.",
+          "options": [
+            "7/20",
+            "1/2",
+            "17/20",
+            "11/20",
+            "3/10"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "P(blue) = 1 − (1/4 + 1/5) = 1 − 9/20 = 11/20."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Which of the following equations are linear equations?",
+          "question": "Select all that apply.",
+          "options": [
+            "y = 3x + 5",
+            "x^2 + y^2 = 16",
+            "2x − 7 = 0",
+            "y = x^2 − 5x + 6",
+            "3y + 2 = 8"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Linear equations are of the form ax + by = c. A, C, and E fit; B and D contain quadratic terms."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 4^5 \nQuantity B: 2^8",
+          "question": "Compare the two quantities.",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "4^5 = (2^2)^5 = 2^10, which is greater than 2^8."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The perimeter of a square with side length 6 \nQuantity B: The circumference of a circle with radius 3",
+          "question": "Compare the two quantities.",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Quantity A = 4 × 6 = 24; Quantity B = 2π × 3 = 6π ≈ 18.85; thus Quantity A is greater."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "n is a positive integer. \nQuantity A: n^2 \nQuantity B: n + 4",
+          "question": "Compare the two quantities.",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "For n = 1, A = 1 and B = 5 (B greater). For n = 5, A = 25 and B = 9 (A greater). Relationship depends on n."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "x and y are integers where x > y. \nQuantity A: x^2 − y^2 \nQuantity B: 0",
+          "question": "Compare the two quantities.",
+          "options": [
+            "Quantity A is greater",
+            "Quantity B is greater",
+            "The two quantities are equal",
+            "The relationship cannot be determined from the information given"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "x^2 − y^2 = (x − y)(x + y) with (x − y) > 0, but (x + y) may be negative, zero, or positive; sign is indeterminate."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A tank contains 500 liters of water. Water is being added to the tank at a rate of 20 liters per minute. How many liters of water will the tank contain after 7 minutes?",
+          "question": "Calculate the total liters of water.",
+          "options": null,
+          "correct": 640,
+          "difficulty": "easy",
+          "explanation": "In 7 minutes, 20 × 7 = 140 liters are added. Total = 500 + 140 = 640 liters."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should provide incentives for businesses to pursue sustainable practices. Write a response in which you discuss the extent to which you agree or disagree with the statement and explain your reasoning. Support your position with relevant examples and evidence."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the president of a manufacturing company: 'Our data indicates that the demand for small cars will increase significantly over the next few years. To maximize profits, we should increase production of small cars immediately.' Discuss how well reasoned you find this argument. Consider possible counterarguments and evidence that might be needed to strengthen the recommendation."
+        }
+      ]
+    }
+  }
+}

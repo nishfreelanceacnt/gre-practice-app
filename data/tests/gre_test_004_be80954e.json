@@ -1,0 +1,539 @@
+{
+  "exam": "GRE",
+  "version_id": "95cabe1c-3ed8-4eff-9f1e-b14dd919d8b0",
+  "meta": {
+    "topic_mix": [
+      "reading",
+      "text completion",
+      "sentence equivalence",
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 10,
+      "medium": 16,
+      "hard": 4
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The rapid industrialization of the 19th century led to significant social and economic changes. Factories began to dominate landscapes, drawing labor from rural areas to new urban centers. This shift caused a dramatic transformation in labor practices and catalyzed the growth of trade unions who advocated for better working conditions, better wages, and shorter hours.",
+          "question": "What was one major consequence of rapid industrialization mentioned in the passage?",
+          "options": [
+            "A) The decline of rural areas",
+            "B) The improvement of agricultural techniques",
+            "C) The increase in global trade",
+            "D) The establishment of new monarchies",
+            "E) The growth of cottage industries"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Industrialization drew labor from rural areas to urban centers, implying a decline in rural areas."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Ecologists have long studied the impact of invasive species on native ecosystems. Some introductions of non-native species disrupt local food chains, lead to a loss of biodiversity, and even cause extinctions. While some invasives were introduced deliberately, often they arrive by accident through increased global trade and travel.",
+          "question": "According to the passage, how do most invasive species become established?",
+          "options": [
+            "A) They are deliberately introduced",
+            "B) They evolve from native species",
+            "C) They arrive through global trade and travel",
+            "D) They are the result of genetic engineering",
+            "E) They are part of conservation efforts"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "They often arrive accidentally via global trade and travel."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Throughout history, artists have often challenged conventional norms to forward social and cultural change. By provoking the status quo, artists can inspire new ways of thinking and exemplify the transformative power of creativity. However, artistic movements that subvert expectations are sometimes met with hostility before they are later celebrated.",
+          "question": "What is the main point of the passage?",
+          "options": [
+            "A) Artistic movements are seldom accepted initially.",
+            "B) Artists rely on conventional norms for success.",
+            "C) Art has the power to bring about cultural change.",
+            "D) Societal acceptance is critical for art movements.",
+            "E) Artists should always adhere to expectations."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "It emphasizes creativity’s ability to drive social and cultural change."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "In recent decades, urban planners have increasingly turned to 'green infrastructure' to manage stormwater, reduce urban heat, and improve public spaces. By incorporating elements like rain gardens and green roofs, cities aim to create a more sustainable, livable environment.",
+          "question": "The term 'green infrastructure' in the passage most likely refers to:",
+          "options": [
+            "A) Urban redevelopment projects",
+            "B) Parks and recreational areas",
+            "C) Sustainable environmental practices",
+            "D) Industrial facilities designed for efficiency",
+            "E) Traditional urban infrastructure like roads"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "It denotes sustainable design practices that manage stormwater and improve urban livability."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The concept of 'the internet of things' (IoT) involves connecting everyday objects to the internet, enabling them to send and receive data. This interconnectedness has broad implications for efficiency and automation in industries and households alike.",
+          "question": "What does the passage suggest about the 'internet of things'?",
+          "options": [
+            "A) It primarily benefits the tech industry.",
+            "B) It complicates everyday tasks.",
+            "C) It connects everyday objects to the internet.",
+            "D) It is limited to industrial applications.",
+            "E) It diminishes the importance of data security."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "IoT connects everyday objects to the internet for data exchange."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "His reputation as a mathematician was _____ because few could understand his complex theories.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) impeccable",
+            "B) inscrutable",
+            "C) candid",
+            "D) intrepid",
+            "E) pragmatic"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Inscrutable’ fits the idea of being difficult to understand."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite the professor's tendency to _____, her lectures were among the most well-attended on campus.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) recapitulate",
+            "B) elucidate",
+            "C) vacillate",
+            "D) pontificate",
+            "E) invigorate"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Pontificate’ (speak pompously) contrasts with the lectures’ popularity."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The committee's report was criticized for being overly _____ and lacking any substantial recommendations.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) verbose",
+            "B) trenchant",
+            "C) laconic",
+            "D) succinct",
+            "E) prescient"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "‘Verbose’ = excessively wordy without substance."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The scientist was _____ in acknowledging the limitations of her study, openly discussing potential improvements.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) reticent",
+            "B) forthcoming",
+            "C) dismissive",
+            "D) ambiguous",
+            "E) innovative"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Forthcoming’ means open and candid."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "While the initial reviews were _____, the book slowly gained popularity and eventually became a bestseller.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) laudatory",
+            "B) tepid",
+            "C) effusive",
+            "D) decisive",
+            "E) glowing"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Tepid’ = lukewarm/lacking enthusiasm."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The new CEO's policies were initially seen as _____, disconcerting those accustomed to the company's traditional strategies.",
+          "question": "Select the two choices that together give the sentence a similar meaning.",
+          "options": [
+            "A) innovative",
+            "B) unconventional",
+            "C) predictable",
+            "D) unprecedented",
+            "E) conservative"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both imply not following established norms."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the artist's early work was widely appreciated, his later pieces were considered _____ and marked by a lack of creativity.",
+          "question": "Select the two choices that together give the sentence a similar meaning.",
+          "options": [
+            "A) derivative",
+            "B) uninspired",
+            "C) innovative",
+            "D) groundbreaking",
+            "E) original"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both signal a lack of originality."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Her approach to management was _____; she preferred transparency and open communication to traditional hierarchical methods.",
+          "question": "Select the two choices that together give the sentence a similar meaning.",
+          "options": [
+            "A) revolutionary",
+            "B) enigmatic",
+            "C) innovatory",
+            "D) cryptic",
+            "E) avant-garde"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "‘Revolutionary’ and ‘innovatory’ both contrast with ‘traditional.’"
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The _____ nature of the professor's lectures made them difficult for students to follow, resulting in a decline in attendance.",
+          "question": "Select the two choices that together give the sentence a similar meaning.",
+          "options": [
+            "A) opaque",
+            "B) transparent",
+            "C) obscure",
+            "D) lucid",
+            "E) enlightening"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Opaque’ and ‘obscure’ both mean unclear."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The charity event was _____ successful, drawing larger crowds than anticipated and raising substantial funds for its cause.",
+          "question": "Select the two choices that together give the sentence a similar meaning.",
+          "options": [
+            "A) unexpectedly",
+            "B) predictably",
+            "C) remarkably",
+            "D) unsurprisingly",
+            "E) extraordinarily"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both indicate an exceptionally high degree of success."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If a number is divisible by both 6 and 15, it is also divisible by which of the following?",
+          "question": "Choose the number that the given number is guaranteed to be divisible by.",
+          "options": [
+            "A) 8",
+            "B) 10",
+            "C) 18",
+            "D) 30",
+            "E) 45"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "LCM(6,15) = 30."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 and a width that is 4 less than its length.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "A) 48",
+            "B) 60",
+            "C) 72",
+            "D) 84",
+            "E) 96"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Width = 6; area = 10 × 6 = 60."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "A set contains the numbers 6, 12, 15, 18, and 24.",
+          "question": "Select all numbers in the set that are factors of 36.",
+          "options": [
+            "A) 6",
+            "B) 12",
+            "C) 15",
+            "D) 18",
+            "E) 24"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "36 ÷ 6 = 6, ÷12 = 3, ÷18 = 2; 15 and 24 are not factors."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "The graph of a function is a line that passes through the origin and the point (3,6).",
+          "question": "Which of the following points also lie on the line?",
+          "options": [
+            "A) (1,2)",
+            "B) (4,8)",
+            "C) (5,10)",
+            "D) (6,12)",
+            "E) (2,5)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Slope = 2 (line y = 2x). Points with y = 2x lie on it."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "Two angles are supplementary. If the first angle is twice the size of the second angle, what is the measure of the second angle?",
+          "question": "What is the measure of the second angle?",
+          "options": [
+            "A) 30",
+            "B) 45",
+            "C) 60",
+            "D) 90",
+            "E) 120"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "x + 2x = 180 ⇒ x = 60."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the set S = {5, 10, 15, 20, 25, 30}.",
+          "question": "Select all numbers in S that are multiples of 5 and also multiples of 3.",
+          "options": [
+            "A) 5",
+            "B) 10",
+            "C) 15",
+            "D) 20",
+            "E) 30"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Multiples of both 5 and 3 are multiples of 15: 15 and 30."
+        },
+        {
+          "id": "q7",
+          "type": "quant_compare",
+          "stimulus": "x is a positive integer.",
+          "question": "Compare Quantity A and Quantity B.\nQuantity A: 2x\nQuantity B: x^2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "x=1 ⇒ A>B; x=2 ⇒ A=B; x≥3 ⇒ B>A. Relationship varies."
+        },
+        {
+          "id": "q8",
+          "type": "numeric",
+          "stimulus": "If y is a constant such that 3y + 4 = 7, calculate the value of y.",
+          "question": "What is the value of y?",
+          "correct": 1,
+          "difficulty": "easy",
+          "explanation": "3y = 3 ⇒ y = 1."
+        },
+        {
+          "id": "q9",
+          "type": "single",
+          "stimulus": "If the first term of an arithmetic sequence is 4 and the common difference is 3, what is the 10th term?",
+          "question": "What is the 10th term of the arithmetic sequence?",
+          "options": [
+            "A) 30",
+            "B) 31",
+            "C) 32",
+            "D) 34",
+            "E) 35"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "a₁ + 9d = 4 + 27 = 31."
+        },
+        {
+          "id": "q10",
+          "type": "quant_compare",
+          "stimulus": "p is an odd integer.",
+          "question": "Compare Quantity A and Quantity B.\nQuantity A: p^2 - 1\nQuantity B: (p - 1)(p + 1)",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "(p−1)(p+1) = p^2 − 1 ⇒ equal."
+        },
+        {
+          "id": "q11",
+          "type": "numeric",
+          "stimulus": "A room has the dimensions of 12 feet by 15 feet. If the carpeting costs $2.50 per square foot, what is the total cost to carpet the room?",
+          "question": "What is the total cost?",
+          "correct": 450,
+          "difficulty": "medium",
+          "explanation": "Area 12×15 = 180; 180×2.50 = 450."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Let 0 < x < 1.",
+          "question": "Compare Quantity A and Quantity B.\nQuantity A: x\nQuantity B: x^2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Squaring a number in (0,1) makes it smaller: x > x^2."
+        },
+        {
+          "id": "q13",
+          "type": "multi",
+          "stimulus": "In a certain school, 80% of the students take English, and 60% take Math. If every student takes at least one of these subjects, what percentage of students take both?",
+          "question": "Select all possible percentages of students taking both subjects.",
+          "options": [
+            "A) 30%",
+            "B) 40%",
+            "C) 50%",
+            "D) 60%",
+            "E) 70%"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "By inclusion–exclusion: 80 + 60 − both = 100 ⇒ both = 40%."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A car travels 120 miles in 3 hours, then an additional 80 miles in 2 hours.",
+          "question": "What is the average speed of the car for the entire trip in miles per hour?",
+          "correct": 40,
+          "difficulty": "medium",
+          "explanation": "Total distance 200; total time 5 h ⇒ 200/5 = 40 mph."
+        },
+        {
+          "id": "q15",
+          "type": "single",
+          "stimulus": "A cube has a volume of 64 cubic units.",
+          "question": "What is the length of one side of the cube?",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 6"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Side³ = 64 ⇒ side = 4."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Discuss the extent to which you agree or disagree with the following statement: The best way to preserve the natural environment is to impose stricter regulations on industries responsible for pollution."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a community newspaper: 'In the town of Annville, the daily newspaper readership has decreased by over 20% over the past year, coinciding with the introduction of a new digital news service. To reverse this trend, the owner of the Annville Daily should consider using the traditional newsletter format to appeal to older residents, who still prefer printed news.' Discuss how well-reasoned you find this argument. In your discussion, consider stated and unstated assumptions."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "exam": "GRE",
+  "version_id": "a5a075de-2498-44f0-b392-3629bfdd7571",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In ancient Roman society, individuals known as 'patrons' held power and influence by providing legal and financial help to 'clients'. Clients were usually of lower social standing and, in return, offered their loyalty and services. This system helped maintain social order and ensured mutual obligations.",
+          "question": "What role did patrons play in ancient Roman society?",
+          "options": [
+            "They were military leaders.",
+            "They provided services to clients.",
+            "They offered legal and financial assistance to clients.",
+            "They were clients seeking protection."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly states that patrons provided legal and financial help to clients. Thus, option C is the correct answer."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Researchers studying cognitive development have noted that a child’s ability to understand complex concepts is often enhanced when learning occurs in a social context. When children engage in dialogue with peers, they are more likely to internalize new ideas effectively.",
+          "question": "According to the passage, what influences the effectiveness of learning complex concepts in children?",
+          "options": [
+            "Individual study",
+            "Parental guidance",
+            "Social interaction",
+            "Visual aids"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage mentions that learning is enhanced in a social context, indicating that social interaction influences effective learning of complex concepts."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The economic model of supply and demand hinges on the idea that prices are determined by the intersection of market supply and market demand. When demand for a product exceeds supply, prices tend to rise, and when supply exceeds demand, prices usually fall.",
+          "question": "What happens to prices when demand exceeds supply?",
+          "options": [
+            "Prices fall",
+            "Prices stay the same",
+            "Prices rise",
+            "Demand decreases"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "As stated in the passage, when demand exceeds supply, prices tend to rise."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Although often criticized for their rigid adherence to ancient doctrines, the Stoics provided a framework within which individuals could find personal tranquility. By focusing on things within their control and accepting those outside it, adherents developed a sense of inner peace.",
+          "question": "What is a benefit of Stoic philosophy according to the passage?",
+          "options": [
+            "Gaining external power",
+            "Finding personal tranquility",
+            "Rebelling against ancient doctrines",
+            "Achieving financial success"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage mentions that the Stoic philosophy allowed individuals to find personal tranquility, making option B correct."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The novel’s protagonist, despite her flaws, remained a captivating character. Her persistence in the face of adversity and her disregard for societal norms resonated with readers who saw in her qualities they admired in themselves.",
+          "question": "Why might readers find the protagonist captivating?",
+          "options": [
+            "Her financial success",
+            "Her perseverance and nonconformity",
+            "Her adherence to societal norms",
+            "Her flaws"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage notes that readers admired her persistence and disregard for societal norms, making her captivating."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The scientist was _______ in her research, meticulously noting each observation and ensuring every calculation was precise.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "lax",
+            "meticulous",
+            "haphazard",
+            "negligent",
+            "carefree"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context of 'meticulously noting each observation' implies that the scientist was 'meticulous', making option B the suitable choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite his growing reputation as a _______ of culture, Kyle had never actually visited the art museums that were the pride of his city.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "detractor",
+            "scholar",
+            "dabbler",
+            "champion",
+            "critic"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The phrase 'growing reputation' and 'never actually visited' suggest Kyle is seen as a supporter or 'champion' of culture, despite limited personal engagement."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "While the manager’s strategies seemed _______ at first, they ultimately led to improved efficiency throughout the entire department.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "futile",
+            "reckless",
+            "cumbersome",
+            "innovative",
+            "unconventional"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Although initially seeming one way, they led to a positive outcome, suggesting they were 'unconventional' but effective."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Jason’s decision to invest in a stock market that was characterized by _______ trends turned out to be _______; he lost a significant portion of his savings within a few weeks.",
+          "question": "Select the pair of words that best completes the sentence.",
+          "options": [
+            "steady...wise",
+            "erratic...unfortunate",
+            "predictable...profitable",
+            "volatile...foolish",
+            "unpredictable...astute"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "First blank should be 'volatile' (D); second should be 'foolish' (D)."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Unlike his predecessor, who was often _______, the new director was known for his _______ approach to decision-making, ensuring that every action was carefully considered.",
+          "question": "Select the pair of words that best completes the sentence.",
+          "options": [
+            "cautious...rash",
+            "impulsive...prudent",
+            "thoughtful...careless",
+            "conservative...radical",
+            "decisive...hesitant"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "Two blanks; the pair 'impulsive...prudent' from option B fills both blanks."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The committee found it difficult to reconcile the two candidates' positions, as many of their views were _______.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "contradictory",
+            "identical",
+            "compatible",
+            "irreconcilable",
+            "consistent",
+            "divergent"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence implies a difficulty in reconciliation, indicating 'contradictory' and 'irreconcilable' are fitting."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Her lecture was not only informative but also _______ in helping students understand complex theories.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "instrumental",
+            "ineffective",
+            "pivotal",
+            "trivial",
+            "peripheral",
+            "crucial"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'instrumental' and 'pivotal' indicate a major and beneficial impact on understanding, aligning with 'informative'."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite initial skepticism, the new policy was _______ in reducing energy consumption across the city.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "ineffectual",
+            "successful",
+            "effective",
+            "redundant",
+            "useless",
+            "efficacious"
+          ],
+          "correct": [
+            "B",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests a positive outcome, so 'successful' and 'efficacious' are appropriate as both mean effective."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The hikers were _______ by the steep incline, which challenged even the most experienced among them.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "daunted",
+            "encouraged",
+            "motivated",
+            "intimidated",
+            "supported",
+            "emboldened"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "The steep incline posed a challenge, suggesting 'daunted' and 'intimidated' capture a challenging experience."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Though her performance was _______, the audience gave her a standing ovation for her effort and determination.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "mediocre",
+            "remarkable",
+            "lackluster",
+            "exceptional",
+            "superb",
+            "indifferent"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Mediocre' and 'lackluster' indicate an unremarkable performance that nonetheless received applause for effort."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 4 units.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "14",
+            "20",
+            "40",
+            "80",
+            "100"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The area of a rectangle is calculated as length × width. Thus, the area is 10 × 4 = 40."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "If a train travels 60 miles in 1.5 hours, what is its speed in miles per hour?",
+          "question": "Calculate the speed of the train.",
+          "options": [
+            "30",
+            "40",
+            "45",
+            "50",
+            "60"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Speed is calculated as distance ÷ time. Here, speed = 60 miles ÷ 1.5 hours = 40 miles per hour."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The sum of five consecutive integers is 85.",
+          "question": "What is the smallest of these integers?",
+          "options": [
+            "15",
+            "16",
+            "17",
+            "18",
+            "19"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Let the smallest integer be x. Then the integers are x, x+1, x+2, x+3, x+4. Their sum is 5x + 10 = 85; thus, 5x = 75, so x = 15."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "Select all the equations that have x = 3 as a solution.",
+          "question": "Which equations have x = 3 as a solution?",
+          "options": [
+            "2x - 6 = 0",
+            "x^2 = 9",
+            "x + 5 = 8",
+            "3x - 9 = 0",
+            "x - 3 = 0"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Each equation is true when x = 3: A 2(3)-6=0; B 3^2=9; C 3+5=8; D 3(3)-9=0; E 3-3=0."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "In how many ways can you arrange the letters in the word 'REACT'?",
+          "question": "Select all true statements.",
+          "options": [
+            "There are 5 different letters.",
+            "The number of arrangements is 120.",
+            "The factorial of 5 is used.",
+            "There are at least 150 arrangements.",
+            "All letters are vowels."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'REACT' has 5 unique letters; permutations of 5 letters is 5! = 120. Statement D is false; statement E is false."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider a cube where each edge has a length of 2 units.",
+          "question": "Identify the properties that are true for this cube.",
+          "options": [
+            "Volume is 8 cubic units.",
+            "Surface area is 24 square units.",
+            "It has 12 edges.",
+            "There are 6 faces.",
+            "There are 8 vertices."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Volume = 2^3 = 8; Surface area = 6 × (2^2) = 24; a cube indeed has 12 edges, 6 faces, and 8 vertices."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Select the primes from the set {18, 19, 20, 21, 23}.",
+          "question": "Which numbers in the set are prime?",
+          "options": [
+            "18",
+            "19",
+            "20",
+            "21",
+            "23"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "A prime number has no divisors other than 1 and itself. Only 19 and 23 meet these criteria in the set provided."
+        },
+        {
+          "id": "q8",
+          "type": "single",
+          "stimulus": "If f(x) = 3x + 2, find f(4).",
+          "question": "Calculate the value of f(4).",
+          "options": [
+            "8",
+            "10",
+            "12",
+            "14",
+            "15"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Substitute 4 into the function: f(4) = 3(4) + 2 = 12 + 2 = 14."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "Given: x + y = 10 and x - y = 2",
+          "question": "Quantity A: x\nQuantity B: 6",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Solving the system gives x = 6 and y = 4; thus, Quantity A = 6, which equals Quantity B; hence C is correct."
+        },
+        {
+          "id": "q10",
+          "type": "quant_compare",
+          "stimulus": "Let z be a positive integer such that z < 4.",
+          "question": "Quantity A: 2z\nQuantity B: 7",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "Possible values for z are 1, 2, or 3. Thus, 2z could be 2, 4, or 6, all less than 7, so Quantity B is greater."
+        },
+        {
+          "id": "q11",
+          "type": "numeric",
+          "stimulus": "The average (arithmetic mean) of x, x+2, and x+4 is 10.",
+          "question": "What is the value of x?",
+          "correct": 8,
+          "difficulty": "medium",
+          "explanation": "Average = (x + x+2 + x+4) / 3 = 10, so (3x + 6) / 3 = 10 which simplifies to x = 8."
+        },
+        {
+          "id": "q12",
+          "type": "numeric",
+          "stimulus": "A circle has a circumference of 12π units.",
+          "question": "What is the radius of the circle?",
+          "correct": 6,
+          "difficulty": "medium",
+          "explanation": "Circumference of a circle is 2πr = 12π, so r = 6."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Consider the equation y = 3x + 7.",
+          "question": "Quantity A: The slope of the line\nQuantity B: 3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The slope of y = 3x + 7 is 3, which equals Quantity B, so C is correct."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Consider two numbers such that their product is 64.",
+          "question": "Quantity A: The sum of the numbers\nQuantity B: 16",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Without specific values for the two numbers, we cannot determine their sum relative to 16."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Solve for n in the equation 3n - 5 = 19.",
+          "question": "What is the value of n?",
+          "correct": 8,
+          "difficulty": "easy",
+          "explanation": "Adding 5 to both sides gives 3n = 24; thus, n = 24/3 = 8."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should offer free college education to any student who has been admitted to a university but cannot afford the tuition. Write an essay in which you discuss the extent to which you agree or disagree with this statement. Support your position with reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following memorandum is from the owner of Smith's Grocers, a local grocery store. 'After observing a decline in our store’s sales over the past year amid increasing competition from a new supermarket just blocks away, I propose that we initiate a promotional campaign to reclaim our customer base. By offering a 10% discount storewide and emphasizing personalized customer service, we can attract more buyers and boost our sales back to previous levels.' Write a response in which you discuss what specific evidence is needed to evaluate the argument and explain how the evidence would weaken or strengthen the argument."
+        }
+      ]
+    }
+  }
+}

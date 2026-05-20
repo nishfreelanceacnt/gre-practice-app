@@ -1,0 +1,531 @@
+{
+  "exam": "GRE",
+  "version_id": "37379bde-9098-4de2-8b6a-f7d8dd1c6a45",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "text completion",
+      "sentence equivalence",
+      "logic",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 10,
+      "medium": 16,
+      "hard": 4
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, the debate surrounding climate change has intensified, with a significant focus on the role of human activity. While some scientists argue that human activity is the primary driver of climate shifts, others point to natural cycles as a substantial contributing factor. Meanwhile, policymakers are grappling with how to address the issue effectively...",
+          "question": "What is the main purpose of the passage?",
+          "options": [
+            "A) To argue against human involvement in climate change",
+            "B) To discuss the different viewpoints on climate change",
+            "C) To introduce new research about climate cycles",
+            "D) To propose solutions to combat climate change"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage outlines various perspectives on the causes of climate change but does not argue against human involvement or propose solutions, making option B correct."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Emperor penguins have gained much attention due to their unique breeding behaviors and ability to thrive on the harsh Antarctic ice. These birds face extreme conditions and undertake long migrations to reach their nesting sites. Researchers have observed...",
+          "question": "What is implied about emperor penguins in the passage?",
+          "options": [
+            "A) Their population is increasing.",
+            "B) They depend on sea ice for survival.",
+            "C) Their breeding sites are decreasing.",
+            "D) They prefer warmer climates."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage emphasizes the emperor penguins' relationship with the Antarctic ice, suggesting their dependency on this environment, although it doesn't explicitly discuss population trends or preference for climate."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The phenomenon of liquid water flowing on Mars has sparked a renewed interest in the possibility of life on the planet. Scientists are analyzing data to understand the implications of these findings, pondering whether microbial life could exist in such conditions or if these are remnants of a more hospitable past...",
+          "question": "What can we infer about the scientific interest in Martian water?",
+          "options": [
+            "A) It confirms the presence of life.",
+            "B) It suggests potential for discovering life.",
+            "C) It has disproven earlier theories.",
+            "D) It indicates a need for better technology for exploration."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that the discovery of water increases the potential for finding life on Mars without confirming its existence, making B the correct inference."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "In her surrealist paintings, the artist blended everyday objects with fantastical elements. Critics have often debated whether her work was intended to challenge societal norms or simply to explore dreamlike landscapes. Regardless, her vibrant use of color and unconventional techniques have left a lasting impact on the art world...",
+          "question": "According to the passage, what is a central feature of the artist's paintings?",
+          "options": [
+            "A) Realistic depictions of nature",
+            "B) A challenge to traditional norms",
+            "C) Integration of the fantastical and the ordinary",
+            "D) A focus on historical events"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly mentions the artist's blend of 'everyday objects with fantastical elements,' highlighting the integration of the fantastical and ordinary, thus making C correct."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The recent surge in technological innovations has led to both an increase in productivity and a debate over job displacement. While some industries have benefited from the efficiencies brought by technology, others fear the loss of traditional roles might lead to long-term unemployment. Economists suggest...",
+          "question": "The passage primarily focuses on:",
+          "options": [
+            "A) The benefits of technological innovations.",
+            "B) The potential negative impacts of technology on employment.",
+            "C) How technology is transforming productivity.",
+            "D) The role of economists in tech debates."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage discusses both the increase in productivity and concerns about job displacement, focusing particularly on the negative potential impacts on employment, making B the correct choice."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the scientist's new theory was not immediately accepted by her peers, it was later _____ by further experimental data.",
+          "question": "",
+          "options": [
+            "A) rejected",
+            "B) bolstered",
+            "C) overlooked",
+            "D) trivialized",
+            "E) mocked"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The blank requires a word meaning 'supported' because the theory was initially not accepted but later confirmed by new data. 'Bolstered' fits this context."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The once _____ streets of the city are now bustling with life, a testament to its revitalization efforts.",
+          "question": "",
+          "options": [
+            "A) neglected",
+            "B) vibrant",
+            "C) chaotic",
+            "D) dangerous",
+            "E) prosperous"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The city’s streets are now lively, indicating they were previously inactive or neglected, making 'neglected' the appropriate choice."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The proposal seemed _____ at first, but upon further inspection, it became clear that it was not feasible.",
+          "question": "",
+          "options": [
+            "A) convoluted",
+            "B) promising",
+            "C) unconvincing",
+            "D) thorough",
+            "E) shaky"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Initially appearing feasible ('promising'), the proposal ultimately proved unworkable, hence 'promising' is correct as it fits the contrast setup."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "As a _____ devotee of ancient philosophies, she often drew parallels between current ethical issues and those from past civilizations.",
+          "question": "",
+          "options": [
+            "A) casual",
+            "B) trepid",
+            "C) steadfast",
+            "D) skeptical",
+            "E) dilettante"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Someone who consistently refers to old philosophies likely holds a strong, unwavering interest, thus 'steadfast' is apt."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Despite its energetic rhythms, the music remained _____, never becoming annoying even after repeated plays.",
+          "question": "",
+          "options": [
+            "A) grating",
+            "B) harmonious",
+            "C) monotonous",
+            "D) abrasive",
+            "E) pleasant"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Music that is repeatedly playable without becoming annoying is best described as 'pleasant,' thus making 'pleasant' correct."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Her approach to the problem was so _____ that many of her colleagues found her solutions surprising and original.",
+          "question": "",
+          "options": [
+            "A) novel",
+            "B) uninspired",
+            "C) unconventional",
+            "D) straightforward",
+            "E) conventional",
+            "F) innovative"
+          ],
+          "correct": [
+            "A",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "An approach yielding surprising and original solutions suggests 'novel' or 'innovative,' which are close synonyms and keep the sentence’s meaning the same."
+        },
+        {
+          "id": "v12",
+          "type": "single",
+          "stimulus": "Amidst the chaos of the changing market, the company's strategy remained remarkably _____, allowing it to weather fluctuations.",
+          "question": "",
+          "options": [
+            "A) steady",
+            "B) conforming",
+            "C) erratic",
+            "D) unyielding",
+            "E) inconsistent",
+            "F) volatile"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Only 'steady' fits the sentence’s positive sense of consistency amid market chaos; the other options imply rigidity or instability."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The _____ views of the committee members made it difficult to reach a consensus on the proposed policy changes.",
+          "question": "",
+          "options": [
+            "A) disparate",
+            "B) homogeneous",
+            "C) diverse",
+            "D) unanimous",
+            "E) unified",
+            "F) varied"
+          ],
+          "correct": [
+            "A",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "For difficulty in reaching a consensus, views must be varied or disparate, indicating different opinions."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The lecture was so _____ that students found it hard to pay attention and several even fell asleep.",
+          "question": "",
+          "options": [
+            "A) mesmerizing",
+            "B) tedious",
+            "C) engaging",
+            "D) monotonous",
+            "E) fascinating",
+            "F) dull"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "A lecture that causes students to lose interest or fall asleep is likely tedious or monotonous, leading to the choices B and D."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Contrary to popular belief, the study found that the most successful people are often _____, driven not just by ability but by resilience.",
+          "question": "",
+          "options": [
+            "A) talented",
+            "B) fortunate",
+            "C) tenacious",
+            "D) persevering",
+            "E) lucky",
+            "F) unyielding"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Success driven by resilience relates to being tenacious or persevering, making these the correct terms."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangular garden is 10 feet longer than it is wide. If the width of the garden is 6 feet, what is the perimeter of the garden?",
+          "question": "",
+          "options": [
+            "A) 32 feet",
+            "B) 36 feet",
+            "C) 44 feet",
+            "D) 26 feet",
+            "E) 52 feet"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The garden's length is 10 ft + 6 ft = 16 ft. Perimeter is 2(width + length) = 2(6 + 16) = 44 feet."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the value of x if 3x – 7 = 11?",
+          "options": [
+            "A) 2",
+            "B) 4",
+            "C) 6",
+            "D) 8",
+            "E) 3"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Add 7 to both sides: 3x = 18, then divide by 3: x = 6."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The ratio of the ages of two siblings is 4:5. If the sum of their ages is 36 years, how old is the younger sibling?",
+          "question": "",
+          "options": [
+            "A) 12 years",
+            "B) 14 years",
+            "C) 16 years",
+            "D) 18 years",
+            "E) 20 years"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let the ages be 4x and 5x. Then, 4x + 5x = 36 implies 9x = 36; x = 4. Age of younger sibling = 4x = 16 years."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following numbers are divisible by 6? Select all that apply.",
+          "options": [
+            "A) 18",
+            "B) 20",
+            "C) 36",
+            "D) 44",
+            "E) 54"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "A number is divisible by 6 if it is divisible by both 2 and 3. 18, 36, and 54 meet this criterion."
+        },
+        {
+          "id": "q5",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "A class consists of 5 boys and 7 girls. If three students are selected at random, what is the probability that all three are girls?",
+          "correct": 0.1590909091,
+          "difficulty": "hard",
+          "explanation": "Correct probability is (7C3)/(12C3) = 35/220 = 7/44 ≈ 0.1591."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "",
+          "question": "In the quadratic equation 2x^2 - 4x - 10 = 0, which of the following are the solutions for x? Select all that apply.",
+          "options": [
+            "A) 1 + √6",
+            "B) 5",
+            "C) 1 - √6",
+            "D) 0",
+            "E) 3"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Solve 2x^2 - 4x - 10 = 0 → x = [4 ± √(16 + 80)]/4 = 1 ± √6."
+        },
+        {
+          "id": "q7",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 5x + 2, Quantity B: x + 14",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Comparison depends on value of x. Solving 5x + 2 = x + 14 gives x = 3. So, if x = 3, they are equal. Otherwise, either could be larger."
+        },
+        {
+          "id": "q8",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The area of a circle with radius 3, Quantity B: 28",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Area = 9π ≈ 28.274..., which is greater than 28, so Quantity A > Quantity B."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "stimulus": "If y = 3x + 7 and y = 2x + 10, find the value of x.",
+          "question": "",
+          "correct": 3,
+          "difficulty": "easy",
+          "explanation": "Set the equations equal: 3x + 7 = 2x + 10. Solving gives x = 3."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "What is the sum of the first 10 positive integers?",
+          "correct": 55,
+          "difficulty": "easy",
+          "explanation": "Sum of first n integers formula: n(n + 1)/2. Here, 10*11/2 = 55."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 7^3, Quantity B: 350",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "7^3 = 343, which is less than 350. Hence, Quantity A < Quantity B."
+        },
+        {
+          "id": "q12",
+          "type": "multi",
+          "stimulus": "Consider the equation x^2 – 5x + 6 = 0. Identify all possible values of x.",
+          "question": "",
+          "options": [
+            "A) 1",
+            "B) 2",
+            "C) 3",
+            "D) 4",
+            "E) 5"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Factoring gives (x – 2)(x – 3) = 0, so solutions are x = 2 and x = 3."
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "stimulus": "In a right triangle, the lengths of the two smallest sides are 3 cm and 4 cm. What is the length of the hypotenuse?",
+          "question": "",
+          "options": [
+            "A) 5 cm",
+            "B) 6 cm",
+            "C) 7 cm",
+            "D) 8 cm",
+            "E) 9 cm"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "By Pythagorean theorem, hypotenuse = √(3^2 + 4^2) = √(9 + 16) = √25 = 5 cm."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Consider a cylinder with a height of 10 and a base diameter of 6. Quantity A: Volume of the cylinder, Quantity B: 280",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Volume = πr²h = π(3²)(10) = 90π ≈ 282.7. Thus, Quantity A > Quantity B."
+        },
+        {
+          "id": "q15",
+          "type": "single",
+          "stimulus": "What is the greatest common divisor of 84 and 102?",
+          "question": "",
+          "options": [
+            "A) 2",
+            "B) 4",
+            "C) 6",
+            "D) 12",
+            "E) 18"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "84 = 2² * 3 * 7, 102 = 2 * 3 * 17. Common factors: 2 and 3, GCD = 6."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions should actively encourage students to pursue fields of study that are in demand to ensure that they have successful careers. Discuss the extent to which you agree or disagree with this recommendation. Consider specific circumstances under which different principles might hold."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the owner of a chain of restaurants: 'Our town’s new tourism initiative will increase visitors to our downtown area. Consequently, our restaurant’s profit will likely increase as more tourists visit. To further capitalize, we should enhance our restaurant’s outdoor dining areas.' Write an essay in which you evaluate the argument and discuss what evidence, if any, could help strengthen or weaken the argument."
+        }
+      ]
+    }
+  }
+}

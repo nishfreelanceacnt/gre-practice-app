@@ -1,0 +1,542 @@
+{
+  "exam": "GRE",
+  "version_id": "61947ca8-8ae6-4c0c-a2a0-72086c494fb0",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "arithmetic",
+      "geometry",
+      "data interpretation",
+      "reading",
+      "vocabulary"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The art of photography is one that has evolved dramatically over the years. From the earliest days with heavy glass plates to the modern era of digital cameras and smartphones, the field has been marked by constant innovation. Many contemporary photographers argue that the widespread accessibility of high-quality photographic devices has democratized the art form, allowing more individuals to express themselves creatively.",
+          "question": "According to the passage, what is one impact of the advancement of photographic technology?",
+          "options": [
+            "A) It has made photography more challenging.",
+            "B) It has limited creative expression.",
+            "C) It has democratized photography.",
+            "D) It has led to the decline of traditional photography methods."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that technological advancements have democratized the art form, allowing wider creative expression."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, the rise of social media platforms has significantly changed the way we communicate. These platforms provide users with the ability to share experiences instantly and connect with people globally. However, they have also been criticized for contributing to decreased face-to-face interactions and increased feelings of isolation among users.",
+          "question": "What is one criticism of social media platforms mentioned in the passage?",
+          "options": [
+            "A) They reduce global connectivity.",
+            "B) They are not user-friendly.",
+            "C) They decrease face-to-face interactions.",
+            "D) They enhance feelings of community."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage acknowledges that while social media connects people globally, it is criticized for reducing in-person interactions."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Artificial intelligence (AI) is seen as a double-edged sword. While it offers significant benefits in terms of efficiency and innovation, it also raises ethical concerns. The potential for AI to replace human labor in many industries is one of the major points of contention. As technology advances, maintaining a balance between leveraging AI for progress and safeguarding jobs becomes crucial.",
+          "question": "What is a major concern regarding AI mentioned in the passage?",
+          "options": [
+            "A) AI's lack of efficiency.",
+            "B) The ethical implications of AI.",
+            "C) The high cost of implementing AI.",
+            "D) The slow pace of AI development."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage highlights the ethical concerns associated with AI, particularly its potential impact on employment."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Pollinators play a crucial role in the ecosystem by facilitating the reproduction of many plant species. Bees, butterflies, and other insects transfer pollen from one flower to another, promoting genetic diversity and plant resilience. The decline of pollinator populations due to habitat loss, pesticides, and climate change poses a significant threat to biodiversity and agricultural productivity.",
+          "question": "What is the primary role of pollinators as described in the passage?",
+          "options": [
+            "A) They provide food for animals.",
+            "B) They increase soil fertility.",
+            "C) They aid in plant reproduction.",
+            "D) They deter pests."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage describes how pollinators facilitate the reproduction of plants by transferring pollen."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Climate change has become one of the most pressing global issues. As temperatures rise, polar ice caps are melting, sea levels are rising, and extreme weather events are becoming more frequent. Addressing climate change requires international cooperation and a commitment to reducing greenhouse gas emissions. However, political and economic challenges often hinder progress, making it a complex issue to tackle.",
+          "question": "What is one challenge in addressing climate change mentioned in the passage?",
+          "options": [
+            "A) Lack of public awareness.",
+            "B) Technological limitations.",
+            "C) Political and economic challenges.",
+            "D) Inadequate scientific research."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage specifically mentions political and economic challenges as obstacles to addressing climate change effectively."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "While the professor's lectures were mostly _____, they were peppered with enough witticisms to keep her students occasionally amused.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) arduous",
+            "B) enigmatic",
+            "C) monotonous",
+            "D) extemporaneous",
+            "E) gratifying"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context suggests that the lectures were not very engaging, thus 'monotonous' fits well to imply they were boring but intermittently entertaining."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The scientist's _____ approach to research meant that her conclusions were rarely questioned, as she always ensured her methods were well-documented and her results reproducible by others.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) haphazard",
+            "B) meticulous",
+            "C) negligent",
+            "D) expedient",
+            "E) cursory"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Meticulous' indicates thoroughness and attention to detail, which aligns with the description of the scientist's approach."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Although initially considered _____, the theory was eventually accepted as it largely conformed to the empirical evidence gathered by the researchers.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) controversial",
+            "B) incontrovertible",
+            "C) intractable",
+            "D) obsolete",
+            "E) ambitious"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'controversial' implies initial disagreement or skepticism, appropriate given the theory was only accepted after empirical validation."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The artist was known for her _____ pieces, which often used contrasting colors to evoke a sense of dynamism and tension.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) tranquil",
+            "B) discordant",
+            "C) cohesive",
+            "D) static",
+            "E) mundane"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Discordant' suggests a lack of harmony, fitting the description of contrasting colors and the evoked tension."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Despite its increasing _____, the novel was not very popular when it was first published.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) inaccessibility",
+            "B) prominence",
+            "C) obscurity",
+            "D) notoriety",
+            "E) obsolescence"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The word 'prominence' signifies importance or fame, which contrasts with the lack of initial popularity."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The negotiations were _____ by mutual distrust, ultimately resulting in a breakdown in talks.",
+          "question": "Select the two choices that best complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) facilitated",
+            "B) hampered",
+            "C) expedited",
+            "D) mired",
+            "E) assuaged"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'hampered' and 'mired' suggest an obstruction, fitting the context of talks breaking down due to distrust."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's career was marked by a series of _____ discoveries that transformed her field and garnered widespread acclaim.",
+          "question": "Select the two choices that best complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) trivial",
+            "B) groundbreaking",
+            "C) inconsequential",
+            "D) seminal",
+            "E) mundane"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'groundbreaking' and 'seminal' describe significant, influential discoveries that align with the given context."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the _____ of the professor's arguments, some students remained unconvinced due to their preconceived notions.",
+          "question": "Select the two choices that best complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) simplicity",
+            "B) cogency",
+            "C) lucidity",
+            "D) opaqueness",
+            "E) ambiguity"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'cogency' and 'lucidity' suggest clarity and persuasiveness, fitting the idea that the professor's arguments were strong."
+        },
+        {
+          "id": "v14",
+          "type": "single",
+          "stimulus": "Having multiple interests, she was neither singularly focused nor _____ in her pursuits.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) distracted",
+            "B) diversified",
+            "C) scattered",
+            "D) omnipresent",
+            "E) myopic"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "With one blank, the best fit is 'scattered'—she was not narrowly focused but also not disorganized."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The judge was known for her _____ adherence to the letter of the law, often setting aside personal beliefs to prioritize legal principles.",
+          "question": "Select the two choices that best complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) partial",
+            "B) unwavering",
+            "C) haphazard",
+            "D) rigorous",
+            "E) flexible"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'unwavering' and 'rigorous' suggest strict adherence, appropriate for prioritizing legal principles over personal beliefs."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If 3x - 7 = 11, what is the value of x?",
+          "question": "What is x?",
+          "options": [
+            "A) 3",
+            "B) 6",
+            "C) 4",
+            "D) 5",
+            "E) 8"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Add 7 to both sides: 3x = 18, then divide by 3: x = 6."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "The area of a rectangle is 54 square meters and its length is 9 meters. What is the width of the rectangle?",
+          "options": [
+            "A) 5 meters",
+            "B) 6 meters",
+            "C) 7 meters",
+            "D) 4 meters",
+            "E) 8 meters"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Area = length × width; 54 = 9 × width; width = 54/9 = 6 meters."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A sequence follows a pattern where each term is twice the previous term minus one. If the first term is 3, what is the third term?",
+          "question": "What is the third term?",
+          "options": [
+            "A) 12",
+            "B) 9",
+            "C) 11",
+            "D) 5",
+            "E) 7"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "First term is 3. Second term: 2 × 3 - 1 = 5. Third term: 2 × 5 - 1 = 9."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A store is offering a 20% discount on a jacket originally priced at $120. What is the sale price of the jacket?",
+          "question": "What is the discounted price?",
+          "options": [
+            "A) $90",
+            "B) $96",
+            "C) $100",
+            "D) $102",
+            "E) $108"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "20% of $120 is $24, so the sale price is $120 - $24 = $96."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "If y = 8x + 6 and y = 10, what is the value of x?",
+          "options": [
+            "A) 0.5",
+            "B) 0",
+            "C) -0.25",
+            "D) 0.25",
+            "E) 0.05"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Substitute y = 10 into 10 = 8x + 6: 4 = 8x, so x = 0.5."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Choose all squares that are greater than 14 and less than 50.",
+          "question": "",
+          "options": [
+            "A) 9",
+            "B) 16",
+            "C) 25",
+            "D) 36",
+            "E) 49"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The squares greater than 14 and less than 50 are 16, 25, 36, and 49."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Identify the prime numbers in the following list: 31, 33, 35, 37, 39.",
+          "options": [
+            "A) 31",
+            "B) 33",
+            "C) 35",
+            "D) 37",
+            "E) 39"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "31 and 37 are prime numbers; the others are divisible by numbers other than 1 and themselves."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following numbers are divisible by both 2 and 3?",
+          "options": [
+            "A) 18",
+            "B) 24",
+            "C) 30",
+            "D) 32",
+            "E) 35"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "A number is divisible by both 2 and 3 if it is divisible by 6. 18, 24, and 30 satisfy this condition."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following expressions are equivalent to (x^2 - 9)/(x - 3)?",
+          "options": [
+            "A) x + 3",
+            "B) x - 3",
+            "C) (x + 3)(x - 3)/(x - 3)",
+            "D) x^2/(x - 3) - 9/(x - 3)",
+            "E) None of the above"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "All three expressions are equivalent to (x^2 - 9)/(x - 3) for x ≠ 3: A) x+3; C) (x+3)(x-3)/(x-3) ≡ x+3 when x ≠ 3; D) x^2/(x-3) - 9/(x-3) = (x^2-9)/(x-3)."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Choose the expressions that represent an even function.",
+          "options": [
+            "A) x^3",
+            "B) x^4",
+            "C) x^2 + 1",
+            "D) x - 4",
+            "E) (x^2 - 9)/(x - 3)"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Even functions are symmetric about the y-axis. x^4 and x^2 + 1 are even functions."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "x is an integer.",
+          "question": "x^2 + 4 compared to 4x",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "For various integers x, the relationship varies. E.g., for x=1, x^2+4 > 4x; for x=2, x^2+4 = 4x."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 3/4 of 100; Quantity B: 75",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "3/4 of 100 is 75, which is equal to Quantity B."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Let m > 0 and n < 0",
+          "question": "Quantity A: mn; Quantity B: 0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Since m > 0 and n < 0, their product mn will be negative, which is less than 0."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "If a rectangle's length is twice its width and its perimeter is 36, what is the width of the rectangle?",
+          "question": "Enter the width of the rectangle.",
+          "correct": 6,
+          "difficulty": "medium",
+          "explanation": "Let width = w; length = 2w. Perimeter = 2(l + w) = 36; => 6w = 36; w = 6."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Solve for x: 2x + 5 = 17",
+          "question": "Enter the value of x.",
+          "correct": 6,
+          "difficulty": "easy",
+          "explanation": "Subtract 5 from both sides: 2x = 12; divide by 2: x = 6."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should prioritize investing in renewable energy sources over fossil fuels. Discuss the extent to which you agree or disagree with this statement. Support your position with reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from a regional manager for a major national grocery store chain: 'Our customers are complaining about the increasing prices of organic products. To address this concern, our store should stock more non-organic products, which are less expensive. This will attract more customers and increase our profits.' Critique the argument by discussing its assumptions and potential alternative explanations."
+        }
+      ]
+    }
+  }
+}

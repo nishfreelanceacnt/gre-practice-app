@@ -1,0 +1,541 @@
+{
+  "exam": "GRE",
+  "version_id": "305e68b7-2d59-406b-b9e3-438ef2455e12",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "text_completion",
+      "sentence_equivalence",
+      "arithmetic",
+      "data_interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The recent discovery of a rich fossil field in China is providing new evidence about the evolution of the horse. For decades, scientists have theorized that horses originated in North America. However, these fossils suggest that horses may have first evolved in Asia. This evidence could fundamentally reshape our understanding of horse evolution.",
+          "question": "What is the main point of the passage?",
+          "options": [
+            "A. Fossils were found in China.",
+            "B. Horses evolved in North America.",
+            "C. New fossils suggest horses evolved in Asia.",
+            "D. The history of horse evolution is well-understood."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage discusses a new fossil discovery in China and how it suggests that horses may have originated in Asia, challenging previous theories."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The recent discovery of a rich fossil field in China is providing new evidence about the evolution of the horse. For decades, scientists have theorized that horses originated in North America. However, these fossils suggest that horses may have first evolved in Asia. This evidence could fundamentally reshape our understanding of horse evolution.",
+          "question": "According to the passage, why is the discovery of horse fossils in China significant?",
+          "options": [
+            "A. It supports the theory that horses originated in North America.",
+            "B. It challenges the theory that horses evolved in North America.",
+            "C. It shows that horse evolution is poorly understood.",
+            "D. It confirms previous beliefs about horse evolution."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage indicates that the new fossils challenge the existing theory about the origin of horses by suggesting an alternative origin in Asia."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The recent discovery of a rich fossil field in China is providing new evidence about the evolution of the horse. For decades, scientists have theorized that horses originated in North America. However, these fossils suggest that horses may have first evolved in Asia. This evidence could fundamentally reshape our understanding of horse evolution.",
+          "question": "Which of the following can be inferred from the passage?",
+          "options": [
+            "A. Fossil evidence is unreliable for understanding evolution.",
+            "B. Horse evolution has been unchanged for decades.",
+            "C. Scientific theories are subject to change with new evidence.",
+            "D. Asia has the richest fossil fields in the world."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage demonstrates that scientific understanding can change with new discoveries, such as the new evidence from the China fossil field."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The recent discovery of a rich fossil field in China is providing new evidence about the evolution of the horse. For decades, scientists have theorized that horses originated in North America. However, these fossils suggest that horses may have first evolved in Asia. This evidence could fundamentally reshape our understanding of horse evolution.",
+          "question": "What does the word 'fundamentally' mean as used in the passage?",
+          "options": [
+            "A. Partially",
+            "B. Slightly",
+            "C. Radically",
+            "D. Traditionally"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The word 'fundamentally' suggests a significant or radical change, which aligns with how new evidence could reshape understanding."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The recent discovery of a rich fossil field in China is providing new evidence about the evolution of the horse. For decades, scientists have theorized that horses originated in North America. However, these fossils suggest that horses may have first evolved in Asia. This evidence could fundamentally reshape our understanding of horse evolution.",
+          "question": "Why might some scientists be skeptical of the new fossil evidence?",
+          "options": [
+            "A. It contradicts long-standing theories.",
+            "B. The fossils are primarily found in North America.",
+            "C. Asia has never been considered in horse evolution.",
+            "D. Fossils are too fragmented to be useful."
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The new evidence challenges established theories, which could lead to skepticism among scientists who have supported previous beliefs."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the author was ______ in her generation, her works only gained wide recognition posthumously.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. unknown",
+            "B. controversial",
+            "C. admired",
+            "D. ignored",
+            "E. reviled"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "As her works gained recognition only after her death, it's likely that she was 'unknown' during her lifetime."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The teacher's ______ style left students confused rather than engaged.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. pedantic",
+            "B. engaging",
+            "C. cohesive",
+            "D. inspiring",
+            "E. dynamic"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "A 'pedantic' style focuses too much on minor details, which can lead to confusion instead of engagement."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The company faced a ______ of criticism after news of the spill broke.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. deluge",
+            "B. dearth",
+            "C. trickle",
+            "D. bounty",
+            "E. ripple"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'deluge' aligns with receiving a large amount of criticism."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite her ______, the economist's predictions have proven uncannily accurate.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. detractors",
+            "B. foresight",
+            "C. expertise",
+            "D. critics",
+            "E. insight"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'despite' indicates a contrast; thus, 'critics' fits because her predictions are accurate despite criticism."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "His _______ nature made him a favorite among colleagues, who admired his willingness to share credit.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A. egotistical",
+            "B. magnanimous",
+            "C. cynical",
+            "D. aloof",
+            "E. reclusive"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "A person who shares credit would be considered 'magnanimous,' meaning generous or forgiving."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the film received numerous accolades, it was relatively ______ among the general public.",
+          "question": "Select the two words that complete the sentence.",
+          "options": [
+            "A. unknown",
+            "B. acclaimed",
+            "C. unpopular",
+            "D. praised",
+            "E. overlooked"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence indicates a contradiction between accolades and general public recognition; 'unknown' and 'overlooked' both fit this context."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The committee found the proposal to be ______ and recommended it undergo significant revisions before resubmission.",
+          "question": "Select the two words that complete the sentence.",
+          "options": [
+            "A. innovative",
+            "B. inconclusive",
+            "C. flawed",
+            "D. robust",
+            "E. unconvincing"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The proposal needs revision, suggesting it was 'flawed' or 'unconvincing.' Both indicate issues needing changes."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the ______ evidence presented, the jury remained unconvinced of the defendant’s guilt.",
+          "question": "Select the two words that complete the sentence.",
+          "options": [
+            "A. circumstantial",
+            "B. compelling",
+            "C. superficial",
+            "D. overwhelming",
+            "E. scant"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The jury was unconvinced despite the strong nature of the evidence; 'compelling' and 'overwhelming' both suggest strong evidence."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her explanation was so ______ that even the most skeptical member of the audience was convinced.",
+          "question": "Select the two words that complete the sentence.",
+          "options": [
+            "A. convoluted",
+            "B. persuasive",
+            "C. intricate",
+            "D. compelling",
+            "E. equivocal"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'persuasive' and 'compelling' convey that the explanation had convincing force, consistent with persuading even a skeptic."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Known for his ______ interpretations of classic literature, the professor was never at a loss for unique insights.",
+          "question": "Select the two words that complete the sentence.",
+          "options": [
+            "A. hackneyed",
+            "B. novel",
+            "C. outdated",
+            "D. fresh",
+            "E. conventional"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'novel' and 'fresh' indicate new or unique approaches, which aligns with the sentence's description of the professor's interpretations."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 5 units.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "A. 25",
+            "B. 50",
+            "C. 75",
+            "D. 100",
+            "E. 150"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The area of a rectangle is calculated by multiplying the length by the width. Thus, the area is 10 * 5 = 50."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "The sum S of the first n even numbers is given by the formula S = n(n+1).",
+          "question": "What is the sum of the first 5 even numbers?",
+          "options": [
+            "A. 10",
+            "B. 20",
+            "C. 30",
+            "D. 40",
+            "E. 50"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "According to the formula S = n(n+1), for n = 5, S = 5(5+1) = 5*6 = 30."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A company's profits increased from $200,000 to $260,000 at the end of the year.",
+          "question": "What was the percentage increase in profit?",
+          "options": [
+            "A. 15%",
+            "B. 25%",
+            "C. 30%",
+            "D. 50%",
+            "E. 60%"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Correct percentage increase = [(260,000 - 200,000) / 200,000] * 100% = (60,000 / 200,000) * 100% = 30%. Therefore, option C is correct."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "When the integer x is divided by 7, the remainder is 3.",
+          "question": "Which of the following could be a value of x?",
+          "options": [
+            "A. 24",
+            "B. 25",
+            "C. 26",
+            "D. 27",
+            "E. 28"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Correct choice: x ≡ 3 (mod 7); among the options, 24 = 7*3 + 3."
+        },
+        {
+          "id": "q5",
+          "type": "numeric",
+          "stimulus": "In one game, a basketball player scored a total of 9 three-point baskets, 15 two-point baskets, and 10 free throws.",
+          "question": "What is the total score for the player?",
+          "correct": 67,
+          "difficulty": "easy",
+          "explanation": "Total score = 9*3 + 15*2 + 10*1 = 27 + 30 + 10 = 67."
+        },
+        {
+          "id": "q6",
+          "type": "single",
+          "stimulus": "A bag contains 4 red, 3 blue, and 5 green marbles.",
+          "question": "If two marbles are drawn at random without replacement, what is the probability that both are red?",
+          "options": [
+            "A. 1/11",
+            "B. 2/33",
+            "C. 2/11",
+            "D. 1/3",
+            "E. 1/2"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "Probability of two red marbles without replacement: (4/12) * (3/11) = 12/132 = 1/11."
+        },
+        {
+          "id": "q7",
+          "type": "single",
+          "stimulus": "A dress is on sale for 25% off the original price.",
+          "question": "What is the sale price if the original price is $80?",
+          "options": [
+            "A. $20",
+            "B. $50",
+            "C. $60",
+            "D. $70",
+            "E. $65"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Discount = 0.25 * 80 = $20. Sale price = 80 - 20 = $60."
+        },
+        {
+          "id": "q8",
+          "type": "single",
+          "stimulus": "Consider the sequence defined by the expression: a_n = n^2 − 5n + 6",
+          "question": "Which terms in the sequence are negative?",
+          "options": [
+            "A. n=1",
+            "B. n=2",
+            "C. n=3",
+            "D. n=4",
+            "E. n=5",
+            "F. None of the above"
+          ],
+          "correct": "F",
+          "difficulty": "hard",
+          "explanation": "a_n = (n-2)(n-3). For n = 1..5: values are 2, 0, 0, 2, 6 — none negative. Hence 'None of the above'."
+        },
+        {
+          "id": "q9",
+          "type": "single",
+          "stimulus": "In a class of 30 students, 18 are studying French, 12 are studying Spanish, and 8 are studying both languages.",
+          "question": "How many are studying only French or only Spanish?",
+          "options": [
+            "A. 16",
+            "B. 14",
+            "C. 10",
+            "D. 12",
+            "E. 8"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Only French = 18 - 8 = 10; Only Spanish = 12 - 8 = 4; total = 14."
+        },
+        {
+          "id": "q10",
+          "type": "single",
+          "stimulus": "A pool filling with water increases its volume by 50 liters per hour. After 3 hours, the pool is filled to 200 liters.",
+          "question": "What was the initial volume of the pool?",
+          "options": [
+            "A. 50",
+            "B. 100",
+            "C. 150",
+            "D. 200",
+            "E. 250"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Initial volume = 200 − 3 × 50 = 50 liters."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "x is a positive integer.",
+          "question": "Quantity A: The number of factors of x \nQuantity B: 4",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Without a specific value of x, the number of factors can be less than, equal to, or greater than 4; relationship cannot be determined."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "x and y are real numbers, and x = -y",
+          "question": "Quantity A: x + y \nQuantity B: 0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Since x = −y, x + y = 0; quantities are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "The sum of integers a, b, and c is 15, where a < b < c.",
+          "question": "Quantity A: b \nQuantity B: 5",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "There exist triples with b < 5, b = 5, and b > 5 (e.g., 3,4,8; 4,5,6; −186,100,101). Relationship cannot be determined."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "The side length of a square is increased by 20%.",
+          "question": "By what percentage does the area increase?",
+          "correct": 44,
+          "difficulty": "hard",
+          "explanation": "New side = 1.2s ⇒ new area = (1.2s)^2 = 1.44s^2 ⇒ increase of 44%."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A car travels 150 miles on 5 gallons of fuel. How many miles per gallon does the car get?",
+          "question": "Compute the miles per gallon.",
+          "correct": 30,
+          "difficulty": "easy",
+          "explanation": "Miles per gallon = 150 / 5 = 30."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Discuss the extent to which you agree or disagree with the following statement: \"Innovation is crucial for a nation's progress, even more so than political stability.\" Provide reasons and examples to support your view."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a market research report: 'Consumer purchases of organic products have significantly outpaced those of conventional products for the past five years. Given this trend, stores should focus more on stocking organic products to increase profitability.' Discuss how well reasoned you find this argument. Consider the assumptions that underlie the argument and what evidence, if any, could undermine it."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 10,
+    "total_checked": 30,
+    "timestamp": "2025-09-10T00:00:00Z",
+    "notes": [
+      "v14: Restored sentence_equivalence format; correct pair is B & D.",
+      "q5: Converted to numeric; removed incompatible options; correct total = 67.",
+      "q6: Set to single-choice; prob = 1/11.",
+      "q7: Set to single-choice; sale price $60.",
+      "q8: Set to single-choice and added option F 'None of the above'; correct = F.",
+      "q9: Set to single-choice; correct = 14.",
+      "q10: Set to single-choice; correct = 50.",
+      "q3, q4: Verified/kept correct letters (C and A).",
+      "General: Ensured item types align with prompts; tightened explanations where needed.",
+      "Meta: Preserved given topic mix and difficulty distribution."
+    ]
+  }
+}

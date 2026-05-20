@@ -1,0 +1,532 @@
+{
+  "exam": "GRE",
+  "version_id": "2b3054a0-17f5-4261-996a-a67ca3ff709c",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "arithmetic",
+      "logic",
+      "data interpretation",
+      "vocab-in-context"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The theory of relativity, formulated by Albert Einstein in 1905 and 1915, transformed theoretical physics and astronomy during the 20th century. It introduced concepts such as space-time as a unified entity and explained the way gravity is viewed as the curvature of spacetime. These ideas challenged contemporary notions, leading to significant debate among physicists in the early years. Despite initial skepticism, Einstein's theories were gradually confirmed by successive experiments and have become fundamental to modern physics.",
+          "question": "What was the primary impact of Einstein's theory of relativity on physics?",
+          "options": [
+            "A. It was immediately accepted by all physicists.",
+            "B. It introduced the notion of gravity as a force between masses.",
+            "C. It challenged existing physics concepts and led to new foundational ideas.",
+            "D. It was unsupported by experimental evidence."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explains that Einstein's theory challenged contemporary notions and became fundamental to modern physics, thus introducing new foundational ideas. The other options are false based on the passage content."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "With the development of powerful telescopes, astronomers can observe galaxies and phenomena billions of light-years away. This capacity transforms our understanding of the universe, providing insights into its size, composition, and history. The vast data gathered through these observations continues to fuel debates about the origins of the universe, the nature of dark matter, and the potential for life on other planets.",
+          "question": "What role do telescopes play in modern astronomy according to the passage?",
+          "options": [
+            "A. They offer proof for the existence of multiple universes.",
+            "B. They allow observation of galaxies billions of light-years away.",
+            "C. They are primarily used to study black holes.",
+            "D. They limit our understanding of the universe due to technological flaws."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that telescopes enable observation of galaxies billions of light-years away, transforming understanding of the universe. Other options are not supported or contradicted by the passage."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The introduction of artificial intelligence (AI) in medicine has the potential to revolutionize the field. AI systems can assist doctors by analyzing large datasets for patterns that may be invisible to the human eye. This capability aids in diagnostics, predicting patient outcomes, and devising treatment plans tailored to individual needs. However, reliance on AI also raises ethical concerns, such as data privacy and the impact on the doctor-patient relationship.",
+          "question": "What is one of the ethical concerns mentioned about the use of AI in medicine?",
+          "options": [
+            "A. AI systems replace the need for doctors.",
+            "B. The accuracy of AI analyses is often unreliable.",
+            "C. There are concerns about data privacy.",
+            "D. AI increases the cost of healthcare significantly."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage mentions ethical concerns about data privacy with AI usage in medicine, making option C correct. Other options are not supported by the passage."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Urban legends are modern folklore consisting of stories passed around, usually with a hint of humor or horror. Despite their veracity often being doubtful, these legends live on, reflecting cultural anxieties and values. One of the most enduring urban legends is that of the vanishing hitchhiker, which has been retold with countless variations across different cultures and decades.",
+          "question": "What do urban legends typically reflect, as stated in the passage?",
+          "options": [
+            "A. Only historical facts",
+            "B. Technological advances",
+            "C. Cultural anxieties and values",
+            "D. Educational purposes"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that urban legends reflect cultural anxieties and values. Hence, C is correct. It does not mention any technological advances or educational purposes."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Nanotechnology, the manipulation of matter on an atomic, molecular, and supramolecular scale, has rapidly advanced in recent years. It promises to revolutionize sectors from medicine to construction. However, its development also poses risks, such as environmental implications of nanomaterials and the potential for new types of toxins.",
+          "question": "According to the passage, what are some potential risks of nanotechnology?",
+          "options": [
+            "A. Its applications are limited to medicine.",
+            "B. Traditional technologies will be rendered obsolete.",
+            "C. Environmental implications and new toxins.",
+            "D. It will completely eliminate human labor."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage describes risks of nanotechnology including environmental implications and potential new toxins, which makes C correct. Other options are not implied in the passage context."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "While the professor's lectures tended to be convoluted, her laboratory experiments were always __________, designed to leave no ambiguity and ensure students understood the principles being demonstrated.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. vague",
+            "B. meticulous",
+            "C. haphazard",
+            "D. superficial",
+            "E. misleading"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence contrasts the professor's lectures with her experiments. Since the lectures are convoluted, the experiments must be clear and precise, making 'meticulous' (option B) correct."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The new legislation, though _____-lived, had a significant impact on environmental policy by setting unprecedented standards.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. adaptively",
+            "B. negligently",
+            "C. easily",
+            "D. short",
+            "E. generously"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence indicates a limited duration; filling the blank yields 'short-lived', which best fits the context of temporary legislation."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Though typically a man of few words, Jonathan's speech was remarkably _____, captivating the audience from start to finish.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) verbose",
+            "B) succinct",
+            "C) offhand",
+            "D) eloquent",
+            "E) ponderous"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Jonathan's speech, though unexpected, was captivating, suggesting it was well-articulated or 'eloquent' (D)."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The research was disparaged by the scientific community due to its lack of _____, leading to skepticism about its conclusions.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) transparency",
+            "B) bias",
+            "C) rigor",
+            "D) conformity",
+            "E) novelty"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Research criticized for lacking seriousness or thoroughness would lack 'rigor' (C), undermining confidence in its conclusions."
+        },
+        {
+          "id": "v10",
+          "type": "single",
+          "stimulus": "Given the __________ nature of his past experiences, it was unsurprising that he approached the new project with a mixture of anticipation and anxiety.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. monotonous",
+            "B. unpredictable",
+            "C. tedious",
+            "D. serene",
+            "E. routine"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The mixture of anticipation and anxiety suggests past experiences were uncertain or 'unpredictable' (option B)."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite his young age, the musician's compositions have an emotional depth and complexity that __________ those of seasoned virtuosos, evoking admiration worldwide.",
+          "question": "Select the TWO words that best complete the sentence.",
+          "options": [
+            "A. precede",
+            "B. perplex",
+            "C. elude",
+            "D. transcend",
+            "E. surpass"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence implies the compositions go beyond what is typical of seasoned virtuosos, suggesting 'transcend' and 'surpass' (D and E)."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The research was groundbreaking not only for its conclusions but also for the __________ methodology that enabled such insights.",
+          "question": "Select the TWO words that best complete the sentence.",
+          "options": [
+            "A. innovative",
+            "B. rudimentary",
+            "C. antiquated",
+            "D. novel",
+            "E. traditional"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The groundbreaking nature of the research suggests the methodology was new, choosing 'innovative' and 'novel' (A and D)."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Though initially skeptical, the board members found that the proposal's seemingly __________ suggestions were actually viable.",
+          "question": "Select the TWO words that best complete the sentence.",
+          "options": [
+            "A. implausible",
+            "B. promising",
+            "C. dubious",
+            "D. convincing",
+            "E. inadequate"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence describes suggestions that seemed unlikely or uncertain but were viable, fitting 'implausible' and 'dubious' (A and C)."
+        },
+        {
+          "id": "v14",
+          "type": "single",
+          "stimulus": "The author was known for her __________ prose, which, while sometimes difficult to decipher, was undeniably evocative.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. terse",
+            "B. florid",
+            "C. simple",
+            "D. elaborate",
+            "E. succinct"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "With one blank, the best single completion is 'florid', which captures ornate, sometimes hard-to-parse yet evocative prose."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The new policy was considered __________, as it attempted to balance the interests of both environmentalists and industrialists.",
+          "question": "Select the TWO words that best complete the sentence.",
+          "options": [
+            "A. radical",
+            "B. equitable",
+            "C. fair",
+            "D. unilateral",
+            "E. biased"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Balancing interests implies fairness or impartiality, so 'equitable' and 'fair' (B and C) are correct."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "Solve for x in the equation: 2x + 3 = 11.",
+          "question": "What is the value of x?",
+          "options": [
+            "A. 3",
+            "B. 4",
+            "C. 5",
+            "D. 6",
+            "E. 7"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Subtract 3 from both sides to get 2x = 8. Then divide by 2 to solve for x, yielding x = 4."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 4 units.",
+          "question": "What is the perimeter of the rectangle?",
+          "options": [
+            "A. 28 units",
+            "B. 30 units",
+            "C. 32 units",
+            "D. 34 units",
+            "E. 36 units"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Perimeter of a rectangle is calculated as 2(length + width). Thus, 2(10 + 4) = 2(14) = 28 units."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A number is reduced by 40%, resulting in 90.",
+          "question": "What was the original number?",
+          "options": [
+            "A. 130",
+            "B. 140",
+            "C. 150",
+            "D. 160",
+            "E. 180"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let the original number be x. The number is reduced by 40%, so 60% of x equals 90. Thus, 0.6x = 90, and x = 90/0.6 = 150."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "Choose all the prime numbers from the list below.",
+          "question": "Which numbers are prime?",
+          "options": [
+            "A. 2",
+            "B. 4",
+            "C. 11",
+            "D. 15",
+            "E. 18"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "A prime number is a number greater than 1 that has no positive divisors other than 1 and itself. 2 and 11 are primes; 4, 15, and 18 are not."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "If f(x) = 3x + 2, and g(x) = x - 1, choose the value(s) that make f(g(x)) = 8.",
+          "question": "Which value(s) of x satisfy the equation?",
+          "options": [
+            "A. 1",
+            "B. 2",
+            "C. 3",
+            "D. 4",
+            "E. 5"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Compute f(g(x)) = f(x-1) = 3(x-1) + 2 = 3x - 1. Set equal to 8: 3x - 1 = 8 => 3x = 9 => x = 3. Option C corresponds to x = 3."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A survey of students' favorite fruits shows the following percentages: 40% prefer apples, 30% prefer bananas, and 30% prefer grapes.",
+          "question": "If 100 students were surveyed, how many preferred apples or grapes?",
+          "options": [
+            "A. 30",
+            "B. 40",
+            "C. 50",
+            "D. 60",
+            "E. 70"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Apples 40% and grapes 30% do not double-count; total who prefer apples or grapes is 40% + 30% = 70%, so 70 of 100 students."
+        },
+        {
+          "id": "q7",
+          "type": "single",
+          "stimulus": "A bag contains 4 red marbles and 6 blue marbles.",
+          "question": "If a marble is drawn at random, what is the probability that it is red?",
+          "options": [
+            "A. 1/6",
+            "B. 1/3",
+            "C. 2/5",
+            "D. 3/5",
+            "E. 2/3"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "There are 10 marbles in total (4 red + 6 blue). The probability of drawing a red marble is 4/10 = 2/5."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider an arithmetic sequence where the first term is 2, and the common difference is 3.",
+          "question": "Which of the following can be terms in this sequence?",
+          "options": [
+            "A. 5",
+            "B. 8",
+            "C. 15",
+            "D. 16",
+            "E. 23"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Terms are given by 2 + 3(n-1) = 3n - 1, i.e., numbers congruent to 2 mod 3. Among the options, 5 (A), 8 (B), and 23 (E) are terms; 15 (C) ≡ 0 mod 3 and 16 (D) ≡ 1 mod 3 are not."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The square of 5\nQuantity B: 25",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The square of 5 is 25. Since Quantity A = 25 and Quantity B = 25, they are equal."
+        },
+        {
+          "id": "q10",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: x^2, where x = -3\nQuantity B: 9",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "x^2 means (-3)^2 = 9. Both quantities equal 9, hence are equal."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 3^(2x)\nQuantity B: 9^x",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "3^(2x) = (3^2)^x = 9^x. So, the two quantities are equal: 9^x."
+        },
+        {
+          "id": "q12",
+          "type": "numeric",
+          "stimulus": "A train travels at a constant speed of 60 miles per hour for 2.5 hours.",
+          "question": "How far does the train travel?",
+          "correct": 150,
+          "difficulty": "medium",
+          "explanation": "Distance = Speed × Time. So, 60 miles/hour × 2.5 hours = 150 miles."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "If 20% of a number is 15,",
+          "question": "what is the number?",
+          "correct": 75,
+          "difficulty": "medium",
+          "explanation": "Let the number be x. Then, 0.2x = 15. Solving for x gives x = 15 / 0.2 = 75."
+        },
+        {
+          "id": "q14",
+          "type": "single",
+          "stimulus": "The sum of the angles in a triangle is 180 degrees.",
+          "question": "If one angle is 35 degrees and another is 65 degrees, what is the third angle?",
+          "options": [
+            "A. 75",
+            "B. 80",
+            "C. 85",
+            "D. 90",
+            "E. 100"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "35 + 65 + third angle = 180. So, third angle = 180 - 100 = 80 degrees."
+        },
+        {
+          "id": "q15",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a square with side length 4\nQuantity B: The area of a rectangle with length 5 and width 3",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Area of square = side^2 = 16. Area of rectangle = length × width = 15. Thus, Quantity A is greater."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "People who are the most deeply committed to an idea or policy are the most critical to its success. Discuss the extent to which you agree or disagree with the opinion stated above. Support your viewpoint with reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a health magazine: \"In a study of 300 adolescents conducted by sports-oriented researchers, those who consistently participated in organized team sports reported feeling less stressed and more connected with peers than those who did not. Therefore, it is recommended that schools make team sports participation mandatory for all students.\" Discuss how well reasoned you find this argument. In your discussion be sure to analyze the line of reasoning and use evidence from the prompt to support your analysis."
+        }
+      ]
+    }
+  }
+}

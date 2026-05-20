@@ -1,0 +1,536 @@
+{
+  "exam": "GRE",
+  "version_id": "489bd3c0-3caa-4661-91b0-9ccaaa1c9b7a",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocab",
+      "logic",
+      "data interpretation",
+      "arithmetic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The solar panels that are attached to the International Space Station make it one of the largest artificial structures in Earth's orbit. These panels are capable of generating enough electricity to power a small neighborhood.",
+          "question": "What is the main purpose of the solar panels on the International Space Station?",
+          "options": [
+            "A) To provide electricity for the space station",
+            "B) To communicate with Earth",
+            "C) To maintain Earth's orbit",
+            "D) To monitor space weather"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage mentions that the solar panels generate enough electricity, indicating their primary purpose is to provide power, aligning with option A."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "While the Mona Lisa is renowned for its enigmatic smile and artistic execution, its fame can also be attributed to its theft in 1911. The painting was stolen from the Louvre, leading to an international uproar and greatly increasing its popularity and mystique.",
+          "question": "According to the passage, why did the Mona Lisa gain additional fame?",
+          "options": [
+            "A) Due to its artistic execution",
+            "B) Due to its location",
+            "C) Due to its theft",
+            "D) Due to its size"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly states that the Mona Lisa's fame was enhanced by its theft in 1911, making option C correct."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In traditional societies, oral storytelling played a crucial role in maintaining cultural heritage. These narratives often contained societal values and historical events, allowing them to be passed down through generations.",
+          "question": "What role did oral storytelling serve in traditional societies?",
+          "options": [
+            "A) Entertainment",
+            "B) Educational purposes",
+            "C) To maintain cultural heritage",
+            "D) To promote literacy"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage notes the role of oral storytelling in preserving cultural heritage, which points directly to option C."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Though an unprecedented fusion of styles, the architect's design pays homage to classical aesthetics, simultaneously embracing modernist principles. The building's facade, with its bold lines and intricate columns, exemplifies this synthesis.",
+          "question": "Which of the following best describes the architect's design approach?",
+          "options": [
+            "A) Traditional",
+            "B) Modernist",
+            "C) A fusion of styles",
+            "D) Minimalist"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The passage describes the architect's design as a combination of different styles, reflecting a fusion of classical and modernist principles, making option C correct."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Recent studies have shown that spending time in nature has positive effects on mental health. Participants in nature-based activities reported lower levels of stress and increased feelings of well-being, suggesting that the natural environment offers healing benefits.",
+          "question": "What conclusion can be drawn about the effect of nature on mental health?",
+          "options": [
+            "A) Nature has no impact on stress levels",
+            "B) Nature can enhance mental well-being",
+            "C) Decreased well-being from nature activities",
+            "D) Nature activities increase stress"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage directly states that spending time in nature has positive effects on mental health and increases feelings of well-being, supporting option B."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The ancient ritual was shrouded in __________; few could understand its purpose or significance.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) transparency",
+            "B) mystery",
+            "C) clarity",
+            "D) predictability",
+            "E) openness"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "Given the context of understanding purpose or significance, the correct completion is 'mystery', indicating something obscure or not well understood."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite the politician's denunciation of the policy, many suspected his motives were __________ given his inconsistency on the issue.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) sincere",
+            "B) transparent",
+            "C) dubious",
+            "D) beneficent",
+            "E) straightforward"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'dubious' accurately completes the sentence, implying doubt or questioning the sincerity of the politician's motives due to inconsistency."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "A more __________ approach was necessary to resolve the complex issues that had arisen between the two countries.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) aggressive",
+            "B) diplomatic",
+            "C) biased",
+            "D) negligent",
+            "E) indifferent"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "As the task involves resolving complex issues, 'diplomatic', meaning tactful and careful handling of relations, is the best choice to fill the blank."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The biography received critical acclaim largely due to its author’s __________ research and compelling narrative.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) superficial",
+            "B) exhaustive",
+            "C) cursory",
+            "D) indifferent",
+            "E) rudimentary"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "An 'exhaustive' research effort suggests thoroughness and completeness, which is why the biography was recognized, making it the best word to use here."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Her comments, though __________, sparked a heated debate about the issues at hand.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) inflammatory",
+            "B) anodyne",
+            "C) provocative",
+            "D) indiscreet",
+            "E) reckless"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Anodyne means not likely to provoke dissent or offense; it would not typically spark a heated debate. 'Inflammatory' better fits the contrast implied by 'though ..., sparked a heated debate.'"
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The novel’s plot is so __________ that readers might find it difficult to follow without taking notes.",
+          "question": "Select two words that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) intricate",
+            "B) convoluted",
+            "C) monotonous",
+            "D) transparent",
+            "E) compelling"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Intricate' and 'convoluted' both describe something very complex or complicated, fitting the context of a difficult-to-follow plot."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "With the evidence against the accused being purely __________, the defense team was optimistic about winning the trial.",
+          "question": "Select two words that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) inconclusive",
+            "B) flimsy",
+            "C) substantial",
+            "D) irrefutable",
+            "E) persuasive"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'inconclusive' and 'flimsy' suggest weak or insufficient evidence, providing the defense optimism for their case."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Her approach to problem-solving is __________; instead of seeking standard solutions, she often develops innovative methods.",
+          "question": "Select two words that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) conventional",
+            "B) unorthodox",
+            "C) routine",
+            "D) novel",
+            "E) groundbreaking"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Unorthodox and novel both describe nonconventional, innovative approaches; they yield equivalent meaning in the sentence."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The committee’s deliberations were so __________ that they extended well into the night.",
+          "question": "Select two words that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) cursory",
+            "B) protracted",
+            "C) abridged",
+            "D) prolonged",
+            "E) succinct"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'protracted' and 'prolonged' mean extended or prolonged in time, matching the description of lengthy deliberations."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Though the lecturer’s voice was __________, the content of the lecture was anything but dull.",
+          "question": "Select two words that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) monotonous",
+            "B) engaging",
+            "C) flat",
+            "D) lively",
+            "E) stirring"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Monotonous' and 'flat' both describe a voice lacking in variation or excitement, setting up the contrast with the interesting content of the lecture."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "question": "What is the value of \\( x \\) if \\( 3x - 7 = 11 \\)?",
+          "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6",
+            "E) 9"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "To solve for \\( x \\), add 7 to both sides of the equation: \\( 3x = 18 \\). Then divide by 3: \\( x = 6 \\)."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "question": "If \\( \\frac{1}{2} \\) of \\( y \\) is 8, what is \\( 3y \\)?",
+          "options": [
+            "A) 24",
+            "B) 36",
+            "C) 48",
+            "D) 54",
+            "E) 72"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "If \\( \\frac{1}{2} y = 8 \\), then \\( y = 16 \\). Therefore, \\( 3y = 3 \\times 16 = 48 \\)."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "question": "Find the area of a triangle with base 10 and height 12.",
+          "options": [
+            "A) 60",
+            "B) 120",
+            "C) 100",
+            "D) 50",
+            "E) 36"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The area of a triangle is given by \\( \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 10 \\times 12 = 60 \\)."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "question": "Simplify the expression \\( 2x + 3(x - 4) \\).",
+          "options": [
+            "A) 5x - 12",
+            "B) 5x + 12",
+            "C) -5x + 12",
+            "D) 2x + 3x - 4",
+            "E) 6x + 12"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Distribute the 3: \\( 3(x - 4) = 3x - 12 \\). Combine terms: \\( 2x + 3x - 12 = 5x - 12 \\)."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "question": "The ratio of boys to girls in a class is 3:4. If there are 12 boys, how many girls are there?",
+          "options": [
+            "A) 12",
+            "B) 16",
+            "C) 14",
+            "D) 18",
+            "E) 20"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The ratio of boys to girls is 3:4, so \\( \\frac{boys}{girls} = \\frac{3}{4} \\). If there are 12 boys, then \\( 12/\\text{girls} = 3/4 \\). Solve for girls: \\( \\text{girls} = 16 \\)."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "question": "Which of the following are prime numbers? Select all that apply.",
+          "options": [
+            "A) 14",
+            "B) 17",
+            "C) 21",
+            "D) 23",
+            "E) 35"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Prime numbers are only divisible by 1 and themselves. 17 and 23 are primes. 14, 21, and 35 are not prime as they have other divisors."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "question": "If \\( x = 2 \\) and \\( y = 3 \\), which of the following expressions are equal to 11? Select all that apply.",
+          "options": [
+            "A) 3x + y",
+            "B) x^2 + y^2",
+            "C) 2x + 3y",
+            "D) x + 4y",
+            "E) 5x + y"
+          ],
+          "correct": [],
+          "difficulty": "medium",
+          "explanation": "A) 3x + y = 3*2 + 3 = 9; B) x^2 + y^2 = 4 + 9 = 13; C) 2x + 3y = 2*2 + 3*3 = 4 + 9 = 13; D) x + 4y = 2 + 12 = 14; E) 5x + y = 10 + 3 = 13. None equal 11."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "question": "Which of the following are factors of 60? Select all that apply.",
+          "options": [
+            "A) 5",
+            "B) 8",
+            "C) 10",
+            "D) 12",
+            "E) 15"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Factors of 60 include 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60. 8 is not a factor. Correct answers are A, C, D, E."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "question": "The sum of the angles in a triangle is 180 degrees. Which of the following sets of angles could form a triangle? Select all that apply.",
+          "options": [
+            "A) 50, 60, 70",
+            "B) 30, 60, 90",
+            "C) 90, 45, 45",
+            "D) 60, 60, 60",
+            "E) 80, 70, 30"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Each set sums to 180 degrees, so all five could form a triangle."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "question": "Which expressions are equivalent to \\( \\frac{3}{4} \\times \\frac{8}{9} \\)? Select all that apply.",
+          "options": [
+            "A) \\( \\frac{2}{3} \\)",
+            "B) \\( \\frac{1}{4} \\times 2 \\)",
+            "C) \\( \\frac{24}{36} \\)",
+            "D) \\( \\frac{3 \\times 8}{4 \\times 9} \\)",
+            "E) \\( \\frac{2}{3} \\times \\frac{4}{4} \\)"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Original equals 3/4 * 8/9 = 24/36 = 2/3. A) 2/3 matches. C) 24/36 = 2/3. D) (3*8)/(4*9) = 24/36 = 2/3. E) (2/3)*(4/4) = (2/3)*1 = 2/3. Therefore A, C, D, E are equivalent."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: \\( 2(x + 3) \\) Quantity B: \\( 2x + 6 \\)",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Distribute Quantity A: \\( 2x + 6 \\) is identical to Quantity B \\( 2x + 6 \\), making them equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: Circumference of a circle with radius 3 Quantity B: 18",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given."
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Circumference = 2πr = 6π ≈ 18.85, which is greater than 18; therefore Quantity A is greater than Quantity B."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: \\( 5^{3} \\) Quantity B: \\( 3^{5} \\)",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A) Quantity A is greater",
+            "B) Quantity B is greater",
+            "C) The two quantities are equal",
+            "D) The relationship cannot be determined from the information given."
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "Compute: 5^3 = 125 and 3^5 = 243. Since 243 > 125, Quantity B is greater."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A rectangle has a length of 8 and a width of 5. What is its perimeter?",
+          "question": "Enter the numeric answer.",
+          "correct": 26,
+          "difficulty": "easy",
+          "explanation": "Perimeter of a rectangle is calculated as \\( 2(l + w) = 2(8 + 5) = 26 \\)."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Solve for \\( x \\) in the equation \\( 7x - 14 = 28 \\).",
+          "question": "Enter the numeric answer.",
+          "correct": 6,
+          "difficulty": "medium",
+          "explanation": "Add 14 to both sides to get \\( 7x = 42 \\). Then divide by 7 to find \\( x = 6 \\)."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a responsibility to dissuade students from pursuing fields of study in which they are not likely to succeed. Discuss the extent to which you agree or disagree with this statement. Provide reasoning and examples to support your position."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a local newspaper: \"In order to attract more customers, Company X should emphasize the quality of its products. While competitors focus on low prices, Company X’s higher prices indicate superior quality. Emphasizing quality, therefore, will attract discerning customers who value genuine products over low cost.\" Discuss how well-reasoned you find this argument. Consider possible counterarguments and the evidence that might strengthen or weaken the conclusion."
+        }
+      ]
+    }
+  }
+}

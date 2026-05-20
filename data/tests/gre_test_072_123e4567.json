@@ -1,0 +1,561 @@
+{
+  "exam": "GRE",
+  "version_id": "59733ce5-32ed-4488-bb02-740f0b48a4ef",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "reading",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 11,
+      "medium": 16,
+      "hard": 3
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, the increasing importance of technology in education has sparked debates about the need for a more personalized approach to learning. Proponents argue that technology enables educators to cater to individual learning paces and preferences, while opponents caution that it may not address all learners' needs equally.",
+          "question": "What is the main point of the passage?",
+          "options": [
+            "A: The role of technology in traditional education is diminishing.",
+            "B: Personalized learning through technology is universally accepted.",
+            "C: Technology allows for personalized education, but opinions differ on its effectiveness.",
+            "D: Education technology mainly benefits only a small segment of students.",
+            "E: The focus should shift completely to traditional methods of teaching."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage discusses debates regarding personalized learning through technology, highlighting differing opinions, making C the correct choice."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Bioluminescence in marine organisms has long fascinated scientists. Although its mechanisms are now better understood, the ecological roles of this phenomenon are still actively researched. Current studies hypothesize that bioluminescence serves various functions such as predation, communication, and camouflage.",
+          "question": "What is the current focus of research on bioluminescence according to the passage?",
+          "options": [
+            "A: Understanding the evolutionary origins of bioluminescence.",
+            "B: Investigating the chemical processes involved.",
+            "C: Exploring the ecological roles of bioluminescence.",
+            "D: Measuring the brightness in different species.",
+            "E: Finding applications for human technology."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that the ecological roles are still actively researched, making C the correct answer."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The industrial revolution brought about a significant transformation in socioeconomic structures. Workers migrated from rural to urban areas, culminating in an unprecedented urban population surge. This shift not only altered traditional family structures but also laid the groundwork for modern economic systems.",
+          "question": "According to the passage, what was one result of the industrial revolution?",
+          "options": [
+            "A: A decrease in urban population.",
+            "B: A complete return to rural living.",
+            "C: An alteration in family structures.",
+            "D: The decline of modern economic systems.",
+            "E: The eradication of traditional farming."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage indicates that the industrial revolution altered traditional family structures, making C the correct choice."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Despite their notorious reputation, many shark species are endangered due to overfishing and habitat loss. Efforts to promote sustainable fisheries and protect marine habitats are essential to prevent further declines in shark populations.",
+          "question": "What is implied about shark conservation efforts?",
+          "options": [
+            "A: Conservation efforts are no longer necessary.",
+            "B: Marine education needs more funding.",
+            "C: Sustainable practices could help preserve shark populations.",
+            "D: Habitat protection has been completely successful.",
+            "E: Sharks are safe from extinction in most regions."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage implies that promoting sustainable fisheries and protecting habitats could help preserve sharks, making C the correct answer."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Social media platforms have become integral for both personal communication and professional networking. While they provide numerous opportunities for growth and connectivity, they also pose challenges such as privacy violations and misinformation dissemination.",
+          "question": "What is the dual nature of social media platforms as suggested in the passage?",
+          "options": [
+            "A: They are solely beneficial for professional purposes.",
+            "B: They should be restricted due to privacy issues.",
+            "C: They offer both benefits and challenges.",
+            "D: They are mainly used for entertainment purposes only.",
+            "E: They replace all forms of traditional media."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage notes the benefits and challenges of social media, such as connectivity and privacy violations, thus C is correct."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Even though the novel was hailed as a revolutionary work of fiction, some critics considered its plot to be rather ______, relying heavily on established genre tropes.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A: inventive",
+            "B: banal",
+            "C: convoluted",
+            "D: innovative",
+            "E: unprecedented"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence highlights a contrast between 'revolutionary' and the critics' view, suggesting 'banal' (meaning unoriginal) as the correct choice."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "While initially supportive of the candidate's plan, the advisor became ______ upon learning more about its long-term implications.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A: enamored",
+            "B: indifferent",
+            "C: enthusiastic",
+            "D: apprehensive",
+            "E: dismissive"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence suggests a shift from support based on new information, 'apprehensive' (meaning worried) thus fits well."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "As the play progressed, the audience was drawn in by the actors' ______ performance, which lent the characters a palpable depth.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A: lackluster",
+            "B: fervent",
+            "C: mechanical",
+            "D: subdued",
+            "E: hesitant"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context implies a positive and engaging performance, making 'fervent' (meaning passionate) the most suitable choice."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The scientist's theory was initially met with skepticism, but after extensive testing produced results that were ______, the theory gained acceptance.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A: inconclusive",
+            "B: ambiguous",
+            "C: indubitable",
+            "D: faulty",
+            "E: tentative"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'indubitable' suggests results that leave no room for doubt, aligning with the idea of gaining acceptance."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "His attempts to ______ the complexity of the subject did not go unnoticed; he effortlessly distilled intricate ideas into understandable concepts.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A: obfuscate",
+            "B: clarify",
+            "C: complicate",
+            "D: obscure",
+            "E: augment"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context indicates making things understandable; 'clarify' is the best fit as it means to make clear."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The speaker's ______ demeanor belied the tension in the room; his outward calmness managed to defuse much of the anxiety felt by the audience.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A: serene",
+            "B: belligerent",
+            "C: placid",
+            "D: agitated",
+            "E: irate"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'serene' and 'placid' describe calmness, which matches the description of 'outward calmness.'"
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Though the initial reviews were ______, the film quickly found a dedicated fanbase that appreciated its deeper thematic elements.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A: scathing",
+            "B: laudatory",
+            "C: glowing",
+            "D: critical",
+            "E: complimentary"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'scathing' and 'critical' imply negative reviews, which contrasts with the later appreciation, making them apt descriptions."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The ______ of the witness made it difficult for the jury to decipher the truth; his constant hedging and reluctance to provide clear answers raised suspicions.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A: forthrightness",
+            "B: candor",
+            "C: evasiveness",
+            "D: ambiguity",
+            "E: transparency"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'evasiveness' and 'ambiguity' imply a lack of clear and direct communication, which matches the situation described."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The manager's ______ attitude towards innovation stifled creativity within the team, leading to a lack of novel ideas.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A: innovative",
+            "B: progressive",
+            "C: conservative",
+            "D: receptive",
+            "E: traditional"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'conservative' and 'traditional' imply resistance to change, consistent with a stifling effect on creativity."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite efforts to remain ______, the speaker's voice trembled with emotion, revealing underlying tensions.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A: calm",
+            "B: agitated",
+            "C: composed",
+            "D: frantic",
+            "E: disturbed"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'calm' and 'composed' fit the context of remaining steady, contrasting with the revealed emotions."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x = 3 and y = 4, what is the value of x^2 + y^2?",
+          "question": "What is the value?",
+          "options": [
+            "A: 5",
+            "B: 12",
+            "C: 18",
+            "D: 25",
+            "E: 37"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Calculated as x^2 + y^2 = 3^2 + 4^2 = 9 + 16 = 25."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A triangle has angles 50° and 60°. What is the measure of the third angle?",
+          "question": "Find the measure of the third angle.",
+          "options": [
+            "A: 60°",
+            "B: 70°",
+            "C: 80°",
+            "D: 90°",
+            "E: 100°"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The sum of angles in a triangle is 180°. So, 180° - 50° - 60° = 70°."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "Each side of a square is increased by 2cm, making the new perimeter 36cm. What was the length of each side of the original square?",
+          "question": "What is the side length of the original square?",
+          "options": [
+            "A: 5 cm",
+            "B: 6 cm",
+            "C: 7 cm",
+            "D: 8 cm",
+            "E: 9 cm"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let original side be s. After increasing by 2 cm, new side is s+2. Perimeter 4(s+2)=36 => s+2=9 => s=7."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "Solve the equation 3x - 7 = 2x + 10.",
+          "question": "What is the value of x?",
+          "options": [
+            "A: 7",
+            "B: 10",
+            "C: 17",
+            "D: 22",
+            "E: 30"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Solve: 3x - 7 = 2x + 10 -> subtract 2x: x - 7 = 10 -> x = 17."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "If f(x) = 2x + 3, what is f(-2)?",
+          "question": "Find f(-2).",
+          "options": [
+            "A: -7",
+            "B: -1",
+            "C: 0",
+            "D: 4",
+            "E: 7"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Compute f(-2) = 2(-2) + 3 = -4 + 3 = -1, which is option B."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are prime?",
+          "question": "Select all that apply.",
+          "options": [
+            "A: 11",
+            "B: 14",
+            "C: 17",
+            "D: 19",
+            "E: 22"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "11, 17, and 19 have no divisors other than 1 and themselves."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "If a and b are positive integers such that a^2 < b^2, which of the following must be true?",
+          "question": "Select all that apply.",
+          "options": [
+            "A: a < b",
+            "B: a > b",
+            "C: a + b is odd",
+            "D: a < b",
+            "E: a is even"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "If a^2 < b^2 with positive integers, then a < b. Option D repeats A and is also true (item should be deduped in a future edit)."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Which of the following are solutions to the equation x^2 - 5x + 6 = 0?",
+          "question": "Select all that apply.",
+          "options": [
+            "A: 1",
+            "B: 2",
+            "C: 3",
+            "D: 4",
+            "E: 5"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Factor as (x-2)(x-3)=0, yielding solutions x=2 and x=3."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Which of the following triangles can exist?",
+          "question": "Select all that apply.",
+          "options": [
+            "A: Sides of lengths 2, 3, 5",
+            "B: Sides of lengths 7, 10, 5",
+            "C: Sides of lengths 8, 15, 18",
+            "D: Sides of lengths 1, 1, 2",
+            "E: Sides of lengths 6, 6, 6"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Triangles must satisfy the triangle inequality rule: sum of any two sides must be greater than the third."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "If the sequence starts 2, 4, 6, 8..., which numbers could be part of the sequence?",
+          "question": "Select all that apply.",
+          "options": [
+            "A: 10",
+            "B: 13",
+            "C: 14",
+            "D: 15",
+            "E: 18"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sequence increments by 2, so any even number is in the sequence."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 2(3 + 4) \nQuantity B: 5 + 10",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Quantity A = 2(3+4) = 14; Quantity B = 5+10 = 15; therefore Quantity B is greater (A < B)."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: Prime numbers less than 10 \nQuantity B: Prime numbers between 10 and 20",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Both have four elements: {2, 3, 5, 7} and {11, 13, 17, 19}, hence are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a circle with radius 3 \nQuantity B: 27",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Area of the circle = π * 3^2 ≈ 28.27, which is greater than 27."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Solve for x: 2x + 6 = 18",
+          "question": "What is the value of x?",
+          "correct": 6,
+          "difficulty": "easy",
+          "explanation": "Subtract 6, then divide by 2: 2x = 12, x = 6."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A rectangle's length and width are in the ratio 3:1, and its perimeter is 48. What is its length?",
+          "question": "Find the length of the rectangle.",
+          "correct": 18,
+          "difficulty": "hard",
+          "explanation": "Let sides be 3x and x. Perimeter 2(3x+x)=8x=48 ⟹ x=6 (width). Length = 3x = 18."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In our modern world, technological advancements are considered crucial for progress, yet they also bring with them certain ethical dilemmas and societal changes. Discuss the extent to which you agree or disagree with the statement: 'Technological progress always improves quality of life, but its ethical implications often go unaddressed.'"
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "A recent study suggests that students who participate in extracurricular activities tend to perform better academically than those who do not. To strengthen the argument, the report suggests that more schools should encourage student participation in such activities to improve academic outcomes. Discuss how well reasoned you find this argument."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "manual_qc",
+    "model": "gpt-5-nano",
+    "fixed": 3,
+    "total_checked": 30,
+    "timestamp": "2025-09-08T00:00:00Z",
+    "notes": [
+      "meta.difficulty_distribution: updated to easy 11 / medium 16 / hard 3 to match items.",
+      "q10 (quant, offices): corrected explanation; max = 40 offices × 5 = 200; example for exactly 100 provided.",
+      "q7 (quant): option D duplicates A; key kept as [A, D] but item should be deduped in a future edit."
+    ]
+  }
+}

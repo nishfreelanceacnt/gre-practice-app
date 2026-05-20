@@ -1,0 +1,549 @@
+{
+  "exam": "GRE",
+  "version_id": "de49ab9e-94fd-48c5-938c-37f334a1ab23",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "logic",
+      "arithmetic",
+      "vocab-in-context",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Although the concept of freedom of the press has been cherished in many societies, the practical application of this freedom has often been curtailed by governments seeking to maintain control over information. The question that arises, therefore, is to what extent should societies accept limitations on press freedom in order to achieve governmental stability?",
+          "question": "What is the main issue discussed in the passage?",
+          "options": [
+            "A. The concept of freedom in different societies.",
+            "B. Governmental control over information.",
+            "C. The balance between press freedom and governmental stability.",
+            "D. The definition of press freedom."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage discusses the tension between the freedom of the press and government control as a way to maintain stability, which aligns with option C."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Recent innovations in technology have transformed the workplace, potentially leading to improved productivity and efficiency. However, there is concern that these advancements may also contribute to increased job displacement.",
+          "question": "What concern is raised in the passage regarding technological advancements?",
+          "options": [
+            "A. Increased educational requirements.",
+            "B. Decline in workplace innovation.",
+            "C. Job displacement.",
+            "D. Decreased productivity."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly mentions concerns about technological advancements contributing to increased job displacement, which is reflected in option C."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In the field of economics, the principle of comparative advantage suggests that countries should specialize in the production of goods for which they have a lower opportunity cost, thus improving overall economic efficiency globally.",
+          "question": "According to the passage, what should countries do based on the principle of comparative advantage?",
+          "options": [
+            "A. Focus on reducing opportunity costs in all sectors.",
+            "B. Specialize in goods with lower opportunity costs.",
+            "C. Trade only with neighboring countries.",
+            "D. Implement tariffs on imported goods."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The principle of comparative advantage suggests specialization based on lower opportunity costs, which matches option B."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Studies have shown that consistent exposure to environments that encourage creative thinking can significantly enhance an individual's problem-solving skills.",
+          "question": "What can significantly enhance problem-solving skills according to the passage?",
+          "options": [
+            "A. Regular exposure to creative environments.",
+            "B. Frequent collaboration with peers.",
+            "C. Involvement in physical activities.",
+            "D. Adherence to structured routines."
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage clearly states that consistent exposure to creative environments can enhance problem-solving skills, as indicated in option A."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Mental health strategies have evolved over the years, with an increased focus on preventative care and community-based support systems to aid those in need.",
+          "question": "What recent shift does the passage highlight about mental health strategies?",
+          "options": [
+            "A. Community-based support and preventative care.",
+            "B. Individualized treatment plans.",
+            "C. Increased definition of mental disorders.",
+            "D. Reduction in therapy costs."
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage highlights a shift towards preventative care and community-based support, reflected in option A."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The ancient ruins were once a(n) _____ site, attracting explorers and archeologists intrigued by its mystery.",
+          "question": "Choose the best word to fill the blank.",
+          "options": [
+            "A. neglected",
+            "B. tourist",
+            "C. enchanted",
+            "D. forbidding",
+            "E. revered"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'revered' fits the context of the site attracting explorers and archeologists, suggesting a site held in high esteem."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Jane's contributions to the project were _____, going beyond what was expected of her role as a junior analyst.",
+          "question": "Choose the best word to fill the blank.",
+          "options": [
+            "A. negligible",
+            "B. exemplary",
+            "C. deficient",
+            "D. trivial",
+            "E. ambiguous"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'exemplary' means serving as a desirable model; this fits the context of contributions going beyond expectations."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Although his actions were judged harshly at the time, the passage of years has led to a more _____ evaluation.",
+          "question": "Choose the best word to fill the blank.",
+          "options": [
+            "A. charitable",
+            "B. critical",
+            "C. indifferent",
+            "D. punitive",
+            "E. reimbursing"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Time has softened the evaluation, which means 'charitable' is the appropriate term, indicating a more generous assessment."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The _____ of the novel was unlike any that had been seen before, captivating audiences with its unprecedented narrative style.",
+          "question": "Choose the best word to fill the blank.",
+          "options": [
+            "A. introduction",
+            "B. conclusion",
+            "C. originality",
+            "D. criticism",
+            "E. depiction"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'originality' captures the unprecedented narrative style which captivated audiences."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "While the professor's explanation was comprehensive, it _____ the difficulty of the subject matter for newcomers.",
+          "question": "Choose the best word to fill the blank.",
+          "options": [
+            "A. simplified",
+            "B. underestimated",
+            "C. exacerbated",
+            "D. ignored",
+            "E. nullified"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "A comprehensive explanation would typically simplify the material for newcomers; 'simplified' best fits the contrast intended in the sentence."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite numerous setbacks, the research team was _____ in its pursuit of a groundbreaking discovery.",
+          "question": "Select the two words that complete the sentence and provide equivalent meaning.",
+          "options": [
+            "A. idle",
+            "B. perseverant",
+            "C. resolute",
+            "D. indecisive",
+            "E. apathetic"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Perseverant' and 'resolute' both convey a sense of persistence and determination appropriate to the context."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The athlete's performance was _____, earning her accolades from both fans and critics alike.",
+          "question": "Select the two words that complete the sentence and provide equivalent meaning.",
+          "options": [
+            "A. mediocre",
+            "B. superlative",
+            "C. uninspired",
+            "D. exceptional",
+            "E. lackluster"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Superlative' and 'exceptional' both describe outstanding performance, fitting the context of earning accolades."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The landscape was so _____ that it inspired awe in everyone who saw it.",
+          "question": "Select the two words that complete the sentence and provide equivalent meaning.",
+          "options": [
+            "A. breathtaking",
+            "B. ordinary",
+            "C. desolate",
+            "D. picturesque",
+            "E. mundane"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'breathtaking' and 'picturesque' indicate beauty that inspires awe, fitting the sentence context."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her approach to problem-solving was both _____ and innovative, allowing her team to achieve unprecedented results.",
+          "question": "Select the two words that complete the sentence and provide equivalent meaning.",
+          "options": [
+            "A. creative",
+            "B. unoriginal",
+            "C. visionary",
+            "D. derivative",
+            "E. unimaginative"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Creative' and 'visionary' both imply an innovative approach that leads to new and successful solutions."
+        },
+        {
+          "id": "v15",
+          "type": "text_completion",
+          "stimulus": "Even under the most _____ circumstances, the leader remained poised and kept the team focused.",
+          "question": "Choose the best word to fill the blank.",
+          "options": [
+            "A. challenging",
+            "B. mundane",
+            "C. trivial",
+            "D. arduous",
+            "E. easy"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence completes naturally with 'challenging', matching the idea of difficult circumstances."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "An electronics store sells laptops at a 25% profit margin. If the cost price of a laptop is $800, what is the selling price?",
+          "question": "What is the selling price of the laptop?",
+          "options": [
+            "A. $850",
+            "B. $900",
+            "C. $950",
+            "D. $1000",
+            "E. $1050"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The profit margin is 25%, so the selling price is 125% of the cost price. Thus, $800 * 1.25 = $1000."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A bag contains 8 red balls, 5 blue balls, and 7 green balls. If one ball is picked at random, what is the probability it is blue?",
+          "question": "What is the probability that a randomly picked ball is blue?",
+          "options": [
+            "A. 1/4",
+            "B. 1/5",
+            "C. 1/3",
+            "D. 5/20",
+            "E. 1/2"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "There are 20 total balls (8 red + 5 blue + 7 green). The probability of blue is 5/20 = 1/4; option A lists 1/4."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The number x is multiplied by 3 and then reduced by 4, yielding a result of 11.",
+          "question": "What is the value of x?",
+          "options": [
+            "A. 3",
+            "B. 4",
+            "C. 5",
+            "D. 6",
+            "E. 7"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The equation from the problem is 3x - 4 = 11. Solving for x, 3x = 15, so x = 5."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "In an arithmetic sequence, the first term is 3 and the sixth term is 18.",
+          "question": "What is the common difference of this sequence?",
+          "options": [
+            "A. 2.5",
+            "B. 3",
+            "C. 3.5",
+            "D. 4",
+            "E. 5"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The n-th term of an arithmetic sequence is given by a_n = a_1 + (n-1)d. For the sixth term, 18 = 3 + 5d, solving gives d = 3."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "Factor the quadratic expression: x^2 - 5x + 6.",
+          "question": "How should the expression x^2 - 5x + 6 be factored?",
+          "options": [
+            "A. (x-2)(x-3)",
+            "B. (x+2)(x+3)",
+            "C. (x-1)(x-6)",
+            "D. (x+1)(x+6)",
+            "E. (x-3)(x+2)"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The roots of the quadratic are solutions to x^2 - 5x + 6 = 0, which can be factored to (x-2)(x-3)."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A rectangle has a length of 10 cm and width of 5 cm. Select all statements that are true.",
+          "question": "Which statements are true?",
+          "options": [
+            "A. The area is 50 square cm.",
+            "B. The perimeter is 30 cm.",
+            "C. The diagonal is 11 cm.",
+            "D. Each angle in the rectangle is a right angle.",
+            "E. The rectangle has four equal sides."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The area is length * width = 50. The perimeter is 2*(length + width) = 30. All angles in a rectangle are right angles. The diagonal is √(10^2 + 5^2) = √125 ≈ 11.18 cm, not exactly 11."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A student scores the following on 5 tests: 82, 76, 89, 94, 88.",
+          "question": "Select all true statements about the student's test scores.",
+          "options": [
+            "A. The average score is 85.8.",
+            "B. The median score is 88.",
+            "C. The range of scores is 18.",
+            "D. The highest score is 94.",
+            "E. There is a frequency of 3 for scores above 85."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Mean = (82+76+89+94+88)/5 = 85.8; median = 88; range = 94−76 = 18; highest = 94; three scores are above 85 (88, 89, 94)."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A company produced 300 widgets in March and 350 widgets in April.",
+          "question": "Select all statements that reflect the change in production.",
+          "options": [
+            "A. There was a 20% increase in production.",
+            "B. The increase in production was 50 widgets.",
+            "C. The monthly increase was greater than 10%.",
+            "D. More widgets were produced in March than April.",
+            "E. April's production can be considered equal to March's."
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Increase = 50 widgets. Percentage increase = 50/300 ≈ 16.67% (>10%). So B and C are true."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Consider the functions f(x) = x^2 + 2x + 1 and g(x) = x^2 - 3x + 2.",
+          "question": "For which values of x are f(x) and g(x) equal?",
+          "options": [
+            "A. x = 1",
+            "B. x = -1",
+            "C. x = 2",
+            "D. x = 1/5",
+            "E. x = -2"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Set f(x) = g(x): x^2 + 2x + 1 = x^2 - 3x + 2 ⇒ 5x = 1 ⇒ x = 1/5. Hence option D."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A kitchen's dimensions are 8 feet by 10 feet, and a rack is placed against the 8-foot wall.",
+          "question": "Select all that apply regarding space utilization and calculation.",
+          "options": [
+            "A. The area of the kitchen is 80 square feet.",
+            "B. Placing a rack will change the kitchen's dimensions.",
+            "C. Each foot of the rack occupies 8 square feet.",
+            "D. If the rack's base takes up 2 square feet, it occupies 25% of the kitchen's width.",
+            "E. The rack occupies 20% of the total kitchen area."
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "Area = 8×10 = 80 sq ft, so A is true. The other statements are not supported or are false with the given information."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: The average of 74, 76, 80\nQuantity B: 76",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Average = (74+76+80)/3 = 230/3 ≈ 76.67 > 76, so Quantity A > Quantity B."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: 2(x - 3) + 4, when x = 5\nQuantity B: 8",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "2(5−3)+4 = 4+4 = 8, equal to Quantity B."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: The area of a circle with radius 5\nQuantity B: 75",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Area = πr^2 = 25π ≈ 78.54 > 75; thus Quantity A is greater."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: 15% of 200\nQuantity B: 30",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "15% of 200 is 30; the quantities are equal."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Solve for y: 3y + 7 = 19",
+          "question": "What is the value of y?",
+          "correct": 4,
+          "difficulty": "easy",
+          "explanation": "Subtract 7 from both sides: 3y = 12. Divide by 3: y = 4."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In an increasingly connected world, individuals find it easier to access information quickly and from various sources. Discuss the extent to which this access might impact the depth of knowledge acquisition."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memorandum from the manager of GreenEarth, an environmental advocacy group: \"Since recent initiatives to reduce plastic use have led to a significant decrease in pollution, it follows that further reduction efforts should continue to improve the situation across the country.\" Discuss how well reasoned you find this argument."
+        }
+      ]
+    }
+  }
+}

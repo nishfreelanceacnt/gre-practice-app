@@ -1,0 +1,541 @@
+{
+  "exam": "GRE",
+  "version_id": "e965c1e0-8194-4f64-b0f7-3502072220a2",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "text_completion",
+      "sentence_equivalence",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In an effort to improve public health outcomes, public health officials have begun focusing on the social determinants of health, which are the economic and social conditions that influence individual and group differences in health status.",
+          "question": "What is the main focus of the efforts by public health officials mentioned in the passage?",
+          "options": [
+            "A. Improving healthcare access",
+            "B. Social determinants of health",
+            "C. Medical advancements",
+            "D. Health insurance reforms"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage clearly states that the efforts are mainly focused on social determinants of health, which encompasses economic and social conditions influencing health outcomes."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Recent discoveries in marine biology suggest that certain species of fish have highly developed social structures that resemble those of primates, challenging previous assumptions that complex social systems are unique to mammals.",
+          "question": "The discoveries in marine biology challenge the belief that:",
+          "options": [
+            "A. All species of fish are solitary creatures",
+            "B. Mammals have the most advanced nervous systems",
+            "C. Complex social structures are unique to mammals",
+            "D. Fish are lesser developed than mammals"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage mentions that these discoveries challenge the assumption that complex social structures are exclusive to mammals."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The XYZ company announced a significant drop in quarterly earnings, which they attributed to a downturn in the economy affecting consumer spending habits. Despite this, the company plans to invest heavily in new product development.",
+          "question": "According to the passage, what is XYZ company's main strategy in response to decreased earnings?",
+          "options": [
+            "A. Reducing operational costs",
+            "B. Investing in new product development",
+            "C. Expanding into new markets",
+            "D. Laying off employees"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage indicates that despite the drop in earnings, XYZ plans to invest in new product development, which is their main strategy."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The philosopher argued that true happiness is derived from the pursuit of knowledge and self-improvement rather than the accumulation of material possessions, a perspective that has been echoed throughout history by various thinkers.",
+          "question": "What does the philosopher believe is the source of true happiness?",
+          "options": [
+            "A. Accumulation of wealth",
+            "B. Acquisition of power",
+            "C. Pursuit of knowledge",
+            "D. Material possessions"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage clearly states that the philosopher believes true happiness comes from pursuing knowledge and self-improvement."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The introduction of home automation technology has transformed daily living. While some argue it enhances convenience by automating routine tasks, critics caution against increased privacy risks and potential over-reliance on technology.",
+          "question": "What is one potential downside of home automation technology mentioned in the passage?",
+          "options": [
+            "A. High initial cost",
+            "B. Increased privacy risks",
+            "C. Reduced energy consumption",
+            "D. Limited product availability"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage notes that critics are concerned about privacy risks associated with home automation technology."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite its scientific ________, quantum mechanics remains an esoteric subject for most people, shrouded in a plethora of complex theories understood only by experts.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. popularity",
+            "B. foundations",
+            "C. application",
+            "D. acclaim",
+            "E. simplicity"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests that quantum mechanics, despite being well regarded ('acclaim') scientifically, is complex and understood only by experts."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "His speech was widely praised for its ________ yet compelling delivery, making complex ideas accessible to a wide audience.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. verbose",
+            "B. simple",
+            "C. elaborate",
+            "D. mundane",
+            "E. articulate"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "“Simple yet compelling” captures a delivery that makes complex ideas accessible."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Considered a ________ of integrity, the judge was unwavering in her commitment to justice, even when it was unpopular.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. paragon",
+            "B. breach",
+            "C. novice",
+            "D. fervor",
+            "E. anomaly"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "“Paragon” means a model of excellence, fitting the praise for integrity."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The artist's approach to his work is so ________ that it is sometimes difficult to determine whether his style is deliberately chaotic or merely unplanned.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. meticulous",
+            "B. methodical",
+            "C. erratic",
+            "D. predictable",
+            "E. flawless"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Erratic” matches the sense of unpredictability hinted at by “chaotic.”"
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Although he was not the most ________ speaker, his arguments were coherent and persuasive, ultimately winning over the skeptical audience.",
+          "question": "Choose the best word to complete the sentence.",
+          "options": [
+            "A. eloquent",
+            "B. philosophical",
+            "C. verbose",
+            "D. passionate",
+            "E. popular"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Eloquent” contrasts with the noted effectiveness of his arguments."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The engineer’s proposal was both ________ and ________, promising to revolutionize the industry.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. impractical",
+            "B. conventional",
+            "C. visionary",
+            "D. outdated",
+            "E. futuristic"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Visionary” and “futuristic” are complementary descriptors that align with a revolutionary proposal."
+        },
+        {
+          "id": "v12",
+          "type": "single",
+          "stimulus": "Advocates for sustainable energy argue that wind and solar power are not only clean but also more ________ than fossil fuels.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. stable",
+            "B. efficient",
+            "C. consistent",
+            "D. economical",
+            "E. expensive"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "“Efficient” is the most natural single-word continuation in this context."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Her reactions to the sudden changes were both ________ and unpredictable, making it difficult for her team to anticipate her next step.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. erratic",
+            "B. rational",
+            "C. volatile",
+            "D. stable",
+            "E. errant"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Erratic” and “volatile” both convey unpredictable behavior."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Though evidence of the project’s success was ________, the team’s enthusiasm remained undiminished, as they believed they were on the verge of a breakthrough.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. rampant",
+            "B. scant",
+            "C. plentiful",
+            "D. negligible",
+            "E. abundant"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Scant” and “negligible” both indicate very little evidence."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The lecture was so ________ that many attendees found it hard to stay awake, despite the speaker's evident expertise.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. fascinating",
+            "B. enthralling",
+            "C. tedious",
+            "D. wearisome",
+            "E. captivating"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "“Tedious” and “wearisome” both imply boredom and fatigue."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x = 3 and y = 5, what is the value of 2x + 3y?",
+          "question": "Compute the value.",
+          "options": [
+            "A. 12",
+            "B. 15",
+            "C. 21",
+            "D. 24",
+            "E. 27"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Substitute x = 3 and y = 5: 2(3) + 3(5) = 6 + 15 = 21."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 8 inches and a width of 4 inches. What is the perimeter of the rectangle?",
+          "question": "Choose the correct value.",
+          "options": [
+            "A. 12",
+            "B. 16",
+            "C. 24",
+            "D. 32",
+            "E. 36"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 2(8 + 4) = 24 inches."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A company increases its production by 20%. If it was originally producing 1000 units, how many units does it produce now?",
+          "question": "Select the result.",
+          "options": [
+            "A. 1000",
+            "B. 1200",
+            "C. 1250",
+            "D. 1300",
+            "E. 1400"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "20% of 1000 is 200; new production = 1000 + 200 = 1200."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "Solve for x: 5x - 7 = 3x + 9.",
+          "question": "Find x.",
+          "options": [
+            "A. 1",
+            "B. 2",
+            "C. 4",
+            "D. 8",
+            "E. 9"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "5x − 3x = 9 + 7 → 2x = 16 → x = 8."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The average of four numbers is 9. If three of the numbers are 5, 9, and 12, what is the fourth number?",
+          "question": "Choose the correct value.",
+          "options": [
+            "A. 8",
+            "B. 9",
+            "C. 10",
+            "D. 11",
+            "E. 12"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "(5 + 9 + 12 + x)/4 = 9 → 26 + x = 36 → x = 10."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are factors of 36?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 3",
+            "B. 4",
+            "C. 6",
+            "D. 7",
+            "E. 12"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Factors of 36 include 3, 4, 6, and 12 (but not 7)."
+        },
+        {
+          "id": "q7",
+          "type": "single",
+          "stimulus": "A student has test scores of 78, 85, and 92.",
+          "question": "What is the student's average score?",
+          "options": [
+            "A. 84",
+            "B. 85",
+            "C. 86.5",
+            "D. 88.5",
+            "E. 92"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "(78 + 85 + 92)/3 = 255/3 = 85."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Which of the following expressions are equivalent to 3(x + 4) - 5?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 3x + 12 - 5",
+            "B. 3x + 7",
+            "C. 3x + 9",
+            "D. 3(x - 1)",
+            "E. 3x - 1"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "3(x + 4) − 5 = 3x + 12 − 5 = 3x + 7."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "In a coordinate plane, which points have a distance of 1 unit from the origin (0,0)?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. (1,0)",
+            "B. (0,1)",
+            "C. (-1,0)",
+            "D. (0,-1)",
+            "E. (1,1)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Distance √(x^2 + y^2) = 1 for (±1,0) and (0,±1)."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "If a and b are integers and 2a = 3b, which of the following could be true?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. a = 0 and b = 0",
+            "B. a = 3, b = 2",
+            "C. a = 1.5, b = 1",
+            "D. a = 6, b = 4",
+            "E. b is even"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Let a = 3k, b = 2k for integer k. Valid examples: (0,0), (3,2), (6,4). Since b = 2k, b is always even."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "x = 10, y = 5",
+          "question": "Quantity A: x - y\nQuantity B: y + 2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "A = 10 − 5 = 5; B = 5 + 2 = 7 → B > A."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "A rectangle has a length of 8 and a width of w.",
+          "question": "Quantity A: The area of the rectangle\nQuantity B: 32",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Area = 8w; without w, A could be <, =, or > 32."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "z > 0",
+          "question": "Quantity A: z^2 + 1\nQuantity B: 2z + 1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "A − B = z^2 − 2z = z(z − 2). For 0 < z < 2, A < B; for z = 2, A = B; for z > 2, A > B → relationship cannot be determined."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "What is the least common multiple of 5 and 7?",
+          "question": "Enter the value.",
+          "correct": 35,
+          "difficulty": "medium",
+          "explanation": "LCM of two primes is their product: 5 × 7 = 35."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Compute the average of the numbers 2, 4, 6, 8, and 10.",
+          "question": "Enter the value.",
+          "correct": 6,
+          "difficulty": "easy",
+          "explanation": "(2 + 4 + 6 + 8 + 10)/5 = 30/5 = 6."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In any field—business, politics, education—those in power should be required to step down after five years to ensure fresh perspectives and prevent stagnation. Discuss the extent to which you agree or disagree with the statement. Use relevant reasons and/or examples to support your point of view."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "In a recent survey, over 70% of the citizens in our town stated that expanding public transportation was a top priority. As a response, the mayor suggests tripling the funding for public transportation projects. Evaluate the mayor’s suggestion, considering the reasons and evidence that would support or undermine this argument. Discuss what additional evidence could help you more accurately assess the suggestion."
+        }
+      ]
+    }
+  }
+}

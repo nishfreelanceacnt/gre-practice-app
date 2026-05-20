@@ -1,0 +1,531 @@
+{
+  "exam": "GRE",
+  "version_id": "2fe0dc7e-0bf1-431e-843f-a91dc9fd1fc0",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocab"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, there has been a surge in the popularity of electric vehicles (EVs) as consumers become increasingly environmentally conscious. However, challenges such as battery technology, charging infrastructure, and cost continue to impede widespread adoption.",
+          "question": "According to the passage, what is NOT a challenge facing the adoption of electric vehicles?",
+          "options": [
+            "A) Battery technology",
+            "B) Charging infrastructure",
+            "C) Environmental awareness",
+            "D) Cost"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage mentions battery technology, charging infrastructure, and cost as challenges. It notes that consumers are environmentally conscious, implying that environmental awareness is not a challenge."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The history of art is often seen as a linear progression of styles and movements. However, this view ignores the complex interactions and influences that shaped each period. Art is not merely a product of its time but a conversation between past, present, and future.",
+          "question": "What is the main argument of the passage?",
+          "options": [
+            "A) Art history is linear",
+            "B) Art is a product of its time",
+            "C) Art involves interactions across time",
+            "D) The future does not influence art"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage argues against viewing art history as linear and emphasizes the interactions across time, making option C the best choice."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Recent studies on climate change suggest that mitigating its effects requires both technological innovation and significant changes in public policy. While technology can provide tools such as renewable energy, policy changes are essential to support these innovations.",
+          "question": "The author of the passage would likely agree with which of the following?",
+          "options": [
+            "A) Technology alone can stop climate change.",
+            "B) Public policy is more important than technology in addressing climate change.",
+            "C) Both technology and policy changes are necessary to address climate change.",
+            "D) Climate change cannot be mitigated."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states that both technological innovation and policy changes are required, indicating that the author sees them as complementary and essential."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Quantum computing represents a significant leap forward in processing power, potentially reshaping industries such as pharmaceuticals and finance. However, its development faces numerous hurdles, including error correction and the large-scale qubit deployment necessary for practical applications.",
+          "question": "Which challenge to quantum computing does the passage NOT mention?",
+          "options": [
+            "A) Error correction",
+            "B) Qubit deployment",
+            "C) Processing power",
+            "D) Practical applications"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The passage suggests quantum computing offers significant processing power, while mentioning error correction and qubit deployment as hurdles, making processing power not a challenge."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "In investigating the works of Shakespeare, many scholars argue that his ability to capture the human condition with such depth and nuance suggests a profound understanding not only of the context of his time but also of universal themes.",
+          "question": "What aspect of Shakespeare's works do scholars emphasize in the passage?",
+          "options": [
+            "A) His language skills",
+            "B) Historical accuracy",
+            "C) Understanding of human conditions and universal themes",
+            "D) Influence from other playwrights"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage highlights Shakespeare's understanding of the human condition and universal themes. Language skills and historical accuracy are not mentioned, and the focus isn’t on influences from other playwrights."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although some critics considered the paintings _____, the general public found them intriguing and thought-provoking.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) pedestrian",
+            "B) esoteric",
+            "C) recondite",
+            "D) innovative",
+            "E) derivative"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "‘Pedestrian’ suggests something uninspired or ordinary, contrasting with the public's perception of ‘intriguing and thought-provoking.’"
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The project was deemed a success not only because of its innovative approach but also because it was completed _____ without sacrificing quality.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) recklessly",
+            "B) quickly",
+            "C) arduously",
+            "D) imperfectly",
+            "E) effortlessly"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word ‘quickly’ fits the context of successfully completing a project efficiently while maintaining quality."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "His extensive travels gave him a(n) _____ insight into cultural practices that few others had.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) superficial",
+            "B) cursory",
+            "C) profound",
+            "D) myopic",
+            "E) naive"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Profound’ aligns with the idea of having deep insight, contrasted with options like ‘superficial’ and ‘cursory’ that imply a lack of depth."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Given her _____ outlook on life, it was surprising to see her display such pessimistic attitudes at the meeting.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) bleak",
+            "B) dour",
+            "C) optimistic",
+            "D) somber",
+            "E) cheerful"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "‘Cheerful’ contrasts with ‘pessimistic attitudes,’ making it surprising and fitting the sentence context."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Although his work was _____ by some, it was ultimately recognized for its originality and contribution to the field.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) praised",
+            "B) ridiculed",
+            "C) overlooked",
+            "D) lauded",
+            "E) endorsed"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Ridiculed’ fits the contrast with being ‘recognized for its originality,’ indicating initial negative reception overcome by eventual recognition."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's latest research was not only groundbreaking but also _____, offering insights that challenged existing paradigms.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) mundane",
+            "B) revolutionary",
+            "C) conventional",
+            "D) transformative",
+            "E) stagnant"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Revolutionary’ and ‘transformative’ both carry the sense of causing significant change or ‘challenging existing paradigms,’ fitting the context."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the _____ appearance of the novel, critics found its narrative depth to be profound.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) shallow",
+            "B) intricate",
+            "C) superficial",
+            "D) elaborate",
+            "E) complex"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "‘Shallow’ and ‘superficial’ both imply a lack of depth, which is the opposite of the ‘profound’ narrative depth critics found."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Her reaction was so _____ that it caught everyone off guard, especially since she normally maintained her composure.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) volatile",
+            "B) composed",
+            "C) fiery",
+            "D) serene",
+            "E) placid"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Volatile’ and ‘fiery’ imply an unexpected or intense reaction, contrasting with maintaining composure, which fits the context of being caught off guard."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "While his approach was deemed _____ by some, it was viewed as creative and unconventional by others.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) banal",
+            "B) innovative",
+            "C) unorthodox",
+            "D) plebeian",
+            "E) pedestrian"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both ‘banal’ and ‘pedestrian’ mean commonplace or unoriginal, which contrasts with others viewing the approach as creative and unconventional."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor’s lecture was both lengthy and _____, causing many students to lose focus halfway through.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) tedious",
+            "B) concise",
+            "C) engaging",
+            "D) verbose",
+            "E) exciting"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "‘Tedious’ and ‘verbose’ both indicate a boring or overly detailed lecture, leading to students losing focus, matching the context of the sentence."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x + 3 = 7, what is the value of x?",
+          "question": "Choose the correct answer.",
+          "options": [
+            "A) 4",
+            "B) 5",
+            "C) 6",
+            "D) 7",
+            "E) 8"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Solving for x, you subtract 3 from both sides: x + 3 - 3 = 7 - 3, leading to x = 4."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 and a width of 4. What is the perimeter of the rectangle?",
+          "question": "Choose the correct answer.",
+          "options": [
+            "A) 14",
+            "B) 28",
+            "C) 40",
+            "D) 48",
+            "E) 80"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The perimeter of a rectangle is calculated as P = 2(l + w). Substituting the given values, P = 2(10 + 4) = 28."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "If the sum of a number and twice that number is 21, what is the number?",
+          "question": "Choose the correct answer.",
+          "options": [
+            "A) 3",
+            "B) 5",
+            "C) 7",
+            "D) 9",
+            "E) 11"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let the number be x. Then x + 2x = 21, which simplifies to 3x = 21. Solving for x, you divide both sides by 3 to find x = 7."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "Select all prime numbers from the options below.",
+          "question": "Choose the correct answers.",
+          "options": [
+            "A) 11",
+            "B) 14",
+            "C) 17",
+            "D) 20",
+            "E) 22"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Prime numbers are numbers greater than 1 whose only divisors are 1 and itself. Here, both 11 and 17 fit this definition, while 14, 20, and 22 do not."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "Consider the numbers: 8, 10, 15, 21, 30. Select all numbers that are divisible by 3.",
+          "question": "Choose the correct answers.",
+          "options": [
+            "A) 8",
+            "B) 10",
+            "C) 15",
+            "D) 21",
+            "E) 30"
+          ],
+          "correct": [
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Divisibility by 3 means the sum of a number's digits is divisible by 3. For 15, 1+5=6; for 21, 2+1=3; for 30, 3+0=3. Therefore, 15, 21, and 30 are divisible by 3."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following are factors of 60?",
+          "options": [
+            "A) 2",
+            "B) 8",
+            "C) 10",
+            "D) 15",
+            "E) 25"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Factors of 60 are numbers that can divide 60 without a remainder. The correct factors from the list are 2, 10, and 15."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A survey showed 45% of participants prefer coffee over tea, while 35% prefer tea over coffee, and 20% prefer neither. Select all options that sum up to the percentage of respondents not preferring coffee.",
+          "question": "Choose the correct answers.",
+          "options": [
+            "A) 20%",
+            "B) 35%",
+            "C) 55%",
+            "D) 65%",
+            "E) 80%"
+          ],
+          "correct": [
+            "B",
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Participants not preferring coffee account for 35% + 20% = 55%. This matches options B) 35% and A) 20%, which together reflect participants preferring tea or neither."
+        },
+        {
+          "id": "q8",
+          "type": "single",
+          "stimulus": "Solve for y: 3y - 7 = 2",
+          "question": "Choose the correct answer.",
+          "options": [
+            "A) 1",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 6"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "3y - 7 = 2 => 3y = 9 => y = 3; this matches option B (3)."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The product of 15 and 4.\nQuantity B: The sum of 60 and 1.",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Quantity A is 15 * 4 = 60. Quantity B is 60 + 1 = 61. Therefore, Quantity B is greater."
+        },
+        {
+          "id": "q10",
+          "type": "quant_compare",
+          "stimulus": "Let x = 5.\nQuantity A: 3x + 10\nQuantity B: 4x + 5",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "For x = 5, Quantity A: 3(5) + 10 = 25. Quantity B: 4(5) + 5 = 25. Thus, the two quantities are equal."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 2^(3 + 2)\nQuantity B: 2^4 x 2",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Quantity A simplifies to 2^5 = 32. Quantity B simplifies to (2^4) * 2 = 16 * 2 = 32. Thus, the two quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "What is the value of 7 * (8 - 5) + 4?",
+          "correct": 25,
+          "difficulty": "medium",
+          "explanation": "First evaluate inside the parentheses: 8 - 5 = 3. Then multiply: 7 * 3 = 21. Finally, add 4: 21 + 4 = 25."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "Convert 25% to a decimal.",
+          "correct": 0.25,
+          "difficulty": "easy",
+          "explanation": "To convert a percentage to a decimal, divide by 100. Therefore, 25% = 25/100 = 0.25."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "Solve for x in the equation 6x - 12 = 0.",
+          "correct": 2,
+          "difficulty": "medium",
+          "explanation": "Add 12 to both sides: 6x = 12. Then divide each side by 6: x = 12 / 6 = 2."
+        },
+        {
+          "id": "q15",
+          "type": "single",
+          "stimulus": "An angle measures 70 degrees. What is the measure of its supplementary angle?",
+          "question": "Choose the correct answer.",
+          "options": [
+            "A) 100",
+            "B) 110",
+            "C) 120",
+            "D) 130",
+            "E) 140"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Supplementary angles add up to 180 degrees. Therefore, 180 - 70 = 110."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people believe that to truly understand a culture, you must directly experience it by visiting the country. Others argue that in today’s globalized world, media and online resources provide sufficient insight. Discuss the extent to which you agree or disagree with these perspectives, providing reasons and examples to support your view."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a business magazine: 'In recent years, the number of people telecommuting from home has doubled. Several studies suggest that telecommuters are often more productive than those who work in an office setting. To boost overall productivity, our company should implement a telecommuting policy.' Write a response in which you discuss what specific evidence is needed to evaluate the argument and explain how that evidence would strengthen or weaken the argument."
+        }
+      ]
+    }
+  }
+}

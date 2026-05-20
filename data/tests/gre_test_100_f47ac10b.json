@@ -1,0 +1,548 @@
+{
+  "exam": "GRE",
+  "version_id": "4ed6f9b8-7521-46a4-afe0-3b75a8a6b704",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "reading",
+      "text_completion",
+      "sentence_equivalence",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 11,
+      "medium": 13,
+      "hard": 6
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The Industrial Revolution began in Great Britain in the late 18th century and had a profound impact on society. The development of new machinery led to increased production, but also to significant social changes. The shift from agrarian economies to industrial cities created a new working class and changed the economic landscape.",
+          "question": "What is the main topic of the passage?",
+          "options": [
+            "A) The start and impact of the Industrial Revolution",
+            "B) The invention of new machinery in Great Britain",
+            "C) The rise of agrarian economies",
+            "D) The social changes during the 17th century"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage focuses on the Industrial Revolution's start and its societal impacts, which is best captured by option A."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, the use of renewable energy sources, such as wind and solar power, has increased significantly. These sources are seen as crucial for reducing carbon emissions and combating climate change. However, issues such as storage and efficiency are still challenges that need to be addressed.",
+          "question": "According to the passage, what is a significant challenge facing renewable energy sources?",
+          "options": [
+            "A) High cost of implementation",
+            "B) Limited availability",
+            "C) Storage and efficiency issues",
+            "D) Lack of government support"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage mentions storage and efficiency as ongoing challenges for renewable energy, supporting option C as the correct answer."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The decline in bee populations in recent years has caused concern among scientists, who worry about the impact on pollination and food production. Several factors have been suggested, including pesticide use, habitat loss, and climate change.",
+          "question": "Based on the passage, which of the following is NOT mentioned as a factor in bee population decline?",
+          "options": [
+            "A) Pesticide use",
+            "B) Habitat loss",
+            "C) Climate change",
+            "D) Disease"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage lists pesticide use, habitat loss, and climate change as factors, but does not mention disease, making option D correct."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Despite the popularity of social media among young people, some experts express concern about its impact on mental health. They argue that excessive use can lead to anxiety, depression, and a sense of isolation.",
+          "question": "What concern do experts have about social media?",
+          "options": [
+            "A) It is not popular among young people",
+            "B) It might lead to physical health issues",
+            "C) It can negatively affect mental health",
+            "D) It does not promote academic collaboration"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Experts are concerned that social media might negatively affect mental health, as mentioned in the passage, supporting answer C."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Archaeological discoveries in recent decades have vastly expanded our understanding of ancient cultures. New technologies, such as remote sensing and advanced dating methods, enable researchers to explore sites that were previously inaccessible and to establish more accurate timelines.",
+          "question": "What is the role of new technologies in archaeology according to the passage?",
+          "options": [
+            "A) They replace the need for traditional excavation",
+            "B) They help in exploring new sites and refining timelines",
+            "C) They are primarily used for preserving artifacts",
+            "D) They focus on funding archaeological expeditions"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage highlights that new technologies help explore inaccessible sites and establish accurate timelines, making option B the correct choice."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The new policy initiative is designed to ______ economic growth, but some experts remain skeptical about its long-term effectiveness.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A) hinder",
+            "B) stimulate",
+            "C) terminate",
+            "D) obscure",
+            "E) reduce"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests the policy is meant to encourage or stimulate growth. 'Stimulate' fits this context, while other options like 'hinder' and 'terminate' do not align with the intended policy outcome."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Although Annie's initial response was ______, her final decision was to reject the offer, showing that she had carefully considered the implications.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A) impulsive",
+            "B) predictable",
+            "C) cautious",
+            "D) indifferent",
+            "E) permanent"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast between 'initial response' and 'carefully considered the implications' suggests she was initially impulsive, making 'impulsive' the correct choice."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist's hypothesis, though _______, was ultimately proven correct by subsequent experiments.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A) flawed",
+            "B) novel",
+            "C) controversial",
+            "D) trivial",
+            "E) evident"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The word 'controversial' suggests disagreement or debate, which is why it fits with a hypothesis that is later proved correct, resolving any controversy."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "In an effort to ______ the concerns of the community, the city council held several public meetings to answer questions and gather feedback.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A) ignore",
+            "B) worsen",
+            "C) allay",
+            "D) publicize",
+            "E) incite"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The holding of public meetings suggests a desire to alleviate or allay concerns, making 'allay' the correct word."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The ______ of the museum was made possible by a generous donation from a local philanthropist.",
+          "question": "Choose the best word for the blank.",
+          "options": [
+            "A) renovation",
+            "B) destruction",
+            "C) establishment",
+            "D) acquisition",
+            "E) investigation"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "A donation typically supports something constructive like a renovation, not destruction or acquisition, so 'renovation' fits best."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor’s lecture was so _______, many students found it challenging to stay awake.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) fascinating",
+            "B) tedious",
+            "C) invigorating",
+            "D) boring",
+            "E) engaging",
+            "F) dynamic"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'tedious' and 'boring' describe something that could make students find it challenging to stay awake. They are synonyms in this context."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the CEO’s public endorsement, his private comments were far more ______ about the project’s chance of success.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) optimistic",
+            "B) skeptical",
+            "C) supportive",
+            "D) wary",
+            "E) assured",
+            "F) enthusiastic"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'skeptical' and 'wary' suggest doubt or caution, which contrasts with an endorsement, fitting the context of private doubt."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The director’s new film is acclaimed not only for its unique storyline but also for its ______ visuals that captivate the audience.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) ordinary",
+            "B) mundane",
+            "C) stunning",
+            "D) breathtaking",
+            "E) uninspiring",
+            "F) lackluster"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Stunning' and 'breathtaking' both imply exceptional visuals, aligning with the concept of visuals that captivate the audience."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "As the deadline approached, the project team worked ______ to complete their tasks and ensure timely delivery.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) leisurely",
+            "B) diligently",
+            "C) carelessly",
+            "D) meticulously",
+            "E) sloppily",
+            "F) hastily"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'diligently' and 'meticulously' suggest careful, focused effort, appropriate for meeting a deadline with quality."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the design is _______, it was praised for its clever incorporation of classical elements that give it a timeless appeal.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) concise",
+            "B) modern",
+            "C) outdated",
+            "D) innovative",
+            "E) basic",
+            "F) contemporary"
+          ],
+          "correct": [
+            "B",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Modern' and 'contemporary' suggest a fresh or current design, which works with incorporating classical elements for timeless appeal."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A car traveled 150 miles using 5 gallons of gasoline. How many miles per gallon did the car achieve?",
+          "question": "Select the correct number of miles per gallon.",
+          "options": [
+            "A) 25",
+            "B) 30",
+            "C) 35",
+            "D) 28",
+            "E) 27"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "To find miles per gallon, divide the total miles (150) by the total gallons (5). 150 / 5 = 30."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "If 3x + 4 = 19, what is the value of x?",
+          "question": "Solve for x.",
+          "options": [
+            "A) 3",
+            "B) 5",
+            "C) 7",
+            "D) 4",
+            "E) 6"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Subtract 4 from both sides: 3x = 15. Divide both sides by 3 to find x = 5."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the area of a triangle with a base of 10 units and a height of 7 units?",
+          "options": [
+            "A) 35",
+            "B) 70",
+            "C) 45",
+            "D) 65",
+            "E) 75"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The area of a triangle is 1/2 * base * height = 1/2 * 10 * 7 = 35."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "The function f(x) = 2x + 5 is given. What is f(3)?",
+          "question": "Determine f(3).",
+          "options": [
+            "A) 9",
+            "B) 11",
+            "C) 12",
+            "D) 8",
+            "E) 13"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Substitute x = 3 into the function: f(3) = 2(3) + 5 = 6 + 5 = 11."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "If y = 3x - 4, and x = 7, find y.",
+          "question": "Calculate the value of y.",
+          "options": [
+            "A) 17",
+            "B) 16",
+            "C) 19",
+            "D) 21",
+            "E) 20"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Substitute x = 7 into the equation: y = 3(7) - 4 = 21 - 4 = 17."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the numbers 15, 20, 25, and 30.",
+          "question": "Which of these numbers are divisible by both 5 and 3?",
+          "options": [
+            "A) 15",
+            "B) 20",
+            "C) 25",
+            "D) 30",
+            "E) None of these"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 15 and 30 are divisible by 5 and 3. 15/5 = 3 and 15/3 = 5; 30/5 = 6 and 30/3 = 10. 20 and 25 are not divisible by 3."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Triangle ABC is isosceles with AB = AC and a perimeter of 30.",
+          "question": "If AB = AC = x and BC = y, which equations represent this relationship?",
+          "options": [
+            "A) x + x + y = 30",
+            "B) 2y + x = 30",
+            "C) 2x + y = 30",
+            "D) 2x + 2y = 60",
+            "E) x = y"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "An isosceles triangle has two equal sides, so AB = AC = x. The perimeter is AB + AC + BC = 30, leading to 2x + y = 30."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "In an experiment, the results were recorded as follows: [23, 45, 23, 56, 66, 23, 36].",
+          "question": "Which of the following are modes of the dataset?",
+          "options": [
+            "A) 23",
+            "B) 45",
+            "C) 56",
+            "D) 66",
+            "E) 36"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The mode is the number that appears most frequently in a dataset. Here 23 appears the most, three times."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "If x is an even number and y is an odd number, which of the following results are odd?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) x + y",
+            "B) x - y",
+            "C) x * y",
+            "D) x / 2",
+            "E) x + x"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "If x is even and y is odd: x + y is odd; x - y is odd; x*y is even; x/2 is an integer whose parity depends on x; 2x is even."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Select the prime numbers from the following: 11, 15, 17, 19, 23.",
+          "options": [
+            "A) 11",
+            "B) 15",
+            "C) 17",
+            "D) 19",
+            "E) 23"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "15 is not a prime number because it has divisors other than 1 and itself (3 and 5). The rest, 11, 17, 19, and 23, are primes."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 2x when x = 3\nQuantity B: x^2 - 3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Substituting x = 3, Quantity A = 2(3) = 6 and Quantity B = 3^2 - 3 = 9 - 3 = 6. Therefore, both quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The sum of the angles in a triangle.\nQuantity B: 180 degrees.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "By definition, the sum of the angles in any triangle is always 180 degrees. Therefore, the two quantities are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The perimeter of a square with side length 4.\nQuantity B: The area of a rectangle with length 4 and width 3.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "Perimeter of square = 4 * 4 = 16. Area of rectangle = 4 * 3 = 12. Therefore, Quantity A (16) is greater than Quantity B (12)."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "Calculate the average (arithmetic mean) of 7, 9, 14, and 18.",
+          "correct": 12,
+          "difficulty": "medium",
+          "explanation": "Add the numbers: 7 + 9 + 14 + 18 = 48. Divide by 4 (the number of values): 48 / 4 = 12."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "The product of two numbers is 72. If one number is 8, what is the other number?",
+          "question": "",
+          "correct": 9,
+          "difficulty": "easy",
+          "explanation": "Let the other number be x. Then 8x = 72. Solving for x gives x = 72/8 = 9."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "People who make decisions based on emotion and justify those decisions with logic afterwards are to be promoted in leadership roles. Discuss the extent to which you agree or disagree with the statement. Provide reasoning and examples to support your position."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a local newspaper: \"In hopes of attracting greater numbers of young people to the downtown area, the city has invested heavily in opening several new venues. However, judging by the ticket sales of these venues, young people are not attending the events. Thus, the city's investment appears to be a waste. Write a response in which you discuss what questions would need to be answered to decide whether the argument is reasonable. Be sure to explain how the answers to these questions would help to evaluate the argument.\""
+        }
+      ]
+    }
+  }
+}

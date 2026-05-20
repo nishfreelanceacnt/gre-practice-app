@@ -1,0 +1,551 @@
+{
+  "exam": "GRE",
+  "version_id": "94a3826a-6449-4b3c-9a94-5af48eb1a13f",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "logic",
+      "vocab",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The cultivation of rice has been a significant part of the cultural and agricultural practices in Asia for thousands of years. Not only is rice a staple food source, but it has also been used in various rituals and ceremonies, reflecting its deep cultural importance. Recent studies suggest that rice cultivation began independently in different regions, with varying methods suited to local environments.",
+          "question": "What is the main idea of the passage?",
+          "options": [
+            "A. Rice has always been cultivated in the same manner worldwide.",
+            "B. Rice holds both agricultural and cultural significance in Asia.",
+            "C. Recent studies have unified all rice cultivation methods.",
+            "D. Rice is not as important to Asian culture as previously thought."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage emphasizes both the agricultural and cultural importance of rice in Asia, making option B the correct choice. The other options either misinterpret the passage or introduce unsupported claims."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Astronomers have long debated the speed at which the universe is expanding. This expansion, known as the Hubble Constant, is key to our understanding of cosmology. However, measurements of the Hubble Constant vary significantly depending on the method used, leading to the so-called 'Hubble tension' among scientists.",
+          "question": "What issue is referred to as the 'Hubble tension'?",
+          "options": [
+            "A. The disagreement over the age of the universe.",
+            "B. The discovery of new galaxies.",
+            "C. Varying measurements of the Hubble Constant.",
+            "D. The lack of understanding of dark matter."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The 'Hubble tension' refers to the differences in measurements of the Hubble Constant, which is the main point discussed in the passage. Options A, B, and D are unrelated to this specific issue."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Recent archaeological discoveries have challenged the traditional understanding of ancient trade routes. New evidence indicates that these routes were more complex and widespread than previously thought, with trade networks connecting regions across vast distances much earlier than established historical records suggest.",
+          "question": "Which of the following can be inferred from the passage?",
+          "options": [
+            "A. Archaeological discoveries support traditional views of trade routes.",
+            "B. Trade networks were limited to nearby regions according to new findings.",
+            "C. New evidence suggests a reevaluation of ancient trade route complexity.",
+            "D. Trade routes began forming in the modern era."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that recent findings challenge the traditional, simpler view of trade routes, indicating greater complexity. Thus, option C correctly captures this inference. Options A, B, and D contradict the main point."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Bioluminescence is a fascinating biological phenomenon that occurs in various marine organisms. It is used for diverse purposes such as predation, mating, and camouflage. Despite extensive study, scientists are still uncovering new bioluminescent species and understanding the biochemical processes behind the light emission.",
+          "question": "According to the passage, what are scientists currently doing regarding bioluminescence?",
+          "options": [
+            "A. Developing new ways to harness bioluminescence for human use.",
+            "B. Only studying terrestrial bioluminescent organisms.",
+            "C. Continuously discovering new species and studying biochemical processes.",
+            "D. Limiting their research to already known species."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that scientists are still discovering new bioluminescent species and understanding the biochemical processes. Thus, option C is correct. Other options either infer unsupportable actions or are incorrect."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The economic impact of climate change is intricately linked to how countries plan for and mitigate adverse effects. While some regions may initially benefit from shifting precipitation patterns, the long-term global effect could be devastating without concerted efforts towards sustainable practices.",
+          "question": "What does the passage suggest about the long-term economic effects of climate change?",
+          "options": [
+            "A. They will be uniformly beneficial.",
+            "B. They can be minimized by proactive planning.",
+            "C. They are negligible compared to immediate benefits.",
+            "D. They will only affect countries not employing green practices."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage implies that the long-term effects can be lessened with effective planning and sustainable practices, aligning with option B. The other options either contradict this potential impact or oversimplify the situation."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although early meteorological theories predicted severe global cooling as a consequence of increased volcanic activity, recent climate models suggest that such activity might not have the drastic short-term __________ that was once expected.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. warming",
+            "B. costs",
+            "C. meetings",
+            "D. cooling",
+            "E. interventions"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context indicates that early theories predicted severe global cooling, so the sentence logically concludes with the lack of expected 'cooling'. Option D correctly fills the blank, while other options do not fit the concept."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "In the face of widespread apathy, the activist's message was __________; however, it eventually found an audience that was receptive and responsive to its __________.",
+          "question": "Choose the pair that best completes the sentence.",
+          "options": [
+            "A. ignored...urgency",
+            "B. celebrated...obscurity",
+            "C. dismissed...inconsistencies",
+            "D. ridiculed...contradictions",
+            "E. acclaimed...optimism"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "Initially 'ignored' implies that the activist's message was not immediately successful, but its 'urgency' eventually engaged an audience. Option A captures this progression."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "While the team’s __________ was impressive, outsiders questioned the practical implications of their _________.",
+          "question": "Select the pair of words that best completes the sentence.",
+          "options": [
+            "A. thoroughness...conclusions",
+            "B. zeal...enthusiasm",
+            "C. lethargy...actions",
+            "D. reluctance...consensus",
+            "E. precision...fears"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence contrasts impressive effort with a questionable end result. 'Thoroughness' and 'conclusions' logically fit that contrast, so option A is best."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite the institution's extensive efforts to celebrate its history and traditions, some critics claimed that such an emphasis on the past demonstrated an excessive __________, rendering it __________ to contemporary demands.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. nostalgia...insensitive",
+            "B. pragmatism...attuned",
+            "C. textbook...irrelevant",
+            "D. backwardness...relevant",
+            "E. tradition...blind"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Option A supplies a coherent pair: 'nostalgia' and 'insensitive', matching the idea that emphasis on the past made the institution out of touch with present demands."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The scientist's approach was lauded for its __________ innovation, yet some questioned whether too much focus on innovation might render traditional methodologies __________.",
+          "question": "Select the pair of words that best completes the sentence.",
+          "options": [
+            "A. radical...superfluous",
+            "B. tentative...fundamental",
+            "C. initial...obsolete",
+            "D. groundbreaking...indispensable",
+            "E. researched...auxiliary"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "Option A provides 'radical' and 'superfluous', which together express the tension between innovative approaches and sidelined traditional methods."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "In his memoir, the author reflects on what he sees as the culturally _______ practices that were common during his youth, recognizing the subtle shifts that have led to modern attitudes.",
+          "question": "Select the two choices that give the sentence the same meaning, resulting in an appropriate completion.",
+          "options": [
+            "A. enlightened",
+            "B. regressive",
+            "C. antiquated",
+            "D. progressive",
+            "E. idealized"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The author contrasts past practices with modern attitudes, implying those practices were backward or old-fashioned. 'Regressive' and 'antiquated' match this meaning, offering equivalent completion."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The committee found the candidate's presentation to be so _______ that they barely felt the need to ask her any questions.",
+          "question": "Complete the sentence by selecting two choices that fit the meaning as the sentence.",
+          "options": [
+            "A. lackluster",
+            "B. enlightening",
+            "C. comprehensive",
+            "D. innovative",
+            "E. thorough"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence describes a presentation so complete it left little room for questions. Both 'comprehensive' and 'thorough' suggest a complete presentation, making them correct equivalent options."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The findings of the study were considered _______ by critics, who argued that the sample size was too small and the methods were flawed.",
+          "question": "Select two options that produce sentences with equivalent meanings.",
+          "options": [
+            "A. untenable",
+            "B. groundbreaking",
+            "C. unwarranted",
+            "D. scrutinized",
+            "E. valid"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Critics doubted the study based on its sample size and methodology, implying it was not credible or justified. 'Untenable' and 'unwarranted' both align with the idea of criticism in understanding trustworthiness."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the start-up was initially _______ by potential investors, its eventual success and market penetration were undeniably remarkable.",
+          "question": "Select two choices that complete the sentence equivalently.",
+          "options": [
+            "A. ignored",
+            "B. touted",
+            "C. underfunded",
+            "D. dismissed",
+            "E. underestimated"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence structure indicates initial doubt from investors followed by success. 'Dismissed' and 'underestimated' describe equal skepticism, logically aligning with the sentence's setup."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The new policy was intended to be _______ but inadvertently led to numerous unintended consequences that were ultimately counterproductive.",
+          "question": "Choose two answers that correctly fill the blank in this sentence.",
+          "options": [
+            "A. visionary",
+            "B. pragmatic",
+            "C. obtuse",
+            "D. flawed",
+            "E. beneficial"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "The intent of the policy was positive or practical, although it led to problems. 'Pragmatic' and 'beneficial' both align with a sense of initial good intent, making them suitable choices."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangular garden has a width of 10 meters and a length that is twice its width.",
+          "question": "What is the perimeter of the garden in meters?",
+          "options": [
+            "A. 30",
+            "B. 45",
+            "C. 60",
+            "D. 70",
+            "E. 80"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The length of the garden is 2 * 10 = 20 meters. The perimeter of a rectangle is 2*(length + width) = 2*(10 + 20) = 60 meters. Thus, the correct answer is C."
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "stimulus": "If x is an integer such that −3 ≤ x ≤ 3,",
+          "question": "Which of the following could be the value of x^2?",
+          "options": [
+            "A. 0",
+            "B. 1",
+            "C. 3",
+            "D. 6",
+            "E. 9"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Possible values of x are −3, −2, −1, 0, 1, 2, 3. Squaring these gives 0, 1, 4, or 9; among the options provided, 0 (A), 1 (B), and 9 (E) are possible."
+        },
+        {
+          "id": "q3",
+          "type": "quant_compare",
+          "stimulus": "n is a positive integer.",
+          "question": "Compare: Quantity A: 3n + 2, Quantity B: n + 12",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Difference: (3n+2) − (n+12) = 2n − 10. For n < 5, A < B; for n = 5, A = B; for n > 5, A > B. Relationship cannot be determined for all positive integers."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "Given that the average of four numbers is 8, and three of those numbers are 5, 7, and 10.",
+          "question": "What is the fourth number?",
+          "options": [
+            "A. 6",
+            "B. 8",
+            "C. 10",
+            "D. 12",
+            "E. 14"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Total of the numbers should equal 8*4 = 32. The sum of 5, 7, and 10 is 22. Hence, the fourth number must be 32 − 22 = 10."
+        },
+        {
+          "id": "q5",
+          "type": "numeric",
+          "stimulus": "If 5x + 3 = 2x + 12, what is the value of x?",
+          "question": "Enter your answer.",
+          "correct": 3,
+          "difficulty": "easy",
+          "explanation": "Subtract 2x from both sides: 3x + 3 = 12. Subtract 3: 3x = 9. Divide by 3: x = 3."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the equation x^2 − 9 = 0.",
+          "question": "Which of the following are solutions for x?",
+          "options": [
+            "A. -3",
+            "B. -1",
+            "C. 0",
+            "D. 3",
+            "E. 9"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Factor as (x − 3)(x + 3) = 0. Solutions are x = −3 and x = 3."
+        },
+        {
+          "id": "q7",
+          "type": "quant_compare",
+          "stimulus": "Let y = 5x − 7.",
+          "question": "Compare: Quantity A: y when x = 2, Quantity B: 3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "When x = 2, y = 5(2) − 7 = 3. Quantities are equal."
+        },
+        {
+          "id": "q8",
+          "type": "single",
+          "stimulus": "A sequence is defined by a_1 = 2 and a_n = 3 * a_(n-1) for n > 1.",
+          "question": "What is the value of a_3?",
+          "options": [
+            "A. 2",
+            "B. 4",
+            "C. 6",
+            "D. 12",
+            "E. 18"
+          ],
+          "correct": "E",
+          "difficulty": "hard",
+          "explanation": "a_2 = 3 * 2 = 6; a_3 = 3 * 6 = 18."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Solve the equation: 9x^2 - 16 = 0.",
+          "question": "Which of the following are solutions for x?",
+          "options": [
+            "A. -4/3",
+            "B. -9/4",
+            "C. 4/3",
+            "D. 3/4",
+            "E. 1"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Factor to (3x + 4)(3x − 4) = 0. Solutions are x = −4/3 and x = 4/3."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "stimulus": "If the volume of a cube is 27 cubic units, what is the length of one side?",
+          "question": "Enter your answer.",
+          "correct": 3,
+          "difficulty": "easy",
+          "explanation": "Volume = s^3 = 27 ⇒ s = 3."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Consider the integers a = 4 and b = -5.",
+          "question": "Compare: Quantity A: |a| + b, Quantity B: 9",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Quantity A: |4| + (−5) = −1, which is less than 9; so Quantity B is greater."
+        },
+        {
+          "id": "q12",
+          "type": "multi",
+          "stimulus": "Let f(x) = x^2 - 2x - 8.",
+          "question": "For which values of x does f(x) = 0?",
+          "options": [
+            "A. -4",
+            "B. -2",
+            "C. 2",
+            "D. 4",
+            "E. 8"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Solve x^2 − 2x − 8 = 0 ⇒ (x − 4)(x + 2) = 0 ⇒ x = 4 or x = −2 (choices D and B)."
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "stimulus": "Two angles in a triangle measure 35 and 75 degrees.",
+          "question": "What is the measure of the third angle?",
+          "options": [
+            "A. 60",
+            "B. 70",
+            "C. 80",
+            "D. 90",
+            "E. 100"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Sum of angles is 180°. Third angle = 180 − 35 − 75 = 70°."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "The line passes through (0, 1) and (2, 5).",
+          "question": "What is the slope of the line?",
+          "correct": 2,
+          "difficulty": "medium",
+          "explanation": "Slope = (5 − 1) / (2 − 0) = 4/2 = 2."
+        },
+        {
+          "id": "q15",
+          "type": "quant_compare",
+          "stimulus": "A car travels 60 miles in 2 hours at constant speed.",
+          "question": "Compare: Quantity A: Speed of the car in miles per hour, Quantity B: 28",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Speed = 60 / 2 = 30 mph; 30 > 28."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people believe that allowing citizens the right to own firearms leads to a more secure society, while others argue that it only increases violence and danger. Discuss both perspectives and provide your own view on whether or not firearm ownership should be more strictly regulated."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in an editorial in the newspaper: 'In response to the recent rise in road accidents, the city should increase the number of traffic cameras at intersections. This solution is guaranteed to reduce the number of accidents.' Discuss how well-reasoned you find this argument. What would strengthen or weaken the argument?"
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 11,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T18:14:35.384691Z",
+    "notes": [
+      "v7: Corrected answer format to a single option: ['A'] (pair comes from one option).",
+      "v8: Corrected answer to ['A']; cleaned explanation to remove stray token.",
+      "v9: Corrected answer to ['A'] for paired words; clarified explanation.",
+      "v10: Corrected answer to ['A']; adjusted explanation to reflect single-option pair.",
+      "q2: Explanation refined to note that 4 is a possible square but not among choices.",
+      "q3: Confirmed QC depends on n; option D retained with clearer reasoning.",
+      "q4: Answer/logic aligned (fourth number = 10, option C).",
+      "q7: Confirmed quantities equal; option C.",
+      "q9: Stem updated to 'Solve the equation' for clarity.",
+      "Numeric items: ensured numeric 'correct' fields are numbers, not strings.",
+      "General: standardized text_completion 'correct' arrays and polished explanations for clarity."
+    ]
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "exam": "GRE",
+  "version_id": "419f0929-eb54-46e0-ad2a-898c70fa35c4",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "data interpretation",
+      "reading comprehension",
+      "vocabulary"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Recent studies in environmental science reveal that deforestation significantly contributes to global warming. Forests act as carbon sinks, absorbing CO2 from the atmosphere. When these trees are cut down, not only is this absorption capacity reduced, but the stored carbon is also released back into the atmosphere.",
+          "question": "According to the passage, what is a direct consequence of deforestation?",
+          "options": [
+            "A) Increase in biodiversity",
+            "B) Decrease in atmospheric CO2",
+            "C) Release of stored carbon",
+            "D) Enhancement of carbon sinks"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that deforestation leads to the release of stored carbon into the atmosphere, which makes option C the correct answer."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Despite often being portrayed as merely passive recipients of fate, historical figures in many ancient myths were depicted as architects of their own destinies. This portrayal underscores a universal belief in the power of individual agency.",
+          "question": "The author of the passage implies that historical figures in ancient myths were often seen as:",
+          "options": [
+            "A) Helpless victims of fate",
+            "B) Creators of their own outcomes",
+            "C) Symbols of natural forces",
+            "D) Products of divine intervention"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that these figures are seen as 'architects of their own destinies,' indicating they had control over their outcomes, which aligns with option B."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The development of artificial intelligence involves complex algorithms and vast data processing, yet its progress still faces challenges like ethical considerations and potential job displacement.",
+          "question": "Which of the following is mentioned as a challenge to the progress of artificial intelligence?",
+          "options": [
+            "A) Complexity of algorithms",
+            "B) Ethical considerations",
+            "C) Insufficient data",
+            "D) High computational cost"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage lists 'ethical considerations' as one of the challenges faced by artificial intelligence, making option B the correct answer."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Research in cognitive psychology indicates that with advancing age, people may experience a decline in short-term memory retention. However, it is also noted that certain mental exercises and practices can mitigate these effects.",
+          "question": "The passage primarily suggests that:",
+          "options": [
+            "A) Age universally leads to memory loss",
+            "B) Short-term memory is unaffected by age",
+            "C) Mental exercises can improve memory retention in the elderly",
+            "D) Cognitive decline is irreversible"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage highlights that mental exercises can mitigate the decline in memory retention, which points to option C as the correct answer."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "In social psychology, conformity is often understood as a change in behavior or belief as a result of real or imagined group pressure. This phenomenon illustrates how deeply social influence can penetrate into individual decision-making processes.",
+          "question": "What does the passage suggest about conformity?",
+          "options": [
+            "A) It reflects independent decision-making",
+            "B) It arises from a deliberate choice",
+            "C) It results from societal pressures",
+            "D) It indicates weak personal beliefs"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage describes conformity as changing behavior due to group pressure, highlighting it as a result of societal pressures, making option C correct."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The theory was eventually ______ by the community, although a few experts remained skeptical.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A) embraced",
+            "B) refuted",
+            "C) ignored",
+            "D) undermined",
+            "E) resisted"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Embraced' fits the context because it aligns with the acceptance by the majority of the community, despite some skepticism."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Her ______ demeanor concealed a fierce determination to succeed in the harsh competitive environment.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A) abrasive",
+            "B) unassuming",
+            "C) assertive",
+            "D) pretentious",
+            "E) flamboyant"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Unassuming' suggests a modest or not ostentatious manner, which contrasts with a concealed determination, fitting the context."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Even though the initial reaction was ______, the new policy quickly gained support.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A) enthusiastic",
+            "B) lukewarm",
+            "C) hostile",
+            "D) supportive",
+            "E) welcoming"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The blank describes the initial reaction which implies 'lukewarm'—neither enthusiastic nor hostile—is the correct answer."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "To create a sense of drama in storytelling, authors often ______ tension through strategic pacing and revealing plot points.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A) alleviate",
+            "B) amplify",
+            "C) obscure",
+            "D) prolong",
+            "E) diminish"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "To enhance drama, authors 'amplify' tension, which involves building it up, making 'amplify' the most suitable choice."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "In his autobiography, the inventor described his early life as rather ______, without any of the privileges that later characterized his adulthood.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A) opulent",
+            "B) austere",
+            "C) unconventional",
+            "D) distinguished",
+            "E) lavish"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The contrast with 'privileges' suggests an earlier life of simplicity or lack of luxury, best described as 'austere'."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although initially ______ by his peers, the scientist's groundbreaking theories eventually gained widespread acceptance.",
+          "question": "Select two words that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) lauded",
+            "B) derided",
+            "C) ignored",
+            "D) castigated",
+            "E) celebrated"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'derided' and 'castigated' imply harsh criticism or dismissal, which matches the context of eventual acceptance after initial negative reception."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's lecture was so ______ that many students found themselves drifting into daydreams.",
+          "question": "Select two words that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) engaging",
+            "B) monotonous",
+            "C) insightful",
+            "D) tedious",
+            "E) enthralling"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'monotonous' and 'tedious' denote a lack of excitement, causing students to daydream, fitting the sentence's context."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Her comments were intended to be encouraging, but she inadvertently ______ the speaker.",
+          "question": "Select two words that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) encouraging",
+            "B) confounding",
+            "C) clarifying",
+            "D) vexed",
+            "E) bothered"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "With a single blank describing the unintended effect, both 'vexed' and 'bothered' work as near-synonyms meaning 'annoyed/irritated,' producing equivalent meanings."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The newly released novel was praised for its ______ narrative style that kept readers completely engaged.",
+          "question": "Select two words that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) intricate",
+            "B) convoluted",
+            "C) compelling",
+            "D) straightforward",
+            "E) captivating"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'compelling' and 'captivating' suggest an engaging, fascinating style, which is consistent with how the novel engaged readers."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the optimism surrounding the new technology, many experts remain ______ about its claimed benefits.",
+          "question": "Select two words that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) enthusiastic",
+            "B) skeptical",
+            "C) supportive",
+            "D) dubious",
+            "E) approving"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'skeptical' and 'dubious' denote doubt or questioning attitude towards the technology's benefits, aligning with expert sentiment."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "Calculate the area of a rectangle with length 8 units and width 3 units.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "A) 11",
+            "B) 16",
+            "C) 24",
+            "D) 32",
+            "E) 48"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Area of a rectangle is found using the formula length × width. So, 8 × 3 = 24."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A train travels 20 miles in the first hour and 40 miles in each subsequent hour.",
+          "question": "How far does the train travel in 3 hours?",
+          "options": [
+            "A) 100",
+            "B) 80",
+            "C) 120",
+            "D) 60",
+            "E) 140"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "In 3 hours: 20 miles in the 1st hour and 40 miles in each of 2nd and 3rd hours: 20 + 40 + 40 = 100 miles."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The sum of two numbers is 15 and their difference is 5.",
+          "question": "What is the larger of these two numbers?",
+          "options": [
+            "A) 10",
+            "B) 8",
+            "C) 12",
+            "D) 5",
+            "E) 15"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Let the numbers be x and y with x > y. Then, x + y = 15 and x - y = 5. Solving these, x = 10 and y = 5."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "The perimeter of a square is 32 units.",
+          "question": "What is the length of one side of the square?",
+          "options": [
+            "A) 4",
+            "B) 6",
+            "C) 8",
+            "D) 10",
+            "E) 12"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The perimeter of a square is 4 times the length of one side. So, side length = 32 / 4 = 8 units."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "If a car travels at 60 miles per hour, how long does it take to travel 90 miles?",
+          "question": "How many hours does the journey take?",
+          "options": [
+            "A) 1.5",
+            "B) 2",
+            "C) 1",
+            "D) 1.2",
+            "E) 0.9"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Time = Distance / Speed. Thus, Time = 90 miles / 60 mph = 1.5 hours."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the numbers 2, 3, 5, 7. Which of these are prime numbers?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 5",
+            "D) 7"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "All four numbers are prime numbers since they only have two positive divisors: 1 and themselves."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Which of the following fractions are equivalent to 1/2?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 2/4",
+            "B) 3/6",
+            "C) 4/8",
+            "D) 5/10",
+            "E) 6/9"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "A, B, C, and D are equivalent to 1/2 as each simplifies to 1/2. Option E is not equivalent as it simplifies to 2/3."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A book is on sale for 20% off its original price, which was $25.",
+          "question": "Which of the following are possible sale prices?",
+          "options": [
+            "A) $5",
+            "B) $15",
+            "C) $20",
+            "D) $18"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "20% of $25 is $5; sale price is $20. Only option C matches the sale price."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Identify the positive divisors of the number 15.",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 1",
+            "B) 3",
+            "C) 5",
+            "D) 15",
+            "E) 20"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The positive divisors of 15 are 1, 3, 5, and 15 itself."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Consider the points (0,0), (1,1), (2,4), (3,9).",
+          "question": "Which points lie on the line y = x²?",
+          "options": [
+            "A) (0,0)",
+            "B) (1,1)",
+            "C) (2,4)",
+            "D) (3,9)",
+            "E) (4,16)"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "All points satisfy the equation y = x²: for (0,0), 0²=0; (1,1), 1²=1; (2,4), 2²=4; (3,9), 3²=9; (4,16), 4²=16. Hence, all options are correct."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 3² + 4²\nQuantity B: 5²",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "3² + 4² = 9 + 16 = 25. 5² = 25. Quantities A and B are equal, hence option C."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The product of 8 and 2\nQuantity B: The sum of 15 and 1",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "Quantity A: 8 × 2 = 16; Quantity B: 15 + 1 = 16; hence A = B, so the correct option is C (equal)."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a circle with radius 5 units\nQuantity B: 25π",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Area of a circle = πr² = π(5)² = 25π. Hence, both quantities are equal, leading to option C."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Solve for x: 3x + 5 = 20",
+          "question": "What is the value of x?",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "3x + 5 = 20 → 3x = 15 → x = 5."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Find the sum of the integers from 1 to 10.",
+          "question": "What is the sum?",
+          "correct": 55,
+          "difficulty": "medium",
+          "explanation": "The sum of integers 1 to 10 can be calculated as (10/2)(1+10) = 5×11 = 55."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people believe that educational institutions should assign bars of entry to certain fields of knowledge based solely on academic performance. Others argue that access to education should never be restricted in this way. Discuss both views and give your own opinion."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the mayor of a small town: 'In order to reduce the town's budget deficit without increasing tax rates, we should consider reducing the number of park maintenance employees. This reduction will allow us to reallocate funds towards other areas that are currently underfunded.' Discuss how well reasoned you find this argument."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "manual_review",
+    "model": "gpt-5-nano",
+    "fixed": 1,
+    "total_checked": 30,
+    "timestamp": "2025-09-10T00:00:00Z",
+    "notes": [
+      "v13: Rewrote stimulus to a single-blank sentence so the sentence-equivalence format is valid; D ('vexed') and E ('bothered') now form a correct synonym pair for the blank."
+    ]
+  }
+}

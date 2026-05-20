@@ -1,0 +1,537 @@
+{
+  "exam": "GRE",
+  "version_id": "362059b3-e03b-43be-abf1-93fccc8a65ec",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Recent research indicates that the introduction of natural predators into environments can help reduce the population of invasive species. However, these predators may also pose a threat to native species, disturbing the existing ecological balance.",
+          "question": "What is the primary concern when introducing natural predators to control invasive species?",
+          "options": [
+            "A. The cost of introducing predators",
+            "B. The potential threat to native species",
+            "C. The ethics of predator control",
+            "D. The effectiveness of predators against invasive species"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage states that while predators can reduce invasive species, they may threaten native species, highlighting ecological balance as the main concern."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The phenomenon of urban heat islands is primarily caused by the modifications of land surfaces. These changes include the replacement of vegetation with buildings and asphalt, which increases temperatures. Efforts to mitigate these effects include increasing green spaces, using reflective materials, and replacing dark asphalt with permeable or more reflective pavements.",
+          "question": "Which of the following is NOT mentioned as a way to mitigate urban heat islands?",
+          "options": [
+            "A. Increasing green spaces",
+            "B. Using reflective materials",
+            "C. Replacing asphalt",
+            "D. Reducing building heights"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage mentions increasing green spaces, using reflective materials, and replacing dark asphalt; reducing building heights is not mentioned."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Many historians argue that the economic policies of the 1920s, characterized by deregulation and tax cuts, played a significant role in the onset of the Great Depression. These policies led to increased income inequality and speculative investments, which ultimately resulted in an unstable economy.",
+          "question": "According to the passage, what was one negative consequence of the economic policies of the 1920s?",
+          "options": [
+            "A. Increased government control",
+            "B. Decreased international trade",
+            "C. Increased income inequality",
+            "D. Stabilization of the economy"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage identifies increased income inequality as a negative consequence of the economic policies of the 1920s."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The benefits of exercise on mental health are well-documented. Regular physical activity has been shown to reduce symptoms of anxiety and depression by promoting the release of endorphins, which are natural mood enhancers.",
+          "question": "What is one way through which exercise benefits mental health, according to the passage?",
+          "options": [
+            "A. It improves self-esteem",
+            "B. It releases endorphins",
+            "C. It increases social interaction",
+            "D. It improves sleeping patterns"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that exercise promotes the release of endorphins, which enhance mood and contribute to mental health benefits."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The advancement of renewable technologies has been driven by both environmental concerns and economic opportunities. As the cost of producing renewable energy continues to decline, more countries are investing in solar and wind power, which not only provide clean energy but also create jobs and drive economic growth.",
+          "question": "What is mentioned as a dual benefit of renewable energy?",
+          "options": [
+            "A. Reducing energy consumption",
+            "B. Providing clean energy and creating jobs",
+            "C. Lowering international trade barriers",
+            "D. Enhancing technological innovation"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage mentions that renewable energy provides clean energy and creates jobs, illustrating a dual benefit."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The artist's recent work is considered a _______ for her new direction, as it diverges significantly from her previous style.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. foundation",
+            "B. prototype",
+            "C. departure",
+            "D. submission",
+            "E. exhibition"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The keyword 'diverges' indicates a change, thus 'departure' is an appropriate choice indicating a shift from her prior style."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "While the professor's lectures were engaging, they often lacked _______; students found it difficult to discern the main points of each session.",
+          "question": "Which word best completes the sentence?",
+          "options": [
+            "A. cohesion",
+            "B. transparency",
+            "C. accuracy",
+            "D. spontaneity",
+            "E. creativity"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The issue of 'difficulty to discern main points' suggests the lectures lacked 'cohesion,' or a clear, logical connection."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Initially seen as a mere _______ in the tech industry, the startup soon became one of the most influential players in the market.",
+          "question": "Select the word that best completes the text.",
+          "options": [
+            "A. novelty",
+            "B. titan",
+            "C. anomaly",
+            "D. staple",
+            "E. powerhouse"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "The contrast between 'mere' and 'influential player' fits 'novelty,' indicating an initially insubstantial presence."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The documentary's exploration of the subject was so _______ that viewers were left with a deeper understanding than they could have achieved through textbooks.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. superficial",
+            "B. profound",
+            "C. ambiguous",
+            "D. convoluted",
+            "E. entertaining"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The phrase 'deeper understanding' implies that the documentary was 'profound' in its exploration."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Despite his attempts to clarify the procedures, the system remained a source of _______ for users.",
+          "question": "Select the word that best fits the sentence.",
+          "options": [
+            "A. exhilaration",
+            "B. confusion",
+            "C. innovation",
+            "D. satisfaction",
+            "E. reliability"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'remained' suggests the system continued to cause 'confusion' even after attempts to clarify."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Having made his mark as a diligent student, he was _______ to be given the responsibility of heading the research team.",
+          "question": "Select the two words that each fit the blank in the sentence in a way that keeps the meaning the same.",
+          "options": [
+            "A. eager",
+            "B. apprehensive",
+            "C. relieved",
+            "D. proud",
+            "E. reluctant"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'eager' and 'proud' imply a positive willingness or pleasure in being given responsibility, aligning with being recognized as diligent."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The politician’s statements were often deemed _______ for their lack of substance and specificity.",
+          "question": "Select the two words that each fit the blank in the sentence in a way that keeps the meaning the same.",
+          "options": [
+            "A. verbose",
+            "B. shallow",
+            "C. vacuous",
+            "D. concise",
+            "E. substantial"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Shallow' and 'vacuous' both describe statements that lack depth or substance, fitting the context of the sentence."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The plan was _______ as it failed to consider the potential economic implications of its implementation.",
+          "question": "Select the two words that each fit the blank in the sentence in a way that keeps the meaning the same.",
+          "options": [
+            "A. praised",
+            "B. criticized",
+            "C. lauded",
+            "D. condemned",
+            "E. extolled"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Given the negative outcome due to oversight, both 'criticized' and 'condemned' reflect the negatives perceived in the plan."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her pragmatic approach to problem-solving was _______ by her peers, who often sought her advice in complex situations.",
+          "question": "Select the two words that each fit the blank in the sentence in a way that keeps the meaning the same.",
+          "options": [
+            "A. envied",
+            "B. appreciated",
+            "C. scorned",
+            "D. valued",
+            "E. ignored"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context suggests a positive recognition, hence 'valued' and 'appreciated' are synonymous and suitable for the sentence."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The director's penchant for _______ storytelling made his films somewhat predictable, leaving audiences yearning for surprise.",
+          "question": "Select the two words that each fit the blank in the sentence in a way that keeps the meaning the same.",
+          "options": [
+            "A. intricate",
+            "B. linear",
+            "C. conventional",
+            "D. innovative",
+            "E. traditional"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Conventional' and 'traditional' both imply a lack of novelty, explaining the predictability of the films."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "What is the value of x if 2x + 4 = 12?",
+          "question": "Find x.",
+          "options": [
+            "A. 2",
+            "B. 3",
+            "C. 4",
+            "D. 5",
+            "E. 6"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "2x + 4 = 12 simplifies to 2x = 8. Dividing both sides by 2, we get x = 4."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 8 and a width of 3. What is the area of the rectangle?",
+          "question": "Calculate the area.",
+          "options": [
+            "A. 11",
+            "B. 16",
+            "C. 24",
+            "D. 30",
+            "E. 48"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The area of a rectangle is calculated by multiplying the length by the width, so 8 * 3 = 24."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "If a car travels 60 miles in 1.5 hours, what is its average speed in miles per hour?",
+          "question": "Determine the average speed.",
+          "options": [
+            "A. 20",
+            "B. 30",
+            "C. 40",
+            "D. 50",
+            "E. 60"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The formula for average speed is total distance divided by total time: 60 miles / 1.5 hours = 40 miles per hour."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "Solve for x: 5x - 7 = 2x + 8",
+          "question": "What is x?",
+          "options": [
+            "A. 1",
+            "B. 2",
+            "C. 3",
+            "D. 5",
+            "E. 6"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Subtract 2x from both sides: 3x - 7 = 8. Add 7: 3x = 15. Divide by 3: x = 5."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A circle has a radius of 4 units. What is the circumference of the circle?",
+          "question": "Find the circumference.",
+          "options": [
+            "A. 8π",
+            "B. 12π",
+            "C. 16π",
+            "D. 24π",
+            "E. 32π"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The formula for circumference is 2πr. With r=4, the circumference is 2π*4 = 8π."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are prime?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 5",
+            "B. 6",
+            "C. 7",
+            "D. 8",
+            "E. 9"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Prime numbers have only two divisors: 1 and themselves. 5 and 7 are such numbers, whereas 6, 8, and 9 are not."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Which of the following values are solutions to the inequality 2x - 3 > 5?",
+          "question": "Find all solutions",
+          "options": [
+            "A. 2",
+            "B. 3",
+            "C. 4",
+            "D. 5",
+            "E. 6"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Inequality 2x - 3 > 5 ⇒ 2x > 8 ⇒ x > 4. Among the given values, only 5 and 6 satisfy x > 4."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A library has fiction and non-fiction books in a 2:3 ratio. If there are 500 books total, how many fiction and non-fiction books are there?",
+          "question": "Select the correct distribution of books.",
+          "options": [
+            "A. 200 Fiction, 300 Non-Fiction",
+            "B. 250 Fiction, 250 Non-Fiction",
+            "C. 300 Fiction, 200 Non-Fiction",
+            "D. 150 Fiction, 350 Non-Fiction",
+            "E. 400 Fiction, 100 Non-Fiction"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "Let fiction = 2x, non-fiction = 3x: 2x + 3x = 500 ⇒ 5x = 500 ⇒ x = 100. Fiction = 200, Non-Fiction = 300."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Given the set of numbers: 10, 15, 20, 25, and 30. Which of these numbers are divisible by 5?",
+          "question": "Choose all that apply.",
+          "options": [
+            "A. 10",
+            "B. 15",
+            "C. 20",
+            "D. 25",
+            "E. 30"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "All given numbers end in either 0 or 5 and are divisible by 5, making all the options correct."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "stimulus": "If the linear equation y = 3x - 7 passes through the point (a, 4), what is the value of a?",
+          "question": "Enter the value of a.",
+          "correct": 3.6666666666666665,
+          "difficulty": "hard",
+          "explanation": "Set 4 = 3a − 7 ⇒ 11 = 3a ⇒ a = 11/3 ≈ 3.6667."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 2^5\nQuantity B: 32",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Calculate Quantity A: 2^5 = 32. Quantity B is 32. Thus, both are equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: Area of a triangle with base 4 and height 6\nQuantity B: 12",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Area of the triangle is (1/2)·4·6 = 12. Thus, both quantities are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The absolute value of -9\nQuantity B: 9",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The absolute value of -9 is 9. Thus, both quantities are equal."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: sin(30 degrees)\nQuantity B: 0.5",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "sin(30°) = 0.5. Hence, both quantities are equal."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "What is the square root of 144?",
+          "correct": 12,
+          "difficulty": "easy",
+          "explanation": "The square root of 144 is 12, as 12 × 12 = 144."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In contemporary society, reading traditional books is less valuable than developing computer skills. Discuss the extent to which you agree or disagree with this statement. Provide reasons and examples to support your view."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a local newspaper:\n\n\"In order to cope with the recent increase in traffic congestion, it is crucial to improve the public transportation system. Implementing more bus routes and increasing the frequency of trains would offer commuters more options, thereby reducing the number of cars on the road.\"\n\nDiscuss how well-reasoned you find this argument. Identify potential strengths and weaknesses, and suggest improvements or alternatives."
+        }
+      ]
+    }
+  }
+}

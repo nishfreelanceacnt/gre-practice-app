@@ -1,0 +1,531 @@
+{
+  "exam": "GRE",
+  "version_id": "66ea378e-f323-44df-ba12-29964e68832e",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The rise of the internet has fundamentally changed how we access information. Information that required a trip to the library 20 years ago can now be found in seconds with a simple web search. This shift from physical to digital has also affected the nature of information, as digital content can be easily updated and corrected.",
+          "question": "What does the passage mainly discuss?",
+          "options": [
+            "A) The history of libraries",
+            "B) The changes in how information is accessed",
+            "C) The obsolescence of digital content",
+            "D) The internet's reliability as a source"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage focuses on how the internet has changed the way we access information, making B the correct answer. Choices A, C, and D are not supported by the main idea of the passage."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Recent studies indicate that walking at least 30 minutes a day can significantly improve cardiovascular health. However, these benefits decrease proportionally as daily sedentary activities increase, highlighting the importance of balancing activity and rest.",
+          "question": "According to the passage, what reduces the benefits of walking?",
+          "options": [
+            "A) Not walking every day",
+            "B) Prolonged sedentary activities",
+            "C) Walking at night",
+            "D) Overexercising"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage specifies that increased sedentary activities reduce the benefits of walking, making B correct. The other options are not mentioned or relevant."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Despite their flight abilities, many species of birds are gravely threatened by deforestation and habitat loss. These changes reduce their nesting sites and food availability, leading to declining populations.",
+          "question": "The passage implies that",
+          "options": [
+            "A) Birds need to evolve to adapt",
+            "B) Conservation efforts should prioritize forest preservation",
+            "C) Birds are the only animals affected by deforestation",
+            "D) Birds can adapt to any environment"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage implies that preserving natural habitats is beneficial for birds, making B the correct inference. Options A, C, and D are not supported by the passage."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Many companies are now implementing four-day work weeks to boost employee productivity and satisfaction. Initial results show promising improvements in both areas, although long-term effects remain to be seen.",
+          "question": "What can be inferred about the long-term effects of a four-day work week?",
+          "options": [
+            "A) They are negative",
+            "B) They are unknown",
+            "C) They are positive",
+            "D) They have no effect"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage mentions that long-term effects remain to be seen, implying they are currently unknown, which makes B the correct answer."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Urban areas are often warmer than their rural surroundings, a phenomenon known as the urban heat island effect. This is primarily due to the extensive use of concrete, asphalt, and other materials that retain heat.",
+          "question": "What is the urban heat island effect?",
+          "options": [
+            "A) Urban areas becoming colder",
+            "B) Urban areas being warmer than rural",
+            "C) Rural areas warming up",
+            "D) Increased plant growth in cities"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage explains that urban areas are warmer than rural areas due to materials that retain heat, which defines the urban heat island effect as stated in option B."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite her initial reluctance, Sarah found the new duties quite ______, eventually enjoying the challenges they presented.",
+          "question": "Select one word that best completes the sentence.",
+          "options": [
+            "A) tedious",
+            "B) daunting",
+            "C) delightful",
+            "D) rewarding",
+            "E) arduous"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence implies a positive outcome, suggesting that although Sarah was initially reluctant, she found the duties rewarding, making D the best choice. Choices A, B, and E imply negativity, while C is too lighthearted."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The critic's review was so ______ that readers could not determine if she liked the film or not.",
+          "question": "Select one word that best completes the sentence.",
+          "options": [
+            "A) effusive",
+            "B) ambiguous",
+            "C) hostile",
+            "D) incisive",
+            "E) straightforward"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "Since the review was unclear, ambiguous is the best choice (B), implying a lack of clear opinion. All other options suggest a clear stance, which contradicts the context."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist's theory was met with ______ from her colleagues, who questioned its validity based on established data.",
+          "question": "Select one word that best completes the sentence.",
+          "options": [
+            "A) enthusiasm",
+            "B) skepticism",
+            "C) indifference",
+            "D) acclaim",
+            "E) ignorance"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests doubt or questioning, making skepticism the correct choice (B). The other options do not fit the skeptical nature of the reaction described."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "His ______ sense of timing was as remarkable as it was inexplicable; he always seemed to arrive at exactly the right moment.",
+          "question": "Select one word that best completes the sentence.",
+          "options": [
+            "A) uncanny",
+            "B) predictable",
+            "C) unfortunate",
+            "D) belated",
+            "E) erratic"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence describes this sense of timing as both remarkable and inexplicable, suggesting something almost supernatural, which makes uncanny (A) the right choice. The other options contradict the context of precise timing."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The professor was known for his ability to ______ complex ideas into simple, comprehensible concepts that his students could easily grasp.",
+          "question": "Select one word that best completes the sentence.",
+          "options": [
+            "A) obscure",
+            "B) embellish",
+            "C) distill",
+            "D) expand",
+            "E) complicate"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context indicates simplifying complex ideas, which fits distill (C). The other words suggest making ideas more complicated or different, which is contrary to the intention described."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "While the athlete was once considered ______, years of practice and dedication finally resulted in her becoming a dominant force in the sport.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) promising",
+            "B) indifferent",
+            "C) indomitable",
+            "D) formidable",
+            "E) unremarkable",
+            "F) inexperienced"
+          ],
+          "correct": [
+            "E",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence requires words that imply she was not initially notable or effective, making unremarkable (E) and inexperienced (F) the correct options. The other choices do not fit the transformation indicated."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Though the terrain was challenging, the team displayed ______ resilience, pushing through the harsh conditions without complaint.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) indomitable",
+            "B) fragile",
+            "C) unwavering",
+            "D) inconsistent",
+            "E) negligible",
+            "F) steadfast"
+          ],
+          "correct": [
+            "A",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "The context implies strong resilience, not giving up despite challenges, so indomitable (A) and steadfast (F) are correct. The other options imply a lack of strength or consistency."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Known for his ______ style of speech, the politician often failed to connect with audiences preferring straightforwardness.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) eloquent",
+            "B) ambiguous",
+            "C) convoluted",
+            "D) lucid",
+            "E) complex",
+            "F) simple"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests the politician's style was complicated and not straightforward, making convoluted (C) and complex (E) correct. The other options imply clarity or simplicity, which contrasts with the context."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The manager was known for her ______ approach to problem-solving, always finding the most effective solution in a timely manner.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) inefficient",
+            "B) methodical",
+            "C) impromptu",
+            "D) chaotic",
+            "E) systematic",
+            "F) erratic"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "The passage suggests a structured and efficient approach, aligning with methodical (B) and systematic (E). All other options imply lack of structure."
+        },
+        {
+          "id": "v15",
+          "type": "single",
+          "stimulus": "The scientist's ______ was evident; even colleagues often found it hard to keep up with his groundbreaking discoveries.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A) lethargy",
+            "B) reluctance",
+            "C) innovation",
+            "D) stagnation",
+            "E) creativity",
+            "F) complacency"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "Change to a single-answer item and set the correct option to one plausible fill for the blank (C: 'innovation')."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "John has twice as many apples as Mary. Together, they have 18 apples.",
+          "question": "How many apples does John have?",
+          "options": [
+            "A) 6",
+            "B) 8",
+            "C) 10",
+            "D) 12",
+            "E) 14"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Let Mary's apples be x. John's apples are 2x. Equation: x + 2x = 18. Solving gives 3x = 18, so x = 6. John's apples: 2*6 = 12."
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "stimulus": "A basket contains only red and blue balls. If 60% of them are red, there are 18 blue balls.",
+          "question": "Which statements must be true? Select all that apply.",
+          "options": [
+            "A) There are 27 red balls.",
+            "B) There are 30 balls in total.",
+            "C) 40% of the balls are blue.",
+            "D) There are 18 red balls."
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Since 60% are red, 40% are blue. 18 blue balls represent 40% of the total, so total = 18 / 0.4 = 45; red = 0.6 * 45 = 27. Therefore A and C are true; B and D are false."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The sum of three consecutive integers is 63.",
+          "question": "What is the smallest of the three integers?",
+          "options": [
+            "A) 20",
+            "B) 21",
+            "C) 22",
+            "D) 23",
+            "E) 24"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Let the integers be x, x+1, x+2. Equation: x + (x+1) + (x+2) = 63. Simplifies to 3x + 3 = 63. Solving gives x = 20."
+        },
+        {
+          "id": "q4",
+          "type": "numeric",
+          "stimulus": "A rectangle has a width of 5 units and a perimeter of 26 units.",
+          "question": "What is the length of the rectangle?",
+          "correct": 8,
+          "difficulty": "easy",
+          "explanation": "Perimeter = 2(width + length). 26 = 2(5 + length). Solving gives length = 26/2 - 5 = 8."
+        },
+        {
+          "id": "q5",
+          "type": "numeric",
+          "stimulus": "The average of four numbers is 16. If one of the numbers is 10, what is the sum of the other three numbers?",
+          "question": "Enter your answer as a whole number.",
+          "correct": 54,
+          "difficulty": "medium",
+          "explanation": "Total sum of four numbers = average * 4 = 64. Subtract the one known number, 10, from 64 to find the sum of the other three numbers: 64 - 10 = 54."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A bag contains white, black, and green balls. The probability of picking a white ball is 1/3, and a black ball is 1/4.",
+          "question": "Which statements must be true? Select all that apply.",
+          "options": [
+            "A) The probability of picking a green ball is 5/12.",
+            "B) There are fewer black balls than white balls.",
+            "C) The sum of probabilities of all events equals 1.",
+            "D) The probability of not picking a white ball is 2/3."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Compute: P(green) = 1 - (1/3 + 1/4) = 5/12, so A is true. Since 1/3 > 1/4, white balls are more probable than black balls, so B is true. The probabilities sum to 1: 1/3 + 1/4 + 5/12 = 1, so C is true. Not white = 1 - 1/3 = 2/3, which equals P(black) + P(green) = 1/4 + 5/12 = 2/3, so D is true."
+        },
+        {
+          "id": "q7",
+          "type": "single",
+          "stimulus": "If 45% of a number is 90, what is 80% of the number?",
+          "question": "Choose the correct value.",
+          "options": [
+            "A) 120",
+            "B) 160",
+            "C) 180",
+            "D) 200",
+            "E) 220"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let the number be x. 0.45x = 90 gives x = 200. Then, 0.8 * 200 = 160."
+        },
+        {
+          "id": "q8",
+          "type": "quant_compare",
+          "stimulus": "x and y are positive integers such that x > y.",
+          "question": "Quantity A: x^2 - y^2; Quantity B: (x + y)(x - y)",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Algebraic identity shows x^2 - y^2 = (x + y)(x - y). Thus, quantities are equal."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 3√2; Quantity B: √18",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "√18 = √(9*2) = 3√2. Hence, both quantities are equal."
+        },
+        {
+          "id": "q10",
+          "type": "single",
+          "stimulus": "A book was bought at $200 and sold at $250.",
+          "question": "What is the percentage profit?",
+          "options": [
+            "A) 10%",
+            "B) 20%",
+            "C) 25%",
+            "D) 30%",
+            "E) 40%"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Profit = selling price - cost price = 250 - 200 = 50. Percentage profit = (50/200) * 100% = 25%."
+        },
+        {
+          "id": "q11",
+          "type": "multi",
+          "stimulus": "A store sells pencils and erasers. A pencil costs $1 and an eraser costs $2. We bought a total of 10 items for $13.",
+          "question": "Which of the following could be the numbers of pencils and erasers bought? Select all that apply.",
+          "options": [
+            "A) 7 pencils and 3 erasers",
+            "B) 3 pencils and 7 erasers",
+            "C) 6 pencils and 4 erasers",
+            "D) 5 pencils and 5 erasers"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "Let p be pencils and e erasers. p + e = 10 and p + 2e = 13 imply e = 3 and p = 7. Only 7 pencils and 3 erasers satisfy both equations; thus only A is correct."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The median of the set {2, 3, 7, 9, 12}; Quantity B: The mean of the set {2, 3, 7, 9, 12}",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "Median of {2,3,7,9,12} is 7; mean is (2+3+7+9+12)/5 = 33/5 = 6.6; since 7 > 6.6, Quantity A is greater."
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "stimulus": "The probability of a fair coin landing heads up is the same as tails down.",
+          "question": "If the coin is tossed twice, what is the probability of getting one head and one tail?",
+          "options": [
+            "A) 1/4",
+            "B) 1/3",
+            "C) 1/2",
+            "D) 3/4",
+            "E) 1"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Probability of HT, TH (two cases, each 1/4), Total = 1/4 + 1/4 = 1/2. So, correct answer is C."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "The circumference of a circle is 31.4 units. Use π = 3.14.",
+          "question": "Find the radius of the circle. Enter the answer as a whole number.",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "Circumference, C = 2πr. So, 31.4 = 2 * 3.14 * r gives r = 31.4 / 6.28 = 5."
+        },
+        {
+          "id": "q15",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following numbers are factors of both 56 and 72? Select all that apply.",
+          "options": [
+            "A) 2",
+            "B) 4",
+            "C) 6",
+            "D) 8",
+            "E) 12"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "gcd(56,72) = 8; divisors of 8 are 1, 2, 4, 8. From the options, 2, 4, and 8 are common factors; 6 and 12 are not."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Education should incorporate more hands-on learning experiences rather than traditional lectures. Discuss the extent to which you agree or disagree with this view, providing reasoning and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The mayor of Smithville claims that adding bicycle lanes to city streets will reduce traffic congestion by encouraging more residents to cycle. Analyze the mayor's argument, pointing out strengths and potential weaknesses or assumptions."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,555 @@
+{
+  "exam": "GRE",
+  "version_id": "62073ece-afef-417a-aa87-3a93c27b0051",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocab-in-context",
+      "logic",
+      "text completion",
+      "sentence equivalence"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The field of robotics has seen tremendous advancements over the past few decades. Initially, robots were simple machines with limited capabilities. However, today's robots are often equipped with sophisticated sensors and software that allow them to interact intelligently with their environment. These advancements have been fueled by significant improvements in artificial intelligence and machine learning, making robots an integral part of many industries.",
+          "question": "According to the passage, what has contributed most significantly to the advancement of robots?",
+          "options": [
+            "A) Increased public interest in technology",
+            "B) Significant improvements in artificial intelligence and machine learning",
+            "C) Government funding for robotics research",
+            "D) The availability of cheaper manufacturing materials",
+            "E) Enhanced battery technologies"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly states that the advancements in robots have been fueled by significant improvements in artificial intelligence and machine learning. Other options are not mentioned in the passage as factors for robot advancements."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Despite the economic downturn, the artisanal coffee shop has continued to thrive, largely due to its unique blend of quality and sustainability. The shop sources its beans directly from a collective of small farms, ensuring fair trade practices and fresh, premium products. This commitment to quality, combined with a dedication to social responsibility, has fostered a loyal customer base that values these attributes.",
+          "question": "The word 'thrived' as used in the passage most nearly means:",
+          "options": [
+            "A) Floundered",
+            "B) Declined",
+            "C) Survived",
+            "D) Prospered",
+            "E) Struggled"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The term 'thrived' is used to describe the success of the coffee shop. The context implies that, despite a downturn, the coffee shop has done well. 'Prospered' is the synonym of 'thrived' in this context."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "When the philosopher Thomas Hobbes referred to the state of nature as 'solitary, poor, nasty, brutish, and short,' he was not merely issuing a grim prognostication about human existence. Rather, Hobbes was introducing his idea of a social contract, positing that people would naturally band together to form a governed society to escape such a dire existence.",
+          "question": "What is the primary purpose of the passage?",
+          "options": [
+            "A) To explain Hobbes's view of the state of nature",
+            "B) To describe the conditions of 17th-century England",
+            "C) To critique Hobbes's philosophical arguments",
+            "D) To illustrate the benefits of social contracts",
+            "E) To summarize Hobbes's life and work"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage focuses on explaining Hobbes's view of the state of nature and introducing his concept of the social contract as a means to escape said conditions. Other options do not capture the main focus of the passage."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The automotive industry is undergoing a radical transformation with the advent of electric vehicles. These vehicles, which are powered by electric motors using energy stored in rechargeable batteries, offer significant advantages over traditional internal combustion engines. Not only are they more environmentally friendly, producing zero tailpipe emissions, they also require less maintenance and offer a smoother driving experience.",
+          "question": "Which of the following is mentioned in the passage as an advantage of electric vehicles?",
+          "options": [
+            "A) They have longer driving ranges.",
+            "B) They are less expensive to manufacture.",
+            "C) They require less maintenance.",
+            "D) They have larger storage capacities.",
+            "E) They charge in significantly less time."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage clearly mentions that electric vehicles require less maintenance as one of their advantages. Other options are not discussed in the passage."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Recent studies in marine biology have revealed a fascinating insight about coral reefs. These structures, often referred to as the 'rainforests of the sea,' are not only biodiversity hotspots but also play an essential role in providing protection against storm surges. The complex architecture of coral reefs enables them to dissipate wave energy, reducing potential damage to coastal communities.",
+          "question": "What role do coral reefs play according to the passage?",
+          "options": [
+            "A) They are a source of revenue for local fisheries.",
+            "B) They prevent coral bleaching by maintaining ecosystem balance.",
+            "C) They act as a catalyst for oceanic nutrient cycling.",
+            "D) They protect coastal communities from storm surges.",
+            "E) They facilitate the breeding of marine mammals."
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage states that coral reefs help in dissipating wave energy, thus providing protection to coastal communities against storm surges. Other roles listed in the options are not mentioned in the passage."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Even though the professor's lectures were often _______, her students listened attentively because she would frequently intersperse humor and unique anecdotes.",
+          "question": "Select the word that best fits the blank.",
+          "options": [
+            "A) exhilarating",
+            "B) monotonous",
+            "C) dynamic",
+            "D) enlightening",
+            "E) confusing"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence indicates that the lectures would sometimes be dull or repetitive, which is why inserting humor was necessary to keep the students' attention. 'Monotonous' fits this context best."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The entrepreneur was a(n) _______, known for taking chances on unproven markets and reaping substantial profits from her ventures.",
+          "question": "Select the word that best fits the blank.",
+          "options": [
+            "A) skeptic",
+            "B) traditionalist",
+            "C) innovator",
+            "D) defeatist",
+            "E) procrastinator"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "An 'innovator' aligns with someone who takes chances on new markets and has success, while other options do not connote this sense of successfully taking new ventures."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Widely regarded as an advocate for environmental conservation, the scientist's efforts have earned her numerous accolades within the _______ community.",
+          "question": "Select the word that best fits the blank.",
+          "options": [
+            "A) industrial",
+            "B) scientific",
+            "C) literary",
+            "D) agricultural",
+            "E) musical"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "As the sentence states she is an advocate for conservation and a scientist, it is logical that her accolades would be awarded within the 'scientific' community."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Her argument was so _______, relying on emotional appeals rather than logical reasoning, that even her supporters found it difficult to defend.",
+          "question": "Select the word that best fits the blank.",
+          "options": [
+            "A) cogent",
+            "B) coherent",
+            "C) persuasive",
+            "D) tenuous",
+            "E) novel"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence suggests a lack of strength or foundation in her argument, which corresponds with 'tenuous'. The other words suggest strength or clarity, which contradicts the context."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The ____ of the early morning mist belied the storm that would later overtake the tranquil valley.",
+          "question": "Select the word that best fits the blank.",
+          "options": [
+            "A) ferocity",
+            "B) tranquility",
+            "C) violence",
+            "D) clamor",
+            "E) haste"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence describes a calm morning that contrasts with a future storm, making 'tranquility' the best fit to describe the morning mist."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although initially seen as a harsh critic, the journalist's style was ultimately deemed _______ by readers who appreciated her fair and honest approach.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) impartial",
+            "B) biased",
+            "C) subjective",
+            "D) evenhanded",
+            "E) capricious"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Impartial' and 'evenhanded' both suggest fairness and objectivity, which aligns with the readers' appreciation for the journalist's style. The other options imply bias or inconsistency."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's findings were as irrefutable as they were _______, leaving no room for counterargument.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) incontrovertible",
+            "B) volatile",
+            "C) peripatetic",
+            "D) undeniable",
+            "E) questionable"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'incontrovertible' and 'undeniable' are near-synonyms of 'irrefutable', so each yields a sentence with equivalent meaning."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the _______ nature of the research topic, the scholar was able to shed light on its complexities with remarkable clarity.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) esoteric",
+            "B) simple",
+            "C) intricate",
+            "D) insipid",
+            "E) arcane"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Esoteric' and 'arcane' both imply that the topic is obscure or known to only a few, fitting the sentence's meaning that it's a complex subject illuminated by the scholar."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Though the critic wrote a lengthy review of the film, it was filled with such _______ praise that readers suspected he might have a personal connection with the filmmakers.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) effusive",
+            "B) tepid",
+            "C) verbose",
+            "D) unstinting",
+            "E) sardonic"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Effusive' and 'unstinting' both imply excessive praise, which aligns with the suspicion of personal bias. Other options either imply neutrality or brevity."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Many comedians are considered _______ because, while their humor may seem lighthearted, it often conveys serious criticism of society.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A) superficial",
+            "B) trenchant",
+            "C) incisive",
+            "D) inept",
+            "E) banal"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Trenchant' and 'incisive' both mean keen and penetrating, which fits the idea of humor that carries serious societal criticism. Other options imply lack of depth or skill."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x = 3 and y = 4, what is the value of 2x^2 + 3y^2?",
+          "question": "Calculate the expression.",
+          "options": [
+            "A) 48",
+            "B) 50",
+            "C) 59",
+            "D) 60",
+            "E) 66"
+          ],
+          "correct": "E",
+          "difficulty": "easy",
+          "explanation": "2x^2 = 2*(3)^2 = 18; 3y^2 = 3*(4)^2 = 48; total = 18 + 48 = 66."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a width that is 3 times its height. If the area of the rectangle is 75 square units, what is the height of the rectangle?",
+          "question": "Determine the height.",
+          "options": [
+            "A) 3",
+            "B) 5",
+            "C) 6",
+            "D) 7",
+            "E) 8"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let height = h, width = 3h. Area = 3h^2 = 75 ⇒ h^2 = 25 ⇒ h = 5."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "The function f(x) = x^2 - x - 6 has roots that are integers. Which of the following numbers are roots of f(x)?",
+          "question": "Choose all correct options.",
+          "options": [
+            "A) -3",
+            "B) -2",
+            "C) 1",
+            "D) 2",
+            "E) 3"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Factor: x^2 - x - 6 = (x - 3)(x + 2). Roots are x = 3 and x = -2."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A machine produces 50 widgets per hour. It can run continuously without a break. If a company needs 550 widgets, what is the least number of full hours the machine must operate?",
+          "question": "Select the correct option.",
+          "options": [
+            "A) 10",
+            "B) 11",
+            "C) 11.5",
+            "D) 12",
+            "E) 12.5"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "At 50 per hour, time = 550/50 = 11 hours."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The average (arithmetic mean) of five numbers is 20. If four of the numbers are 16, 20, 24, and 18, what is the fifth number?",
+          "question": "Find the fifth number.",
+          "options": [
+            "A) 16",
+            "B) 20",
+            "C) 22",
+            "D) 24",
+            "E) 18"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Total = 5*20 = 100. Sum of given four = 78. Fifth = 100 - 78 = 22."
+        },
+        {
+          "id": "q6",
+          "type": "single",
+          "stimulus": "A bag contains 4 red balls, 5 blue balls, and 3 green balls. If two balls are drawn at random without replacement, what is the probability that both balls are red?",
+          "question": "Select the correct option.",
+          "options": [
+            "A) 1/11",
+            "B) 2/11",
+            "C) 3/11",
+            "D) 4/11",
+            "E) 5/11"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Total draws: C(12,2)=66. Red draws: C(4,2)=6. Probability = 6/66 = 1/11."
+        },
+        {
+          "id": "q7",
+          "type": "quant_compare",
+          "stimulus": "x > 0\n\nQuantity A: x^2\nQuantity B: 2x",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "If 0 < x < 2, then x^2 < 2x; if x = 2, equal; if x > 2, x^2 > 2x. Relationship cannot be determined."
+        },
+        {
+          "id": "q8",
+          "type": "numeric",
+          "stimulus": "A cyclist cycled a total of 45 km in 3 hours. What was the cyclist's average speed in kilometers per hour?",
+          "question": "Calculate the average speed.",
+          "correct": 15,
+          "difficulty": "easy",
+          "explanation": "Average speed = 45/3 = 15 km/h."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "stimulus": "A right triangle has legs of lengths 9 and 12. What is the length of the hypotenuse?",
+          "question": "Calculate the length of the hypotenuse.",
+          "correct": 15,
+          "difficulty": "medium",
+          "explanation": "c^2 = 9^2 + 12^2 = 81 + 144 = 225 ⇒ c = 15."
+        },
+        {
+          "id": "q10",
+          "type": "single",
+          "stimulus": "A store sells pencils at $0.50 each and notebooks at $1.20 each. If a student buys 5 pencils and 3 notebooks, how much does the student spend in total?",
+          "question": "Calculate the total expenditure.",
+          "options": [
+            "A) $5.10",
+            "B) $6.10",
+            "C) $6.50",
+            "D) $7.10",
+            "E) $7.50"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Pencils: 5×0.50 = $2.50; notebooks: 3×1.20 = $3.60; total = $6.10."
+        },
+        {
+          "id": "q11",
+          "type": "single",
+          "stimulus": "The sum of the first n positive integers is 210. What is the value of n?",
+          "question": "Find n.",
+          "options": [
+            "A) 15",
+            "B) 19",
+            "C) 20",
+            "D) 21",
+            "E) 22"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "n(n+1)/2 = 210 ⇒ n(n+1) = 420 ⇒ n^2 + n - 420 = 0 ⇒ n = 20."
+        },
+        {
+          "id": "q12",
+          "type": "multi",
+          "stimulus": "Consider the set of positive integers less than 10 which are multiples of 2 or 3. Which numbers are in this set?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 6",
+            "F) 8",
+            "G) 9"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "F",
+            "G"
+          ],
+          "difficulty": "medium",
+          "explanation": "Multiples of 2 or 3 less than 10: 2, 3, 4, 6, 8, 9."
+        },
+        {
+          "id": "q13",
+          "type": "single",
+          "stimulus": "A group of friends shared a pizza, each eating either 1/4 or 1/3 of it. If a total of 11/12 of the pizza was eaten, how many people could there have been?",
+          "question": "Select the correct option.",
+          "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6",
+            "E) 8"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "Let a = number eating 1/4 and b = number eating 1/3. Then a/4 + b/3 = 11/12 ⇒ 3a + 4b = 11. Only nonnegative integer solution is a = 1, b = 2, so 3 people."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "x is a positive integer.\n\nQuantity A: x(x+1)\nQuantity B: x^2 + x",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "x(x+1) = x^2 + x, so the quantities are equal."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Consider the quadratic equation x^2 - 7x + 10 = 0.",
+          "question": "What is the product of the roots?",
+          "correct": 10,
+          "difficulty": "medium",
+          "explanation": "By Vieta's formulas, product = c/a = 10/1 = 10."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should focus their spending on public services rather than on arts such as music and painting. Construct an argument to support or contest this issue, providing specific reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from a vice president of Lovin' Cupcakes Cafe: \"The number of people who visited our cafe last holiday season was much higher than the numbers who visited during the rest of the year. To take advantage of the increased customer interest, we should increase our chocolate cupcake production immediately before this year's holiday season.\" Discuss how well-reasoned you find this argument. Consider the assumptions the argument depends on and what other information might be needed to evaluate the argument."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 8,
+    "total_checked": 30,
+    "timestamp": "2025-09-03T00:00:00Z",
+    "notes": [
+      "v12: Converted to sentence_equivalence and keyed to ['A','D'] (both synonyms of 'irrefutable').",
+      "q1: Options updated to include 66; key set to 'E'; explanation corrected.",
+      "q4: Type changed from multi to single; wording adjusted; key unchanged ('B').",
+      "q6: Kept as single-answer probability item; explanation aligned with single correct option.",
+      "q7: Stimulus now states the two quantities explicitly with x>0; key 'D' justified.",
+      "q11: Confirmed correct key 'C' (n=20) and consistent explanation.",
+      "q13: Rewrote stimulus to 11/12 of a pizza; changed to single-answer format; options updated to include 3; key 'A'.",
+      "Minor wording cleanups across items to remove ambiguity and ensure scorable consistency."
+    ]
+  }
+}

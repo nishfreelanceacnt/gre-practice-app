@@ -1,0 +1,538 @@
+{
+  "exam": "GRE",
+  "version_id": "66312344-fabf-48d3-92fe-7951b4ec2f79",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "data interpretation",
+      "reading",
+      "writing",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 9,
+      "medium": 15,
+      "hard": 6
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Passage: In a study on marine biology, researchers discovered a new species of deep-sea fish that emits its own light in dark waters. This bioluminescent capability, often seen in other organisms like jellyfish and squid, enables the fish to communicate and lure prey, adapting efficiently to its environment.",
+          "question": "What is the main purpose of the fish's bioluminescent capability as described in the passage?",
+          "options": [
+            "A) To warn predators",
+            "B) To attract mates",
+            "C) To communicate and lure prey",
+            "D) To regulate body temperature"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that the bioluminescent capability is used for communication and to lure prey, making option C the correct answer."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Passage: The global climate is undergoing rapid changes due to human activities. These changes have resulted in increased average temperatures, leading to alterations in ecosystems, sea levels, and weather patterns. Scientists predict that if these trends continue, the impact on biodiversity and human populations could be severe.",
+          "question": "According to the passage, what is a consequence of the changes in global climate?",
+          "options": [
+            "A) Decreased sea levels",
+            "B) More stable weather patterns",
+            "C) Changes in ecosystems and biodiversity",
+            "D) Reduction in global population"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage clearly mentions alterations in ecosystems and their impact on biodiversity as consequences of the changes in global climate."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Passage: The concept of a 'gig economy' has gained traction in recent years, especially among young professionals seeking flexibility and autonomy. However, this mode of employment often lacks the security and benefits of traditional jobs, posing a challenge to long-term financial stability.",
+          "question": "Which of the following best describes a challenge associated with the 'gig economy' as presented in the passage?",
+          "options": [
+            "A) It offers excessive flexibility",
+            "B) It provides high wages",
+            "C) It lacks job security and benefits",
+            "D) It restricts personal autonomy"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage describes the lack of security and benefits as a significant challenge of the gig economy, making option C the correct answer."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Passage: Urban planning in modern cities is increasingly focusing on sustainability and resilience. This involves integrating green spaces, efficient public transport systems, and renewable energy sources to create a more livable environment for future generations.",
+          "question": "What is a key aspect of urban planning as discussed in the passage?",
+          "options": [
+            "A) Increasing commercial development",
+            "B) Focusing on renewable energy",
+            "C) Enhancing road infrastructure",
+            "D) Reducing public transport usage"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Renewable energy is specifically mentioned in the passage as a focus of modern urban planning."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Passage: The author argues that participatory democracy, while challenging to implement, offers a more inclusive and representative governance model. It allows citizens to engage directly in decision-making processes, thus fostering a sense of ownership and accountability.",
+          "question": "Which statement about participatory democracy is supported by the passage?",
+          "options": [
+            "A) It is easy to implement",
+            "B) It reduces citizen engagement",
+            "C) It fosters ownership and accountability",
+            "D) It excludes minority voices"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage mentions that participatory democracy fosters a sense of ownership and accountability, supporting option C."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite his seemingly _______ nature, he was actually quite gregarious, enjoying social events and large gatherings.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A) introverted",
+            "B) optimistic",
+            "C) volatile",
+            "D) detached",
+            "E) amiable"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'introverted' fits because it contrasts with 'gregarious,' indicating that although he appeared introverted, he enjoyed being social."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The ancient manuscript was so _______ that only a handful of scholars could decipher its contents.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A) illuminated",
+            "B) illegible",
+            "C) coherent",
+            "D) renowned",
+            "E) abridged"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'illegible' is correct because it suggests difficulty in reading, which is why only a few scholars could decipher it."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Her _______ approach to problem-solving often led to innovative solutions that others might not consider.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A) conventional",
+            "B) radical",
+            "C) mediocre",
+            "D) cautious",
+            "E) diligent"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The adjective 'radical' aligns with the idea of finding innovative solutions, contrasting with ordinary methods."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The politician's statement was so _______ that it could be interpreted in multiple ways, leaving the audience confused.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A) ambiguous",
+            "B) unequivocal",
+            "C) forthright",
+            "D) dull",
+            "E) eloquent"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'ambiguous' appropriately fits the context of being interpreted in multiple ways."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The artist’s evocative and _______ portrayal of rural life captured the audience's imagination.",
+          "question": "Choose the word that best fits the blank.",
+          "options": [
+            "A) tedious",
+            "B) prosaic",
+            "C) vibrant",
+            "D) antiquated",
+            "E) monotonous"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The word 'vibrant' works best here because it suggests a lively and compelling portrayal, which aligns with 'evocative'."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "He was so _______ by the film's complex narrative that he watched it several times to fully understand it.",
+          "question": "Select the two words that, when used to complete the sentence, fit the meaning.",
+          "options": [
+            "A) bewildered",
+            "B) fascinated",
+            "C) bored",
+            "D) captivated",
+            "E) distracted"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'fascinated' and 'captivated' imply strong interest and engagement, fitting the context of watching the film several times."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The report was so _______ that it failed to provide any meaningful insights on the issue.",
+          "question": "Select the two words that, when used to complete the sentence, fit the meaning.",
+          "options": [
+            "A) thorough",
+            "B) superficial",
+            "C) insightful",
+            "D) opaque",
+            "E) cursory"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'superficial' and 'cursory' suggest a lack of depth, which aligns with failing to provide meaningful insights."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Although initially regarded as _______ by her peers, she eventually became known for her insightful analyses.",
+          "question": "Select the two words that, when used to complete the sentence, fit the meaning.",
+          "options": [
+            "A) insightful",
+            "B) innovative",
+            "C) naive",
+            "D) presumptuous",
+            "E) inexperienced"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'naive' and 'inexperienced' contrast with 'insightful analyses,' highlighting a transformation in perception."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her speech was filled with _______ remarks that delighted the audience.",
+          "question": "Select the two words that, when used to complete the sentence, fit the meaning.",
+          "options": [
+            "A) acerbic",
+            "B) witty",
+            "C) pedantic",
+            "D) humorous",
+            "E) drab"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'witty' and 'humorous' suggest the speech was entertaining, fitting the idea of delighting the audience."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's theories were considered _______ until recent discoveries confirmed their validity.",
+          "question": "Select the two words that, when used to complete the sentence, fit the meaning.",
+          "options": [
+            "A) prescient",
+            "B) groundless",
+            "C) speculative",
+            "D) untenable",
+            "E) prophetic"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'groundless' and 'speculative' imply doubts about the theories, setting up a contrast with confirmation."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A car travels at an average speed of 60 miles per hour for 2 hours and then at an average speed of 40 miles per hour for 3 hours.",
+          "question": "What is the average speed of the car for the entire trip?",
+          "options": [
+            "A) 45 mph",
+            "B) 48 mph",
+            "C) 50 mph",
+            "D) 52 mph",
+            "E) 54 mph"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Total distance = (60×2) + (40×3) = 240 miles; total time = 5 hours; average speed = 240/5 = 48 mph."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "If x is an integer and 3x + 5 > 14, then",
+          "question": "What is the smallest possible value of x?",
+          "options": [
+            "A) 3",
+            "B) 4",
+            "C) 5",
+            "D) 6",
+            "E) 7"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "3x + 5 > 14 ⇒ 3x > 9 ⇒ x > 3, so the least integer is 4."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "If the sum of twice a number and five is eighteen, what is the number?",
+          "question": "Identify the correct value of the number.",
+          "options": [
+            "A) 4",
+            "B) 5",
+            "C) 6",
+            "D) 6.5",
+            "E) 7"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Let x be the number. 2x + 5 = 18 ⇒ 2x = 13 ⇒ x = 6.5."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A rectangular garden is twice as long as it is wide. If the area of the garden is 128 square meters, what is the width of the garden?",
+          "question": "Select the correct width.",
+          "options": [
+            "A) 8 meters",
+            "B) 9 meters",
+            "C) 10 meters",
+            "D) 11 meters",
+            "E) 12 meters"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Let width = x, length = 2x. Area = 2x^2 = 128 ⇒ x^2 = 64 ⇒ x = 8 meters."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "Three consecutive even numbers add up to 72.",
+          "question": "What is the largest of these numbers?",
+          "options": [
+            "A) 22",
+            "B) 24",
+            "C) 26",
+            "D) 28",
+            "E) 30"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let numbers be x, x+2, x+4. 3x + 6 = 72 ⇒ x = 22; largest is 22 + 4 = 26."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A function is defined as f(x) = x^2 - 2x - 8.",
+          "question": "Which of the following are roots of the function?",
+          "options": [
+            "A) -4",
+            "B) 2",
+            "C) 4",
+            "D) -2",
+            "E) 8"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Factor: (x - 4)(x + 2) = 0 ⇒ roots x = 4 and x = -2."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Consider the numbers 3, 5, 7, 9, 11.",
+          "question": "Which of these numbers are prime?",
+          "options": [
+            "A) 3",
+            "B) 5",
+            "C) 7",
+            "D) 9",
+            "E) 11"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "3, 5, 7, 11 are prime; 9 is composite (3×3)."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "An isosceles triangle has two equal angles of 75°.",
+          "question": "Which are the possible measures of the third angle?",
+          "options": [
+            "A) 30°",
+            "B) 45°",
+            "C) 60°",
+            "D) 75°",
+            "E) 90°"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Third angle = 180° − 75° − 75° = 30°."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "A matrix A is defined as a 2x2 matrix [[1, 2], [3, 4]].",
+          "question": "What are the eigenvalues of matrix A?",
+          "options": [
+            "A) 5",
+            "B) -1",
+            "C) 6",
+            "D) -2",
+            "E) 0"
+          ],
+          "correct": [],
+          "difficulty": "hard",
+          "explanation": "Eigenvalues are (5 ± √33)/2 ≈ 5.3723 and −0.3723, none of which appear among the options."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A jar contains red, blue, and green marbles. The ratio of red to blue is 3:5 and the ratio of blue to green is 2:1.",
+          "question": "Which of the following can be a possible total number of marbles?",
+          "options": [
+            "A) 30",
+            "B) 45",
+            "C) 60",
+            "D) 75",
+            "E) 90"
+          ],
+          "correct": [],
+          "difficulty": "medium",
+          "explanation": "Let r:b = 3:5 and b:g = 2:1 ⇒ r=6t, b=10t, g=5t for integer t. Total = 21t. None of 30, 45, 60, 75, 90 are multiples of 21."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "x = 3 and y = 5",
+          "question": "Compare Quantity A and Quantity B.\nQuantity A: x^2\nQuantity B: y + 4",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "x^2 = 9 and y+4 = 9 ⇒ quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "a = 2, b = 3, and c = 4",
+          "question": "Compare Quantity A and Quantity B.\nQuantity A: a^b\nQuantity B: c^a",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "2^3 = 8 and 4^2 = 16 ⇒ Quantity B is greater."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Compare Quantity A and Quantity B.\nQuantity A: The area of a circle with radius 3\nQuantity B: The circumference of a circle with radius 3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Area = 9π; circumference = 6π; 9π > 6π."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Solve for x: 4x + 7 = 31",
+          "question": "What is the value of x?",
+          "correct": 6,
+          "difficulty": "easy",
+          "explanation": "4x = 24 ⇒ x = 6."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "If y = 2/3x + 4 and y = 9, solve for x.",
+          "question": "What is the value of x?",
+          "correct": 7.5,
+          "difficulty": "medium",
+          "explanation": "9 = (2/3)x + 4 ⇒ (2/3)x = 5 ⇒ x = 7.5."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions have a duty to dissuade students from pursuing fields of study in which they are unlikely to succeed."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "A university plans to increase tuition fees to enhance their facilities, arguing that this will attract more students. Discuss how this plan might not achieve the expected increase in student enrollment."
+        }
+      ]
+    }
+  }
+}

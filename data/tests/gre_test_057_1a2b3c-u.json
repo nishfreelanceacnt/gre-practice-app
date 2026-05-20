@@ -1,0 +1,544 @@
+{
+  "exam": "GRE",
+  "version_id": "c9c96632-1df8-40be-bcc6-9cba1497ad14",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocab",
+      "logic",
+      "data interpretation",
+      "arithmetic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In many countries, the gap between the rich and the poor is widening. This is often attributed to the increasing cost of living, stagnating wages for lower-income jobs, and tax policies that favor the wealthy. Economists suggest that to address income inequality, there need to be systemic reforms to tax policies and increased investment in education and job training.",
+          "question": "Based on the passage, which of the following factors is NOT mentioned as contributing to income inequality?",
+          "options": [
+            "A. Stagnating wages",
+            "B. Tax policies",
+            "C. Cost of living",
+            "D. Globalization"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The passage lists increasing cost of living, stagnating wages, and tax policies as factors that contribute to income inequality. Globalization is not mentioned."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, renewable energy sources such as solar and wind have become more viable alternatives to fossil fuels. Technological advancements have reduced costs substantially, allowing cleaner energy to become a more feasible option for energy companies. However, the lack of infrastructure and political will still hinders progress.",
+          "question": "Which of the following best describes the main idea of the passage?",
+          "options": [
+            "A. Renewable energy is still too expensive to be viable.",
+            "B. Political will is crucial for renewable energy adoption.",
+            "C. Technological advancements have made renewable energy more viable.",
+            "D. Fossil fuels remain the cheapest energy source."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage states that technological advancements have made renewable energy sources more cost-effective, emphasizing their increased viability."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The invention of the printing press by Johannes Gutenberg in the 15th century was a significant development in the history of information dissemination. By enabling the mass production of books, it facilitated a wider distribution of knowledge and information. This innovation played a crucial role in the European Renaissance, contributing to the spread of literacy and ideas.",
+          "question": "What does the passage suggest about the impact of the printing press?",
+          "options": [
+            "A. It restricted access to information.",
+            "B. It made books more expensive.",
+            "C. It facilitated the European Renaissance.",
+            "D. It was invented in the 16th century."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage clearly states that the printing press was significant for the widespread distribution of knowledge and played a crucial role in the European Renaissance."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Urban planning has increasingly become a critical component in designing cities that are sustainable and resilient to climate change. Planners focus on incorporating green spaces, efficient public transportation systems, and building codes that emphasize energy efficiency.",
+          "question": "The passage implies that urban planners should prioritize:",
+          "options": [
+            "A. Developing rural areas",
+            "B. Reducing public transportation",
+            "C. Building energy-efficient structures",
+            "D. Decreasing green spaces"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage highlights the importance of energy efficiency in building codes as a component of sustainable city planning."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Social media platforms have transformed the way information is consumed, shifting from traditional news outlets to more personalized and algorithm-driven content feeds. While this allows users to access news quickly and tailored to their interests, it also raises concerns about the spread of misinformation and the creation of 'echo chambers.'",
+          "question": "What concern does the passage raise about social media?",
+          "options": [
+            "A. It enhances credibility of news.",
+            "B. It personalizes user experiences.",
+            "C. It promotes the spread of misinformation.",
+            "D. It limits quick access to information."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage notes that while social media personalizes content, it also raises concerns about misinformation and echo chambers, highlighting the spread of misinformation as a significant issue."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Forensic detectives often face the challenge of reconstructing a crime scene from _______________ evidence, making it crucial for them to use both intuitive and analytical skills to arrive at a logical conclusion.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. plethora",
+            "B. copious",
+            "C. scant",
+            "D. redundant",
+            "E. voluminous"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The clue in the sentence is 'challenge,' suggesting that the evidence is insufficient, thus 'scant' best fits the context of needing to use both intuitive and analytical skills."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Despite the artist's growing fame, his demeanor remained ______________, showing neither arrogance nor a reluctance to engage with his audience.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. amicable",
+            "B. aloof",
+            "C. modest",
+            "D. haughty",
+            "E. combative"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "The phrase 'neither arrogance nor reluctance' implies the artist was approachable and humble. Hence, 'modest' is the correct word."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The politician's speech was a ______________ attempt to divert attention from the scandal, lacking any substantive measures to address the issue.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. sincere",
+            "B. seamless",
+            "C. blatant",
+            "D. crafty",
+            "E. futile"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sentence suggests an unsuccessful or ineffective attempt to divert attention from the scandal, so 'futile' fits as it conveys this meaning."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "While some critics deemed the novel a masterpiece, others dismissed it as _______________, arguing that it failed to break new ground.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. innovative",
+            "B. mundane",
+            "C. remarkable",
+            "D. eloquent",
+            "E. inspiring"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence contrasts 'masterpiece' with a term indicating the opposite for the critics who dismissed it, so 'mundane' fits as it suggests it was uninspired or commonplace."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The enigmatic artist remained _______________ throughout his career, never revealing his process or intentions behind his works, thus leaving much to interpretation.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. transparent",
+            "B. obscure",
+            "C. candid",
+            "D. earnest",
+            "E. evident"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'enigmatic' suggests something that is mysterious or not easily understood, hence 'obscure' fits well as it means unclear or hidden."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's theory was considered ______________ at first, but after further research provided corroborative evidence, it eventually gained acceptance.",
+          "question": "Choose the two words that complete the sentence to give it a similar meaning.",
+          "options": [
+            "A. plausible",
+            "B. speculative",
+            "C. insightful",
+            "D. shaky",
+            "E. groundbreaking"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'speculative' and 'shaky' convey that the theory seemed uncertain or weak initially, consistent with acceptance only after corroborating evidence emerged."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The manager's approach was not entirely _______________; he often favored unconventional methods that were initially met with skepticism but ultimately proved effective.",
+          "question": "Choose the two words that complete the sentence to give it a similar meaning.",
+          "options": [
+            "A. novel",
+            "B. generic",
+            "C. orthodox",
+            "D. traditional",
+            "E. mundane"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The words 'orthodox' and 'traditional' both indicate a conventional or expected approach, which contrasts the 'unconventional methods' mentioned."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Though initially skeptical of the study's findings, the panel of experts ultimately deemed the methodology to be ____________, leading to a change in prevailing thought.",
+          "question": "Choose the two words that complete the sentence to give it a similar meaning.",
+          "options": [
+            "A. novel",
+            "B. robust",
+            "C. flawed",
+            "D. rigorous",
+            "E. questionable"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Robust' and 'rigorous' both suggest a strong and comprehensive methodology, consistent with the experts' eventual approval and resulting change in opinion."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The author had a flair for creating characters that were both ____________ and relatable, resonating with readers worldwide.",
+          "question": "Choose the two words that complete the sentence to give it a similar meaning.",
+          "options": [
+            "A. captivating",
+            "B. enigmatic",
+            "C. bland",
+            "D. engaging",
+            "E. tiresome"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Captivating' and 'engaging' both describe characters that draw the interest of the audience, meeting the stimuli's criteria for characters that connect with readers."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Her leadership style was ______________, not imposing, allowing her team members to flourish in a cooperative environment.",
+          "question": "Choose the two words that complete the sentence to give it a similar meaning.",
+          "options": [
+            "A. authoritarian",
+            "B. democratic",
+            "C. lenient",
+            "D. abrasive",
+            "E. permissive"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The words 'democratic' and 'permissive' both suggest a leadership style that is open and cooperative, which matches with 'not imposing' as stated in the sentence."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "numeric",
+          "stimulus": "If x = 2 and y = 3, what is the value of 3x^2 - 2y?",
+          "question": "Calculate the expression's value.",
+          "options": null,
+          "correct": 6,
+          "difficulty": "easy",
+          "explanation": "Compute 3x^2 - 2y with x=2, y=3: 3*(2)^2 - 2*(3) = 12 - 6 = 6."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length that is twice its width. If the perimeter of the rectangle is 36 units, find the width.",
+          "question": "What is the width of the rectangle?",
+          "options": [
+            "A. 3 units",
+            "B. 4 units",
+            "C. 5 units",
+            "D. 6 units",
+            "E. 9 units"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Let the width be w, then the length is 2w. Perimeter is given by 2(length + width) = 36. Substituting gives 2(2w + w) = 36, thus 6w = 36, leading to w = 6 units."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "Simplify the expression: (5x^3y^2) * (2xy^3) / (4x^2y)",
+          "question": "What is the simplified form of the expression?",
+          "options": [
+            "A. 5xy^4",
+            "B. 5x^2y^3",
+            "C. 10x^3y^2",
+            "D. 2.5x^2y^4",
+            "E. x^3y^2"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "(5x^3y^2)(2xy^3)=10x^4y^5; dividing by 4x^2y gives (10/4)x^2y^4 = 2.5x^2y^4."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "At a certain store, the price of a shirt is reduced by 20% during a sale. If the original price was $50, what is the sale price?",
+          "question": "What is the sale price of the shirt?",
+          "options": [
+            "A. $30",
+            "B. $35",
+            "C. $37.50",
+            "D. $40",
+            "E. $42.50"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Calculate 20% of $50, which is $10. Subtract this from the original price: $50 - $10 = $40. Therefore, the sale price is $40."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The function f(x) = 3x + 2 is defined for real numbers. What is f(4)?",
+          "question": "Find the value of f(4).",
+          "options": [
+            "A. 10",
+            "B. 12",
+            "C. 14",
+            "D. 18",
+            "E. 20"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Substitute x = 4 into the function: f(4) = 3(4) + 2 = 12 + 2 = 14. Hence, f(4) = 14."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the set of numbers {2, 3, 5, 7, 11}.",
+          "question": "Which of the following are prime numbers?",
+          "options": [
+            "A. 3",
+            "B. 4",
+            "C. 7",
+            "D. 9",
+            "E. 11"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "A prime number is a natural number greater than 1 that has no divisors other than 1 and itself. In the given set, 3, 7, and 11 are prime numbers."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A company sells packages that can contain either 4 or 6 items. Last month, the company sold 100 packages in total and earned $920.",
+          "question": "If each 4-item package sold for $8 and each 6-item package sold for $10, how many 4-item and 6-item packages were sold?",
+          "options": [
+            "A. 40",
+            "B. 50",
+            "C. 60",
+            "D. 70",
+            "E. 80"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Let x be 4-item packages and y be 6-item packages. From x + y = 100 and 8x + 10y = 920, subtracting 8(x + y) gives 2y = 120 ⇒ y = 60, so x = 40. Thus, select 40 and 60 (A and C)."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A data set contains these numbers: {3, 7, 7, 8, 10, 13, 14, 14}.",
+          "question": "Select all measures that are correct: mode, median, and mean.",
+          "options": [
+            "A. Mode: 7",
+            "B. Median: 9",
+            "C. Mode: 14",
+            "D. Mean: 9.5",
+            "E. Median: 10"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Sum = 76 ⇒ mean = 76/8 = 9.5. The ordered list is 3, 7, 7, 8, 10, 13, 14, 14; median = (8 + 10)/2 = 9. Modes are 7 and 14 (both occur twice)."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "What are the solutions of the equation: (x + 2)(x - 3) = 0?",
+          "question": "Select all solutions of the equation.",
+          "options": [
+            "A. -3",
+            "B. -2",
+            "C. 2",
+            "D. 3",
+            "E. 0"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "For (x + 2)(x - 3) = 0, the zero product property says x + 2 = 0 or x - 3 = 0, giving solutions x = -2 and x = 3."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "If a is a positive integer, which of the following numbers could be even?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 2a",
+            "B. a + 3",
+            "C. a^2 + 1",
+            "D. a(a + 1)",
+            "E. 3a"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "For any positive integer a: 2a is even; a(a+1) is even; a+3 is even when a is odd; a^2+1 is even when a is odd; 3a is even when a is even."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Let Quantity A be the perimeter of a square with a side of 5 units, and Quantity B be the perimeter of a rectangle with length 9 units and width 3 units.",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Perimeter of square with side 5 is 4×5=20. Perimeter of rectangle 9×3 is 2(9+3)=24. Since 24>20, Quantity B is greater."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Let Quantity A be the value of x^4 when x = 2, and Quantity B be 16.",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Calculate x^4: 2^4 = 16. Both quantities are equal, as 16 = 16."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Let Quantity A be the product of all even numbers between 1 and 4 inclusive, and Quantity B be 8.",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The even numbers between 1 and 4 are 2 and 4, so the product is 2 * 4 = 8, equal to Quantity B."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Solve for x in the equation: 5x + 7 = 32.",
+          "question": "What is the value of x?",
+          "options": null,
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "Subtract 7 from both sides: 5x = 25. Divide both sides by 5: x = 5."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "Calculate the area of a triangle with base 8 cm and height 10 cm.",
+          "question": "What is the area of the triangle in square centimeters?",
+          "options": null,
+          "correct": 40,
+          "difficulty": "medium",
+          "explanation": "Area of a triangle = 1/2 * base * height = 1/2 * 8 * 10 = 40 cm²."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people believe that preserving the environment should be the top priority for governments around the world, even if it comes at an economic cost. Others argue that economic development should take precedence. Discuss both views and give your opinion."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from a manager at XYZ Corporation: 'The majority of our complaints from employees this year have revolved around dissatisfaction with our current office space. As a result, I propose we allocate our budget towards redesigning the office layout to boost productivity and employee satisfaction.' Discuss how well reasoned this argument is, pointing out any logical flaws or assumptions."
+        }
+      ]
+    }
+  }
+}

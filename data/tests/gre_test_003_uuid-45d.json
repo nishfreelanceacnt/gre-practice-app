@@ -1,0 +1,539 @@
+{
+  "exam": "GRE",
+  "version_id": "61852490-ceb7-49b2-b0c0-88a901fd6b7e",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "reading",
+      "text completion",
+      "sentence equivalence",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 12,
+      "medium": 14,
+      "hard": 4
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The Industrial Revolution was a period of major industrialization that took place during the late 1700s and early 1800s. It transformed largely rural, agrarian societies in Europe and America into industrialized, urban ones. As a result of technological innovations, production processes were greatly increased in scale and complexity. The shift had significant effects on socioeconomic and cultural conditions in the society at the time.",
+          "question": "What main change did the Industrial Revolution bring about according to the passage?",
+          "options": [
+            "A) Increased rural populations",
+            "B) Growth of agrarian societies",
+            "C) Rise of industrialized urban societies",
+            "D) Decline of technological innovations"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that the Industrial Revolution transformed agrarian societies into industrialized, urban ones, clearly indicating C as the correct answer. Other options are either opposite of what occurred or not mentioned."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The Great Barrier Reef, located off the coast of Queensland, Australia, is the world's largest coral reef system. Comprising over 2,900 individual reefs and 900 islands, it stretches over 2,300 kilometers. The reef is a vital part of marine biodiversity and is home to numerous species of fish, birds, and crustaceans. However, it faces numerous threats, including climate change, pollution, and overfishing.",
+          "question": "According to the passage, what is one major threat to the Great Barrier Reef?",
+          "options": [
+            "A) Urban development",
+            "B) Tourism",
+            "C) Overfishing",
+            "D) Deforestation"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly mentions overfishing as one of the threats facing the Great Barrier Reef, making C the correct answer. Other options are not mentioned in the passage as threats."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In psychology, cognitive dissonance refers to the mental discomfort that results from holding two conflicting beliefs, values, or attitudes. People tend to seek consistency in their attitudes and perceptions, so any conflict in their mindset causes unease. To alleviate this discomfort, they may change one of the conflicting beliefs or acquire new information that outweighs the dissonant beliefs.",
+          "question": "How do people typically respond to cognitive dissonance according to the passage?",
+          "options": [
+            "A) They ignore the discomfort",
+            "B) They seek consistency by changing beliefs",
+            "C) They refuse to acquire new information",
+            "D) They accept the discomfort"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage indicates that to alleviate the discomfort of cognitive dissonance, people tend to change one of their conflicting beliefs or acquire new information, supporting option B as the correct answer."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Recent archaeological discoveries have unveiled that ancient civilizations had extensive trade networks that spanned across entire continents. Evidence suggests that goods such as spices, textiles, and metals were exchanged over vast distances, supporting the theory that these societies were far more interconnected than previously thought.",
+          "question": "What do recent archaeological discoveries reveal about ancient civilizations?",
+          "options": [
+            "A) They were isolated",
+            "B) They had extensive trade networks",
+            "C) They used primarily local resources",
+            "D) They advanced technologically"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage mentions that archaeological discoveries unveiled that ancient civilizations had extensive trade networks, which is directly supported by option B. Other options do not accurately represent the information provided."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The art of the Renaissance period is characterized by realism, attention to detail, and use of perspective. Artists of this era, such as Leonardo da Vinci and Michelangelo, sought to portray human anatomy accurately and capture the beauty of the natural world. This shift marked a significant departure from the flat, symbolic representations of earlier medieval art.",
+          "question": "Which characteristic is NOT associated with Renaissance art according to the passage?",
+          "options": [
+            "A) Use of perspective",
+            "B) Realism",
+            "C) Symbolic representation",
+            "D) Attention to detail"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that Renaissance art moved away from symbolic representations, which were characteristics of earlier medieval art, thus making option C the correct answer."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite the initially (i) ________ response to the new policy, subsequent research revealed a number of serious (ii) ________.",
+          "question": "Fill in both blanks.",
+          "options": [
+            "A) enthusiastic",
+            "B) lukewarm",
+            "C) critical",
+            "D) flaws",
+            "E) benefits",
+            "F) concerns"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "An initially positive response ('enthusiastic') contrasts with later findings of serious 'flaws.'"
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The scientist's theory was initially greeted with (i) ________ but eventually gained (ii) ________ as more evidence was gathered to support it.",
+          "question": "Fill in both blanks.",
+          "options": [
+            "A) skepticism",
+            "B) acclaim",
+            "C) indifference",
+            "D) acceptance",
+            "E) opposition",
+            "F) dismissal"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The shift is from doubt ('skepticism') to approval ('acceptance')."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The renowned mathematician was known for his intense (i) ________ to detail, which was evident in his (ii) ________ proofs.",
+          "question": "Fill in both blanks.",
+          "options": [
+            "A) negligence",
+            "B) dedication",
+            "C) ignorance",
+            "D) meticulous",
+            "E) flawless",
+            "F) careless"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "A strong 'dedication' to detail yields 'meticulous' proofs."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Although the author's early works were (i) ________, her later publications garnered much (ii) ________ for their innovative ideas and literary style.",
+          "question": "Fill in both blanks.",
+          "options": [
+            "A) disregarded",
+            "B) acclaimed",
+            "C) celebrated",
+            "D) overlooked",
+            "E) acclaim",
+            "F) criticism"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Early works were 'overlooked,' later ones received 'acclaim.'"
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Though their approaches were radically different, both scientists shared a common (i) ________ for understanding the underlying principles of nature.",
+          "question": "Fill in the blank.",
+          "options": [
+            "A) disdain",
+            "B) curiosity",
+            "C) ignorance",
+            "D) enthusiasm",
+            "E) disregard"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "A shared drive to 'understand' aligns best with 'curiosity.'"
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite his tendency to frequently change residence, his affection for antique furniture remained ________.",
+          "question": "Select the two options that complete the sentence and give it the same meaning.",
+          "options": [
+            "A) mutable",
+            "B) unwavering",
+            "C) fluctuating",
+            "D) steadfast",
+            "E) transient"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast signals constancy: 'unwavering' and 'steadfast.'"
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The book's surprising success is largely attributed to its ability to present complex ideas in a manner that is both ________ and entertaining.",
+          "question": "Select the two options that complete the sentence and give it the same meaning.",
+          "options": [
+            "A) inscrutable",
+            "B) accessible",
+            "C) perspicuous",
+            "D) abstruse",
+            "E) arcane"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'accessible' and 'perspicuous' mean clear/easy to understand."
+        },
+        {
+          "id": "v13",
+          "type": "single",
+          "stimulus": "Contrary to its reputation as a garish ornament, the sculpture was actually quite ________ when viewed in person.",
+          "question": "Choose the best completion.",
+          "options": [
+            "A) subtle",
+            "B) loud",
+            "C) restrained",
+            "D) vibrant",
+            "E) ostentatious"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The contrast with 'garish' points to 'restrained' as the best single fit."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's theory was greeted with initial skepticism, but as evidence mounted, it became increasingly ________.",
+          "question": "Select the two options that complete the sentence and give it the same meaning.",
+          "options": [
+            "A) debatable",
+            "B) accepted",
+            "C) refuted",
+            "D) corroborated",
+            "E) validated"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Mounting evidence suggests the theory was 'corroborated' or 'validated.'"
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Her argument was logically sound, though her dramatic style could at times appear rather ________.",
+          "question": "Select the two options that complete the sentence and give it the same meaning.",
+          "options": [
+            "A) exaggerated",
+            "B) understated",
+            "C) restrained",
+            "D) overblown",
+            "E) muted"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Overly dramatic fits 'exaggerated' and 'overblown.'"
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x = 3 and y = 4, what is the value of 2x + 3y?",
+          "question": "Calculate the expression 2x + 3y.",
+          "options": [
+            "A) 14",
+            "B) 17",
+            "C) 18",
+            "D) 21",
+            "E) 24"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Plug x=3 and y=4 into 2x+3y: 2(3) + 3(4) = 6 + 12 = 18. This matches option C."
+        },
+        {
+          "id": "q2",
+          "type": "multi",
+          "stimulus": "A car traveled 150 miles at an average speed of 60 miles per hour and then traveled another 120 miles at an average speed of 40 miles per hour.",
+          "question": "Select all that apply: How long did the entire trip take?",
+          "options": [
+            "A) 2.5 hours",
+            "B) 4 hours",
+            "C) 5 hours",
+            "D) 5.5 hours",
+            "E) 6 hours"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "First leg: 150/60 = 2.5 hours. Second leg: 120/40 = 3 hours. Total time = 2.5 + 3 = 5.5 hours, so only option D (5.5 hours) is correct."
+        },
+        {
+          "id": "q3",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 3x^2 + 1\nQuantity B: 2x + 2",
+          "question": "For x = 1, compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "For x = 1, Quantity A = 3(1)^2 + 1 = 4; Quantity B = 2(1) + 2 = 4; hence A = B and the correct option is C."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the value of the expression 7 - 2(3 + 5)?",
+          "options": [
+            "A) -9",
+            "B) 1",
+            "C) 7",
+            "D) -1",
+            "E) 0"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "7 - 2(3+5) = 7 - 2*8 = 7 - 16 = -9, so the correct option is A."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "The function f(x) = 2x^2 - 5x + 3 is defined for all real numbers.",
+          "question": "Which of the following are x-intercepts of the graph of f(x)?",
+          "options": [
+            "A) 1",
+            "B) 2",
+            "C) 1.5",
+            "D) 3",
+            "E) -1"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Solve 2x^2 - 5x + 3 = 0 -> (2x - 3)(x - 1) = 0, so x = 1 and x = 3/2; thus the x-intercepts correspond to options A and C."
+        },
+        {
+          "id": "q6",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "Solve for x: 5x - 7 = 3x + 9.",
+          "correct": 8,
+          "difficulty": "easy",
+          "explanation": "Subtract 3x from both sides: 2x - 7 = 9. Add 7 to both sides: 2x = 16. Divide by 2: x = 8."
+        },
+        {
+          "id": "q7",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a circle with radius 2\nQuantity B: The area of a square with side length 2",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Quantity A: Area of circle = π(2)^2 = 4π ≈ 12.57. Quantity B: Area of square = 2^2 = 4. Therefore, Quantity A is greater."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Consider the sequence: 2, 4, 8, 16, 32, ...",
+          "question": "Which of the following numbers are terms in the sequence?",
+          "options": [
+            "A) 64",
+            "B) 128",
+            "C) 256",
+            "D) 320",
+            "E) 1024"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The sequence is powers of 2: 2^1, 2^2, 2^3, ..., etc. Thus, the following terms are in the sequence: 64 (2^6), 128 (2^7), 256 (2^8), 1024 (2^10)."
+        },
+        {
+          "id": "q9",
+          "type": "single",
+          "stimulus": "The average (arithmetic mean) of four numbers is 7. If three of the numbers are 5, 7, and 9, what is the fourth number?",
+          "question": "",
+          "options": [
+            "A) 6",
+            "B) 7",
+            "C) 8",
+            "D) 9",
+            "E) 10"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Average = Sum of numbers/4 = 7. Sum of numbers = 28. Sum of 5, 7, and 9 = 21. So, the fourth number is 28 - 21 = 7."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "stimulus": "What is the degree measure of each interior angle of a regular hexagon?",
+          "question": "",
+          "correct": 120,
+          "difficulty": "medium",
+          "explanation": "The formula for the interior angle of a regular polygon with n sides is ((n-2) * 180)/n. For a hexagon (n=6), ((6-2) * 180)/6 = 120."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The sum of the degrees in the interior angles of a triangle\nQuantity B: The number of sides in a pentagon",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The sum of the interior angles of a triangle is 180 degrees, while a pentagon has 5 sides. 180 > 5, so Quantity A is greater."
+        },
+        {
+          "id": "q12",
+          "type": "single",
+          "stimulus": "If a, b, and c are consecutive even numbers, what is a + b + c if b = 6?",
+          "question": "",
+          "options": [
+            "A) 14",
+            "B) 18",
+            "C) 20",
+            "D) 24",
+            "E) 28"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "If b = 6, then a = 4 and c = 8. Thus, a + b + c = 4 + 6 + 8 = 18."
+        },
+        {
+          "id": "q13",
+          "type": "multi",
+          "stimulus": "A number n is a multiple of 12. Which of the following might be a value of n?",
+          "question": "",
+          "options": [
+            "A) 24",
+            "B) 36",
+            "C) 48",
+            "D) 54",
+            "E) 60"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "A multiple of 12 must be divisible by 12. 24, 36, 48, and 60 are all divisible by 12, whereas 54 is not."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A rectangle has length 8 and width 3. What is the perimeter of the rectangle?",
+          "question": "",
+          "correct": 22,
+          "difficulty": "easy",
+          "explanation": "Perimeter of a rectangle = 2(length + width) = 2(8 + 3) = 2(11) = 22."
+        },
+        {
+          "id": "q15",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The square root of 50\nQuantity B: 7",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The square root of 50 is approximately 7.07, which is greater than 7, hence Quantity A is greater than Quantity B."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should place few, if any, restrictions on scientific research and development, due to the potential benefits that unrestricted innovation may bring to society. Discuss the extent to which you agree or disagree with this statement. Support your position with reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the manager of a chain of ice cream shops: \"In our Westville branch, we recently added a new line of low-calorie ice creams. Since the launch, sales of all our ice cream products have increased by 15% more than the average increase in our other branches. Therefore, to increase global sales, we should introduce these low-calorie options in all our branches.\" Discuss how well reasoned you find this argument. In your discussion, be sure to analyze the line of reasoning and use appropriate examples to illustrate where it may weaken or need clarification."
+        }
+      ]
+    }
+  }
+}

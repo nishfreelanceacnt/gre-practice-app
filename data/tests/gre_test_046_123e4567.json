@@ -1,0 +1,540 @@
+{
+  "exam": "GRE",
+  "version_id": "0be9b5d9-ab32-4bf7-b15c-30989e3e36af",
+  "meta": {
+    "topic_mix": [
+      "reading",
+      "text_completion",
+      "sentence_equivalence",
+      "algebra",
+      "geometry",
+      "data interpretation",
+      "arithmetic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The invention of the printing press had a profound impact on society, vastly increasing the volume of literature available to the public and reducing the cost of books. It democratized knowledge and facilitated the spread of new ideas, contributing to the cultural movements such as the Renaissance and the Reformation.",
+          "question": "What is the primary purpose of the passage?",
+          "options": [
+            "A) To describe the impact of the printing press on society",
+            "B) To explain how the printing press works",
+            "C) To argue that the printing press was the most important invention",
+            "D) To compare the printing press with other inventions",
+            "E) To discuss the drawbacks of the printing press"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage centers on the press’s societal impact—democratizing knowledge and spreading ideas."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent decades, globalization has had a significant effect on traditional employment patterns. While it has led to increased opportunities in emerging markets, it has also resulted in job displacement in developed economies. Companies can now outsource labor to countries where wages are lower, and this practice is transforming the global economy.",
+          "question": "The passage suggests that globalization has led to:",
+          "options": [
+            "A) the complete abolition of traditional jobs",
+            "B) solely beneficial outcomes for all economies",
+            "C) job displacement in higher-wage countries",
+            "D) reduced opportunities in emerging markets",
+            "E) stabilized global economic conditions"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "It explicitly notes displacement in developed, higher-wage economies due to outsourcing."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The diet of the giant panda is predominantly bamboo, accounting for more than 99% of its intake. Despite possessing the digestive system of a carnivore, the panda has adapted to a vegetarian diet, a remarkable example of evolutionary flexibility. Bamboo’s limited nutritional value means pandas must consume significant quantities daily.",
+          "question": "One reason the panda's diet is considered remarkable is because pandas:",
+          "options": [
+            "A) only eat one type of bamboo",
+            "B) have the digestive system of a carnivore but eat bamboo",
+            "C) can survive without water due to bamboo’s moisture",
+            "D) consume over 100 different species of bamboo",
+            "E) quickly digest bamboo as a food source"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "They retain carnivore-like digestion yet subsist on bamboo."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Solar energy is an increasingly popular source of renewable energy. However, the efficiency of solar panels can be affected by various environmental factors. For instance, dust and pollution can reduce the amount of sunlight reaching the panels, while high temperatures can decrease their efficiency.",
+          "question": "According to the passage, solar panel efficiency can be negatively affected by:",
+          "options": [
+            "A) increased rainfall",
+            "B) proximity to urban areas",
+            "C) low temperature conditions",
+            "D) high winds",
+            "E) dust and pollution"
+          ],
+          "correct": "E",
+          "difficulty": "medium",
+          "explanation": "Dust and pollution block sunlight and lower effective input."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Archaeological discoveries over the past few decades have painted a more nuanced picture of ancient Egyptian society. Contrary to earlier beliefs that depicted ancient Egypt as a static and unchanging civilization, we now understand that it experienced significant changes in social structure, economy, and technology over the millennia.",
+          "question": "The passage primarily suggests that recent archaeological findings have:",
+          "options": [
+            "A) proven ancient Egypt was technologically advanced from inception",
+            "B) reinforced the view of a static Egyptian civilization",
+            "C) altered the understanding of Egyptian societal changes",
+            "D) focused solely on technological advancements",
+            "E) shown Egypt's social structures were uniform throughout"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "They revise the earlier ‘static’ view and emphasize significant change."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite her professed dislike for artificial environments, Sasha spent hours in the shopping mall, captivated by their ______ allure.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) innate",
+            "B) synthetic",
+            "C) rugged",
+            "D) banal",
+            "E) chaotic"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "“Synthetic” mirrors “artificial,” sharpening the irony."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The scientist was dubious about the phenomenon and demanded more evidence to support the ______ claims made by the media.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) spurious",
+            "B) authentic",
+            "C) understated",
+            "D) fervent",
+            "E) tacit"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Spurious” (false) aligns with a skeptical stance."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Panelists at the conference were surprised by the lecturer's ______ take on the issue, expecting a more conventional viewpoint.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) novel",
+            "B) anachronistic",
+            "C) thorough",
+            "D) predictable",
+            "E) nostalgic"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Novel” fits ‘surprising’ and ‘not conventional.’"
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Her approach to managing the project was surprisingly _____, considering her usually cautious and calculated demeanor.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) reckless",
+            "B) prudent",
+            "C) meticulous",
+            "D) inattentive",
+            "E) competent"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "“Reckless” contrasts with ‘cautious and calculated.’"
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Believing the situation to be _____, the manager took immediate action to rectify the issues.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) urgent",
+            "B) trivial",
+            "C) beneficial",
+            "D) decorative",
+            "E) incidental"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "An urgent situation warrants immediate action."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the plan was initially successful, the unforeseen complications soon made the strategy appear ______.",
+          "question": "Select two choices that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) plausible",
+            "B) untenable",
+            "C) enduring",
+            "D) infeasible",
+            "E) invincible"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both mean “not workable/maintainable.”"
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's lecture was so ______ that few students were able to maintain their concentration.",
+          "question": "Select two choices that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) captivating",
+            "B) tedious",
+            "C) stimulating",
+            "D) invigorating",
+            "E) monotonous"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both indicate dullness that saps attention."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The discovery was hailed as a ______ achievement that could transform the field.",
+          "question": "Select two choices that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) trivial",
+            "B) groundbreaking",
+            "C) minor",
+            "D) revolutionary",
+            "E) negligible"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both mean transformative and significant."
+        },
+        {
+          "id": "v14",
+          "type": "single",
+          "stimulus": "The artist's style was ______, drawing from multiple schools of thought to create something original.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) eclectic",
+            "B) insular",
+            "C) homogeneous",
+            "D) varied",
+            "E) uniform"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "“Eclectic” precisely means selected from diverse sources."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the author's best efforts, the protagonist remained ______, unable to captivate the audience.",
+          "question": "Select two choices that complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A) vivid",
+            "B) compelling",
+            "C) lifeless",
+            "D) insipid",
+            "E) engaging"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both signal dullness/flatness."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length that is twice its width. If the perimeter of the rectangle is 36 units, what is the width of the rectangle?",
+          "question": "Find the width.",
+          "options": [
+            "A) 4",
+            "B) 5",
+            "C) 6",
+            "D) 7",
+            "E) 8"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Let width = x; length = 2x; perimeter 2(x+2x)=6x=36 → x=6."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "Given f(x) = 3x + 2.",
+          "question": "What is f(4)?",
+          "options": [
+            "A) 10",
+            "B) 12",
+            "C) 14",
+            "D) 16",
+            "E) 18"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "3·4 + 2 = 14."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "Consider the set S = {1, 2, 3, 4, 5, 6}.",
+          "question": "Which elements of S satisfy x^2 − 5x + 6 = 0? Select all that apply.",
+          "options": [
+            "A) 1",
+            "B) 2",
+            "C) 3",
+            "D) 4",
+            "E) 6"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "(x−2)(x−3)=0 → x=2,3."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "A bag contains 2 red, 3 green, and 4 blue marbles. Two marbles are drawn without replacement.",
+          "question": "Which colors could both marbles be (i.e., the two drawn are the same color)? Select all that apply.",
+          "options": [
+            "A) Red",
+            "B) Green",
+            "C) Blue",
+            "D) Red and Green",
+            "E) Red and Blue"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "There are at least 2 of each color; same-color pairs are possible for red, green, and blue. Mixed-color options (D, E) don’t match “both” being the same color."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "Identify identities (true for all x where both sides are defined).",
+          "question": "Select all that apply.",
+          "options": [
+            "A) (x+1)^2 = x^2 + 2x + 1",
+            "B) x^2 - x^2 = 0",
+            "C) x(x+1) = x^2 + x",
+            "D) x/x = 1",
+            "E) x^0 = 0"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "A–C are standard identities. D holds for x≠0 (within domain). E is false (x^0=1 for x≠0; 0^0 undefined)."
+        },
+        {
+          "id": "q6",
+          "type": "quant_compare",
+          "stimulus": "Compare the two quantities.",
+          "question": "Quantity A: 3/4 of 100\nQuantity B: 75",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "3/4·100 = 75 → equal."
+        },
+        {
+          "id": "q7",
+          "type": "quant_compare",
+          "stimulus": "Let x and y be positive integers such that 2x = 3y.",
+          "question": "Quantity A: x\nQuantity B: y",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "x=(3/2)y → x>y for positive integers satisfying the relation."
+        },
+        {
+          "id": "q8",
+          "type": "quant_compare",
+          "stimulus": "Points A(1,2) and B(3,8).",
+          "question": "Quantity A: slope of AB\nQuantity B: 3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Slope = (8−2)/(3−1)=6/2=3 → equal."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "stimulus": "Solve for x: 5x − 3 = 2x + 9.",
+          "question": "Enter the value of x.",
+          "correct": 4,
+          "difficulty": "medium",
+          "explanation": "3x = 12 → x=4."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "stimulus": "A circle has circumference 16π.",
+          "question": "What is its radius?",
+          "correct": 8,
+          "difficulty": "medium",
+          "explanation": "C=2πr → r=16π/(2π)=8."
+        },
+        {
+          "id": "q11",
+          "type": "single",
+          "stimulus": "If 3x − 5 = 16, find 2x.",
+          "question": "Choose the correct value.",
+          "options": [
+            "A) 6",
+            "B) 10",
+            "C) 12",
+            "D) 14",
+            "E) 16"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "3x=21 → x=7 → 2x=14."
+        },
+        {
+          "id": "q12",
+          "type": "multi",
+          "stimulus": "A farmer has cows and chickens. There are 20 animals total with 56 legs.",
+          "question": "Select all statements that must be true.",
+          "options": [
+            "A) 10 cows",
+            "B) 12 chickens",
+            "C) 14 cows",
+            "D) 8 cows",
+            "E) 9 cows"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "c+h=20, 4c+2h=56 → c=8, h=12. So “8 cows” and “12 chickens.”"
+        },
+        {
+          "id": "q13",
+          "type": "multi",
+          "stimulus": "An arithmetic sequence starts at 1 and increases by 3 each term.",
+          "question": "Which of the following could be terms of the sequence? Select all that apply.",
+          "options": [
+            "A) 4",
+            "B) 10",
+            "C) 7",
+            "D) 9",
+            "E) 8"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Sequence: 1,4,7,10,… → includes 4,7,10; not 9 or 8."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Let n be an integer.",
+          "question": "Quantity A: n^2\nQuantity B: n + 1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Depends on n (e.g., n=0 → equal; n=1 → B greater; n≥2 or n≤−1 → A greater)."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A triangle has base 10 units and height 6 units.",
+          "question": "What is its area?",
+          "correct": 30,
+          "difficulty": "easy",
+          "explanation": "Area = ½·10·6 = 30."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In a society, the well-being of its citizens is more important than economic prosperity. Discuss the extent to which you agree or disagree with the statement. Use relevant examples to support your argument."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a local newspaper:\n\"Many residents of our town are disappointed with the recent increase in property taxes. However, this increase was necessary to fund the repair and maintenance of public infrastructure, which has been neglected for too long and is crucial for our town's development. Therefore, the increased taxes are justified.\"\nDiscuss how well reasoned you find this argument. In your response, consider the assumptions the argument makes, its supporting evidence, and how you might strengthen or weaken it."
+        }
+      ]
+    }
+  }
+}

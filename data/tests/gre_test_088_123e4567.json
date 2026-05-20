@@ -1,0 +1,575 @@
+{
+  "exam": "GRE",
+  "version_id": "a397e555-2d31-4407-9e68-f2e901d5e32f",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "data interpretation",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The novel, complex yet beguiling, has often been dismissed as impenetrable by readers unaccustomed to its intricate narrative structure.",
+          "question": "What does the passage suggest about the novel?",
+          "options": [
+            "A. It is easy to understand.",
+            "B. It uses uncomplicated language.",
+            "C. Its structure is complex.",
+            "D. It is universally praised.",
+            "E. It appeals to all readers."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly describes the novel's narrative structure as 'intricate,' indicating complexity."
+        },
+        {
+          "id": "v2",
+          "type": "multi",
+          "stimulus": "In recent years, the rise of digital music streaming services has drastically altered the way consumers access and purchase music. While some argue this reflects a democratization of music access, others contend it has harmed traditional musicians’ revenue streams and encouraged monopolistic practices.",
+          "question": "According to the passage, what are the two opposing views on digital music streaming services?",
+          "options": [
+            "A. They have improved music quality.",
+            "B. They result in democratic access to music.",
+            "C. They harm musicians' revenue.",
+            "D. They support traditional sales.",
+            "E. They eliminate monopolies."
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The passage presents two opposing views: B (democratization of access) and C (harm to musicians' revenue)."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The forestry department's recent decision to implement controlled burns in forest management has been met with controversy. Proponents argue that such measures are necessary to prevent larger wildfires by reducing underbrush, while critics warn of potential hazards and ecological damage.",
+          "question": "What do supporters of controlled burns argue they achieve?",
+          "options": [
+            "A. Increase timber yield.",
+            "B. Prevent larger wildfires.",
+            "C. Harm wildlife habitats.",
+            "D. Reduce timber cost.",
+            "E. Promote tourism."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Supporters argue that controlled burns are necessary to reduce underbrush and prevent larger wildfires."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Despite rising costs of higher education, the university's commitment to need-based scholarships ensures that talented but economically disadvantaged students can continue their studies. Additionally, recent policy changes have expanded financial aid opportunities for middle-class families.",
+          "question": "What does the passage indicate about the university's financial aid policies?",
+          "options": [
+            "A. They ignore merit-based aid.",
+            "B. They focus solely on wealthy students.",
+            "C. They have expanded to include more middle-class families.",
+            "D. They eliminated need-based scholarships.",
+            "E. They increased tuition fees significantly."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage highlights the university's efforts to expand financial aid opportunities to middle-class families in addition to need-based scholarships."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The theory of relativity challenged the previously held notion of absolute time and space, introducing the revolutionary concept that time can be dilated and space can be contracted depending on the observer's frame of reference. This paradigm shift laid the groundwork for modern physics.",
+          "question": "What was one key change introduced by the theory of relativity according to the passage?",
+          "options": [
+            "A. Absolute space is constant.",
+            "B. Time and space are absolute.",
+            "C. Time can change depending on the observer.",
+            "D. Space is unrelated to time.",
+            "E. Traditional physics was confirmed."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The theory of relativity introduced the idea that time can be dilated and space can be contracted, depending on the observer's frame of reference."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the play was generally _______, its sheer physicality — incorporating dance, music, and acrobatics — seemed to _______ the audience, who applauded each scene with enthusiasm.",
+          "question": "Select the words that best complete the sentence.",
+          "options": [
+            "A. astute",
+            "B. superficial",
+            "C. genuine",
+            "D. enthrall",
+            "E. alienate"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests that despite the play being superficial, its physicality enthralled the audience."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Few hiker trails in the area remain ______; most have become significantly worn over time due to increased foot traffic.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. isolated",
+            "B. rugged",
+            "C. untouched",
+            "D. pristine",
+            "E. eroded"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'pristine' fits best as it indicates trails that have not been worn or altered over time, contrasting with those significantly worn."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Because the evidence was largely _______, the jury acquitted the defendant of all charges.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. incontrovertible",
+            "B. unsubstantiated",
+            "C. abundant",
+            "D. compelling",
+            "E. overwhelming"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Unsubstantiated means not supported with proof or evidence, which explains why the jury acquitted the defendant."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The critic's praise for the novel was so _______, some suspected he had a personal connection to the author.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. effusive",
+            "B. understated",
+            "C. inconspicuous",
+            "D. tepid",
+            "E. objective"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Effusive praise suggests an over-the-top, excessive compliment, which might suggest bias or personal connection."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Hoping to ______ a major diplomatic event, the government took every precaution to maintain secrecy until the negotiations were complete.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. invite",
+            "B. generate",
+            "C. avoid",
+            "D. expedite",
+            "E. delay"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Hoping to delay a major diplomatic event, the government took every precaution to maintain secrecy until the negotiations were complete."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's lectures were so ______ that many students found themselves leaning forward in their seats, eager to catch every detail.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. tedious",
+            "B. stupefying",
+            "C. captivating",
+            "D. absorbing",
+            "E. mundane",
+            "F. trivial"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Captivating and absorbing both convey an engaging or fascinating quality, making them equivalent in this context."
+        },
+        {
+          "id": "v12",
+          "type": "text_completion",
+          "stimulus": "Though initially ______ by his peers for his groundbreaking research, the scientist later received accolades and awards for his contributions to the field.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. reviled",
+            "B. lauded",
+            "C. ignored",
+            "D. censured",
+            "E. heralded",
+            "F. extolled"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence has one blank; 'reviled' best captures strong early disapproval that contrasts with later accolades."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Her comments, though intended to be constructive, were often so pointed that they came across as ______.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. comical",
+            "B. prophetic",
+            "C. trenchant",
+            "D. caustic",
+            "E. insipid",
+            "F. superficial"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Trenchant and caustic both imply a sharp, potentially biting quality which would align with the pointed nature of the comments."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the initial excitement, the show turned out to be rather ______, leaving audiences unimpressed and uninterested.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. bland",
+            "B. exhilarating",
+            "C. dynamic",
+            "D. insipid",
+            "E. compelling",
+            "F. vigorous"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Bland and insipid both describe something that is dull or lacking in interest, fitting the audience's unimpressed reactions."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the book was thought to be a ______ of the field, several critics found its arguments lacking in depth and rigor.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. degradation",
+            "B. compilation",
+            "C. caricature",
+            "D. paragon",
+            "E. epitome",
+            "F. nadir"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Paragon and epitome both refer to a perfect example, contrasting with the critics' views of the book lacking depth."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If 2x + 3 = 7, what value of x satisfies the equation?",
+          "question": "What is x?",
+          "options": [
+            "A. 1",
+            "B. 2",
+            "C. 3",
+            "D. 4",
+            "E. 5"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "To find x, solve the equation 2x + 3 = 7. Subtract 3 from both sides to get 2x = 4, then divide both sides by 2 to obtain x = 2."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle's length is twice its width. If the perimeter of the rectangle is 36 units, what is the width of the rectangle?",
+          "question": "What is the width of the rectangle?",
+          "options": [
+            "A. 4",
+            "B. 6",
+            "C. 8",
+            "D. 10",
+            "E. 12"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let the width be w. Then the length is 2w. Perimeter = 2(width + length) = 2(w + 2w) = 6w. Setting this equal to 36 gives 6w = 36, so w = 6."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "",
+          "question": "Simplify the expression: 5(x + 2) - 3x.",
+          "options": [
+            "A. 2x + 10",
+            "B. 5x + 10",
+            "C. 2x + 8",
+            "D. 5x - 6",
+            "E. 8x"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Distribute 5 into (x + 2) to get 5x + 10. Then subtract 3x to get 2x + 10."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "",
+          "question": "If a = 3 and b = 4, what is the value of a^2 + b^2?",
+          "options": [
+            "A. 7",
+            "B. 12",
+            "C. 13",
+            "D. 25",
+            "E. 49"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Calculate a^2 = 3^2 = 9 and b^2 = 4^2 = 16. Then a^2 + b^2 = 9 + 16 = 25."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "The average of five numbers is 20. If four of the numbers are 15, 30, 25, and 10, what is the fifth number?",
+          "options": [
+            "A. 20",
+            "B. 30",
+            "C. 40",
+            "D. 50",
+            "E. 60"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Total sum is 100; given four numbers sum to 80; fifth number is 20, which is option A."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following are factors of 60?",
+          "options": [
+            "A. 2",
+            "B. 5",
+            "C. 9",
+            "D. 10",
+            "E. 12"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Factors of 60 are numbers that can divide 60 without leaving a remainder. 2, 5, 10, and 12 are factors of 60. 9 is not a factor because 60 ÷ 9 is not an integer."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following fractions are equivalent to 0.25?",
+          "options": [
+            "A. 1/4",
+            "B. 2/5",
+            "C. 3/12",
+            "D. 5/20",
+            "E. 25/100"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "0.25 is equivalent to 1/4, 3/12 (which simplifies to 1/4), 5/20 (simplifies to 1/4), and 25/100 (simplifies to 1/4). 2/5 = 0.4."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A bag contains white, black, and red balls. The probability of drawing a white ball is 1/3, and the probability of drawing a black ball is 1/6.",
+          "question": "Which of the following must be true about the balls in the bag?",
+          "options": [
+            "A. The probability of drawing a red ball is 1/2.",
+            "B. The total probability of drawing any ball is 1.",
+            "C. There are more white balls than black balls.",
+            "D. The probability of drawing a white or black ball is 1/2.",
+            "E. There are fewer red balls than white balls."
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "P(white)=1/3 and P(black)=1/6 imply P(red)=1 - (1/3+1/6) = 1/2, so A is true. The probabilities must sum to 1, so B is true. Since white probability exceeds black, there are more white than black balls, so C is true. P(white or black)=1/3+1/6=1/2, so D is true. E is false because red probability (1/2) is greater than white (1/3)."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Consider a right triangle with sides of lengths 3, 4, and 5.",
+          "question": "Which of the following statements are true?",
+          "options": [
+            "A. The triangle is isosceles.",
+            "B. The 5 is the hypotenuse.",
+            "C. The triangle is scalene.",
+            "D. The area of the triangle is 6.",
+            "E. The triangle is a Pythagorean triple."
+          ],
+          "correct": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "In a right triangle, the longest side is the hypotenuse; 5 is correct. It has sides of different lengths, so it is scalene. The area is 1/2 * base * height = 6. A 3-4-5 triangle is a Pythagorean triple."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following sets contain only prime numbers?",
+          "options": [
+            "A. {2, 3, 5}",
+            "B. {4, 6, 8}",
+            "C. {11, 13, 17}",
+            "D. {9, 14, 21}",
+            "E. {29, 31, 37}"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Prime numbers are numbers greater than 1 that have no divisors besides 1 and themselves. Sets A, C, and E contain only prime numbers."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The product of 7 and 6; Quantity B: 42",
+          "question": "Compare Quantity A and Quantity B.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The product of 7 and 6 is 42, which is equal to Quantity B."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 15% of 200; Quantity B: 20% of 150",
+          "question": "Compare Quantity A and Quantity B.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "15% of 200 = 30; 20% of 150 = 30; hence Quantity A equals Quantity B."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "x is an integer. Quantity A: x^2; Quantity B: x + 3",
+          "question": "Compare Quantity A and Quantity B if x = -4.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "If x = -4, Quantity A is x^2 = 16 and Quantity B is -4 + 3 = -1. Therefore, Quantity A is greater."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A train travels 80 miles in 1 hour. How far will it travel in 3 hours at the same speed?",
+          "question": "Enter the number of miles.",
+          "correct": 240,
+          "difficulty": "easy",
+          "explanation": "The speed of the train is 80 miles per hour. In 3 hours, it will travel 3 * 80 = 240 miles."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A rectangle has a width of 8 and length of 12. What is the area of the rectangle?",
+          "question": "Enter the area.",
+          "correct": 96,
+          "difficulty": "easy",
+          "explanation": "The area of a rectangle is calculated as width * length. Therefore, the area is 8 * 12 = 96."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Governments should prioritize funding for arts and culture over funding for sports and athletics. Discuss the extent to which you agree or disagree with this statement. Provide reasons and examples to support your position."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a newsletter from a company providing regulatory compliance services to technology firms: 'Since our clients report higher satisfaction with our services compared to last year, we must have improved the quality of our compliance training workshops. Therefore, we should expand the number of workshops offered to further enhance client satisfaction.' Discuss how well reasoned you find this argument. Consider what assumptions underlie the argument and what additional evidence might strengthen or weaken the argument."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "manual_review",
+    "model": "gpt-5-nano",
+    "fixed": 2,
+    "total_checked": 30,
+    "timestamp": "2025-09-11T00:00:00Z",
+    "notes": [
+      "v10: text_completion key normalized to list form; correct -> [\"E\"] (was a string).",
+      "v12: type changed to text_completion; prompt updated to single-selection wording; correct -> [\"A\"].",
+      "Validated all other item types, keys, and explanations for consistency. Quantitative comparison mappings use standard GRE (A: A>B, B: B>A, C: equal, D: cannot determine). Numeric items use numeric 'correct' values."
+    ]
+  }
+}

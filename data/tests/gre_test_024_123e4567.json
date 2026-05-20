@@ -1,0 +1,525 @@
+{
+  "exam": "GRE",
+  "version_id": "7519eb18-24f8-46ac-8bb8-9c0fdd294934",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "reading",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "By focusing on the highly publicized actions of a few self-styled environmental extremists, news organizations have distracted attention from much more common but less dramatic violations of environmental laws by those who profit from producing hazardous wastes.",
+          "question": "What is implied by the statement about news organizations?",
+          "options": [
+            "A) They have accurately prioritized the most serious environmental threats.",
+            "B) They have reduced overall public interest in environmental topics.",
+            "C) They have proven that extremists commit most environmental violations.",
+            "D) They have sensationalized rare incidents, drawing attention away from widespread violations by polluters who profit.",
+            "E) They have exposed profitable companies more than fringe activists."
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The sentence claims coverage of a few extremists has \"distracted attention\" from common, profit-driven violations—i.e., sensational focus has diverted scrutiny from widespread offenders (D)."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Passage describing a scientific experiment testing plant growth under different colored lights.",
+          "question": "Which of the following best describes the primary purpose of the passage?",
+          "options": [
+            "A) To report the design and results of an experiment on how light color affects plant growth",
+            "B) To argue that colored light is harmful to plants",
+            "C) To survey all prior research on plant photoreceptors",
+            "D) To explain how to build low-cost greenhouses"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage is framed as an experiment description; the purpose is to present its design and findings (A)."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "An analysis of economic policies that prioritize short-term gains while ignoring long-term environmental impacts.",
+          "question": "According to the passage, what is one major criticism of short-term economic policies?",
+          "options": [
+            "A) They always reduce employment.",
+            "B) They neglect long-term environmental consequences.",
+            "C) They are impossible to implement nationally.",
+            "D) They rely exclusively on consumer spending."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The analysis critiques short-termism for overlooking long-run environmental impacts (B)."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "A discussion about the influences of classical music on modern pop music.",
+          "question": "Which of the following best captures the author's stance on the influence of classical music on pop music?",
+          "options": [
+            "A) Classical music has had no measurable effect on pop music.",
+            "B) Classical influences in pop are obvious and universal.",
+            "C) Classical elements shape pop music in subtle but important ways.",
+            "D) Pop music has fully replaced classical forms."
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The author characterizes the influence as subtle yet significant, which aligns with (C)."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "An examination of recent archaeological findings that suggest a new timeline for human migration patterns.",
+          "question": "What does the passage imply about the impact of recent archaeological findings?",
+          "options": [
+            "A) They challenge prevailing timelines and may require revision of migration models.",
+            "B) They confirm that earlier timelines were entirely accurate.",
+            "C) They focus primarily on toolmaking rather than migration.",
+            "D) They indicate migration occurred only within a single continent."
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The findings suggest revising accepted timelines, implying a challenge to prior views (A)."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although initially thought to be extremely rare, the condition is now considered _____ among people exposed to the virus.",
+          "question": "Choose the word that best completes the text.",
+          "options": [
+            "A) negligible",
+            "B) sporadic",
+            "C) prevalent",
+            "D) incurable",
+            "E) idiosyncratic"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The contrast (\"initially thought…rare\" vs. \"now considered\") points to \"prevalent.\""
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Such was the _____ of the novel restructuring strategy that even the most skeptical analysts were impressed.",
+          "question": "Choose the word that best completes the text.",
+          "options": [
+            "A) audacity",
+            "B) elegance",
+            "C) opacity",
+            "D) expediency",
+            "E) rigidity"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "\"Elegance\" captures effective, clear, even graceful design—hence impressing skeptics."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The CEO's decision to embrace sustainable energy was not purely altruistic; it was a strategic move designed to _____ future revenue streams.",
+          "question": "Choose the word that best completes the text.",
+          "options": [
+            "A) optimize",
+            "B) diversify",
+            "C) diminish",
+            "D) stabilize",
+            "E) jeopardize"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "\"Optimize\" matches a strategy aimed at improving revenue performance."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite its apparent simplicity, the apparatus was a marvel of engineering; its _____ design belied its capabilities.",
+          "question": "Choose the word that best completes the text.",
+          "options": [
+            "A) ornate",
+            "B) baroque",
+            "C) labyrinthine",
+            "D) ostentatious",
+            "E) spartan"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "\"Spartan\" (austere, simple) fits the contrast with hidden sophistication."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "In the debate, she presented her arguments with such _____ that her opponents were left without rebuttal.",
+          "question": "Choose the word that best completes the text.",
+          "options": [
+            "A) bombast",
+            "B) equivocation",
+            "C) bravado",
+            "D) clarity",
+            "E) rhetoric"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Clear, compelling arguments make rebuttal difficult; \"clarity\" fits."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The professor's lecture on quantum mechanics was so _____ that even the most diligent students felt bewildered by the end.",
+          "question": "Select the two choices that produce sentences that are alike in meaning.",
+          "options": [
+            "A) accessible",
+            "B) didactic",
+            "C) esoteric",
+            "D) lucid",
+            "E) cogent",
+            "F) obscure"
+          ],
+          "correct": [
+            "C",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "\"Esoteric\" and \"obscure\" both mean difficult to understand, matching the bewilderment."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "His reputation as a leader who could not tolerate _____ criticism was well known.",
+          "question": "Select the two choices that produce sentences that are alike in meaning.",
+          "options": [
+            "A) mild",
+            "B) harsh",
+            "C) constructive",
+            "D) muted",
+            "E) severe",
+            "F) tepid"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "\"Harsh\" and \"severe\" are close in meaning and fit the intolerance described."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Numerous factors required Delia to be exceedingly _____ in her plans for the upcoming months.",
+          "question": "Select the two choices that produce sentences that are alike in meaning.",
+          "options": [
+            "A) impulsive",
+            "B) haphazard",
+            "C) meticulous",
+            "D) circumspect",
+            "E) rash",
+            "F) cavalier"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "\"Meticulous\" and \"circumspect\" both convey careful, deliberate planning."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The artist faced criticisms, yet his _____ style remained unwavering throughout his career.",
+          "question": "Select the two choices that produce sentences that are alike in meaning.",
+          "options": [
+            "A) distinctive",
+            "B) derivative",
+            "C) conventional",
+            "D) fashionable",
+            "E) austere",
+            "F) unorthodox"
+          ],
+          "correct": [
+            "A",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "\"Distinctive\" and \"unorthodox\" both indicate a unique approach that persisted."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Because of her impressive performance, she quickly gained a _____ reputation among her peers.",
+          "question": "Select the two choices that produce sentences that are alike in meaning.",
+          "options": [
+            "A) dubious",
+            "B) mixed",
+            "C) modest",
+            "D) stellar",
+            "E) exceptional",
+            "F) nascent"
+          ],
+          "correct": [
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "\"Stellar\" and \"exceptional\" both indicate a highly positive reputation."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "If x = 3 and y = -2, what is the value of 2x - 3y?",
+          "correct": 12,
+          "difficulty": "easy",
+          "explanation": "2(3) - 3(-2) = 6 + 6 = 12."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "Which of the following numbers is divisible by both 3 and 5?",
+          "options": [
+            "A) 18",
+            "B) 25",
+            "C) 45",
+            "D) 52",
+            "E) 70"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "A number divisible by both 3 and 5 is a multiple of 15; among the choices, only 45 qualifies."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "",
+          "question": "What is the next number in the sequence: 2, 3, 5, 8, 12, ...?",
+          "options": [
+            "A) 15",
+            "B) 17",
+            "C) 18",
+            "D) 19",
+            "E) 21"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Differences are +1, +2, +3, +4; next is +5 → 12 + 5 = 17."
+        },
+        {
+          "id": "q4",
+          "type": "numeric",
+          "stimulus": "A rectangle has a length of 4 meters and a width of 3 meters.",
+          "question": "What is the area of the rectangle?",
+          "correct": 12,
+          "difficulty": "easy",
+          "explanation": "Area = 4 × 3 = 12 square meters."
+        },
+        {
+          "id": "q5",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "Solve for x: 4x - 7 = 13",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "4x = 20 → x = 5."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following are prime numbers? (Select all that apply.)",
+          "options": [
+            "A) 21",
+            "B) 23",
+            "C) 27",
+            "D) 29",
+            "E) 33"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "23 and 29 are prime; 21, 27, and 33 are composite."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following equations are correct given x = 2 and y = 3? (Select all that apply.)",
+          "options": [
+            "A) x + y = 5",
+            "B) x - y = 1",
+            "C) x^2 = y",
+            "D) x + y = 7",
+            "E) xy = 6"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "With x=2, y=3: A) 2+3=5 ✓; B) 2−3=−1 ✗; C) 4=3 ✗; D) 5=7 ✗; E) 2×3=6 ✓."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following sums are odd numbers? (Select all that apply.)",
+          "options": [
+            "A) 2 + 2",
+            "B) 4 + 6",
+            "C) 3 + 4",
+            "D) 5 + 5",
+            "E) 1 + 4"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "C) 7 and E) 5 are odd; A) 4, B) 10, D) 10 are even."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "",
+          "question": "If a rectangle has sides of 8 cm and 6 cm, which of the following are valid perimeter calculations? (Select all that apply.)",
+          "options": [
+            "A) 8 + 6 = 14",
+            "B) 2(8 + 6) = 28",
+            "C) 2(8 × 6) = 96",
+            "D) 8 × 6 = 48",
+            "E) 8 + 6 + 8 + 6 = 28"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Perimeter P = 2(L + W) = 2(8+6)=28, equivalently 8+6+8+6=28."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Identify the multiples of 4 from the list below. (Select all that apply.)",
+          "options": [
+            "A) 4",
+            "B) 6",
+            "C) 10",
+            "D) 12",
+            "E) 14"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Multiples of 4 here are 4 and 12."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The area of a circle with radius 2.\n\nQuantity B: 4π",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Area = πr² = π(2²) = 4π → equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 3/4 of 16\n\nQuantity B: 12",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "(3/4)×16 = 12 → equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "x is an integer.\n\nQuantity A: x^2\n\nQuantity B: x",
+          "question": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "For integers: x^2 ≥ x with equality at x=0 or 1; otherwise x^2 > x. Relation varies → D."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "Calculate the sum of the first ten positive integers.",
+          "correct": 55,
+          "difficulty": "easy",
+          "explanation": "n(n+1)/2 with n=10 → 10×11/2 = 55."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "What is the solution to the equation 5x - 15 = 0?",
+          "correct": 3,
+          "difficulty": "medium",
+          "explanation": "5x = 15 → x = 3."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people believe that the best way to advance scientific knowledge is to fund research projects without needing to justify their potential impact. Discuss your perspective on this statement, providing reasons and examples to support your view."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from a restaurant manager: \"Since we started advertising a lollipop as a gift to children with each meal, our restaurant's average sales have increased 15%. To further improve our business, we should replace the gift of a lollipop with a more expensive children's toy.\" Discuss how well-reasoned you find this argument, pointing out its strengths and weaknesses."
+        }
+      ]
+    }
+  }
+}

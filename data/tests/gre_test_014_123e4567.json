@@ -1,0 +1,522 @@
+{
+  "exam": "GRE",
+  "version_id": "bcf37e44-a103-4cc2-91e6-bc4ff8413d40",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "arithmetic",
+      "data interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The art of origami, which involves folding paper into representational shapes, has fascinated people for centuries. Though traditionally associated with Japanese culture, origami has roots in other countries, including China and Spain. Origami's appeal lies in its simplicity and complexity—while beginners start with simple forms, experienced artists transform paper into intricate sculptures.",
+          "question": "What is the main idea of the passage?",
+          "options": [
+            "A. Origami is an ancient Japanese art form.",
+            "B. Origami is only popular in Japan.",
+            "C. Origami is a blend of simplicity and complexity with international roots.",
+            "D. Origami is difficult to master."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage discusses origami's international roots and its blend of simplicity and complexity, as noted in option C. Other options either incorrectly limit origami to Japan or misrepresent the passage's emphasis."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, sustainable architecture has gained momentum as an essential part of addressing climate change. The design and construction of 'green buildings' not only reduce energy consumption but also minimize water usage and reduce waste production. These buildings often utilize renewable energy sources like solar panels and incorporate materials that are non-toxic and locally sourced.",
+          "question": "According to the passage, what is one feature commonly found in 'green buildings'?",
+          "options": [
+            "A. Use of traditional construction materials.",
+            "B. Implementation of renewable energy sources.",
+            "C. High energy consumption.",
+            "D. Lack of windows for insulation purposes."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage specifically mentions that 'green buildings' use renewable energy sources like solar panels. Other options contradict the description of green buildings as being sustainable."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The rainforests of South America are home to an incredible diversity of plant and animal species, many of which are found nowhere else on Earth. These regions are not only vital for the health of our planet's ecosystem but also represent a critical source of medicines derived from their unique plant life. Despite their importance, rainforests continue to face threats from deforestation and climate change.",
+          "question": "What is one primary threat to the rainforests mentioned in the passage?",
+          "options": [
+            "A. Overpopulation of species.",
+            "B. Lack of biodiversity.",
+            "C. Deforestation and climate change.",
+            "D. Excessive rainfall."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly states that deforestation and climate change are threats to the rainforests. Other options do not align with information provided in the passage."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The rapid advancement of technology is both a boon and a bane. While new technologies have made life more convenient and communication more accessible, they have also led to concerns about privacy, security, and the erosion of face-to-face social interactions. Society must strike a balance to leverage the benefits of technology while mitigating its potential drawbacks.",
+          "question": "What attitude towards technology does the author express?",
+          "options": [
+            "A. Unconditionally supportive.",
+            "B. Cautiously balanced.",
+            "C. Highly critical.",
+            "D. Indifferent."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The author expresses a balanced view of technology, recognizing both its benefits and potential drawbacks, as indicated by option B."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The correlation between a person's diet and their mental health has become an increasingly important area of research. Nutritional psychiatry is a growing field that explores how foods impact mood and cognitive function. Studies suggest that diets rich in processed foods are linked to higher levels of anxiety and depression, whereas diets abundant in fruits, vegetables, and omega-3 fatty acids are associated with improved mental well-being.",
+          "question": "What does the passage suggest about diets rich in processed foods?",
+          "options": [
+            "A. They enhance cognitive function.",
+            "B. They have no impact on mood.",
+            "C. They are associated with increased anxiety and depression.",
+            "D. They are the main focus of nutritional psychiatry."
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The passage states that diets high in processed foods are linked to higher levels of anxiety and depression, directly supporting option C."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Once considered merely a quaint curiosity, the artist's work is now regarded as ______, challenging the boundaries of modern art.",
+          "question": "",
+          "options": [
+            "A. prescient",
+            "B. antiquated",
+            "C. pedestrian",
+            "D. avant-garde",
+            "E. mundane"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context implies the work challenges boundaries, fitting with 'avant-garde,' which means innovative and ahead of its time. Other options do not adequately capture the work's innovative nature."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Although initially ______ by her classmates, the young scientist won their respect through her groundbreaking research.",
+          "question": "",
+          "options": [
+            "A. adored",
+            "B. marginalized",
+            "C. supported",
+            "D. ignored",
+            "E. ridiculed"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Ridiculed' suggests an initial lack of respect, fitting the context where respect is later won due to research. 'Marginalized' might seem correct, but 'ridiculed' better contrasts with later respect."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "While the professor's lectures were often _______, they were nonetheless an important part of the curriculum, given the complexity of the subject matter.",
+          "question": "",
+          "options": [
+            "A. invigorating",
+            "B. repetitive",
+            "C. inspiring",
+            "D. confusing",
+            "E. illuminating"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence suggests the lectures, despite being important, lacked positive attributes like inspiration or illumination, fitting 'repetitive.'"
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The _____ of the documentary lies in its ability to present a compelling narrative while avoiding sensationalism.",
+          "question": "",
+          "options": [
+            "A. downfall",
+            "B. success",
+            "C. failure",
+            "D. mediocrity",
+            "E. genius"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Success' fits as the documentary successfully presents a narrative, avoiding the pitfalls usually suggested by other options."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The city's strategy to address pollution was ______, leading to improvements in air quality and public health.",
+          "question": "",
+          "options": [
+            "A. ineffective",
+            "B. controversial",
+            "C. successful",
+            "D. futile",
+            "E. formidable"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The positive outcomes ('improvements in air quality and public health') suggest the strategy was 'successful,' whereas other options imply failure or negative connotations."
+        },
+        {
+          "id": "v11",
+          "type": "single",
+          "stimulus": "The CEO's sudden decision to step down was so ______ that even his closest associates were blindsided.",
+          "question": "",
+          "options": [
+            "A. inevitable",
+            "B. predictable",
+            "C. abrupt",
+            "D. unforeseen",
+            "E. deliberate",
+            "F. unexpected"
+          ],
+          "correct": "F",
+          "difficulty": "medium",
+          "explanation": "Convert to a single-blank item and designate a single canonical correct option; 'unexpected' (F) is a natural fit for the blank."
+        },
+        {
+          "id": "v12",
+          "type": "single",
+          "stimulus": "Despite the professor's extensive knowledge in her field, her lectures were paradoxically ______, often putting students to sleep.",
+          "question": "",
+          "options": [
+            "A. monotone",
+            "B. engaging",
+            "C. soporific",
+            "D. invigorating",
+            "E. tedious",
+            "F. lively"
+          ],
+          "correct": "C",
+          "difficulty": "hard",
+          "explanation": "The stimulus has one blank; the best single completion is 'soporific' (C). The original key listing two options (C and E) is inconsistent for a single-answer item."
+        },
+        {
+          "id": "v13",
+          "type": "single",
+          "stimulus": "Her approach was so ______ that it baffled even the most seasoned scientists, who were unwilling to deviate from conventional methods.",
+          "question": "",
+          "options": [
+            "A. radical",
+            "B. orthodox",
+            "C. innovative",
+            "D. unoriginal",
+            "E. conventional",
+            "F. groundbreaking"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Change item to single-answer format; the sentence has one blank and best fits with 'radical' (A). The previously listed pair (A and F) is inappropriate for a single-blank item."
+        },
+        {
+          "id": "v14",
+          "type": "single",
+          "stimulus": "The comedian's humor was so ______ that it resonated with audiences of all ages, spanning across different cultures.",
+          "question": "",
+          "options": [
+            "A. esoteric",
+            "B. universal",
+            "C. exclusive",
+            "D. widespread",
+            "E. simplistic",
+            "F. inclusive"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "One-blank sentence; the best single correct answer is 'universal'."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Although her intention was to simplify the process, her efforts were so ______ that the task became even more complicated.",
+          "question": "",
+          "options": [
+            "A. convoluted",
+            "B. efficient",
+            "C. straightforward",
+            "D. complex",
+            "E. acrimonious",
+            "F. ineffectual"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'convoluted' and 'complex' point to overly involved methods that increase complication, matching the outcome described."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x = 3, what is the value of 2x^2 + 5x - 3?",
+          "question": "",
+          "options": [
+            "A. 24",
+            "B. 30",
+            "C. 36",
+            "D. 42",
+            "E. 48"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Plug in x=3: 2(3)^2 + 5(3) - 3 = 2·9 + 15 - 3 = 18 + 15 - 3 = 30, which is option B."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "The area of a circle is 16π square units. What is the radius of the circle?",
+          "options": [
+            "A. 2",
+            "B. 4",
+            "C. 6",
+            "D. 8",
+            "E. 10"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The area of a circle is given by πr^2. Setting this equal to 16π, we divide both sides by π to get r^2 = 16, thus r = √16 = 4."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "A fruit basket contains 3 apples, 2 oranges, and 5 bananas. If a fruit is chosen at random, what is the probability that it is either an apple or a banana?",
+          "question": "",
+          "options": [
+            "A. 2/5",
+            "B. 1/2",
+            "C. 3/5",
+            "D. 4/5",
+            "E. 9/10"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Total fruits = 3 + 2 + 5 = 10. Favorable = apples + bananas = 3 + 5 = 8. Probability = 8/10 = 4/5, which is option D."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following numbers are prime? Select all that apply.",
+          "options": [
+            "A. 9",
+            "B. 11",
+            "C. 15",
+            "D. 17",
+            "E. 21"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Prime numbers greater than 1 are divisible only by 1 and themselves. 11 and 17 are primes. 9, 15, and 21 are composite numbers (divisible by numbers other than 1 and themselves)."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "Simplify the expression: (3x^2y^3)(4xy^2).",
+          "options": [
+            "A. 7x^3y^5",
+            "B. 12x^2y^5",
+            "C. 12x^3y^5",
+            "D. 12x^3y^6",
+            "E. 12x^3y^8"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Multiply coefficients 3 and 4 to get 12. Combine like terms: x^2 * x = x^3 and y^3 * y^2 = y^5. Thus, the simplified expression is 12x^3y^5."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A travel package offers options for visiting 2, 3, or 5 countries. Each travel route can choose any of these options. If there are 3 routes possible for each option, how many different travel routes can one choose?",
+          "question": "",
+          "options": [
+            "A. 9",
+            "B. 15",
+            "C. 18",
+            "D. 20",
+            "E. 30"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "There are 3 options (2, 3, or 5 countries) each with 3 routes, so total routes = 3 × 3 = 9, which corresponds to option A."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "If the mean of 5 numbers is 12, what is the sum of these numbers?",
+          "question": "",
+          "options": [
+            "A. 36",
+            "B. 48",
+            "C. 60",
+            "D. 72",
+            "E. 84"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Mean is computed by the sum of numbers divided by how many there are. Thus, sum = mean * number of numbers = 12 * 5 = 60."
+        },
+        {
+          "id": "q8",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 3^(2x - 1), Quantity B: 9^x",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "3^(2x−1) = 3^(2x)/3 = (9^x)/3, so Quantity A is one-third of Quantity B for all real x. Therefore, Quantity B is greater."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "Let a, b, and c be distinct positive integers such that a < b < c.",
+          "question": "Quantity A: c - b, Quantity B: b - a",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "With no specific values for a, b, and c, the gaps could be equal or different. Hence, the relationship cannot be determined."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "stimulus": "A car travels 60 miles to a destination and 60 miles back. If it took 2 hours to travel to the destination and 3 hours to return, what is the car's average speed for the entire journey?",
+          "question": "",
+          "correct": 24,
+          "difficulty": "hard",
+          "explanation": "Total distance is 120 miles (60 there + 60 back). Total time is 5 hours (2+3). Average speed = total distance / total time = 120 / 5 = 24 miles per hour."
+        },
+        {
+          "id": "q11",
+          "type": "numeric",
+          "stimulus": "If 25% of x is 60, what is the value of x?",
+          "question": "",
+          "correct": 240,
+          "difficulty": "easy",
+          "explanation": "Set up the equation: 0.25x = 60. Solving for x, x = 60 / 0.25 = 240."
+        },
+        {
+          "id": "q12",
+          "type": "single",
+          "stimulus": "In a sequence, each term is 3 more than the previous term, and the first term is 2. What is the 5th term?",
+          "question": "",
+          "options": [
+            "A. 5",
+            "B. 8",
+            "C. 11",
+            "D. 14",
+            "E. 17"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "For a1=2 and d=3, a5 = 2 + (5−1)×3 = 2 + 12 = 14, which is option D."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The number of distinct prime factors of 30, Quantity B: The number of distinct prime factors of 42.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "30 = 2×3×5 (3 prime factors), 42 = 2×3×7 (3 prime factors). Both have 3 distinct prime factors, so they are equal."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "The product of two numbers is 54, and one of the numbers is 6. What is the other number?",
+          "question": "",
+          "correct": 9,
+          "difficulty": "easy",
+          "explanation": "Divide the product by one of the numbers to find the other: 54 / 6 = 9."
+        },
+        {
+          "id": "q15",
+          "type": "single",
+          "stimulus": "",
+          "question": "If a rectangular garden is 4 meters wide and has a perimeter of 28 meters, what is its length?",
+          "options": [
+            "A. 10 meters",
+            "B. 11 meters",
+            "C. 12 meters",
+            "D. 13 meters",
+            "E. 14 meters"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "Perimeter of a rectangle is 2(l + w). Therefore, 2(l + 4) = 28. Solving for l, l + 4 = 14; thus, l = 10 meters."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Discuss the extent to which technology affects privacy. Support your position with examples and reasoning."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a medical magazine: ‘Many people who take a low-dose aspirin every day show significantly lower levels of heart disease. Therefore, to lower individual risk of heart disease, people should take a low-dose aspirin daily.’ Discuss how well reasoned you find this recommendation."
+        }
+      ]
+    }
+  }
+}

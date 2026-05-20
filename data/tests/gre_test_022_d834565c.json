@@ -1,0 +1,557 @@
+{
+  "exam": "GRE",
+  "version_id": "7502d5a3-6c6e-401f-a218-842509d1e5d0",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "data interpretation",
+      "reading",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In the field of epidemiology, researchers study the patterns and causes of diseases in populations. One key concept is the 'epidemiological transition', which describes the shift from infectious diseases being the predominant cause of death to chronic, non-communicable diseases as countries develop.",
+          "question": "According to the passage, what does 'epidemiological transition' refer to?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage defines 'epidemiological transition' as the shift in predominant causes of death, from infectious to chronic diseases as countries develop. Option A describes different concepts, while options C and D are unrelated."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Margaret Atwood is a prolific writer who has addressed themes of social justice, environment, and power dynamics in her work. Known for 'The Handmaid's Tale', Atwood utilizes speculative fiction to explore potential futures shaped by current societal trends.",
+          "question": "What can be inferred about Atwood's use of speculative fiction?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage implies Atwood uses speculative fiction to investigate the impact of modern trends on the future. Option A captures this inference. Option B is too specific about environmental themes only, while options C and D misinterpret the passage."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Quantum mechanics is a fundamental theory in physics that provides a description of physical properties of nature at the scale of atoms and subatomic particles. Despite its predictive success, it presents paradoxes that challenge classical notions of reality.",
+          "question": "What does the passage suggest about quantum mechanics?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage highlights quantum mechanics' effectiveness and its challenging paradoxes. Option C suggests this duality. Option A overemphasizes paradoxes, B is irrelevant, and D misinterprets the success context."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The art of storytelling not only entertains but also serves as a means of preserving history and imparting moral lessons across generations. As societies evolve, the modes and media of storytelling adapt to reflect cultural shifts.",
+          "question": "Which of the following best describes the function of storytelling as highlighted in the passage?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The passage emphasizes storytelling's role in entertainment, history, and moral education—functions outlined in option D. Options A, B, and C each only capture parts of this multifaceted role."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Increased urbanization has led to the growth of megacities, which pose numerous challenges, including congestion, pollution, and inadequate infrastructure. Meanwhile, these urban centers also drive economic growth and cultural exchange.",
+          "question": "What is the author's perspective on megacities?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage presents a balanced view on megacities, highlighting both challenges and benefits. Option B reflects this dual perspective. Options A and C focus on only one aspect, while D misunderstands the author’s balance of views."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although his novels are not widely read today, the works of Herman Melville contain profound philosophical and (i) _____ themes that (ii) _____ significant study and interpretation.",
+          "question": "Select words for each blank that best complete the sentence.",
+          "options": [
+            "A. ephemeral",
+            "B. existential",
+            "C. routine",
+            "D. trivial",
+            "E. demand",
+            "F. resist"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "The context suggests Melville’s works are deep and require thorough analysis. 'Existential' fits the philosophical and deep nature, and 'demand' fits the notion of requiring study. Options 'trivial' and 'routine' are opposite in meaning, and 'resist' doesn't fit logically."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The politician's speech was not merely (i) _____; it was a testament to her ability to (ii) _____ complex issues with clarity.",
+          "question": "Select words for each blank that best complete the sentence.",
+          "options": [
+            "A. verbose",
+            "B. eloquent",
+            "C. rambling",
+            "D. obfuscate",
+            "E. elucidate",
+            "F. complicate"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests positivity due to 'testament to her ability'. 'Eloquent' fits sophistication and clarity, and 'elucidate' suits the act of making complex issues clear. 'Verbose', 'obfuscate', and 'complicate' imply the opposite."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite the (i) _____ of the neighborhood, the community garden project turned out to be a (ii) _____ success.",
+          "question": "Select words for each blank that best complete the sentence.",
+          "options": [
+            "A. affluence",
+            "B. poverty",
+            "C. turmoil",
+            "D. resounding",
+            "E. reluctant",
+            "F. surprising"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence contrasts the initially negative aspect of 'poverty' with a positive outcome, 'resounding success'. 'Affluence' and 'turmoil' don’t fit the contrast needed, and 'reluctant', 'surprising' don’t capture the complete success."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Recognizing the immense value of the historical artifact, the curator (i) _____ it with the utmost care and (ii) _____ attention.",
+          "question": "Select words for each blank that best complete the sentence.",
+          "options": [
+            "A. discarded",
+            "B. preserved",
+            "C. restored",
+            "D. meticulous",
+            "E. negligent",
+            "F. hasty"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence aligns preserving with careful treatment, so 'preserved' and 'meticulous' fit best. 'Discarded' is opposite of what's logical, and 'hasty', 'negligent' are contrary to care."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Once considered a mere annoyance, ticks have become a serious public health concern due to their ability to transmit numerous diseases, some of which are (i) _____ .",
+          "question": "Select words for each blank that best complete the sentence.",
+          "options": [
+            "A. benign",
+            "B. chronic",
+            "C. trivial",
+            "D. debilitating",
+            "E. ineffectual",
+            "F. harmless"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Given the public health concern context, the diseases must have significant impacts, hence 'debilitating' is suitable. 'Benign', 'trivial', 'ineffectual', and 'harmless' contradict the seriousness implied."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the initial skepticism about the feasibility of the renewable energy project, the eventual outcome was acknowledged as _____, a triumph of perseverance and innovative engineering.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A. bold",
+            "B. fruitful",
+            "C. temporary",
+            "D. liberating",
+            "E. successful",
+            "F. illusory"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "With the project ultimately praised, adjectives like 'fruitful' and 'successful' preserve the intended positive meaning and fit grammatically."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "In light of her contributions to the community, she was granted the prestigious award, which served as a testament to her _____ efforts.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A. laudable",
+            "B. negligible",
+            "C. benevolent",
+            "D. trivial",
+            "E. praiseworthy",
+            "F. detrimental"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Given the award context, the efforts must be positively regarded. 'Laudable' and 'praiseworthy' fit. 'Negligible', 'trivial', and 'detrimental' contradict the deserved award, while 'benevolent' doesn’t directly match accolade implications."
+        },
+        {
+          "id": "v13",
+          "type": "single",
+          "stimulus": "Although initially _____, the artist’s avant-garde style soon gained popularity among critics and enthusiasts alike.",
+          "question": "Select the word that best completes the sentence.",
+          "options": [
+            "A. ridiculed",
+            "B. celebrated",
+            "C. obscure",
+            "D. derided",
+            "E. ignored",
+            "F. imitated"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "“Although initially ridiculed … soon gained popularity” is a natural contrast. (Other words could also fit, but this item is scored as a single-answer completion.)"
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The politician's stance on the issue was so _____ that even his closest advisors were baffled by his contradictory statements.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A. ambiguous",
+            "B. clear",
+            "C. vacillating",
+            "D. decisive",
+            "E. equivocal",
+            "F. unequivocal"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence suggests a lack of clarity, thus 'ambiguous' and 'equivocal' are synonymous in this context."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The lecture was so _____ that many attendees left the hall feeling both enlightened and entertained.",
+          "question": "Select the two choices that best complete the sentence.",
+          "options": [
+            "A. brilliant",
+            "B. tedious",
+            "C. engaging",
+            "D. dull",
+            "E. informative",
+            "F. perplexing"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The conjunction 'both' connects two positive traits: enlightened and entertained, linking to 'brilliant' and 'engaging'."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 5 units.",
+          "question": "What is the area of the rectangle?",
+          "options": [
+            "A. 15",
+            "B. 30",
+            "C. 50",
+            "D. 75",
+            "E. 100"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Area of a rectangle is calculated as length × width = 10 × 5 = 50."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "If 5x + 3 = 18, solve for x.",
+          "question": "What is the value of x?",
+          "options": [
+            "A. 2",
+            "B. 3",
+            "C. 4",
+            "D. 5",
+            "E. 6"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Solve for x: 5x + 3 = 18 → 5x = 15 → x = 15/5 = 3."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A car travels 300 kilometers in 5 hours.",
+          "question": "What is the average speed of the car in kilometers per hour?",
+          "options": [
+            "A. 50",
+            "B. 55",
+            "C. 60",
+            "D. 65",
+            "E. 70"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Average speed is total distance/total time = 300 km / 5 hours = 60 km/h."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "The function f is defined by f(x) = x^2 - 4.",
+          "question": "What is the value of f(3)?",
+          "options": [
+            "A. 5",
+            "B. -1",
+            "C. 1",
+            "D. 2",
+            "E. 9"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Substitute 3 into the function: f(3) = 3^2 - 4 = 9 - 4 = 5."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A store sells a product for $80 after a 20% discount.",
+          "question": "What was the original price of the product before the discount?",
+          "options": [
+            "A. $90",
+            "B. $100",
+            "C. $110",
+            "D. $115",
+            "E. $120"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Let original price be x. $80 = 80% of x implies $80 = 0.8x, solving for x gives x = 80 / 0.8 = $100."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Choose all values of x for which f(x) = 0 where f(x) = x^2 - 9.",
+          "question": "Select all that apply.",
+          "options": [
+            "A. -3",
+            "B. 0",
+            "C. 3",
+            "D. 9",
+            "E. 1"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Set f(x) = 0: x^2 - 9 = 0 → (x-3)(x+3)=0, so x = 3 or x = -3."
+        },
+        {
+          "id": "q7",
+          "type": "single",
+          "stimulus": "The probability of rolling a 3 on a standard 6-sided die is equal to the probability of rolling a 6.",
+          "question": "What is the probability of rolling either a 3 or a 6?",
+          "options": [
+            "A. 1/12",
+            "B. 1/6",
+            "C. 1/3",
+            "D. 1/2",
+            "E. 2/3"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Probability of rolling a 3 is 1/6 and rolling a 6 is 1/6. Probability of 3 or 6 = 1/6 + 1/6 = 1/3."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A sequence is defined by a_n = 3n + 2 for positive integer n.",
+          "question": "Which of the following are possible terms of the sequence? Select all that apply.",
+          "options": [
+            "A. 2",
+            "B. 5",
+            "C. 8",
+            "D. 11",
+            "E. 14"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "For n ≥ 1, the terms are 5, 8, 11, 14,... Thus 5, 8, 11, and 14 are possible terms; 2 would require n = 0."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "Consider a cube with side length of x units. Which of the following represent the cube’s surface area in square units?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. x",
+            "B. 2x^2",
+            "C. 4x^2",
+            "D. 6x^2",
+            "E. x^3"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "A cube's surface area: Each face x^2×6 faces = 6x^2. Thus, D is the correct choice."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "If the sum of two numbers is 12 and their product is 32, what are the numbers?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 4",
+            "B. 8",
+            "C. 6",
+            "D. 3",
+            "E. 5"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "If a+b=12 and ab=32, solve: (x-4)(x-8)=0 gives x = 4, 8."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: 5^(2)  Quantity B: 25",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "5^2 = 25, so Quantity A and Quantity B are equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "A triangular garden has angles measuring 60 degrees and 70 degrees.",
+          "question": "Quantity A: Measure of the third angle  Quantity B: 50 degrees",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Compute third angle: 180° - 60° - 70° = 50°. Thus Quantity A = 50° and Quantity B = 50°. They are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Let f(x) = x^2 - 2x for all x.",
+          "question": "Quantity A: f(-1)  Quantity B: f(0)",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "f(-1)=(-1)^2-2(-1)=3; f(0)=0; Hence Quantity A > Quantity B."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Given: 7(x + 1) = 35",
+          "question": "Quantity A:  x  Quantity B: 4",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "From 7(x+1)=35, x+1=5, so x=4. Hence Quantity A (x) equals Quantity B (4)."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "The circle has a radius of 4 units.",
+          "question": "What is the circumference of the circle? (Use π = 3.14)",
+          "correct": 25.12,
+          "difficulty": "medium",
+          "explanation": "Circumference of a circle is given by 2πr = 2 × 3.14 × 4 = 25.12."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Analyze the issue that technological advancements invariably come with a cost to societal values. Discuss the extent to which you agree or disagree with this statement, using specific examples to support your viewpoint."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the school board: 'In light of the recent decrease in student performance, we should reduce the number of extracurricular activities offered. Doing so will let students have more time for studies and improve grades.' Discuss how well reasoned you find this argument and suggest what, if anything, would make the reasoning stronger and more persuasive."
+        }
+      ]
+    }
+  }
+}

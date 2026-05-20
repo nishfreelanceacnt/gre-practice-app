@@ -1,0 +1,522 @@
+{
+  "exam": "GRE",
+  "version_id": "1ef7a8e0-4363-4e64-baec-d1f1d45c8abe",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "text_completion",
+      "sentence_equivalence",
+      "arithmetic",
+      "data interpretation",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Recent advancements in technology have allowed for incredible developments in the field of artificial intelligence. These systems now have the ability to not only analyze vast amounts of data at speeds far surpassing any human capability but also to learn and adapt in their processes. As these technologies continue to evolve, ethical considerations must be at the forefront of development to ensure that the benefits of artificial intelligence are distributed equitably across society.",
+          "question": "What is the primary concern expressed in the passage regarding artificial intelligence?",
+          "options": [
+            "A. The speed at which artificial intelligence can process data.",
+            "B. The potential for artificial intelligence to surpass human capabilities.",
+            "C. The need for ethical considerations in the development of artificial intelligence.",
+            "D. The possibility of inequality in the distribution of artificial intelligence benefits.",
+            "E. The adaptability of artificial intelligence systems."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage emphasizes the importance of ethical considerations in the development of artificial intelligence, highlighting the need to ensure benefits are distributed equitably."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Migration patterns among species are often dictated more by environmental factors than by biological imperatives. For instance, many birds migrate to circumvent harsh weather conditions during particular seasons, a strategy that evolved not from a biological imperative per se but as a survival mechanism in response to environmental pressures.",
+          "question": "According to the passage, why do many birds migrate?",
+          "options": [
+            "A. Due to biological imperatives.",
+            "B. To find new food sources.",
+            "C. As a response to harsh weather conditions.",
+            "D. To escape predators.",
+            "E. To establish new territories."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage specifically states that birds migrate to avoid harsh weather conditions, which is an environmental factor rather than a biological imperative."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "While some argue that digital media has largely supplanted traditional forms of storytelling, there remains a vibrant and thriving community of writers and artists dedicated to these older forms. This enduring interest suggests that traditional storytelling still plays an important role in cultural expression and individual entertainment.",
+          "question": "What does the passage suggest about the role of traditional storytelling?",
+          "options": [
+            "A. It has been completely replaced by digital media.",
+            "B. It no longer serves as a form of cultural expression.",
+            "C. It is being abandoned by writers and artists.",
+            "D. It continues to be a significant part of cultural expression and entertainment.",
+            "E. It is under threat from emerging digital platforms."
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "The passage indicates that despite the rise of digital media, traditional storytelling persists and remains significant for cultural expression and entertainment."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The effectiveness of advertising often hinges on its ability to create emotional connections with its audience. Advertisers frequently employ psychological techniques to forge these connections, making consumers more inclined to buy products not based on logic, but on emotions stirred by the advertising content.",
+          "question": "According to the passage, what is a key factor in the effectiveness of advertising?",
+          "options": [
+            "A. The logical presentation of products.",
+            "B. The emotional connection with the audience.",
+            "C. The affordability of advertised products.",
+            "D. The use of vibrant colors and sounds.",
+            "E. The reputation of the brand."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage underscores that emotional connections, more so than logical reasoning, are critical to advertising effectiveness."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Economic downturns are often marked by decreased consumer spending, which adversely affects businesses. Consequently, these businesses may reduce their workforce, further exacerbating the economic situation. Thus, understanding consumer behavior during economic fluctuations is crucial for businesses aiming to stay resilient in tough times.",
+          "question": "What is implied as crucial for businesses to endure economic downturns?",
+          "options": [
+            "A. Increasing their workforce.",
+            "B. Minimizing production costs.",
+            "C. Understanding consumer behavior.",
+            "D. Innovating their product lines.",
+            "E. Expanding into new markets."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that to endure economic downturns, businesses must understand consumer behavior, as consumer spending patterns significantly impact economic conditions."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the initial reports were rather __________, the subsequent analysis suggested that the impact of the policy change would be much more significant.",
+          "question": "Select the word that fits best in the blank.",
+          "options": [
+            "A. alarming",
+            "B. optimistic",
+            "C. comprehensible",
+            "D. understated",
+            "E. conclusive"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'understated' fits the context because it suggests that the initial reports underestimated the impact, contrasting with the later 'significant' analysis."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Known for his __________ nature, the artist never hesitated to adopt new styles and challenge conventional techniques in his work.",
+          "question": "Select the word that fits best in the blank.",
+          "options": [
+            "A. conservative",
+            "B. innovative",
+            "C. obstinate",
+            "D. traditional",
+            "E. reserved"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The context suggests someone who is open to new styles and challenges conventions, which aligns with the word 'innovative'."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "In the years following the revolution, the country experienced a period of __________, marked by rapid development and unprecedented technological progress.",
+          "question": "Select the word that fits best in the blank.",
+          "options": [
+            "A. stagnation",
+            "B. prosperity",
+            "C. calamity",
+            "D. impoverishment",
+            "E. regression"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The development and progress described in the context align with the word 'prosperity', which fits the sentence meaningfully."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite the seemingly __________ nature of the task, the volunteers managed to complete it in record time, surpassing everyone's expectations.",
+          "question": "Select the word that fits best in the blank.",
+          "options": [
+            "A. insignificant",
+            "B. insurmountable",
+            "C. trivial",
+            "D. urgent",
+            "E. supportive"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The word 'insurmountable' is most suitable here because it means very difficult or impossible to overcome, which makes the volunteers' achievement of completing it in record time remarkable."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The theory was initially regarded as __________, but recent discoveries have provided substantial evidence confirming its validity.",
+          "question": "Select the word that fits best in the blank.",
+          "options": [
+            "A. speculative",
+            "B. authenticated",
+            "C. implausible",
+            "D. definitive",
+            "E. empirical"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The sentence discusses a theory once dismissed that has now been supported by evidence, making 'implausible' a fitting choice."
+        },
+        {
+          "id": "v11",
+          "type": "single",
+          "stimulus": "Although many viewed the artifact as __________, some experts argued that it held more than just aesthetic value and could provide insights into the ancient civilization.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. decorative",
+            "B. priceless",
+            "C. humorous",
+            "D. trivial",
+            "E. ornamental"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "We use a single canonical completion: 'decorative'. (Note: 'ornamental' is a close synonym, but the item is scored as a single-answer question.)"
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite initial challenges, the team remained __________, convinced that their goal was both noble and attainable.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. optimistic",
+            "B. resolute",
+            "C. stagnant",
+            "D. wary",
+            "E. steadfast"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'resolute' and 'steadfast' imply a strong, unwavering determination consistent with the context of tackling challenges with conviction."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist was known for his __________ approach to research, often pursuing ideas that seemed too radical for others but sometimes led to groundbreaking discoveries.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. conventional",
+            "B. innovative",
+            "C. audacious",
+            "D. methodical",
+            "E. daring"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'audacious' and 'daring' suggest boldness in thought processes that aligns with pursuing radical, potentially groundbreaking ideas."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her speech was filled with __________ anecdotes, leaving the audience both amused and impressed by her ability to captivate through storytelling.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. entertaining",
+            "B. banal",
+            "C. engaging",
+            "D. pretentious",
+            "E. tedious"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'entertaining' and 'engaging' describe speech that captivates, which is supported by audience amusement and impression."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "In its evaluation of the new policy, the committee adopted a __________ perspective, factoring in both potential benefits and drawbacks to propose a balanced report.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A. biased",
+            "B. holistic",
+            "C. one-sided",
+            "D. comprehensive",
+            "E. critical"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'holistic' and 'comprehensive' refer to considering all aspects, consistent with the committee's balanced approach of evaluating benefits and drawbacks."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "The ratio of the ages of Ann and Bill is 3:4. If Ann is 9 years old, how old is Bill?",
+          "question": "Select the correct age of Bill.",
+          "options": [
+            "A. 10",
+            "B. 12",
+            "C. 15",
+            "D. 18",
+            "E. 20"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Bill is 12 years old; with Ann:Bill = 3:4 and Ann = 9, one part = 3, four parts = 12. This is option B."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangular garden has a length of 10 meters and a width of 6 meters.",
+          "question": "What is the area of the garden?",
+          "options": [
+            "A. 16 square meters",
+            "B. 60 square meters",
+            "C. 100 square meters",
+            "D. 160 square meters",
+            "E. 600 square meters"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The area of a rectangle is given by the formula length × width. Here, the area is 10 × 6 = 60 square meters."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "Select all numbers that are factors of 36.",
+          "question": "Choose all that apply.",
+          "options": [
+            "A. 6",
+            "B. 8",
+            "C. 9",
+            "D. 12",
+            "E. 18"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "easy",
+          "explanation": "Factors of 36 are numbers that divide 36 without leaving a remainder. 36 ÷ 6 = 6; 36 ÷ 9 = 4; 36 ÷ 12 = 3; 36 ÷ 18 = 2 are all integers."
+        },
+        {
+          "id": "q4",
+          "type": "multi",
+          "stimulus": "If 2x + 3 = 11, which of the following values are solutions for x?",
+          "question": "Choose all that apply.",
+          "options": [
+            "A. 3",
+            "B. 4",
+            "C. 6",
+            "D. 12",
+            "E. 9"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Solve: 2x + 3 = 11 => 2x = 8 => x = 4. Only x = 4 satisfies the equation; option B corresponds to 4."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "A store sells packages of notebooks at a 10% discount.",
+          "question": "If the original price per package is $5 each, which of the following prices might the customer pay after discount?",
+          "options": [
+            "A. $4.50",
+            "B. $4.55",
+            "C. $4.65",
+            "D. $4.90",
+            "E. $5.00"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "Applying a 10% discount: $5 × 0.10 = $0.50 discount; hence: $5 – $0.50 = $4.50."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Which of the following are solutions to the equation x^2 - 5x = 0?",
+          "question": "Choose all that apply.",
+          "options": [
+            "A. x = 0",
+            "B. x = 1",
+            "C. x = 2",
+            "D. x = 3",
+            "E. x = 5"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Factoring the equation gives x(x - 5) = 0. Thus, possible solutions are x = 0 or x = 5."
+        },
+        {
+          "id": "q7",
+          "type": "single",
+          "stimulus": "A fair six-sided die is rolled.",
+          "question": "What is the probability of rolling a number greater than 4?",
+          "options": [
+            "A. 1/6",
+            "B. 1/3",
+            "C. 1/2",
+            "D. 2/3",
+            "E. 5/6"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Numbers greater than 4 on a die are 5 and 6. Thus, P(5 or 6) = 2/6 = 1/3."
+        },
+        {
+          "id": "q8",
+          "type": "single",
+          "stimulus": "XY is parallel to WZ in a rectangle. The length of XY is 12 cm and the width is 5 cm.",
+          "question": "What is the perimeter of the rectangle?",
+          "options": [
+            "A. 17 cm",
+            "B. 24 cm",
+            "C. 34 cm",
+            "D. 36 cm",
+            "E. 60 cm"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Perimeter of a rectangle is 2(length + width) = 2(12 + 5) = 34 cm."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "x is a positive integer.",
+          "question": "Quantity A: 2x + 3, Quantity B: 3x + 2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "Let A = 2x + 3 and B = 3x + 2. Then B − A = x − 1. If x = 1, A = B; if x > 1, B > A. The relationship depends on x, so it cannot be determined."
+        },
+        {
+          "id": "q10",
+          "type": "quant_compare",
+          "stimulus": "Given integers a < b < c.",
+          "question": "Quantity A: The sum of a and c, Quantity B: 2 times b",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "hard",
+          "explanation": "If the numbers are equally spaced, a + c = 2b; if not, a + c can be greater or less than 2b. Therefore, the relationship cannot be determined."
+        },
+        {
+          "id": "q11",
+          "type": "numeric",
+          "stimulus": "Calculate the solution to the equation 2x - 4 = 10.",
+          "question": "The value of x is:",
+          "correct": 7,
+          "difficulty": "easy",
+          "explanation": "Solving 2x - 4 = 10; 2x = 14, x = 7. Straightforward algebra. Thus, x = 7."
+        },
+        {
+          "id": "q12",
+          "type": "numeric",
+          "stimulus": "What is the square root of 144?",
+          "question": "The value is:",
+          "correct": 12,
+          "difficulty": "easy",
+          "explanation": "Direct calculation involves recalling 12 × 12 = 144; hence √144 = 12, widely known."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "Find the product of 3 and 7.",
+          "question": "The result is:",
+          "correct": 21,
+          "difficulty": "easy",
+          "explanation": "Simple multiplication: 3 × 7 = 21. Basic arithmetic operation."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "If 5n = 35, find the value of n.",
+          "question": "The value of n is:",
+          "correct": 7,
+          "difficulty": "easy",
+          "explanation": "From the equation 5n = 35, dividing both sides by 5 gives n = 35/5 = 7. Solved directly."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "If the perimeter of a square is 20, calculate the side length.",
+          "question": "The side length is:",
+          "correct": 5,
+          "difficulty": "medium",
+          "explanation": "Square perimeter is 4 times side length. Thus, 4 × side = 20, resulting in side = 20/4 = 5."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions should actively encourage and support students' involvement in extracurricular activities because they play a crucial role in personal and academic development. Discuss the extent to which you agree or disagree with the statement, providing examples to support your argument."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following is a memo from the mayor of Clifton Heights: 'In recent years, we have seen a significant increase in the number of bicycles on our roads. This trend suggests a shift towards more environment-friendly modes of transportation. Therefore, the city should invest in expanding bicycle lanes and providing better biking infrastructure to encourage this positive change further.' Discuss how well-reasoned you find this argument, considering its assumptions and the possible impacts of its suggestions."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,550 @@
+{
+  "exam": "GRE",
+  "version_id": "7c1efb13-a5ec-456b-abcf-55a31f892621",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "arithmetic",
+      "vocab-in-context",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Despite their ubiquity, smartphones are rarely considered addictive. However, new research indicates that certain apps are designed to capture users' attention for as long as possible, sometimes causing psychological distress when the app is not accessible.",
+          "question": "What is the primary claim of the passage?",
+          "options": [
+            "A) Smartphones are not addictive.",
+            "B) Certain apps aim to hold user attention.",
+            "C) Most apps are beneficial for users.",
+            "D) Smartphones cause psychological distress generally."
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage states that new research indicates certain apps are specifically designed to capture users' attention, suggesting this is a main focus."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Although the biography purported to be an exhaustive account of the writer's life, it overlooked several significant personal experiences that were crucial in shaping his creative vision.",
+          "question": "Which of the following best describes the tone of the passage regarding the biography?",
+          "options": [
+            "A) Admiring",
+            "B) Critical",
+            "C) Objective",
+            "D) Indifferent"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage critiques the biography for omitting significant personal experiences, thus presenting a critical tone."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The legend of King Arthur is a tapestry woven from myth, history, and exaggeration, casting him not only as a king but also a symbol of the ideal monarch.",
+          "question": "What can be inferred about the legend of King Arthur?",
+          "options": [
+            "A) It is entirely based on historical facts.",
+            "B) It combines myth with historical elements.",
+            "C) It portrays Arthur as a tyrant.",
+            "D) It is a modern fabrication."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The text describes the legend as a mix of myth, history, and exaggeration, implying a combination of elements."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Ecologists warn that climate change could devastate marine biodiversity. One example is the potential disappearance of coral reefs, which are particularly vulnerable to rising sea temperatures and ocean acidification.",
+          "question": "What is a potential consequence of climate change mentioned in the passage?",
+          "options": [
+            "A) Increased ocean levels",
+            "B) Decline in marine biodiversity",
+            "C) Better living conditions for fish",
+            "D) Growth in coral reef populations"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly mentions that climate change could devastate marine biodiversity and coral reefs are particularly vulnerable."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Recent technological advances have made electric vehicles not only more efficient but also more affordable to the average consumer. However, the infrastructure to support widespread use, such as charging stations, is still lacking.",
+          "question": "According to the passage, what is a major barrier to the adoption of electric vehicles?",
+          "options": [
+            "A) High cost of electric vehicles",
+            "B) Lack of charging infrastructure",
+            "C) Inefficiency of electric vehicles",
+            "D) Consumer disinterest"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage mentions that while electric vehicles have become more efficient and affordable, the lack of charging infrastructure remains a barrier."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the scientist's results seemed promising initially, subsequent experiments failed to _______ her hypothesis, leading to widespread skepticism about the findings.",
+          "question": "Select the appropriate word to complete the sentence.",
+          "options": [
+            "A) affirm",
+            "B) negate",
+            "C) obscure",
+            "D) simplify",
+            "E) solidify"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'affirm' indicates support, which is why its absence led to skepticism."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The manager's _______ handling of the project did more to confuse team members than to clarify the process, resulting in low morale and decreased productivity.",
+          "question": "Select the appropriate word to complete the sentence.",
+          "options": [
+            "A) deft",
+            "B) judicious",
+            "C) inept",
+            "D) insightful",
+            "E) tactful"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The term 'inept' aligns with the negative outcomes described, like confusion and low morale."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "While the ancient text is _______ incomplete, scholars value it for its insights into early human civilizations.",
+          "question": "Select the appropriate word to complete the sentence.",
+          "options": [
+            "A) thoroughly",
+            "B) painstakingly",
+            "C) surprisingly",
+            "D) partially",
+            "E) utterly"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Even though some information is missing ('partially incomplete'), the text still provides valuable insights."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Despite his initial reluctance, the actor gave a performance that was _______ praised by critics across various media outlets.",
+          "question": "Select the appropriate word to complete the sentence.",
+          "options": [
+            "A) moderately",
+            "B) universally",
+            "C) hardly",
+            "D) sparingly",
+            "E) cautiously"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'universally' fits with the statement of praise from a wide range of critics."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The politician's speech was filled with so much rhetoric yet so little content that it was clear she intended to _______ rather than inform.",
+          "question": "Select the appropriate word to complete the sentence.",
+          "options": [
+            "A) obfuscate",
+            "B) elucidate",
+            "C) educate",
+            "D) repudiate",
+            "E) illuminate"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "The context suggests a desire to confuse or mislead, making 'obfuscate' the best choice."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The artist was known for his __________ sense of color, using hues that resulted in vibrant and striking pieces.",
+          "question": "Select TWO choices that logically complete the sentence.",
+          "options": [
+            "A) vivid",
+            "B) dull",
+            "C) lively",
+            "D) insensitive",
+            "E) lackluster"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'vivid' and 'lively' are synonyms related to brightness and energy, fitting the positive description in the sentence."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Far from being __________, the novel's plot was dense and convoluted, requiring readers to pay careful attention to follow the story.",
+          "question": "Select TWO choices that logically complete the sentence.",
+          "options": [
+            "A) intricate",
+            "B) straightforward",
+            "C) convoluted",
+            "D) simple",
+            "E) perplexing"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests the plot was complex, so 'straightforward' and 'simple' are antonyms that match the intent."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The methodology employed in the study was so __________ that even seasoned researchers had difficulty understanding the results.",
+          "question": "Select TWO choices that logically complete the sentence.",
+          "options": [
+            "A) accessible",
+            "B) convoluted",
+            "C) obscure",
+            "D) clear",
+            "E) complex"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'convoluted' and 'obscure' suggest a level of complexity and difficulty in understanding that is consistent with the context."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Given his history of erratic behavior, it was not surprising that his actions at the party were considered extremely __________.",
+          "question": "Select TWO choices that logically complete the sentence.",
+          "options": [
+            "A) predictable",
+            "B) conventional",
+            "C) unconventional",
+            "D) erratic",
+            "E) bizarre"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'unconventional' and 'bizarre' extend the idea of actions associated with erratic behavior."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The two startups entered into a mutually __________ agreement that would bolster their market positions and share critical technology.",
+          "question": "Select TWO choices that logically complete the sentence.",
+          "options": [
+            "A) counterproductive",
+            "B) beneficial",
+            "C) destructive",
+            "D) advantageous",
+            "E) compromising"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'beneficial' and 'advantageous' imply positive outcomes from the agreement, matching the sentence's context."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": null,
+          "question": "What is the sum of the following integers: 15, 22, 8?",
+          "options": [
+            "A) 42",
+            "B) 45",
+            "C) 50",
+            "D) 55",
+            "E) 60"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Add the numbers: 15 + 22 + 8 = 45."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 4 cm and a width of 3 cm. If both the length and width are doubled, what would be the area of the new rectangle?",
+          "question": "",
+          "options": [
+            "A) 24 cm²",
+            "B) 36 cm²",
+            "C) 48 cm²",
+            "D) 72 cm²",
+            "E) 96 cm²"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Original area = 4 * 3 = 12 cm². New dimensions are (4*2) by (3*2), new area = 8 * 6 = 48 cm²."
+        },
+        {
+          "id": "q3",
+          "type": "numeric",
+          "stimulus": "If x = 3y, and 2x + y = 18, what is the value of x?",
+          "question": "",
+          "correct": 7.714285714285714,
+          "difficulty": "medium",
+          "explanation": "From x = 3y and 2x + y = 18, substitute y = x/3 to get 2x + x/3 = 18 ⇒ 7x/3 = 18 ⇒ x = 54/7 ≈ 7.7142857143."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "In a sequence of consecutive odd numbers, what is the sum of the first five numbers if the smallest number is 5?",
+          "question": "",
+          "options": [
+            "A) 25",
+            "B) 35",
+            "C) 45",
+            "D) 55",
+            "E) 65"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Sum of 5, 7, 9, 11, 13 is 45 (the middle term is 9; 9*5=45)."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": null,
+          "question": "If a car travels 150 miles on 5 gallons of gas, how far will it travel on 8 gallons of gas at the same rate?",
+          "options": [
+            "A) 200 miles",
+            "B) 220 miles",
+            "C) 240 miles",
+            "D) 250 miles",
+            "E) 300 miles"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The car travels 150/5 = 30 miles per gallon. For 8 gallons: 8 * 30 = 240 miles."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Select all sets of numbers such that the sum is zero.",
+          "question": "",
+          "options": [
+            "A) {-4, 4, 0}",
+            "B) {-3, 1, 2}",
+            "C) {5, -5}",
+            "D) {-2, 2, -2, 2}",
+            "E) {-6, 6, 0}"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "All five options sum to zero: A) -4 + 4 + 0 = 0; B) -3 + 1 + 2 = 0; C) 5 + (-5) = 0; D) -2 + 2 - 2 + 2 = 0; E) -6 + 6 + 0 = 0."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Consider the following quadratic equations and select those that have real roots.",
+          "question": "",
+          "options": [
+            "A) x² + 4x + 4 = 0",
+            "B) x² + x + 1 = 0",
+            "C) x² - 6x + 9 = 0",
+            "D) x² + 2x + 10 = 0",
+            "E) x² - 3x + 2 = 0"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "For real roots, the discriminant b² - 4ac ≥ 0. A) 4² - 4*1*4 = 16 - 16 = 0. C) (-6)² - 4*1*9 = 36 - 36 = 0. E) (-3)² - 4*1*2 = 9 - 8 = 1."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Select all expressions that are equivalent to (x - 2)(x + 3).",
+          "question": "",
+          "options": [
+            "A) x² + x - 6",
+            "B) x² - 4x + 4",
+            "C) x² + 5x + 6",
+            "D) x² + x - 6",
+            "E) x² - x - 6"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Expanding (x−2)(x+3) gives x² + x − 6. Options A and D match this expression. Options B, C, and E expand to different polynomials and are not equivalent."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "If a number is divisible by 2, which of these must also be divisible by 2?",
+          "question": "",
+          "options": [
+            "A) The number plus 5",
+            "B) The number times 3",
+            "C) Half the number",
+            "D) The number minus 4",
+            "E) The number squared"
+          ],
+          "correct": [
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "If n is even: n*3 is even; n−4 is even; n² is even. n+5 is odd, and n/2 is not necessarily even."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": null,
+          "question": "Select all expressions equivalent to 2(x - 1) - (x + 3).",
+          "options": [
+            "A) x - 5",
+            "B) x - 1",
+            "C) 2x - 2 - x - 3",
+            "D) x - 4",
+            "E) x - 6"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "2(x - 1) = 2x - 2, so 2x - 2 - (x + 3) = 2x - 2 - x - 3 = x - 5."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Let a be a positive integer.",
+          "question": "Quantity A: a^2 + 1, Quantity B: a^2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Since a is positive, a^2 + 1 is always greater than a^2."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": null,
+          "question": "Quantity A: 3x + 2 when x = 2\nQuantity B: 6x",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "A = 3(2) + 2 = 8; B = 6(2) = 12; thus B > A, so Option B is correct."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Consider the expression below:",
+          "question": "Quantity A: x^2 - 2x + 1, Quantity B: (x-1)^2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Both expressions simplify to the same formula: (x-1)^2, thus they are equal."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "A triangle has angles measuring 45 degrees, 45 degrees, and the remaining angle. What is the measure, in degrees, of the remaining angle?",
+          "question": "",
+          "correct": 90,
+          "difficulty": "easy",
+          "explanation": "The sum of angles in a triangle is 180 degrees. The two 45 degree angles add up to 90 degrees, so the third angle is 180 - 90 = 90 degrees."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": null,
+          "question": "If a car doubles its speed and takes half the time to reach its destination, what is the original speed if the distance is 120 miles and it initially took 3 hours?",
+          "correct": 40,
+          "difficulty": "hard",
+          "explanation": "Original speed = 120 miles / 3 hours = 40 mph. Doubling speed and halving time is consistent with the same 120-mile trip."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In today's world, one of the major contributing factors to success is the ability to communicate effectively. Discuss the extent to which you agree or disagree with this statement, using examples to support your viewpoint."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a newsletter offering advice to investors: 'Over the past decade, the prices of houses in our country have increased by an average of 6% annually. Despite fluctuations in the stock market, purchasing real estate continues to be a sound investment based on its steady return. Therefore, we advise investing in the real estate market instead of the stock market.' Discuss how logically persuasive you find this argument. In your discussion be sure to analyze the line of reasoning and the use of evidence in the argument. Use specific examples where necessary."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "manual_review",
+    "model": "gpt-5-nano",
+    "fixed": 2,
+    "total_checked": 30,
+    "timestamp": "2025-09-10T00:00:00Z",
+    "notes": [
+      "q3: Item is numeric but included multiple-choice options; removed options and kept the exact numeric solution x = 54/7 ≈ 7.7142857143.",
+      "q8: Correct set revised to A and D only; E is not equivalent to (x−2)(x+3). Updated explanation accordingly."
+    ]
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "exam": "GRE",
+  "version_id": "66858d02-d400-4ec3-b0ef-64ea03dcd69a",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "logic",
+      "arithmetic",
+      "data interpretation"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The solar system consists of the Sun and the astronomical objects gravitationally bound in orbit around it. This includes eight planets, their 200 known moons, five dwarf planets, and billions of small bodies. Understanding the formation and development of the solar system is a key aspect of astronomy, which is essential for insights into other planetary systems.",
+          "question": "What is considered a key aspect of astronomy based on the passage?",
+          "options": [
+            "A) Analyzing star compositions",
+            "B) Studying the solar system's formation",
+            "C) Identifying distant galaxies",
+            "D) Measuring cosmic radiation"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly mentions that understanding the formation and development of the solar system is a key aspect of astronomy."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Literature can offer a deeper understanding of different cultures because it depicts various traditions, beliefs, and social norms. Reading works from diverse backgrounds allows individuals to reflect on their own values, often challenging preconceived notions through the experiences and perspectives of characters.",
+          "question": "According to the passage, how can literature challenge preconceived notions?",
+          "options": [
+            "A) By offering entertainment",
+            "B) Through financial success stories",
+            "C) Through characters' experiences and perspectives",
+            "D) By focusing on historical events"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that literature challenges preconceived notions through the experiences and perspectives of characters."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Newly synthesized materials, such as graphene, hold the promise of revolutionizing technology with their unique properties. Graphene, for instance, is not only incredibly strong but also highly conductive, making it suitable for a wide range of applications, from electronics to structural materials.",
+          "question": "What property of graphene is highlighted in the passage?",
+          "options": [
+            "A) Its opacity",
+            "B) Its fragility",
+            "C) Its conductivity",
+            "D) Its rigidity"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage highlights graphene's property as being highly conductive, making it suitable for electronics."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Climate models predict significant changes in weather patterns over the next century, posing challenges for agriculture. Rising temperatures and altered precipitation patterns could decrease crop yields and threaten food security worldwide, necessitating advancements in agricultural practices to maintain productivity.",
+          "question": "What problem related to climate change is discussed in the passage?",
+          "options": [
+            "A) Declining urban populations",
+            "B) Increased global travel",
+            "C) Threats to food security",
+            "D) Expansion of deserts"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage discusses how climate change could threaten food security due to decreased crop yields."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Despite the robust evidence supporting human-caused climate change, some groups remain skeptical, often citing natural climate variability as the culprit for observed changes. These skeptics typically overlook the consensus among scientists and the unprecedented rate of current changes which align with increased greenhouse gas emissions.",
+          "question": "Based on the passage, what reason do skeptics give for climate changes?",
+          "options": [
+            "A) Solar activity",
+            "B) Ocean currents",
+            "C) Natural climate variability",
+            "D) Volcanic activity"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "The passage notes that skeptics claim natural climate variability as the cause of climate changes, dismissing human impact."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "While the professor's lectures were hardly ___, they were always ___; what they lacked in excitement, they compensated for in clarity and detail.",
+          "question": "Choose the set of words that best completes the sentence.",
+          "options": [
+            "A) verbose — concise",
+            "B) engaging — informative",
+            "C) tedious — long",
+            "D) emotional — expressive",
+            "E) interesting — mundane"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Hardly engaging” contrasts with “always informative,” matching option B."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The novel's protagonist is a deeply cynical character, often characterized by his ___ approach to the world, which stands in stark contrast to his companion's ___ optimism.",
+          "question": "Choose the set of words that best completes the sentence.",
+          "options": [
+            "A) cheerful — relentless",
+            "B) practical — exaggerated",
+            "C) skeptical — unwavering",
+            "D) naive — cautious",
+            "E) pessimistic — unyielding"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Pessimistic” fits a deeply cynical approach; “unyielding optimism” describes the companion."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Despite claims of neutrality, the article's tone was ___, implying a strong bias in favor of the ___ viewpoint.",
+          "question": "Choose the set of words that best completes the sentence.",
+          "options": [
+            "A) impartial — criticized",
+            "B) sarcastic — popular",
+            "C) persuasive — dominant",
+            "D) argumentative — controversial",
+            "E) biased — opposing"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "“Biased … in favor of the opposing viewpoint” captures the contradiction with claimed neutrality."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The critics universally ___ the performance, noting its ___ choreography and breathtaking execution.",
+          "question": "Select the best pair of words to complete the sentence.",
+          "options": [
+            "A) ignored — rudimentary",
+            "B) disparaged — complex",
+            "C) praised — intricate",
+            "D) misunderstood — deliberate",
+            "E) condemned — unique"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "They “praised” the performance and noted its “intricate” choreography."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "During the Renaissance, artists were able to ___ new techniques and perspectives because of their cultural climate that fostered innovation and ___ exploration.",
+          "question": "Select the best pair of words to complete the sentence.",
+          "options": [
+            "A) deny — cautious",
+            "B) develop — artistic",
+            "C) abandon — scientific",
+            "D) rediscover — political",
+            "E) reject — educational"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The period fostered innovation and “artistic” exploration, enabling artists to “develop” new techniques."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The manager’s announcement was so ___ that it left the employees feeling anxious rather than reassured.",
+          "question": "Choose the two options that best fit the meaning of the sentence.",
+          "options": [
+            "A) ambiguous",
+            "B) definitive",
+            "C) equivocal",
+            "D) inspiring",
+            "E) unclear"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both ‘ambiguous’ and ‘equivocal’ mean unclear/indeterminate."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the ___ nature of some experiments, they often lead to breakthroughs in our understanding of complex scientific principles.",
+          "question": "Choose the two options that best fit the meaning of the sentence.",
+          "options": [
+            "A) speculative",
+            "B) rigorous",
+            "C) ground-breaking",
+            "D) uncertain",
+            "E) unusual"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Speculative’ and ‘uncertain’ align with tentative experiments that can still yield breakthroughs."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Her ___ behavior at the gala was a stark contrast to her usual reserved demeanor, leaving attendees both surprised and intrigued.",
+          "question": "Choose the two options that best fit the meaning of the sentence.",
+          "options": [
+            "A) flamboyant",
+            "B) inconspicuous",
+            "C) restrained",
+            "D) audacious",
+            "E) quiet"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "‘Flamboyant’ and ‘audacious’ both contrast with a reserved demeanor."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist faced ridicule initially, but her ___ theory was eventually embraced as innovative rather than ridiculous.",
+          "question": "Choose the two options that best fit the meaning of the sentence.",
+          "options": [
+            "A) unpopular",
+            "B) imaginative",
+            "C) unconventional",
+            "D) standard",
+            "E) predictable"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Imaginative’ and ‘unconventional’ describe theories later recognized as innovative."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The politician’s speech was ___, resonating with multiple constituencies and drawing broad support for the campaign.",
+          "question": "Choose the two options that best fit the meaning of the sentence.",
+          "options": [
+            "A) divisive",
+            "B) compelling",
+            "C) persuasive",
+            "D) irrelevant",
+            "E) inspiring"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "‘Compelling’ and ‘persuasive’ both fit a broadly resonant speech."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "A rectangular garden is twice as long as it is wide. If the perimeter of the garden is 60 meters, what is the length of the garden?",
+          "question": "What is the length of the garden?",
+          "options": [
+            "A) 10 meters",
+            "B) 15 meters",
+            "C) 20 meters",
+            "D) 25 meters",
+            "E) 30 meters"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Let width = x, length = 2x. Perimeter = 2(x + 2x) = 6x = 60 ⇒ x = 10 ⇒ length = 20."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A car travels 60 miles per hour for 2 hours and then 40 miles per hour for another hour.",
+          "question": "What is the total distance traveled by the car?",
+          "options": [
+            "A) 100 miles",
+            "B) 120 miles",
+            "C) 140 miles",
+            "D) 160 miles",
+            "E) 180 miles"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Distance = 60×2 + 40×1 = 120 + 40 = 160 miles."
+        },
+        {
+          "id": "q3",
+          "type": "multi",
+          "stimulus": "Solve for x in the equation: 2x - 3 = 5.",
+          "question": "Which of the following could be the value of x?",
+          "options": [
+            "A) 2",
+            "B) 4",
+            "C) -2",
+            "D) -1",
+            "E) 3"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "2x - 3 = 5 ⇒ 2x = 8 ⇒ x = 4."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A triangle has sides of length 5 cm, 12 cm, and x cm. What is the smallest integer value of x that makes this a right triangle?",
+          "question": "Choose the correct answer.",
+          "options": [
+            "A) 7",
+            "B) 8",
+            "C) 9",
+            "D) 10",
+            "E) 13"
+          ],
+          "correct": "E",
+          "difficulty": "medium",
+          "explanation": "5² + 12² = 25 + 144 = 169 ⇒ hypotenuse = √169 = 13."
+        },
+        {
+          "id": "q5",
+          "type": "multi",
+          "stimulus": "Which of the following integers are factors of 60?",
+          "question": "Choose the correct options.",
+          "options": [
+            "A) 4",
+            "B) 5",
+            "C) 6",
+            "D) 7",
+            "E) 10"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "60 is divisible by 4, 5, 6, and 10; not by 7."
+        },
+        {
+          "id": "q6",
+          "type": "numeric",
+          "stimulus": "If 3x + 7 = 25, what is the value of x?",
+          "question": "What is x?",
+          "correct": 6,
+          "difficulty": "easy",
+          "explanation": "3x = 18 ⇒ x = 6."
+        },
+        {
+          "id": "q7",
+          "type": "quant_compare",
+          "stimulus": "Quantity A: The number of sides of a regular hexagon. Quantity B: 6",
+          "question": "Compare the two quantities.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "A regular hexagon has 6 sides; the quantities are equal."
+        },
+        {
+          "id": "q8",
+          "type": "numeric",
+          "stimulus": "A cylindrical tank has a radius of 3 meters and a height of 5 meters. What is the volume of the tank in cubic meters? (Use 3.14 for π.)",
+          "question": "Calculate the volume.",
+          "correct": 141.3,
+          "difficulty": "medium",
+          "explanation": "V = πr²h = 3.14 × 3² × 5 = 3.14 × 9 × 5 = 141.3."
+        },
+        {
+          "id": "q9",
+          "type": "quant_compare",
+          "stimulus": "Let x = 9 and y = 3.",
+          "question": "Quantity A: x ÷ y. Quantity B: y ÷ x.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "x ÷ y = 3; y ÷ x = 1/3; Quantity A is greater."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "A bag contains 3 red, 2 blue, and 5 green marbles.",
+          "question": "If one marble is drawn at random, what is the probability that it is not blue?",
+          "options": [
+            "A) 1/5",
+            "B) 3/10",
+            "C) 4/5",
+            "D) 7/10",
+            "E) 1/2"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Non-blue marbles = 3 + 5 = 8 of 10 total ⇒ 8/10 = 4/5."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "A car travels 70 kilometers in 2 hours.",
+          "question": "Quantity A: Average speed of the car. Quantity B: 35 kilometers per hour.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Average speed = 70/2 = 35 km/h; quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "single",
+          "stimulus": "Consider two angles of a triangle: 35° and 55°.",
+          "question": "What is the measure of the third angle?",
+          "options": [
+            "A) 75°",
+            "B) 85°",
+            "C) 90°",
+            "D) 95°",
+            "E) 105°"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Sum of angles = 180°. Third angle = 180 − (35 + 55) = 90°."
+        },
+        {
+          "id": "q13",
+          "type": "numeric",
+          "stimulus": "The function f(x) = 2x² - 3x + 1 is evaluated at x = -1.",
+          "question": "What is f(-1)?",
+          "correct": 6,
+          "difficulty": "medium",
+          "explanation": "f(-1) = 2(1) − 3(−1) + 1 = 2 + 3 + 1 = 6."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "Let the sequence be defined as a_n = 2n + 5, for n representing the position.",
+          "question": "Quantity A: a_3. Quantity B: a_4 - 5.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "a_3 = 11; a_4 − 5 = 13 − 5 = 8 ⇒ Quantity A > Quantity B."
+        },
+        {
+          "id": "q15",
+          "type": "multi",
+          "stimulus": "In a class of 40 students, 18 are boys and the rest are girls.",
+          "question": "Which options correctly represent the percentage of girls in the class?",
+          "options": [
+            "A) 45%",
+            "B) 50%",
+            "C) 55%",
+            "D) 60%",
+            "E) 65%"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Girls = 40 − 18 = 22 ⇒ 22/40 = 55%."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In our society, the need for people to dominate others unequivocally outweighs the need to work collaboratively and share power. Write an essay in which you take a position on this issue. Be sure to support your position with reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the vice president of a retail company: 'In the past year, the number of customer complaints about the quality of our clothes has increased by 15%. To address this issue and improve customer satisfaction, the company should establish stricter quality control measures. This course of action should also help increase sales.' Discuss how well reasoned you find this argument. In your discussion, address how convincing you find it and explain any reasoning or evidence that could strengthen or weaken the argument."
+        }
+      ]
+    }
+  }
+}

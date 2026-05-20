@@ -1,0 +1,563 @@
+{
+  "exam": "GRE",
+  "version_id": "1e4fbb6c-dc32-495d-a3bd-12bfd2d8e733",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "data interpretation",
+      "reading",
+      "writing"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The discovery of penicillin is often attributed to Alexander Fleming, who noted the antibacterial properties of the Penicillium mold in 1928. However, Fleming's initial discovery did not immediately lead to widespread usage. It was the later work of scientists such as Howard Florey and Ernst Boris Chain in the 1940s that resulted in the mass production and clinical application of penicillin, revolutionizing the field of medicine.",
+          "question": "According to the passage, what was the significant contribution of Howard Florey and Ernst Boris Chain to the development of penicillin?",
+          "options": [
+            "A. They discovered penicillin’s antibacterial properties.",
+            "B. They enabled mass production and clinical use of penicillin.",
+            "C. They proved penicillin was ineffective against bacterial infections.",
+            "D. They used penicillin only for laboratory demonstrations in 1928."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage notes that although Fleming discovered the antibacterial properties, it was Florey and Chain who worked on mass production and clinical application, thereby making penicillin widely usable."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, the role of social media platforms has expanded beyond mere communication. They have become influential tools in shaping public opinion, disseminating news, and even influencing political outcomes. Despite their utility, these platforms are often criticized for spreading misinformation and fostering echo chambers.",
+          "question": "What is the primary concern about social media platforms as mentioned in the passage?",
+          "options": [
+            "A. They have no influence on political outcomes.",
+            "B. They eliminate misinformation through user curation.",
+            "C. They spread misinformation and foster echo chambers.",
+            "D. They are used solely for casual communication."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage notes that despite their utility, a primary concern is that social media platforms spread misinformation and foster echo chambers."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Despite the advances of modern medicine, the holistic approach to health emphasizes treating the whole person, rather than just ameliorating symptoms. It recognizes the interconnectivity between physical, emotional, and spiritual well-being, advocating for a balanced lifestyle that includes proper nutrition, regular exercise, and mental health support.",
+          "question": "The author of this passage most likely believes that:",
+          "options": [
+            "A. Health care should address body, mind, and spirit rather than only symptoms.",
+            "B. Proper nutrition and exercise are unnecessary due to modern medicine.",
+            "C. Emotional well-being is unrelated to physical health.",
+            "D. Pharmacological treatments are the only effective component of care."
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage endorses a holistic approach that integrates physical, emotional, and spiritual well-being—consistent with option A."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "As climate patterns become increasingly erratic, the need for reliable climate modeling becomes more urgent. Accurate models can predict future scenarios and guide policymakers in crafting responses to minimize adverse impacts. However, the complexity of environmental systems adds layers of difficulty in achieving precision in climate forecasts.",
+          "question": "The passage suggests that climate modeling is:",
+          "options": [
+            "A. Unnecessary because climate patterns are stable.",
+            "B. Entirely precise due to current technology.",
+            "C. Irrelevant to policymaking.",
+            "D. Essential for planning but challenging due to system complexity."
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage stresses both the urgency/importance and the difficulty caused by complex environmental systems."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Initially, the Internet was envisioned as a tool for research and communication among academics. Over time, however, it has transformed into a ubiquitous global network, reshaping industries and social interactions. This evolution raises questions about privacy, access, and the digital divide.",
+          "question": "What issue does the passage indicate has arisen due to the evolution of the Internet?",
+          "options": [
+            "A. A reduction in privacy concerns worldwide",
+            "B. The elimination of the digital divide",
+            "C. Questions regarding privacy, access, and inequality",
+            "D. A return to its original academic-only purpose"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The transformation raises questions about privacy, access, and the digital divide—i.e., emerging concerns tied to inequality."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The politician's proposal, while popular among her constituents, was criticized for being overly ambitious and fiscally __________.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. irresponsible",
+            "B. prudent",
+            "C. sound",
+            "D. transparent",
+            "E. feasible"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "The word 'fiscally' suggests a financial context; given the criticism, 'irresponsible' fits."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The committee's report was so __________ that even those who shared its views had trouble following its logic.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. concise",
+            "B. coherent",
+            "C. convoluted",
+            "D. simplistic",
+            "E. enlightening"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Convoluted' means overly complex and hard to follow."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The artist's recent work has been criticized as being overly __________, relying too much on stylistic tricks rather than substance.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. innovative",
+            "B. derivative",
+            "C. inventive",
+            "D. flashy",
+            "E. sincere"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Flashy' aligns with relying on surface-level tricks at the expense of substance."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The technology company's latest gadget was praised for its sleek design, but the software was criticized as being __________; it frequently crashed and required multiple updates.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. cutting-edge",
+            "B. robust",
+            "C. reliable",
+            "D. glitchy",
+            "E. user-friendly"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Frequent crashes point to 'glitchy' software."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Despite several __________ attempts by the lead detective, the mystery of the missing artifact remained unsolved.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A. feeble",
+            "B. futile",
+            "C. concerted",
+            "D. successful",
+            "E. careless"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Concerted' indicates serious, coordinated effort; despite that, the case remained unsolved."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although the author's argument was often thought-provoking, it was also rather __________, lacking clarity in several key areas.",
+          "question": "Select the two choices that best complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A. clear",
+            "B. ambiguous",
+            "C. perplexing",
+            "D. obvious",
+            "E. lucid",
+            "F. obscure"
+          ],
+          "correct": [
+            "B",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'ambiguous' and 'obscure' directly convey a lack of clarity."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Her approach to negotiation was both innovative and __________, providing new insights that were unexpected by her peers.",
+          "question": "Select the two choices that best complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A. banal",
+            "B. unorthodox",
+            "C. groundbreaking",
+            "D. conventional",
+            "E. tedious",
+            "F. pioneering"
+          ],
+          "correct": [
+            "C",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'groundbreaking' and 'pioneering' align with 'innovative' and the idea of providing new insights."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The once-____________ station is now bustling with eager commuters every morning.",
+          "question": "Select the two choices that best complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A. chaotic",
+            "B. deserted",
+            "C. lively",
+            "D. abandoned",
+            "E. thriving",
+            "F. populated"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Deserted' and 'abandoned' both contrast with the current bustling state."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite initial skepticism about their utility, smartphones have become __________ in modern society.",
+          "question": "Select the two choices that best complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A. indispensable",
+            "B. obsolete",
+            "C. outdated",
+            "D. valuable",
+            "E. essential",
+            "F. irrelevant"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Indispensable' and 'essential' are close synonyms indicating necessity."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The company's __________ approach ensured that it remained the leader in a highly competitive industry.",
+          "question": "Select the two choices that best complete the sentence and produce equivalent meanings.",
+          "options": [
+            "A. prudent",
+            "B. reckless",
+            "C. cautious",
+            "D. bold",
+            "E. transparent",
+            "F. audacious"
+          ],
+          "correct": [
+            "D",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Bold' and 'audacious' both convey daring strategies consistent with industry leadership."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If x + y = 10 and x - y = 2, what is the value of x?",
+          "question": "Choose the correct value.",
+          "options": [
+            "A. 3",
+            "B. 4",
+            "C. 5",
+            "D. 6",
+            "E. 7"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Add the equations: 2x = 12 ⇒ x = 6."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a width of 4 units and a length of 10 units. What is the perimeter?",
+          "question": "Choose the correct value.",
+          "options": [
+            "A. 14",
+            "B. 28",
+            "C. 40",
+            "D. 56",
+            "E. 80"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 2(l + w) = 2(10 + 4) = 28."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "What is the greatest common divisor (GCD) of 48 and 180?",
+          "question": "Choose the correct value.",
+          "options": [
+            "A. 2",
+            "B. 3",
+            "C. 6",
+            "D. 12",
+            "E. 24"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "48 = 2^4 · 3; 180 = 2^2 · 3^2 · 5 ⇒ GCD = 2^2 · 3 = 12."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "What is the value of 2^4 * 2^3?",
+          "question": "Choose the correct value.",
+          "options": [
+            "A. 14",
+            "B. 32",
+            "C. 128",
+            "D. 256",
+            "E. 512"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "2^4 · 2^3 = 2^(4+3) = 2^7 = 128."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "If a triangle has sides of lengths 5, 12, and 13, what type of triangle is it?",
+          "question": "Choose the correct type.",
+          "options": [
+            "A. Acute",
+            "B. Right",
+            "C. Obtuse",
+            "D. Equilateral",
+            "E. Isosceles"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "5^2 + 12^2 = 25 + 144 = 169 = 13^2 ⇒ right triangle."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Select all sets of numbers that can represent the side lengths of a triangle.",
+          "question": "Select all that apply.",
+          "options": [
+            "A. 2, 3, 5",
+            "B. 3, 4, 5",
+            "C. 1, 1, 2",
+            "D. 5, 5, 5",
+            "E. 6, 8, 10"
+          ],
+          "correct": [
+            "B",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Triangle inequality (sum of any two sides > third) holds for B, D, and E; fails for A and C."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "If the sets below are expressed in set notation, which sets contain exactly three prime numbers less than 10?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. {2, 3, 5}",
+            "B. {3, 5, 7}",
+            "C. {2, 4, 5}",
+            "D. {2, 5, 9}",
+            "E. {2, 3, 7}"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Primes < 10 are 2, 3, 5, 7. A, B, and E each list three primes."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "Which of the following can be factored using the difference of squares formula?",
+          "question": "Select all that apply.",
+          "options": [
+            "A. x^2 - 4",
+            "B. x^2 + 4",
+            "C. x^2 - 9",
+            "D. x^2 + 9",
+            "E. x^2 - 16"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "a^2 - b^2 = (a - b)(a + b). Applies to A, C, E; not to sums of squares (B, D)."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "In ohm's law V = IR, identify which among the following statements are correct if V = 12 volts, and I = 3 amperes.",
+          "question": "Select all that apply.",
+          "options": [
+            "A. R = 4 ohms",
+            "B. R = 6 ohms",
+            "C. V / I = R",
+            "D. I / V = R",
+            "E. R = V - I"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "R = V/I = 12/3 = 4. Also, the identity V/I = R is correct."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Choose the expressions equivalent to (a^b) * (a^c).",
+          "question": "Select all that apply.",
+          "options": [
+            "A. a^(b+c)",
+            "B. a^(bc)",
+            "C. (a^b)^c",
+            "D. a^(b-c)",
+            "E. (b+c)a"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "Same base multiplication: a^m · a^n = a^(m+n)."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "Let x = 5 and y = 3.",
+          "question": "Quantity A: x^2 - y^2 \nQuantity B: (x+y)(x-y)",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Both simplify to 16 ⇒ equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "Let a and b be positive integers.",
+          "question": "Quantity A: a + a^2 \nQuantity B: 2a",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "If a = 1, they’re equal; if a > 1, Quantity A > Quantity B ⇒ cannot be determined."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Let p and q be consecutive positive integers.",
+          "question": "Quantity A: (p+q)^2 \nQuantity B: p^2 + q^2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Let q = p+1 → (p+q)^2 = (2p+1)^2 = 4p^2+4p+1 > p^2+(p+1)^2."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "If an object travels at a speed of 60 miles per hour for 1.5 hours, how many miles does it travel?",
+          "question": "Enter your answer as a number.",
+          "options": null,
+          "correct": 90,
+          "difficulty": "easy",
+          "explanation": "Distance = rate × time = 60 × 1.5 = 90."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "What is the sum of all even numbers between 1 and 10, inclusive?",
+          "question": "Enter your answer as a number.",
+          "options": null,
+          "correct": 30,
+          "difficulty": "medium",
+          "explanation": "2+4+6+8+10 = 30."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Some people believe that scientific research should primarily focus on solving immediate problems, while others assert it is more important to pursue knowledge for its own sake. Discuss the extent to which you agree or disagree with these views. Support your position with reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a report by the City Council in the town of Baldwin. \"In order to have more meaningful discussions, we must increase the number of community meetings from one per month to four per month. More engagement will lead to better decisions and greater trust in local government policies.\" Discuss how well-reasoned you find this argument. Consider the assumptions that underlie the argument and suggest alternative explanations or counterexamples."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 6,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T17:49:56.725754Z",
+    "notes": [
+      "v1–v5: Added full answer texts matching the stems and corrected keys.",
+      "v12: Changed type to sentence_equivalence and set correct to [\"C\",\"F\"]; updated explanation.",
+      "Minor prompt tweaks added to empty 'question' fields for clarity; no logic changes.",
+      "Validated all math items; no further key changes required."
+    ]
+  }
+}

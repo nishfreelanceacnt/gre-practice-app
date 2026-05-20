@@ -1,0 +1,573 @@
+{
+  "exam": "GRE",
+  "version_id": "e2a0e47f-4679-4ee7-be4c-149a8957d602",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "data interpretation",
+      "logic",
+      "arithmetic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Modern advancements in technology have had profound effects on the way information is disseminated. The Internet has drastically changed the landscape of news media, enabling instantaneous sharing of information across the globe. However, this rapid exchange also raises concerns about accuracy and the spread of misinformation.",
+          "question": "What is the primary concern mentioned about the rapid exchange of information over the Internet?",
+          "options": [
+            "A) Increased access to information",
+            "B) Spread of misinformation",
+            "C) The speed of information exchange",
+            "D) Global reach of news"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly mentions concerns about accuracy and the spread of misinformation as primary issues with the rapid exchange of information over the Internet."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Ecotourism aims to provide experiences that are environmentally responsible and promote conservation. It is intended to minimize impact and build environmental awareness among both tourists and the local community. While the concept is well-intentioned, it sometimes results in commercial exploitation under the guise of ecological sustainability.",
+          "question": "According to the passage, what is a potential negative outcome of ecotourism?",
+          "options": [
+            "A) Increased environmental awareness",
+            "B) Commercial exploitation",
+            "C) Community engagement",
+            "D) Conservation efforts"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that despite good intentions, ecotourism can sometimes result in commercial exploitation, which is a negative outcome."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Throughout history, individuals who have challenged the status quo have often faced significant obstacles. Yet, it is frequently these individuals who bring about meaningful social and scientific advancements. This process, although fraught with difficulty, underscores the importance of perseverance in the face of adversity.",
+          "question": "What does the passage imply is necessary for fostering meaningful advancements?",
+          "options": [
+            "A) Adherence to tradition",
+            "B) Challenging the status quo",
+            "C) Avoiding adversity",
+            "D) Rapid implementation of ideas"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage emphasizes that individuals who challenge the status quo are often responsible for significant advancements, implying the necessity of challenging existing norms for meaningful progress."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Researchers have recently discovered that a specific compound found in coral reefs can significantly reduce the growth of certain bacteria. This breakthrough indicates potential medical applications for new antibiotics derived from marine ecosystems, showcasing the untapped resources these environments may offer.",
+          "question": "What potential application is suggested in the passage for the compound found in coral reefs?",
+          "options": [
+            "A) Improving marine biodiversity",
+            "B) Developing new antibiotics",
+            "C) Enhancing fish growth",
+            "D) Reducing water pollution"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The passage specifies that the compound found in coral reefs could lead to new antibiotics, implying its potential medical application."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "In an increasingly interconnected world, language learning has gained importance not just for communication, but as a means to foster cross-cultural understanding. Multilingual individuals often experience enhanced cognitive abilities, broader perceptions, and improved social skills due to their experiences with diverse linguistic contexts.",
+          "question": "According to the passage, what are some benefits of being multilingual?",
+          "options": [
+            "A) Linguistic confusion",
+            "B) Cognitive decline",
+            "C) Broader perceptions",
+            "D) Limited social skills"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage highlights that multilingual individuals experience broader perceptions, enhancing understanding and cognitive abilities, thus identifying these as benefits."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Despite the new policies intended to bolster the economy, the financial market showed only a ________ improvement; economists were left _______, unsure of the policy's long-term efficacy.",
+          "question": "Choose the words that best fit the blanks.",
+          "options": [
+            "A) substantial, confident",
+            "B) modest, perplexed",
+            "C) negligible, enthusiastic",
+            "D) dramatic, skeptical",
+            "E) significant, indifferent"
+          ],
+          "correct": [
+            "B",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context suggests a modest improvement, leaving economists perplexed about the policy's long-term effects."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The professor's lecture was so ________ that even the most diligent students found it hard to maintain their focus and refrain from ________ during the class.",
+          "question": "Choose the words that best fit the blanks.",
+          "options": [
+            "A) fascinating, engaging",
+            "B) monotonous, dozing",
+            "C) invigorating, scribbling",
+            "D) captivating, whispering",
+            "E) dull, wandering"
+          ],
+          "correct": [
+            "B",
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "“Monotonous” explains the loss of focus, and “dozing” fits what students struggled to refrain from."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Though initially regarded as ________, the scientist's theory is now seen as ________ to environmental technology.",
+          "question": "Choose the words that best fit the blanks.",
+          "options": [
+            "A) controversial, irrelevant",
+            "B) revolutionary, obsolete",
+            "C) trivial, central",
+            "D) groundbreaking, detrimental",
+            "E) avant-garde, beneficial"
+          ],
+          "correct": [
+            "C",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "The two blanks are best filled by “trivial” and “central,” indicating a reversal in evaluation."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Balancing work and personal life can be an ________ task, requiring individuals to be ________ about their priorities.",
+          "question": "Choose the words that best fit the blanks.",
+          "options": [
+            "A) effortless, ambiguous",
+            "B) overwhelming, judicious",
+            "C) elusive, complacent",
+            "D) arduous, selective",
+            "E) elementary, hesitant"
+          ],
+          "correct": [
+            "D",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "“Arduous” captures the difficulty; “selective” fits the idea of choosing priorities carefully."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Although the new CEO promised a sweeping overhaul of company policies, the actual changes implemented were so ________ that they had little effect, leaving many employees ________ at the minimal progress.",
+          "question": "Choose the words that best fit the blanks.",
+          "options": [
+            "A) radical, relieved",
+            "B) superficial, unfazed",
+            "C) dramatic, bewildered",
+            "D) negligible, frustrated",
+            "E) comprehensive, stoic"
+          ],
+          "correct": [
+            "D",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Minimal effect implies the changes were “negligible,” leading employees to feel “frustrated.”"
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "The scientist's findings were initially viewed with skepticism, but now her work is considered ________ in the field.",
+          "question": "Choose the two options that best complete the sentence.",
+          "options": [
+            "A) revolutionary",
+            "B) inconsequential",
+            "C) pivotal",
+            "D) obscure",
+            "E) seminal",
+            "F) rudimentary"
+          ],
+          "correct": [
+            "C",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both “pivotal” and “seminal” denote foundational importance."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Her approach was so unconventional and ________ that it polarized opinions among her peers.",
+          "question": "Choose the two options that best complete the sentence.",
+          "options": [
+            "A) orthodox",
+            "B) innovative",
+            "C) traditional",
+            "D) avant-garde",
+            "E) mundane",
+            "F) unorthodox"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "“Innovative” and “avant-garde” both convey a strikingly unconventional approach."
+        },
+        {
+          "id": "v13",
+          "type": "single",
+          "stimulus": "As a speaker, she was both ________ and decisive, which often left the audience deeply impressed.",
+          "question": "Choose the ONE option that best completes the sentence.",
+          "options": [
+            "A) assertive",
+            "B) hesitant",
+            "C) impactful",
+            "D) unassuming",
+            "E) commanding",
+            "F) reticent"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "“Assertive and decisive” is a natural, parallel pairing describing an effective speaker."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the extensive review process, the book was full of ________ errors, which detracted from its overall credibility.",
+          "question": "Choose the two options that best complete the sentence.",
+          "options": [
+            "A) glaring",
+            "B) trivial",
+            "C) minor",
+            "D) egregious",
+            "E) negligible",
+            "F) conspicuous"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "“Glaring” and “egregious” both describe obvious, serious errors that damage credibility."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The manager's ________ manner earned her the respect of her colleagues, despite the competitive nature of the workplace.",
+          "question": "Choose the two options that best complete the sentence.",
+          "options": [
+            "A) amiable",
+            "B) aloof",
+            "C) cordial",
+            "D) abrasive",
+            "E) amicable",
+            "F) brash"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "In sentence equivalence, a single blank is completed by two synonyms that yield similar meanings; “amiable” and “cordial” both describe a pleasant, likable manner."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If 5x - 3 = 2x + 6, what is the value of x?",
+          "question": "Solve for x.",
+          "options": [
+            "A) 1",
+            "B) 2",
+            "C) 3",
+            "D) 4",
+            "E) 5"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Solving 5x - 3 = 2x + 6 gives 3x = 9, so x = 3, which corresponds to option C."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A triangle with sides in the ratio 3:4:5 is a right triangle. If the length of the shortest side is 9, find the length of the hypotenuse.",
+          "question": "What is the length of the hypotenuse?",
+          "options": [
+            "A) 12",
+            "B) 15",
+            "C) 18",
+            "D) 20",
+            "E) 25"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The sides are in the ratio 3:4:5 with the shortest side being 9, a multiple of 3: 9 ÷ 3 = 3. The hypotenuse is 5 × 3 = 15."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "The area of a rectangle is 72 square units. If the length of the rectangle is twice the width, find the width.",
+          "question": "What is the width of the rectangle?",
+          "options": [
+            "A) 4",
+            "B) 5",
+            "C) 6",
+            "D) 7",
+            "E) 8"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Let width = w and length = 2w. Area = (2w)w = 2w^2 = 72 ⇒ w^2 = 36 ⇒ w = 6."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A box contains 4 red, 5 blue, and 6 green marbles. If one marble is selected at random, what is the probability that it is blue?",
+          "question": "Find the probability that the marble chosen is blue.",
+          "options": [
+            "A) 1/3",
+            "B) 1/5",
+            "C) 1/4",
+            "D) 5/14",
+            "E) 5/6"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Total marbles = 15; blue marbles = 5. Probability = 5/15 = 1/3."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "The product of two consecutive positive even integers is 168. What is the value of the smaller integer?",
+          "options": [
+            "A) 10",
+            "B) 11",
+            "C) 12",
+            "D) 13",
+            "E) 14"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let the smaller even integer be x; then x(x+2)=168 ⇒ x^2+2x−168=0 ⇒ (x−12)(x+14)=0 ⇒ x=12."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "A set of numbers includes: 12, 15, 20, 25, 30, 35.",
+          "question": "Select all numbers that can appear in at least one nonempty subset of the set whose average is 25.",
+          "options": [
+            "A) 12",
+            "B) 15",
+            "C) 20",
+            "D) 25",
+            "E) 30",
+            "F) 35"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "Examples: {25}; {15,35}; {20,30}; {20,25,30}; {15,25,35}; {15,20,30,35}. No subset including 12 has average 25 using only set elements."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Given the inequality 2x - 3 < 7, identify the integer values of x.",
+          "question": "Choose all values.",
+          "options": [
+            "A) 5",
+            "B) 4",
+            "C) 3",
+            "D) 2",
+            "E) 1",
+            "F) -1"
+          ],
+          "correct": [
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "difficulty": "easy",
+          "explanation": "2x − 3 < 7 ⇒ 2x < 10 ⇒ x < 5. Among choices, 4, 3, 2, 1, −1 satisfy this."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A sequence is defined by the nth term, T(n) = n^2 + 1. If n is an even number less than 6, which of the following could be a term in the sequence?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 3",
+            "B) 5",
+            "C) 10",
+            "D) 13",
+            "E) 17",
+            "F) 29"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "For n ∈ {2,4}, T(2)=5 and T(4)=17."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "A company sells packages of nuts in quantities of 10, 25, and 50. If a customer buys at least 3 packages, select possible numbers of nuts they may purchase.",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 30",
+            "B) 45",
+            "C) 85",
+            "D) 100",
+            "E) 120",
+            "F) 200"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "All totals can be formed with ≥3 packages, e.g., 30=10+10+10; 45=10+10+25; 85=50+25+10; 100=50+25+25; 120=50+50+10+10; 200=50×4."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "In a competition, scores must be integers from 95 to 105 inclusive. If a participant's average score on four tests is 100, which scores are possible?",
+          "question": "Select all that apply.",
+          "options": [
+            "A) 95",
+            "B) 96",
+            "C) 98",
+            "D) 99",
+            "E) 101",
+            "F) 105"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "difficulty": "hard",
+          "explanation": "For any single score x ∈ [95,105], the remaining three scores can sum to 400−x, which lies in [295,305] and can be achieved with three integers in [95,105]."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 8^2\nQuantity B: 4^3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "8^2 = 64 and 4^3 = 64; the quantities are equal."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The mean of 1, 3, 5, 7, 9\nQuantity B: The median of 1, 3, 5, 7, 9",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Both are 5, so the quantities are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Let x and y be positive numbers such that x > y.",
+          "question": "Quantity A: (x + y)^2\nQuantity B: x^2 + y^2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "(x + y)^2 = x^2 + 2xy + y^2 > x^2 + y^2 since 2xy > 0."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 5/8 of 4/9 of 72\nQuantity B: 1/2 of 96",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "Quantity A = (5/8)×(4/9)×72 = 20; Quantity B = (1/2)×96 = 48; so B is greater."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "If the sum of a positive number and its square is 72, what is the number?",
+          "correct": 8,
+          "difficulty": "medium",
+          "explanation": "x + x^2 = 72 ⇒ x^2 + x − 72 = 0 ⇒ roots are −9 and 8; the positive solution is 8."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "Educational institutions should actively encourage their students to choose fields of study that will prepare them for lucrative careers in the future."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a local newspaper: 'The residents of Elm Street should implement a parking ban during the winter months. Over the past five years, snow accumulation has been the primary cause of street accidents. By removing parked cars, we can ensure better snow removal and improve public safety.' Discuss how well reasoned you find this argument."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "exam": "GRE",
+  "version_id": "049e4297-2360-468a-ac20-143e470f4078",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "Despite their name, killer whales are actually the largest members of the dolphin family. They can weigh up to six tons and grow as long as twenty-six feet. These marine mammals are found in oceans around the world but are most common in the colder Arctic and Antarctic regions.",
+          "question": "According to the passage, what is true about killer whales?",
+          "options": [
+            "A) They are a type of whale.",
+            "B) They are only found in the Arctic.",
+            "C) They belong to the dolphin family.",
+            "D) They are the smallest sea mammals."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage states that killer whales are the largest members of the dolphin family, correctly matching option C."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The economic impact of climate change has become a focal point of analysis. Researchers suggest that without adequate mitigating measures, the cost could exceed $2 trillion annually by mid-century. Solutions like carbon pricing are proposed to address these concerns.",
+          "question": "What is the main concern discussed in the passage?",
+          "options": [
+            "A) Climate change will improve the economy.",
+            "B) Economic costs of climate change.",
+            "C) The benefits of carbon pricing.",
+            "D) Mid-century technological advances."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage primarily concerns the economic impact and costs of climate change, matching option B."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "In recent years, the Renaissance period has regained popularity in academic circles. This renewed interest focuses on not only the well-documented advancements in art and science but also on lesser-known social and political changes of the era.",
+          "question": "According to the passage, what is the focus of renewed interest in the Renaissance?",
+          "options": [
+            "A) Its artistry and scientific achievements.",
+            "B) Economic prosperity.",
+            "C) Social and political changes.",
+            "D) Decline of the period."
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "While art and science are mentioned, the passage highlights lesser-known social and political changes as a focus of renewed interest, matching option C."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "Although digital technologies have significantly improved communication, they have also led to increased information overload. This has made it difficult for individuals to focus on task completion, affecting productivity across various sectors.",
+          "question": "What is one negative impact of digital technologies mentioned in the passage?",
+          "options": [
+            "A) Improved communication.",
+            "B) Information overload.",
+            "C) Enhanced productivity.",
+            "D) Task completion made easier."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage mentions 'increased information overload' as a negative impact, correctly corresponding to option B."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "Recent studies in neuroscience reveal that the human brain changes throughout a person's life. These studies indicate that neural networks can reconfigure themselves in response to an extensive range of stimuli, exemplifying the brain's remarkable plasticity.",
+          "question": "What do the studies mentioned in the passage primarily show?",
+          "options": [
+            "A) The brain's inability to change.",
+            "B) Brain plasticity and adaptability.",
+            "C) Neural networks are static.",
+            "D) Limited stimuli impact on the brain."
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "The studies show the brain's ability to reconfigure itself, exemplifying its plasticity, which aligns with option B."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the negotiation process was arduous and __________, the parties finally reached a consensus that satisfied everyone involved.",
+          "question": "Choose the best option to complete the sentence.",
+          "options": [
+            "A) ephemeral",
+            "B) unyielding",
+            "C) hasty",
+            "D) protracted",
+            "E) jubilant"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The word 'protracted' means prolonged or lengthy, which fits the context of a challenging negotiation process."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The scientist's theory was initially met with skepticism, but after extensive research added weight to his claims, it gained widespread __________.",
+          "question": "Choose the best option to complete the sentence.",
+          "options": [
+            "A) derision",
+            "B) disdain",
+            "C) approbation",
+            "D) incredulity",
+            "E) ambivalence"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Approbation' means approval or praise, which is appropriate when a theory gains acceptance."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Her argument, though __________, was ultimately convincing due to the sheer volume of data presented.",
+          "question": "Choose the best option to complete the sentence.",
+          "options": [
+            "A) specious",
+            "B) lucid",
+            "C) compelling",
+            "D) tenuous",
+            "E) arbitrary"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "The word 'tenuous' means weak or insubstantial, which contrasts with the overall convincing nature of the argument."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The author's latest book is an enlightening journey through the complexities of human emotion, __________ the fine line between joy and sorrow.",
+          "question": "Choose the best option to complete the sentence.",
+          "options": [
+            "A) navigating",
+            "B) obliterating",
+            "C) ignoring",
+            "D) celebrating",
+            "E) delineating"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "easy",
+          "explanation": "'Navigating' suggests exploring or traversing, which is appropriate for the nuanced exploration of human emotions described."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Once a __________ judge known for his fairness, he shocked his colleagues by issuing a series of remarkably biased rulings.",
+          "question": "Choose the best option to complete the sentence.",
+          "options": [
+            "A) vehement",
+            "B) judicious",
+            "C) capricious",
+            "D) ignoble",
+            "E) imperious"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Judicious' means having, showing, or done with good judgment or sense, contrasting with the later biased rulings."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although they were once bitter enemies, the two politicians have developed a surprising __________ that analysts attribute to their shared policy goals.",
+          "question": "Select the two options that best fit the meaning of the sentence as a whole.",
+          "options": [
+            "A) enmity",
+            "B) rapport",
+            "C) animosity",
+            "D) camaraderie",
+            "E) disdain"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'rapport' and 'camaraderie' suggest a friendly relationship, which aligns with the context of overcoming previous enmity."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The painting’s vibrant color palette and bold brushstrokes create a sense of movement and vitality that many critics find particularly __________.",
+          "question": "Select the two options that best fit the meaning of the sentence as a whole.",
+          "options": [
+            "A) dynamic",
+            "B) placid",
+            "C) inert",
+            "D) lively",
+            "E) tranquil"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Both 'dynamic' and 'lively' correspond to being full of energy and movement, matching the painting's description."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite its modern appearance, the building was constructed using techniques that are __________, calling into question its structural integrity.",
+          "question": "Select the two options that best fit the meaning of the sentence as a whole.",
+          "options": [
+            "A) outdated",
+            "B) revolutionary",
+            "C) antiquated",
+            "D) avant-garde",
+            "E) archaic"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'outdated' and 'antiquated' mean old-fashioned, suggesting why there are concerns about the building's structural integrity."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The athlete's sudden departure from the tournament left fans and commentators __________.",
+          "question": "Select the two options that best fit the meaning of the sentence as a whole.",
+          "options": [
+            "A) bewildered",
+            "B) ecstatic",
+            "C) perplexed",
+            "D) unfazed",
+            "E) indifferent"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'bewildered' and 'perplexed' indicate confusion or surprise, fitting the context of an unexpected event."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Her presentation at the conference was so __________ that attendees were compelled to discuss it long after it ended.",
+          "question": "Select the two options that best fit the meaning of the sentence as a whole.",
+          "options": [
+            "A) insipid",
+            "B) engrossing",
+            "C) boring",
+            "D) captivating",
+            "E) tedious"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'engrossing' and 'captivating' mean extremely interesting, which explains why it prompted widespread discussion."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "What is the value of x if 5x - 3 = 2 + 2x?",
+          "correct": 1.6666666666666667,
+          "difficulty": "easy",
+          "explanation": "From 5x - 3 = 2 + 2x, subtract 2x to get 3x - 3 = 2; add 3 to both sides to obtain 3x = 5; divide by 3 to get x = 5/3 ≈ 1.6666666666666667."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "",
+          "question": "If a triangle has sides of length 3 cm, 4 cm, and 5 cm, what type of triangle is it?",
+          "options": [
+            "A) Equilateral",
+            "B) Isosceles",
+            "C) Scalene",
+            "D) Right",
+            "E) Acute"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "A triangle with sides 3, 4, and 5 is a right triangle because 3^2 + 4^2 = 9 + 16 = 25, which equals 5^2."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "",
+          "question": "An investment of $1,000 earns a simple interest of $150 over three years. What is the annual simple interest rate?",
+          "options": [
+            "A) 3%",
+            "B) 4%",
+            "C) 5%",
+            "D) 5.5%",
+            "E) 6%"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Simple interest I = PRT, where P = 1000, R is the rate, and T = 3. Given I = 150, we have 1000 * R * 3 = 150, so R = 150 / (1000 * 3) = 0.05 or 5%."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "",
+          "question": "The sum of three consecutive even numbers is 54. What is the smallest of these numbers?",
+          "options": [
+            "A) 16",
+            "B) 18",
+            "C) 20",
+            "D) 22",
+            "E) 24"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "Let the numbers be x, x+2, x+4. Sum = 3x+6 = 54, so x = 16. Smallest is 16, which corresponds to option A."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "",
+          "question": "If a rectangle has a length that is twice its width and its area is 128 square units, what is its perimeter?",
+          "options": [
+            "A) 32",
+            "B) 40",
+            "C) 48",
+            "D) 56",
+            "E) 64"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Let width = x, then length = 2x. Area = x(2x) = 2x^2 = 128. Solving gives x^2 = 64, so x = 8. Perimeter = 2(x + 2x) = 2(8 + 16) = 48."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following numbers are prime? Select all that apply.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 9",
+            "E) 11"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "Prime numbers are those divisible only by 1 and themselves. 2, 3, and 11 are primes; 4 and 9 are not because they have divisors other than 1 and themselves."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following figures have an area of 40 square units? Select all that apply.",
+          "options": [
+            "A) A rectangle with length 5 and width 8",
+            "B) A square with side length 6",
+            "C) A triangle with base 10 and height 8",
+            "D) A trapezoid with bases 10, 6, and height 4",
+            "E) A circle with radius 4 (use π ≈ 3.14)"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "A: 5×8 = 40. C: (1/2)×10×8 = 40. D: ((10+6)/2)×4 = 32. B: 6×6 = 36. E: 3.14×4^2 ≈ 50.24."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which numbers are solutions to the equation x^2 - 16 = 0? Select all that apply.",
+          "options": [
+            "A) -4",
+            "B) 0",
+            "C) 4",
+            "D) 8",
+            "E) -16"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Factor the equation to (x-4)(x+4)=0. Solutions are x = 4 and x = -4."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "",
+          "question": "If f(x) = x^2 + 2x - 8, for which values of x does f(x) = 0? Select all that apply.",
+          "options": [
+            "A) -4",
+            "B) -2",
+            "C) 0",
+            "D) 2",
+            "E) 4"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "hard",
+          "explanation": "Factor the quadratic: (x+4)(x-2)=0. Solutions are x = -4 and x = 2."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "",
+          "question": "If x is a positive integer, which of the following must also be an integer? Select all that apply.",
+          "options": [
+            "A) (2x+1)/2",
+            "B) x^2",
+            "C) x/2",
+            "D) x + 0.5",
+            "E) x - 1"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "For positive integer x, x^2 and x-1 will always be integers, regardless of x's value. (2x+1)/2 will not always be an integer, e.g., x = 1."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 2^5 \nQuantity B: 4^3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "2^5 = 32 and 4^3 = 64, therefore, Quantity B (64) is greater than Quantity A (32)."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The area of a circle with radius 3 \nQuantity B: 28",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "Area = πr^2 = 9π ≈ 28.27; therefore Quantity A is greater than Quantity B."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: x, where x is an integer and 1 < x < 4 \nQuantity B: 2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "x could be 2 or 3, leading to different comparisons with Quantity B, 2. Information is insufficient to definitively compare A to B."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The total surface area of a cube with side length 3 \nQuantity B: 54",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The total surface area of a cube = 6s^2, where s is the side length. So, for s = 3, area = 6×9 = 54, equal to Quantity B."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "",
+          "question": "If 3a + 4 = 19, what is the value of a?",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "Subtract 4 from both sides: 3a = 15. Divide both sides by 3 to find a = 5."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In cities and towns, government should place a higher priority on improving public transportation systems rather than building more roads for private vehicles. Discuss how much you agree or disagree with this statement. Support your position with reasons and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from a manager at XYZ Corporation: 'In order to improve employee satisfaction, we should stop offering yearly bonuses and instead provide more frequent, smaller incentives such as weekly gift cards at local restaurants. Loophole data indicates that employees appreciate timely and regular recognition more than occasional large awards.' Discuss how well reasoned you find this argument. Consider various angles and implications in your assessment."
+        }
+      ]
+    }
+  }
+}

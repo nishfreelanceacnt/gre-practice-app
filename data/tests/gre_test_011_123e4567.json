@@ -1,0 +1,541 @@
+{
+  "exam": "GRE",
+  "version_id": "dc63eb49-4e8f-4f0a-8ae2-c923b995810d",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "arithmetic",
+      "logic",
+      "data interpretation",
+      "vocab-in-context"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "In recent years, the application of artificial intelligence (AI) in healthcare has grown significantly. AI has the potential to improve patient outcomes and reduce costs by providing more accurate diagnoses and personalized treatment plans. However, there are concerns regarding data privacy and the ethical implications of machine decision-making. As AI continues to evolve, striking a balance between technological advancements and ethical considerations will be crucial.",
+          "question": "What is the main concern mentioned in the passage regarding AI in healthcare?",
+          "options": [
+            "Data privacy and ethical implications",
+            "Cost reduction and personalized treatment",
+            "Improving patient outcomes",
+            "Technological advancements"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage discusses concerns about data privacy and the ethical implications of machine decision-making, which are presented as primary issues associated with AI in healthcare."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "The process of urbanization in developing countries has been accelerated by economic and social factors. More people are moving to cities in search of better job opportunities and improved living standards. However, this rapid urbanization often leads to challenges such as inadequate infrastructure, environmental degradation, and increased crime rates.",
+          "question": "Which of the following is NOT mentioned as a consequence of rapid urbanization?",
+          "options": [
+            "Inadequate infrastructure",
+            "Environmental degradation",
+            "Increased crime rates",
+            "Better healthcare facilities"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Options A, B, and C are all consequences mentioned in the passage. Better healthcare facilities are not discussed in the context of challenges due to rapid urbanization."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Quantum mechanics, a fundamental theory in physics, describes nature at the smallest scales of energy levels of atoms and subatomic particles. Unlike classical physics, which can be intuitive, quantum mechanics is often counterintuitive, leading to paradoxes such as particles existing in multiple states simultaneously. Despite this, quantum mechanics is a well-established theory due to its predictive success.",
+          "question": "In what way is quantum mechanics described as counterintuitive?",
+          "options": [
+            "Particles exist in multiple states simultaneously",
+            "It describes nature at large scales",
+            "It is consistent with classical physics",
+            "It is a predictive failure"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage states that quantum mechanics is counterintuitive because particles can exist in multiple states at once, unlike classical physics."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "As the influence of social media grows, questions about its impact on mental health have emerged. Studies suggest that excessive use of social media can lead to anxiety and depression, particularly among teenagers. On the other hand, some research indicates that social media can provide valuable social connections and support for those feeling isolated.",
+          "question": "What conflicting evidence about social media's impact is presented in the passage?",
+          "options": [
+            "It can lead to anxiety but also provide social connections",
+            "It improves physical health but decreases mental health",
+            "It causes both decrease in motivation and increase in job satisfaction",
+            "It enhances communication skills but reduces attention span"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "The passage mentions both the negative impact of social media in terms of anxiety and depression, and its positive potential for social connections and support."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The study of linguistics encompasses more than just the exploration of language structure. It also involves understanding language development, evolution, and the cognitive processes related to language acquisition and usage. Linguistics can overlap with numerous other fields such as psychology, anthropology, and computer science, making it a multidisciplinary study.",
+          "question": "Which of the following fields is NOT mentioned as overlapping with linguistics?",
+          "options": [
+            "Psychology",
+            "Anthropology",
+            "Computer Science",
+            "Mathematics"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "While psychology, anthropology, and computer science are mentioned as fields that overlap with linguistics, mathematics is not mentioned in this context."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the scientist's hypothesis was deemed (i) ___ by many of her peers, subsequent experiments provided (ii) ___ evidence that led to widespread acceptance of her ideas.",
+          "question": "Choose the most appropriate word for each blank.",
+          "options": [
+            "i) astute, ii) anecdotal",
+            "i) controversial, ii) unequivocal",
+            "i) prescient, ii) obscure",
+            "i) radical, ii) ambiguous",
+            "i) irrelevant, ii) conflicting"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "The hypothesis was initially controversial but later supported by clear evidence, making 'controversial' and 'unequivocal' the appropriate choices."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The film, though acclaimed for its visual style, was criticized for its (i) ___ plot, which many viewers found difficult to follow.",
+          "question": "Choose the most appropriate word for the blank.",
+          "options": [
+            "i) coherent",
+            "i) convoluted",
+            "i) predictable",
+            "i) engaging",
+            "i) simplistic"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "The film's plot was criticized and found difficult to follow, suggesting the word 'convoluted' is fitting."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The manager's proposal was met with (i) ___ , as it promised substantial cutbacks in operating costs without sacrificing quality.",
+          "question": "Choose the most appropriate word for the blank.",
+          "options": [
+            "i) skepticism",
+            "i) enthusiasm",
+            "i) indifference",
+            "i) hostility",
+            "i) confusion"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The proposal's benefits likely resulted in a positive reaction, which aligns with 'enthusiasm'."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "Far from being (i) ___ , the results of the new experiment were consistent with earlier studies and supported the researchers' hypothesis.",
+          "question": "Choose the most appropriate word for the blank.",
+          "options": [
+            "i) contentious",
+            "i) anomalous",
+            "i) consequential",
+            "i) substantial",
+            "i) obscure"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Being consistent with earlier studies suggests that the results were not anomalous; hence 'anomalous' fits in the negated construction 'far from being ...'."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "While her remarks often seemed (i) ___ , they actually demonstrated a deep understanding of the complexities involved.",
+          "question": "Choose the most appropriate word for the blank.",
+          "options": [
+            "i) insightful",
+            "i) naive",
+            "i) prescient",
+            "i) jovial",
+            "i) trivial"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "Although her remarks appeared naive on the surface, they in fact revealed a sophisticated grasp of the issues."
+        },
+        {
+          "id": "v11",
+          "type": "single",
+          "stimulus": "Though aimed at a popular audience, the novelist’s latest book is quite ___ , with references to obscure works that only an expert would appreciate.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "accessible",
+            "erudite",
+            "superficial",
+            "scholarly",
+            "entertaining",
+            "innovative"
+          ],
+          "correct": "B",
+          "difficulty": "hard",
+          "explanation": "References to obscure works indicate specialized knowledge; 'erudite' best captures that scholarly depth."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite the CEO’s public optimism, analysts predict the company’s earnings will remain ___ due to stiff competition.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "stagnant",
+            "booming",
+            "robust",
+            "static",
+            "inflated",
+            "intermittent"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'stagnant' and 'static' imply little or no growth, matching the analysts’ forecast."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Although initially ___ by the complexity of the project, the team eventually embraced the challenge and completed it on time.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "daunted",
+            "encouraged",
+            "inspired",
+            "overwhelmed",
+            "perplexed",
+            "invigorated"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'daunted' and 'overwhelmed' convey initial intimidation that was later overcome."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The ancient manuscript had been so badly damaged by time that the scholars were left with only a few ___ clues to piece together its origins.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "indiscernible",
+            "inscrutable",
+            "cryptic",
+            "lucid",
+            "obvious",
+            "coherent"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both 'inscrutable' and 'cryptic' mean difficult to interpret, suiting the fragmentary evidence."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "The novelist’s latest work is seen as an ___ inquiry into the nature of identity, exploring themes that resonate deeply with contemporary readers.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "exhaustive",
+            "enigmatic",
+            "introspective",
+            "lucid",
+            "profound",
+            "obscure"
+          ],
+          "correct": [
+            "B",
+            "F"
+          ],
+          "difficulty": "medium",
+          "explanation": "Both 'enigmatic' and 'obscure' describe an inquiry that is mysterious or hard to interpret."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "The quantity resulting from multiplying a certain number by 8 and then subtracting 6 equals 58.",
+          "question": "What is the number?",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Solve 8x − 6 = 58 → 8x = 64 → x = 8."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangular room is 12 meters long and 9 meters wide.",
+          "question": "What is the perimeter of the room in meters?",
+          "options": [
+            "36",
+            "42",
+            "48",
+            "54",
+            "60"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "Perimeter P = 2(12 + 9) = 42 meters."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "In a class of 40 students, 12 play basketball, 15 play soccer, and 7 play both sports.",
+          "question": "How many students play neither sport?",
+          "options": [
+            "10",
+            "15",
+            "20",
+            "25",
+            "30"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Number playing at least one = 12 + 15 − 7 = 20; therefore 40 − 20 = 20 play neither."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A car travels 180 miles using 6 gallons of gasoline.",
+          "question": "What is the fuel efficiency in miles per gallon?",
+          "options": [
+            "15",
+            "25",
+            "30",
+            "35",
+            "40"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Miles per gallon = 180 ÷ 6 = 30."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A box contains 5 red balls, 3 blue balls, and 2 green balls.",
+          "question": "If one ball is drawn at random, what is the probability that it is not blue?",
+          "options": [
+            "0.2",
+            "0.3",
+            "0.5",
+            "0.7",
+            "0.8"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Not blue count = 5 + 2 = 7; total = 10; probability = 7/10 = 0.7."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Consider the equation: x^2 - 5x + 6 = 0.",
+          "question": "Select all possible values of x.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "Factor: (x − 2)(x − 3) = 0 → x = 2 or x = 3."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "A committee of 5 is to be chosen from a group of 6 men and 4 women.",
+          "question": "Which of the following could be the composition of the committee?",
+          "options": [
+            "5 men",
+            "5 women",
+            "3 men and 2 women",
+            "4 men and 1 woman",
+            "2 men and 3 women"
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "All listed mixes are feasible except '5 women' (only 4 women available)."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "An angle's measure in degrees is a multiple of 10 and acute.",
+          "question": "Select all possible measures for the angle.",
+          "options": [
+            "10",
+            "20",
+            "50",
+            "90",
+            "100"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Acute angles are < 90°. Valid multiples of 10 are 10, 20, 50."
+        },
+        {
+          "id": "q9",
+          "type": "single",
+          "stimulus": "The simple interest on a certain sum of money for 2 years at 5% per annum is $400.",
+          "question": "Which of the following could be the principal amount?",
+          "options": [
+            "$2000",
+            "$2400",
+            "$4000",
+            "$5000",
+            "$8000"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "I = PRT/100 → 400 = P×5×2/100 = 0.1P → P = $4000."
+        },
+        {
+          "id": "q10",
+          "type": "single",
+          "stimulus": "The area of a square is the same as the area of a rectangle with sides 4 m and 9 m.",
+          "question": "Which of the following could be the side length of the square?",
+          "options": [
+            "5",
+            "6",
+            "7.5",
+            "8",
+            "9"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "Rectangle area = 4×9 = 36 m² → square side = √36 = 6 m."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "x = 3, y = 12",
+          "question": "Quantity A: 2x + 1, Quantity B: y/2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Quantity A = 2·3 + 1 = 7; Quantity B = 12/2 = 6 → A > B."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The sum of all even integers from 1 to 20 \nQuantity B: The sum of all odd integers from 1 to 19",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "hard",
+          "explanation": "Even sum 2+4+…+20 = 10×11 = 110; odd sum 1+3+…+19 = 10×10 = 100 → A > B."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 3/4 of 100 \nQuantity B: 2/3 of 150",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "A = 75; B = 100 → B > A."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Convert 0.75 to a percentage.",
+          "question": "Answer:",
+          "correct": 75,
+          "difficulty": "easy",
+          "explanation": "Multiply by 100: 0.75 → 75%."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "A train travels 120 miles in 2 hours.",
+          "question": "What is the train's speed in miles per hour?",
+          "correct": 60,
+          "difficulty": "medium",
+          "explanation": "Speed = distance ÷ time = 120 ÷ 2 = 60 mph."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "People should undertake risky experiences only if they result in personal growth. Discuss the extent to which you agree or disagree with this statement. Provide reasons and/or examples to support your position."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a letter to the editor of a city newspaper: 'In the past year, road accidents in our city have increased by 20%, and this has coincided with a 25% increase in the number of bicycles on the road. To reduce accidents, the city should limit the number of bicycles.' Discuss how well reasoned you find this argument. Address at least one aspect of the reasoning or evidence that might weaken the argument."
+        }
+      ]
+    }
+  }
+}

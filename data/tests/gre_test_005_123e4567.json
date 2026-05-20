@@ -1,0 +1,549 @@
+{
+  "exam": "GRE",
+  "version_id": "3f9faf90-c4d4-4f86-9d3f-9f2592e04234",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "arithmetic",
+      "reading",
+      "text completion",
+      "sentence equivalence",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 13,
+      "medium": 13,
+      "hard": 4
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "While scientific research often focuses on specific areas of study, interdisciplinary collaboration can yield significant advances across fields. For example, the collaboration between biologists and chemists has advanced molecular biology, leading to breakthroughs in genetics and drug development.",
+          "question": "What is the main point of the passage?",
+          "options": [
+            "A) Research should be conducted strictly within single disciplines.",
+            "B) Collaboration usually slows progress in specialized fields.",
+            "C) Interdisciplinary collaboration can drive major breakthroughs.",
+            "D) Advancements in biology are solely due to chemistry."
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage argues that cross-field collaboration produces important advances (e.g., molecular biology)."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "Recent studies in urban ecology have shown that cities exhibit unique ecological patterns that challenge the traditional separation between urban and rural environments. Urban environments can support diverse ecosystems, sometimes richer than nearby rural areas.",
+          "question": "According to the passage, recent studies in urban ecology suggest what about cities?",
+          "options": [
+            "A) Cities can support rich, diverse ecosystems.",
+            "B) Urban environments always damage biodiversity.",
+            "C) Urban and rural ecosystems are identical.",
+            "D) Ecology cannot be meaningfully studied in cities."
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage states that urban ecosystems can be diverse, even richer than nearby rural areas."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "Despite the focus on economic growth, the sustainability of natural resources remains a crucial problem. Policymakers are often caught between promoting immediate economic benefits and ensuring environmental protection for future generations.",
+          "question": "What does the passage imply about policymakers?",
+          "options": [
+            "A) They generally prioritize the environment over growth.",
+            "B) They face a tension between growth and environmental protection.",
+            "C) They have solved the sustainability problem.",
+            "D) They reject the importance of natural resources."
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "It explicitly describes the dilemma between short-term growth and long-term environmental protection."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "The concept of 'creative destruction,' first introduced by economist Joseph Schumpeter, describes how innovation deconstructs long-standing arrangements and frees resources to be deployed elsewhere. While beneficial, it can be disruptive.",
+          "question": "What does the term 'creative destruction' refer to?",
+          "options": [
+            "A) Innovation dismantling established systems and reallocating resources",
+            "B) The decline of creativity due to regulation",
+            "C) The preservation of long-standing arrangements",
+            "D) The random collapse of markets without cause"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "It’s innovation replacing old structures, freeing resources for new uses."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The history of public health is marked by the constant struggle to eradicate infectious diseases. Vaccination, sanitation, and antibiotics have formed the triad of effective measures over the decades.",
+          "question": "Which of the following is NOT mentioned as a public health measure in the passage?",
+          "options": [
+            "A) Vaccination",
+            "B) Sanitation",
+            "C) Antibiotics",
+            "D) Dietary interventions"
+          ],
+          "correct": "D",
+          "difficulty": "easy",
+          "explanation": "Only vaccination, sanitation, and antibiotics are cited."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "The role of the CEO is not merely to make decisions in the present, but also to _____ future challenges and guide the organization accordingly.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) ignore",
+            "B) anticipate",
+            "C) remember",
+            "D) dismiss",
+            "E) reflect"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "A CEO should prepare for (anticipate) future challenges."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "Although the playwright's work initially received little attention, it eventually _____ the admiration of critics worldwide.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) captivated",
+            "B) evaded",
+            "C) struggled",
+            "D) concealed",
+            "E) avoided"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Captivated’ fits the later positive reception."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "The scientist's theory was initially dismissed as _____, but it has since become a cornerstone in the field.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) innovative",
+            "B) revolutionary",
+            "C) trivial",
+            "D) profound",
+            "E) valid"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Dismissed’ signals an initially negative appraisal; ‘trivial’ fits."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The professor's lecture was not only comprehensive but also _____, engaging students with a variety of interactive discussions.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) tedious",
+            "B) dull",
+            "C) dynamic",
+            "D) monotonous",
+            "E) static"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "Interactive and engaging suggests ‘dynamic.’"
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "Despite many technological advancements, the industry continues to rely on _____ methods that have changed little over the years.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) archaic",
+            "B) innovative",
+            "C) modern",
+            "D) burgeoning",
+            "E) novel"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "medium",
+          "explanation": "Contrasts advances with methods that have not changed: ‘archaic.’"
+        },
+        {
+          "id": "v11",
+          "type": "text_completion",
+          "stimulus": "Though considered a visionary, the CEO's methods were often disruptive and _____, challenging the status quo.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A) innovative",
+            "B) destructive",
+            "C) conventional",
+            "D) revolutionary",
+            "E) traditional"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Disruptive and revolutionary’ naturally collocate and both oppose the status quo."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "The novel's protagonist is marked by an _____ sense of justice, which sometimes leads him to take extreme measures.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) exaggerated",
+            "B) impartial",
+            "C) inflated",
+            "D) zealous",
+            "E) neutral"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "‘Exaggerated’ and ‘inflated’ both suggest an overdeveloped sense."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "Despite her reticent demeanor, she was known for her _____ participation in community projects.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) passive",
+            "B) active",
+            "C) apathetic",
+            "D) engaged",
+            "E) indifferent"
+          ],
+          "correct": [
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "‘Active’ and ‘engaged’ are synonyms that fit the contrast."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "The poet’s works were renowned not only for their emotional depth but also for their _____ form, which broke from classical conventions.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) rigid",
+            "B) innovative",
+            "C) unorthodox",
+            "D) conventional",
+            "E) traditional"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "Both words indicate departure from classical norms."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Her _____ nature made her a valuable diplomat, able to adjust quickly to unexpected challenges.",
+          "question": "Choose the two words that best complete the sentence.",
+          "options": [
+            "A) flexible",
+            "B) adaptive",
+            "C) rigid",
+            "D) obstinate",
+            "E) unyielding"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "Flexibility/adaptability match the ability to adjust quickly."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "single",
+          "stimulus": "If the sum of a number and ten is equal to twice the number, what is the number?",
+          "question": "Find the number.",
+          "options": [
+            "A) 10",
+            "B) 5",
+            "C) 20",
+            "D) 0",
+            "E) -10"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Let x be the number. x + 10 = 2x ⇒ x = 10."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "A rectangle has a length of 10 units and a width of 5 units.",
+          "question": "What is the perimeter of the rectangle?",
+          "options": [
+            "A) 30",
+            "B) 25",
+            "C) 20",
+            "D) 35",
+            "E) 40"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Perimeter = 2(10 + 5) = 30 units."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "In a sequence where each term is three times the previous term and the first term is 2, what is the fourth term?",
+          "question": "Find the fourth term.",
+          "options": [
+            "A) 54",
+            "B) 18",
+            "C) 162",
+            "D) 6",
+            "E) 486"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "2, 6, 18, 54, … so the 4th term is 54."
+        },
+        {
+          "id": "q4",
+          "type": "single",
+          "stimulus": "A store sells notebooks for $2 each and pencils for $0.50 each.",
+          "question": "If a customer buys 3 notebooks and 4 pencils, how much does the customer pay in total?",
+          "options": [
+            "A) $7",
+            "B) $8",
+            "C) $6.50",
+            "D) $9",
+            "E) $10"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "3×$2 + 4×$0.50 = $6 + $2 = $8."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "A car covers a distance of 150 miles using 5 gallons of gasoline.",
+          "question": "What is the car's fuel efficiency in miles per gallon?",
+          "options": [
+            "A) 25",
+            "B) 30",
+            "C) 35",
+            "D) 20",
+            "E) 40"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "150 ÷ 5 = 30 mpg."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Select all possible values for x that satisfy the inequality: 2x - 3 > 1",
+          "question": "Select all correct answers.",
+          "options": [
+            "A) x = 2",
+            "B) x = 3",
+            "C) x = 0",
+            "D) x = 1",
+            "E) x = 4"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "2x − 3 > 1 ⇒ 2x > 4 ⇒ x > 2, so 3 and 4 work."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Consider a series with terms: a, 2a, 3a, ..., na.",
+          "question": "Which of the following are expressions for the nth term where n is a positive integer greater than 1?",
+          "options": [
+            "A) na",
+            "B) a(n!-1)",
+            "C) an",
+            "D) n!",
+            "E) (n-1)a"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "The nth term is ‘an’ (equivalently ‘na’)."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "A batch of cookies requires 200 g of flour and 100 g of sugar.",
+          "question": "Select all the statements that correctly describe combinations of these ingredients that can be used to make whole batches.",
+          "options": [
+            "A) 400 g of flour and 200 g of sugar can make 2 batches.",
+            "B) 600 g of flour and 200 g of sugar can make 3 batches.",
+            "C) 300 g of sugar and 600 g of flour can make 3 batches.",
+            "D) 500 g of flour and 250 g of sugar can make 2 batches.",
+            "E) 800 g of flour and 500 g of sugar can make 3 batches."
+          ],
+          "correct": [
+            "A",
+            "C",
+            "D",
+            "E"
+          ],
+          "difficulty": "hard",
+          "explanation": "Per batch = (200, 100). A: (400,200) → 2. B: needs 300 g sugar → false. C: (600,300) → 3. D: min(500/200, 250/100)=2 → 2. E: min(800/200, 500/100)=min(4,5)=4 → 3 is attainable."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "An office needs to buy chairs and desks.",
+          "question": "Which of the following combinations could be bought with a budget of $500 if chairs cost $25 each and desks cost $100 each?",
+          "options": [
+            "A) 10 chairs and 2 desks",
+            "B) 5 chairs and 3 desks",
+            "C) 20 chairs and 1 desk",
+            "D) 25 chairs and 4 desks",
+            "E) 15 chairs and 2 desks"
+          ],
+          "correct": [
+            "A",
+            "B"
+          ],
+          "difficulty": "medium",
+          "explanation": "A: $450; B: $425; C: $600; D: $1,025; E: $575."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "",
+          "question": "Which of the following values are solutions to the equation x^2 - 4 = 0?",
+          "options": [
+            "A) 0",
+            "B) 2",
+            "C) -2",
+            "D) 4",
+            "E) -4"
+          ],
+          "correct": [
+            "B",
+            "C"
+          ],
+          "difficulty": "easy",
+          "explanation": "(x − 2)(x + 2) = 0 ⇒ x = ±2."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: 1/2 of 8; Quantity B: 3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "1/2 of 8 is 4, which is greater than 3."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The area of a triangle with base 4 and height 3; Quantity B: 6",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Area = 1/2 × 4 × 3 = 6 ⇒ equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: The sum of integers from 1 to 10; Quantity B: 55",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "medium",
+          "explanation": "Sum = 10×11/2 = 55 ⇒ equal."
+        },
+        {
+          "id": "q14",
+          "type": "quant_compare",
+          "stimulus": "",
+          "question": "Quantity A: x + 2 where x is an integer; Quantity B: x",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "For any integer x, x + 2 > x."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "The product of two positive consecutive integers is 182.",
+          "question": "Find the smaller integer.",
+          "correct": 13,
+          "difficulty": "hard",
+          "explanation": "x(x+1) = 182 ⇒ x^2 + x − 182 = 0 ⇒ x = 13 (pair 13,14)."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In our modern world, the level of connectivity afforded by the Internet causes more distraction than it does provide beneficial advancements in communication. Discuss the extent to which you agree or disagree with this statement. Develop your position with evidence and examples."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "The following appeared in a memo from the planning department of the city of Stoneville: \"In order to improve road safety, the city should implement mandatory bicyclist training programs. Statistics show that cities with these programs have 20% fewer bicycle accidents. Therefore, implementing such programs in Stoneville will significantly reduce bicycle-related accidents.\" Write a response in which you evaluate the logical soundness of the argument. Discuss what evidence, if any, would strengthen or weaken the argument."
+        }
+      ]
+    }
+  }
+}

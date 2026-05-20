@@ -1,0 +1,567 @@
+{
+  "exam": "GRE",
+  "version_id": "f3a55990-a15c-4ded-91b6-b6c423094f18",
+  "meta": {
+    "topic_mix": [
+      "algebra",
+      "geometry",
+      "reading",
+      "vocabulary",
+      "logic"
+    ],
+    "difficulty_distribution": {
+      "easy": 5,
+      "medium": 7,
+      "hard": 5
+    }
+  },
+  "sections": {
+    "verbal": {
+      "questions": [
+        {
+          "id": "v1",
+          "type": "reading",
+          "stimulus": "The relationship between humans and technology has always been symbiotic, with each influencing the advancement and evolution of the other. Recent innovations, however, have raised questions about whether technology might eventually surpass human control. While some argue that automation and artificial intelligence can lead to significant societal benefits, others warn of job displacement and ethical concerns.",
+          "question": "What is the main idea presented in the passage?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "easy",
+          "explanation": "The 'options' field lacks full option texts (A-D). Provide the full textual options so the correct answer letter can be validated against the main idea."
+        },
+        {
+          "id": "v2",
+          "type": "reading",
+          "stimulus": "In recent years, urban farming has emerged as a compelling movement to promote sustainability and resilience in city environments. By cultivating crops within city limits, proponents believe cities can better address food scarcity and reduce the carbon footprint associated with transporting food.",
+          "question": "According to the passage, what is a potential benefit of urban farming?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "The passage explicitly mentions that urban farming can reduce the carbon footprint associated with transporting food, which is option C."
+        },
+        {
+          "id": "v3",
+          "type": "reading",
+          "stimulus": "The rise of fast fashion has revolutionized the clothing industry by providing consumers with trendy, inexpensive apparel. However, the environmental impact of fast fashion has been significant, contributing to increased waste and pollution.",
+          "question": "What concern does the passage raise about fast fashion?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "The passage highlights the environmental ramifications of fast fashion, which include increased waste and pollution."
+        },
+        {
+          "id": "v4",
+          "type": "reading",
+          "stimulus": "While classical music might not dominate modern playlists, its influence is undeniable. Many contemporary composers draw inspiration from classical structures, infusing them into modern genres to create innovative works that bridge the gap between old and new.",
+          "question": "What does the passage suggest about the relationship between classical music and contemporary compositions?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The passage suggests that contemporary works incorporate classical music structures, which signifies a connection between these styles."
+        },
+        {
+          "id": "v5",
+          "type": "reading",
+          "stimulus": "The natural habitat loss due to deforestation has led to a decline in biodiversity. Species that once thrived in large, unbroken expanses of wilderness are now finding it difficult to adapt to fragmented environments, leading to a higher risk of extinction.",
+          "question": "What is the main consequence of habitat loss mentioned in the passage?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The passage explicitly mentions that the loss of natural habitat leads to a decline in biodiversity and a higher risk of species extinction."
+        },
+        {
+          "id": "v6",
+          "type": "text_completion",
+          "stimulus": "Although the novelist was initially known for her works of magical realism, her latest book is notable for its _____, reflecting her evolving literary style.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "easy",
+          "explanation": "The sentence contrasts her previous works with her latest book. 'Realism' fills the blank appropriately, indicating a departure from magical realism."
+        },
+        {
+          "id": "v7",
+          "type": "text_completion",
+          "stimulus": "The researcher’s _____ approach yielded insights that were both unprecedented and remarkably intuitive, challenging established paradigms.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": [
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "The context of unprecedented and intuitive insights suggests a creative or 'innovative' approach."
+        },
+        {
+          "id": "v8",
+          "type": "text_completion",
+          "stimulus": "Her speech was filled with several _____ remarks that unfortunately overshadowed her more thoughtful points.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": [
+            "C"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Superficial' correctly identifies the type of remarks that are less substantive and could overshadow more thoughtful points."
+        },
+        {
+          "id": "v9",
+          "type": "text_completion",
+          "stimulus": "The committee’s _____ decision was met with both surprise and approval, as many had expected a more conservative outcome.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": [
+            "A"
+          ],
+          "difficulty": "hard",
+          "explanation": "Options do not include the actual words associated with letters A–E; without the mapping, the claimed_correct key cannot be validated. To fix, provide the full option texts for A–E or supply a mapping from letters to the corresponding words."
+        },
+        {
+          "id": "v10",
+          "type": "text_completion",
+          "stimulus": "The architect’s designs were praised for their _____, seamlessly blending modern aesthetics with functional living spaces.",
+          "question": "Choose the word that best completes the sentence.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": [
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Elegance' accurately describes designs that integrate modern looks with useful spaces, consistent with praise."
+        },
+        {
+          "id": "v11",
+          "type": "sentence_equivalence",
+          "stimulus": "Although initially deemed _____, the solution proved to be remarkably effective.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": [
+            "A",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "The item appears intended as a two-blank sentence-equivalence (i and ii), with A and D as the correct choices corresponding to two words (e.g., 'unorthodox' and 'novel'), but the stimulus omits the second blank."
+        },
+        {
+          "id": "v12",
+          "type": "sentence_equivalence",
+          "stimulus": "His _____ nature ultimately led to a lack of trust among his peers.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Duplicitous' and 'deceptive' both imply a nature that is dishonest or misleading, leading to diminished trust."
+        },
+        {
+          "id": "v13",
+          "type": "sentence_equivalence",
+          "stimulus": "The engineer’s design was both _____ and innovative, leading to significant recognition within the industry.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": [
+            "C",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Visionary' and 'pioneering' both describe a forward-thinking and innovative approach, consistent with industry recognition."
+        },
+        {
+          "id": "v14",
+          "type": "sentence_equivalence",
+          "stimulus": "Her critique was both _____ and enlightening, prompting a re-evaluation of the initial findings.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": [
+            "A",
+            "C"
+          ],
+          "difficulty": "hard",
+          "explanation": "'Insightful' and 'penetrating' both suggest depth and understanding, prompting reconsideration."
+        },
+        {
+          "id": "v15",
+          "type": "sentence_equivalence",
+          "stimulus": "Throughout the negotiation process, the diplomat remained _____, ensuring that discussions continued amicably.",
+          "question": "Select the two words that best complete the sentence.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": [
+            "B",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "'Diplomatic' and 'tactful' both describe a manner conducive to maintaining peaceful and productive negotiations."
+        }
+      ]
+    },
+    "quant": {
+      "questions": [
+        {
+          "id": "q1",
+          "type": "numeric",
+          "stimulus": "If x + 3 = 9, what is the value of 2x?",
+          "question": "The value of 2x is:",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": 12,
+          "difficulty": "easy",
+          "explanation": "From x + 3 = 9, x = 6; then 2x = 12."
+        },
+        {
+          "id": "q2",
+          "type": "single",
+          "stimulus": "The average (arithmetic mean) of five numbers is 60. If one of the numbers is 75, what is the average of the remaining four numbers?",
+          "question": "The average of the remaining four numbers is:",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": "B",
+          "difficulty": "medium",
+          "explanation": "The total of the five numbers is 5 * 60 = 300. Subtract 75 to get the sum of the remaining four numbers: 300 - 75 = 225. The average of these four is 225 / 4 = 56.25."
+        },
+        {
+          "id": "q3",
+          "type": "single",
+          "stimulus": "A box contains 3 red balls, 4 blue balls, and 5 green balls. If a ball is drawn at random, what is the probability that it is either red or blue?",
+          "question": "The probability is:",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": "D",
+          "difficulty": "medium",
+          "explanation": "Provide the full option texts for A–E so the correct letter can be identified. Alternatively, include the actual numeric expressions next to each letter."
+        },
+        {
+          "id": "q4",
+          "type": "numeric",
+          "stimulus": "A car travels at a speed of 60 miles per hour. How many miles does it travel in 1.5 hours?",
+          "question": "The distance traveled is:",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": 90,
+          "difficulty": "easy",
+          "explanation": "Distance = speed * time = 60 mph * 1.5 hours = 90 miles."
+        },
+        {
+          "id": "q5",
+          "type": "single",
+          "stimulus": "The function f(x) = x^2 - 4x + 4 is a quadratic function. What is the vertex of f(x)?",
+          "question": "The vertex of f(x) is:",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "The function can be rewritten as (x - 2)^2, meaning the vertex is at (2, 0)."
+        },
+        {
+          "id": "q6",
+          "type": "multi",
+          "stimulus": "Which of the following fractions are equivalent to 0.25?",
+          "question": "Select all that are correct.",
+          "options": [
+            "A) 1/4",
+            "B) 2/8",
+            "C) 5/20",
+            "D) 3/12",
+            "E) 6/25"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "1/4 = 0.25; 2/8 = 0.25; 5/20 = 0.25; 3/12 = 1/4 = 0.25. E = 6/25 = 0.24."
+        },
+        {
+          "id": "q7",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are prime?",
+          "question": "Select all that are correct.",
+          "options": [
+            "A) 2",
+            "B) 3",
+            "C) 4",
+            "D) 5",
+            "E) 6"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "medium",
+          "explanation": "Prime numbers are only divisible by 1 and themselves. 2, 3, and 5 are prime; 4 and 6 are not."
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stimulus": "The following angles form a quadrilateral: 90°, 85°, y°, and 100°. What could be the value of y?",
+          "question": "Select all that are correct.",
+          "options": [
+            "A) 75",
+            "B) 85",
+            "C) 95",
+            "D) 105",
+            "E) 115"
+          ],
+          "correct": [
+            "B"
+          ],
+          "difficulty": "hard",
+          "explanation": "Sum of interior angles of a quadrilateral is 360°. y = 360° - (90° + 85° + 100°) = 85°. Only option B is correct."
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stimulus": "A rectangle has lengths a = 5 and b = 10. Which of the following are possible values for the diagonal length c?",
+          "question": "Select all that are correct.",
+          "options": [
+            "A) √125",
+            "B) 10",
+            "C) √150",
+            "D) 15",
+            "E) 5√5"
+          ],
+          "correct": [
+            "A",
+            "E"
+          ],
+          "difficulty": "medium",
+          "explanation": "The diagonal c using Pythagorean theorem: c = √(a² + b²) = √125 = 5√5."
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stimulus": "Which of the following numbers are divisible by 3?",
+          "question": "Select all that are correct.",
+          "options": [
+            "A) 9",
+            "B) 12",
+            "C) 14",
+            "D) 18",
+            "E) 22"
+          ],
+          "correct": [
+            "A",
+            "B",
+            "D"
+          ],
+          "difficulty": "easy",
+          "explanation": "Check divisibility by adding digits of options. If sum is multiple of 3, number is divisible by 3."
+        },
+        {
+          "id": "q11",
+          "type": "quant_compare",
+          "stimulus": "x + 3 = 8",
+          "question": "Quantity A: x | Quantity B: 4",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "easy",
+          "explanation": "Solving x + 3 = 8 gives x = 5. Thus, x(Quantity A) = x(5) is greater than 4(Quantity B)."
+        },
+        {
+          "id": "q12",
+          "type": "quant_compare",
+          "stimulus": "3y + 6 = 15",
+          "question": "Quantity A: y | Quantity B: 3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "C",
+          "difficulty": "easy",
+          "explanation": "Solving 3y + 6 = 15 gives y = 3. Thus, Quantity A and Quantity B are equal."
+        },
+        {
+          "id": "q13",
+          "type": "quant_compare",
+          "stimulus": "Let a = 16 and b = 5.",
+          "question": "Quantity A: a - b | Quantity B: b + 5",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct": "A",
+          "difficulty": "medium",
+          "explanation": "a = 16, b = 5, thus Quantity A = 16 - 5 = 11, and Quantity B = 5 + 5 = 10. Quantity A is greater."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "stimulus": "Find the area of a triangle with base = 8 and height = 5.",
+          "question": "The area is:",
+          "correct": 20,
+          "difficulty": "easy",
+          "explanation": "Area of a triangle = 1/2 * base * height = 1/2 * 8 * 5 = 20."
+        },
+        {
+          "id": "q15",
+          "type": "numeric",
+          "stimulus": "If a circle has a diameter of 10, find its radius.",
+          "question": "The radius is:",
+          "correct": 5,
+          "difficulty": "easy",
+          "explanation": "The radius is half of the diameter: 10/2 = 5."
+        }
+      ]
+    },
+    "writing": {
+      "tasks": [
+        {
+          "id": "w1",
+          "task_type": "issue",
+          "prompt": "In an increasingly interconnected world, learning a second language enhances not only communication skills but also cognitive abilities. Discuss both the benefits and challenges of becoming bilingual in today’s global society."
+        },
+        {
+          "id": "w2",
+          "task_type": "argument",
+          "prompt": "A recent study suggests that students who participate regularly in physical education courses outperform those who do not in academic subjects. Write a response in which you discuss what specific evidence is needed to evaluate the argument and how such evidence might weaken or strengthen the argument."
+        }
+      ]
+    }
+  },
+  "_autofix": {
+    "tool": "autofix_gre_folder.py",
+    "model": "gpt-5-nano",
+    "fixed": 10,
+    "total_checked": 30,
+    "timestamp": "2025-08-29T20:37:39.773244Z",
+    "notes": [
+      "v1: FIX -> Cannot verify the correct option because options array contains only the labels 'A','B','C','D' without the actual option texts.",
+      "v6: correct str->list for multi/SE/text_completion",
+      "v7: correct str->list for multi/SE/text_completion",
+      "v8: correct str->list for multi/SE/text_completion",
+      "v9: correct str->list for multi/SE/text_completion",
+      "v9: FIX -> Cannot verify correctness because the options are only letters (A–E) and do not include the actual word choices. Without the mapping from letters to the option words, we cannot confirm that A corresponds to the intended word (e.g., 'Bold').",
+      "v10: correct str->list for multi/SE/text_completion",
+      "v11: FIX -> Inconsistent: sentence_equivalence items require two blanks, but the stimulus shows one blank while the claimed_correct contains two letters.",
+      "q1: FIX -> Inconsistent item: type 'single' with options ['A','B','C','D','E'] cannot encode a numeric answer; the computed value is 12, which is not represented by any option. Change to numeric type and correct value.",
+      "q3: FIX -> Cannot verify correctness: the options array contains only letters 'A' through 'E' with no corresponding option texts, so we cannot determine which letter represents 7/12. The explanation gives 7/12, but the correct letter cannot be confirmed.",
+      "q4: FIX -> Option choices are placeholders 'A' through 'E' with no actual numerical values; the correct numeric answer (90 miles) cannot be determined from the given options. The item should be adjusted to expect a numeric response.",
+      "q6: FIX -> The correct set should include D; 3/12 simplifies to 1/4 = 0.25, so four options are equivalent.",
+      "q8: FIX -> The claimed_correct set is incorrect; with angles 90°, 85°, 100°, y, the only valid y is 85°, so only option B is correct. The explanation also incorrectly lists two possible values.",
+      "q11: FIX -> The claimed correct option 'C' is incorrect for a quant_compare: x = 5, so Quantity A (x) is greater than Quantity B (4).",
+      "q13: FIX -> Incorrect answer key for quant_compare; calculation shows A > B."
+    ]
+  }
+}
