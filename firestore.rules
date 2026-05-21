@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      // Client creates the doc on signup — must be free tier, no self-promotion
+      allow create: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.data.uid == uid
+        && request.resource.data.tier == 'free'
+        && request.resource.data.completedTestIds == [];
+      // All updates go through the server (admin SDK bypasses rules)
+    }
+    match /attempts/{attemptId} {
+      // Users can read only their own attempts
+      allow read: if request.auth != null && request.auth.uid == resource.data.uid;
+      // All writes go through the server (admin SDK bypasses rules)
+    }
+  }
+}

@@ -1,8 +1,21 @@
 'use client';
 
 import { useRouter } from 'next/navigation';
+import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import { useAuth } from '@/lib/auth-context';
+
+const STRUCTURED_DATA = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'GRE Practice',
+  url: 'https://grepractice.study',
+  description: '100 full-length GRE practice tests with instant scoring and AI essay feedback.',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: 'https://grepractice.study/auth?mode=signup',
+  },
+};
 
 const PLANS = [
   {
@@ -67,6 +80,10 @@ export default function Home() {
 
   return (
     <div className="min-h-screen flex flex-col">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}
+      />
       <Navbar />
 
       {/* Hero */}
@@ -226,12 +243,20 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-slate-200 py-8 mt-auto">
-        <div className="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-2">
-            <div className="w-6 h-6 bg-indigo-600 rounded flex items-center justify-center">
-              <span className="text-white font-bold text-xs">G</span>
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="flex flex-col sm:flex-row items-start justify-between gap-6 mb-6">
+            <div className="flex items-center gap-2">
+              <div className="w-6 h-6 bg-indigo-600 rounded flex items-center justify-center">
+                <span className="text-white font-bold text-xs">G</span>
+              </div>
+              <span className="text-sm font-medium text-slate-700">GRE Practice</span>
             </div>
-            <span className="text-sm font-medium text-slate-700">GRE Practice</span>
+            <div className="flex flex-wrap gap-x-6 gap-y-2">
+              <Link href="/free-gre-practice-test" className="text-sm text-slate-500 hover:text-indigo-600 transition-colors">Free GRE Practice Test</Link>
+              <Link href="/gre-verbal-practice" className="text-sm text-slate-500 hover:text-indigo-600 transition-colors">GRE Verbal Practice</Link>
+              <Link href="/gre-quantitative-practice" className="text-sm text-slate-500 hover:text-indigo-600 transition-colors">GRE Quantitative Practice</Link>
+              <a href="#pricing" className="text-sm text-slate-500 hover:text-indigo-600 transition-colors">Pricing</a>
+            </div>
           </div>
           <p className="text-sm text-slate-400">© 2025 GRE Practice. All rights reserved.</p>
         </div>
