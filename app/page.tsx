@@ -270,6 +270,63 @@ export default function Home() {
               </div>
             ))}
           </div>
+
+          {/* Drill packs */}
+          <div className="mt-16">
+            <h3 className="text-xl font-bold text-slate-900 text-center mb-2">Drill packs</h3>
+            <p className="text-slate-500 text-center text-sm mb-8 max-w-xl mx-auto">
+              Practice one section at a time with instant feedback — sold separately, so you only
+              pay for what you need. First 10 questions per section (and your first essay grading)
+              are free.
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {[
+                {
+                  title: 'Quant Drills',
+                  color: 'text-blue-700',
+                  border: 'border-blue-200 bg-blue-50/50',
+                  items: [['100 questions', '$5'], ['200 questions', '$7'], ['500 questions', '$10']],
+                  note: 'All four question types · pick your difficulty · unlimited revisits',
+                },
+                {
+                  title: 'Verbal Drills',
+                  color: 'text-violet-700',
+                  border: 'border-violet-200 bg-violet-50/50',
+                  items: [['100 questions', '$5'], ['200 questions', '$7'], ['500 questions', '$10']],
+                  note: 'Reading, text completion & sentence equivalence · unlimited revisits',
+                },
+                {
+                  title: 'Essay Grading',
+                  color: 'text-emerald-700',
+                  border: 'border-emerald-200 bg-emerald-50/50',
+                  items: [['10 essays graded', '$5'], ['50 essays graded', '$10']],
+                  note: 'AI score on the 0–6 GRE rubric with written feedback',
+                },
+              ].map((pack) => (
+                <div key={pack.title} className={`rounded-2xl border p-6 flex flex-col ${pack.border}`}>
+                  <h4 className={`font-semibold text-lg mb-3 ${pack.color}`}>{pack.title}</h4>
+                  <ul className="space-y-2 mb-4">
+                    {pack.items.map(([label, price]) => (
+                      <li key={label} className="flex items-center justify-between text-sm">
+                        <span className="text-slate-700">{label}</span>
+                        <span className={`font-bold ${pack.color}`}>{price}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="text-xs text-slate-500 mb-5 flex-1">{pack.note}</p>
+                  <button
+                    onClick={() => router.push(user ? '/drills' : '/auth?mode=signup')}
+                    className="w-full py-2.5 rounded-xl font-semibold text-sm bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 transition-colors"
+                  >
+                    Start free →
+                  </button>
+                </div>
+              ))}
+            </div>
+            <p className="text-center text-xs text-slate-400 mt-6">
+              Upgrading a question pack? You only pay the difference.
+            </p>
+          </div>
         </div>
       </section>
 
