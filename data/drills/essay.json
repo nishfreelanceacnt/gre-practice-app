@@ -1,0 +1,362 @@
+[
+ {
+  "task_type": "issue",
+  "prompt": "Claim: Arts education is as important as science education for the development of creative, critical thinking in students. Reason: Engaging with the arts fosters innovation and problem-solving skills that are applicable across all disciplines. Discuss the extent to which you agree or disagree with this claim. Provide reasons and examples to support your position.",
+  "id": "de-10a52858bbe3",
+  "_hash": "10a52858bbe3"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Some people believe that the primary purpose of education is to prepare individuals to become productive members of society, while others argue that education should focus on personal growth and the pursuit of knowledge for its own sake. Discuss your position on this issue, providing reasons and examples to support your view.",
+  "id": "de-57fdc802143c",
+  "_hash": "57fdc802143c"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "A recent study found that employees who work from home are more productive than those who work from an office. Based on these findings, a company plans to close its offices and transition to a fully remote workforce to increase productivity. Discuss how well-reasoned you find this argument. Consider the study's potential limitations, other factors that could affect productivity, and any counterarguments.",
+  "id": "de-3a5529062c7e",
+  "_hash": "3a5529062c7e"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "A health club claims that installing air purification systems in all its facilities has led to a 20% increase in membership. The club concludes that improving air quality was responsible for the membership increase. Analyze this argument, considering assumptions, possible alternative explanations, and the relationship between the evidence provided and the conclusion drawn.",
+  "id": "de-d72279094848",
+  "_hash": "d72279094848"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Digital communication tools have made traditional face-to-face communication less important in both personal and professional contexts. Discuss the extent to which you agree or disagree with this statement, providing reasons and examples to justify your position.",
+  "id": "de-4eeaef422b88",
+  "_hash": "4eeaef422b88"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Some people believe that government funding should primarily be allocated to urban development projects rather than rural infrastructure improvements. Others argue that rural areas deserve an equal share of resources to support sustainable development and prevent urban overpopulation. Discuss which side of the debate you find more compelling and provide reasons for your choice.",
+  "id": "de-4de3ac35901c",
+  "_hash": "4de3ac35901c"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Technology is rapidly replacing traditional teaching methods, with online courses and digital tools becoming pivotal in education systems. While some argue that this shift enhances learning opportunities and access, others claim it undermines interpersonal skills and the quality of education. Which perspective do you agree with, and why?",
+  "id": "de-1ce8d3252994",
+  "_hash": "1ce8d3252994"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a memorandum from the director of HealthyLife, a wellness center: \"Recently, our yoga classes have become more popular than our aerobics sessions. To capitalize on this trend, we should convert all our aerobics classes into yoga classes to maximize attendance and increase profits.\" Discuss how well reasoned you find this argument.",
+  "id": "de-88d98cd22808",
+  "_hash": "88d98cd22808"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a report from the town planning committee: \"In the past year, the number of visitors to our local museum has increased by 30%. This increase coincided with the opening of a new art exhibit. Therefore, to ensure continued growth in visitor numbers, we should regularly introduce new art exhibits.\" Discuss how well reasoned you find this argument.",
+  "id": "de-492331a5d041",
+  "_hash": "492331a5d041"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a memo from a member of the city council: \"The recent decrease in neighborhood crime rates is due to the installation of additional streetlights. To further reduce crime, we should increase the number of streetlights throughout the city.\" Discuss how well reasoned you find this argument.",
+  "id": "de-e91956f30a9a",
+  "_hash": "e91956f30a9a"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Governments should prioritize funding for public transportation projects over road and highway expansions to address urban congestion and reduce environmental impact. Discuss the extent to which you agree or disagree with this claim, providing reasons for your position.",
+  "id": "de-5de92f25704f",
+  "_hash": "5de92f25704f"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "In an increasingly globalized world, it is more important for individuals to maintain their own cultural identities than to adopt new, foreign cultures. Discuss the claim and reason whether preserving one's cultural heritage outweighs the benefits of cultural adaptation.",
+  "id": "de-b546224b7d33",
+  "_hash": "b546224b7d33"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a letter to the editor of a community newspaper: 'Our town's recent decision to build a new sports complex will undoubtedly lead to economic growth. Similar projects in neighboring towns have attracted sports tournaments, increased tourism, and boosted local businesses. Therefore, our sports complex investment will result in similar economic benefits.' Analyze the argument, identifying assumptions made and discussing how they affect its validity.",
+  "id": "de-168fbfb30dbd",
+  "_hash": "168fbfb30dbd"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in an article in a scientific journal: 'A recent study indicates that people who consume at least one cup of coffee daily have a lower risk of developing certain chronic diseases. Consequently, increasing coffee consumption could be an effective public health strategy to improve long-term wellness.' Evaluate the argument by examining its underlying assumptions and the evidence provided.",
+  "id": "de-b902d7a11683",
+  "_hash": "b902d7a11683"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following is from a business consultancy report: 'Our analysis shows that companies with open office plans report higher employee collaboration and satisfaction rates. Therefore, businesses should consider transitioning to open office environments to enhance teamwork and morale.' Discuss the strengths and weaknesses of this reasoning, paying attention to the assumptions it makes about workplace dynamics.",
+  "id": "de-5a2427f7ed83",
+  "_hash": "5a2427f7ed83"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "The proliferation of digital media has diminished the importance of traditional books in cultivating imagination and critical thinking. Discuss the extent to which you agree or disagree with this statement, supporting your position with specific reasons and examples.",
+  "id": "de-ecd1465a5afc",
+  "_hash": "ecd1465a5afc"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Scientific research should prioritize global challenges, such as climate change and pandemics, over individual or local issues. Write a response in which you discuss the extent to which you agree or disagree with the statement and explain your reasoning.",
+  "id": "de-5473d7c32719",
+  "_hash": "5473d7c32719"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a business magazine: 'Companies that allow employees to work from home report improved employee satisfaction and productivity levels. Therefore, all companies should implement work-from-home policies to achieve similar results.' Write a response in which you analyze the assumptions underlying this argument and consider what evidence would strengthen or weaken its claims.",
+  "id": "de-0651d51a2cb2",
+  "_hash": "0651d51a2cb2"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The city council has proposed building additional bicycle lanes, suggesting that this will reduce traffic congestion and promote healthier lifestyles among residents. Write a response in which you analyze the assumptions in the council’s proposal. Evaluate how these assumptions affect the argument's validity and what evidence would be necessary to assess the outcomes.",
+  "id": "de-dbe35fc391da",
+  "_hash": "dbe35fc391da"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Artistic expressions should be censored to prevent social unrest and preserve cultural values. Discuss the extent to which you agree or disagree with this statement, providing reasons and examples to support your views.",
+  "id": "de-ca856e4f29c2",
+  "_hash": "ca856e4f29c2"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Art and music education should be given equal importance as mathematics and science in the school curriculum. Discuss the extent to which you agree or disagree with this statement, providing specific reasons and examples to support your position.",
+  "id": "de-c758af366e6b",
+  "_hash": "c758af366e6b"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "In today's digital age, maintaining privacy has become more important than ensuring security. Discuss the extent to which you agree or disagree with this view, using specific examples and reasoning to support your perspective.",
+  "id": "de-c9bbe8a764d6",
+  "_hash": "c9bbe8a764d6"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a memo from the manager of a coffee shop: \"Our coffee shop's sales have declined over the past three months, and most of our competitors have reported an increase in sales during the same period. Therefore, we must be doing something wrong in our marketing strategy. We should hire a new marketing team to reverse this trend.\" Write a response in which you discuss what questions would need to be answered to evaluate the conclusion and reasoning of this argument. Be sure to explain how the answers to these questions would help to assess whether the conclusion is valid.",
+  "id": "de-a1e787802710",
+  "_hash": "a1e787802710"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a newsletter for a local community center: \"Attendance at our evening yoga classes has decreased since we introduced a new membership fee. Therefore, the fee is too high and is deterring people from attending. To increase attendance, we should eliminate the fee altogether.\" Write a response in which you analyze the assumptions underlying this argument. Discuss what questions would need to be addressed to determine if this reasoning is sound.",
+  "id": "de-6006f11ac511",
+  "_hash": "6006f11ac511"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Technological advancements inevitably lead to a decrease in the quality of human interactions. Discuss the extent to which you agree or disagree with this statement, providing reasons and examples to support your opinion.",
+  "id": "de-2f4a87b3e6fb",
+  "_hash": "2f4a87b3e6fb"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Some believe that the primary role of education should be to prepare students for the workforce, while others think it should focus on fostering critical thinking and personal growth. Discuss your perspective on this statement, providing reasons and examples to support your view.",
+  "id": "de-f820a6235090",
+  "_hash": "f820a6235090"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "The best way to tackle climate change is through individual lifestyle changes rather than large-scale governmental policies. Discuss the extent to which you agree or disagree with this statement, supporting your position with reasons and examples.",
+  "id": "de-fb3d007b98ba",
+  "_hash": "fb3d007b98ba"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in an editorial in a city newspaper: 'Recently, the city’s public park facilities have received fewer visitors, particularly during weekdays. To attract more people, the city should increase the number of weekend events and decrease weekday staffing. These changes will lead to better resource allocation and improved visitor satisfaction.' Discuss how well-reasoned you find this argument, identifying the assumptions and suggesting ways this reasoning could be strengthened or undermined.",
+  "id": "de-f802e4407388",
+  "_hash": "f802e4407388"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a memo from a regional airline company: 'Our passenger numbers have declined over the past year. We should reduce the number of flights and increase ticket prices to maximize profitability. This strategy will ensure that we target only those who are willing to pay more for our services.' Discuss the validity of this argument, considering the assumptions made and potential consequences of the proposed strategy.",
+  "id": "de-0a8bbc53e382",
+  "_hash": "0a8bbc53e382"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following argument was made in a business magazine: 'Companies that implement remote work policies see an increase in employee satisfaction, leading to a 20% increase in productivity. Therefore, to boost productivity, every company should allow employees to work from home.' Evaluate how well-reasoned this argument is, identifying any underlying assumptions and considering potential flaws or alternative explanations.",
+  "id": "de-1cd78b5bfe47",
+  "_hash": "1cd78b5bfe47"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "The primary purpose of the arts is to challenge our perspectives and provoke thought, rather than to entertain. Discuss the extent to which you agree or disagree with this statement. Use relevant reasons and/or examples to support your viewpoint.",
+  "id": "de-8844e9577014",
+  "_hash": "8844e9577014"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Public transportation systems should be free of charge for all users to promote environmental sustainability and equal access. Discuss the extent to which you agree or disagree with this assertion. Provide reasons and examples to substantiate your position.",
+  "id": "de-74a8c367f9c5",
+  "_hash": "74a8c367f9c5"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "In the modern world, the ability to adapt and learn new skills quickly is more important for career success than having specific expertise. Discuss the extent to which you agree or disagree with this claim, providing reasons and illustrations to support your argument.",
+  "id": "de-fe1c3605e83b",
+  "_hash": "fe1c3605e83b"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "A recent survey showed that students who do not participate in extracurricular activities have lower academic performance compared to those who do. Therefore, to improve academic performance, students should be required to participate in at least two extracurricular activities. Discuss how well-reasoned you find this argument. Analyze the assumptions made and consider alternative explanations for the findings.",
+  "id": "de-eaaf0cda795b",
+  "_hash": "eaaf0cda795b"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "An article in a local newspaper claims that implementing a four-day workweek would significantly boost employee productivity. The article cites a study from a company where productivity reportedly increased after switching to a four-day week. Evaluate the logical reasoning in this argument, identifying any assumptions and considering how representative this study might be.",
+  "id": "de-476ef316ff21",
+  "_hash": "476ef316ff21"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Governments should prioritize funding for scientific research over the arts because advancements in technology have a more significant impact on the quality of life. Discuss the extent to which you agree or disagree with this statement, providing reasons and examples to support your view.",
+  "id": "de-0f2853df2a98",
+  "_hash": "0f2853df2a98"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Social media platforms have a responsibility to actively monitor and regulate misinformation because of their influence on public opinion and behavior. Discuss the extent to which you agree or disagree with the statement, supporting your viewpoint with relevant examples.",
+  "id": "de-5f7512d01e1d",
+  "_hash": "5f7512d01e1d"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a report from the Human Resources department at a large corporation: 'Over the past year, the majority of employees who participated in the company’s wellness program reported higher job satisfaction. Therefore, expanding the wellness program to include more activities will likely increase overall employee satisfaction even further.' Analyze the reasoning behind this conclusion, identifying any assumptions and alternative explanations that could weaken the argument.",
+  "id": "de-a0cc5f8efdab",
+  "_hash": "a0cc5f8efdab"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following is a statement from a local environmental group: 'During the past decade, our city park has seen a significant decline in bird populations. Since the use of chemical fertilizers in nearby public gardens has increased during the same period, reducing these fertilizers will help restore the bird population to previous levels.' Evaluate the argument and identify any assumptions or alternative factors that might challenge the validity of the conclusion.",
+  "id": "de-3ac12fea7a51",
+  "_hash": "3ac12fea7a51"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Technological advancements should not replace traditional teaching methods in education because they do not offer the same depth of understanding. Discuss the extent to which you agree or disagree with this statement, providing specific examples to support your argument.",
+  "id": "de-4608b244a8d4",
+  "_hash": "4608b244a8d4"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Modern technologies have led to an increase in remote work opportunities, altering the traditional dynamics of employment. Discuss the effects of remote work on employee productivity and work-life balance.",
+  "id": "de-8f12d97b6068",
+  "_hash": "8f12d97b6068"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "In today's society, artistic expression is often undervalued compared to scientific progress. To what extent do you agree or disagree with the notion that art is as critical as science in contributing to societal development?",
+  "id": "de-ba545d0c661a",
+  "_hash": "ba545d0c661a"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "A recent survey indicates that students who study in silence achieve higher grades than those who study with background music. Based on this survey, a local school is considering implementing a policy to ban music in the study hall. Write a response in which you evaluate the argument's validity, focusing on assumptions and alternative explanations.",
+  "id": "de-cdb30b9fa85d",
+  "_hash": "cdb30b9fa85d"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a business proposal: \"Since customers have responded positively to our test marketing of chocolate-flavored hot beverages, expanding the offering to all our café locations will significantly boost our sales.\" Analyze the reasoning behind this proposal and discuss what evidence would strengthen or weaken its conclusion.",
+  "id": "de-6e2a8fd76277",
+  "_hash": "6e2a8fd76277"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Social media platforms have democratized information sharing, allowing anyone to voice their opinions to a global audience. Discuss the impact of this democratization on the quality of public discourse and decision-making.",
+  "id": "de-3d492c05e767",
+  "_hash": "3d492c05e767"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Public art installations should be funded solely by private donations rather than government resources, as they cater to specific artistic tastes rather than serving a universal public interest. Discuss the extent to which you agree or disagree with this statement. Support your position with reasons and examples.",
+  "id": "de-081832bf2b79",
+  "_hash": "081832bf2b79"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "In the modern workplace, soft skills like empathy and communication should be valued more than technical skills. Discuss the extent to which you agree or disagree with this statement. Support your argument with specific examples and reasoning.",
+  "id": "de-9f791bb756aa",
+  "_hash": "9f791bb756aa"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "A town council proposes to reduce the public library's budget, arguing that increased personal device usage and online access make traditional libraries less necessary. Evaluate this argument, identifying any assumptions it makes and discussing what evidence might strengthen or undermine the conclusion.",
+  "id": "de-b9991a19d722",
+  "_hash": "b9991a19d722"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "A recent study found that students who took handwritten notes scored higher on exams than those who used laptops. Therefore, schools should ban laptops in classrooms to improve academic performance. Analyze the reasoning behind this argument, considering its assumptions and suggesting ways the logic could be supported or challenged.",
+  "id": "de-37b927568ffc",
+  "_hash": "37b927568ffc"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "The trend of remote work should be encouraged because it leads to increased productivity and improved work-life balance. Discuss the extent to which you agree or disagree with this statement, providing reasons and examples to support your view.",
+  "id": "de-459d47e1d0ae",
+  "_hash": "459d47e1d0ae"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "In today's world, the widespread availability of information has diminished the value of a formal education. Discuss the extent to which you agree or disagree with this claim, supporting your position with reasons and examples.",
+  "id": "de-7303743f9066",
+  "_hash": "7303743f9066"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "The primary purpose of public transportation should be to reduce traffic congestion, not to provide affordable transportation options. Discuss the extent to which you agree or disagree with this statement.",
+  "id": "de-5c6a9f5d72db",
+  "_hash": "5c6a9f5d72db"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a report from a city planning committee: 'Recent surveys show that more residents are interested in outdoor recreation. Therefore, we should convert vacant lots into parks to benefit the community.' Discuss how well reasoned this argument is, pointing out any logical flaws or assumptions and suggesting what additional evidence might be necessary.",
+  "id": "de-9948ed590161",
+  "_hash": "9948ed590161"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a newsletter for a software company: 'Our recent increase in profits can be attributed to our new customer feedback system. Therefore, continuing to invest in similar technologies will ensure even greater profits in the future.' Analyze the assumptions underlying this argument and consider what additional evidence is needed to evaluate its claims.",
+  "id": "de-5dbfb98b492b",
+  "_hash": "5dbfb98b492b"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following is from an editorial in a health magazine: 'With the rise of wearable fitness technology, people are now more health-conscious than ever. Consequently, sales of sugary drinks will decline significantly in the upcoming years.' Evaluate the reasoning behind this prediction, identifying any assumptions and potential weaknesses.",
+  "id": "de-2c9def4f78b5",
+  "_hash": "2c9def4f78b5"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "Technology companies have an obligation to ensure the ethical use of their products by consumers. Write a response in which you discuss the extent to which you agree or disagree with the statement and explain your reasoning. Support your position with relevant examples and evidence.",
+  "id": "de-3f812e9f5d7e",
+  "_hash": "3f812e9f5d7e"
+ },
+ {
+  "task_type": "issue",
+  "prompt": "The value of a college education is more about developing critical thinking skills than preparing for a specific career. Write a response in which you discuss the extent to which you agree or disagree with the statement and explain your reasoning. Support your position with relevant examples and evidence.",
+  "id": "de-54e48b07029d",
+  "_hash": "54e48b07029d"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "The following appeared in a business magazine article: \"Sales of eco-friendly products have increased by 20% over the last year, which indicates that consumers are genuinely concerned about the environment.\" Discuss how well reasoned you find this argument.",
+  "id": "de-0500fd626f3d",
+  "_hash": "0500fd626f3d"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "A recent survey conducted by a fast-food chain reports that customers who eat vegetarian options frequently are more satisfied with their meals than those who eat meat options. Evaluate the effectiveness of this survey's argument.",
+  "id": "de-31d5466d0d9c",
+  "_hash": "31d5466d0d9c"
+ },
+ {
+  "task_type": "argument",
+  "prompt": "In a local newspaper, a columnist argues that since the implementation of a new city-wide fitness program, the number of people using public parks for exercise has doubled, proving the success of the program. Discuss the assumptions underlying this argument and evaluate its logical soundness.",
+  "id": "de-88f818f3dd68",
+  "_hash": "88f818f3dd68"
+ }
+]

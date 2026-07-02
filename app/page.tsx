@@ -174,6 +174,33 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Drills */}
+      <section className="py-16 bg-white border-y border-slate-200">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="bg-gradient-to-br from-emerald-50 to-teal-50 border border-emerald-200 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div>
+              <p className="text-xs font-bold text-emerald-700 uppercase tracking-wide mb-2">
+                New — Drill Practice
+              </p>
+              <h2 className="text-2xl font-bold text-slate-900 mb-2">
+                Not ready for a full test? Drill one section at a time.
+              </h2>
+              <p className="text-slate-600 text-sm max-w-xl">
+                Quick, focused sessions on just Quant, just Verbal, or just Essays — pick your
+                difficulty, practice timed or untimed, and get instant answers with explanations
+                after every question. Your first 10 questions per section are free.
+              </p>
+            </div>
+            <button
+              onClick={() => router.push(user ? '/drills' : '/auth?mode=signup')}
+              className="shrink-0 px-6 py-3 bg-emerald-600 text-white font-semibold rounded-xl hover:bg-emerald-700 transition-colors text-sm"
+            >
+              Try free drills →
+            </button>
+          </div>
+        </div>
+      </section>
+
       {/* Pricing */}
       <section id="pricing" className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4">

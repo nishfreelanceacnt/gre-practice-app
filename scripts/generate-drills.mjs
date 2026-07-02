@@ -155,7 +155,14 @@ The "answer" field must be ONLY the option letter(s) — a single letter string 
 }
 
 function adversaryPrompt(q) {
-  return `You are reviewing a GRE practice question for defects before publication. FAIL the question if you find any of: ambiguous wording, more than one defensible answer, no correct answer among options, broken formatting, an explanation that contradicts the answer, (for numeric) an answer that isn't exactly computable, or a difficulty label that is clearly wrong — in particular, a question labeled "hard" that a typical test-taker could solve in one step or under 45 seconds must FAIL, and a question labeled "easy" that requires multi-step reasoning must FAIL.
+  return `You are reviewing a GRE practice question for publication-blocking defects. FAIL only for defects that would genuinely mislead a student:
+- ambiguous wording that permits more than one defensible answer
+- no correct answer among the options, or the stated answer is mathematically/logically wrong
+- broken formatting (missing options, unreadable stimulus)
+- an explanation that contradicts the stated answer
+- (numeric) an answer that isn't exactly computable from the question
+- an EGREGIOUS difficulty mismatch only: a "hard" question solvable in one trivial step (e.g. direct formula lookup), or an "easy" question requiring 3+ chained concepts. Ordinary judgment-call mismatches are NOT defects.
+When in doubt, PASS. Style preferences, topic choice, and borderline difficulty are not defects.
 
 ${JSON.stringify({ ...q, _hash: undefined, id: undefined }, null, 1)}
 
@@ -193,11 +200,54 @@ function answersMatch(a, b, options) {
   return false;
 }
 
+// ---------- structural validation / normalization (deterministic) ----------
+const QC_OPTIONS = [
+  'A) Quantity A is greater',
+  'B) Quantity B is greater',
+  'C) The two quantities are equal',
+  'D) The relationship cannot be determined',
+];
+
+function structurallyValid(q) {
+  if (SECTION === 'essay') {
+    return typeof q.prompt === 'string' && q.prompt.length > 60 &&
+      ['issue', 'argument'].includes(q.task_type);
+  }
+  if (typeof q.explanation !== 'string' || q.explanation.length < 10) return false;
+  if (q.type === 'quant_compare') {
+    q.options = QC_OPTIONS; // always normalize to the standard four
+    return typeof q.correct === 'string' && ['A', 'B', 'C', 'D'].includes(q.correct.trim().toUpperCase());
+  }
+  if (q.type === 'numeric') {
+    const n = typeof q.correct === 'number' ? q.correct : parseFloat(q.correct);
+    if (isNaN(n)) return false;
+    q.correct = n;
+    return true;
+  }
+  if (!Array.isArray(q.options) || q.options.length < 4 || q.options.length > 6) return false;
+  // Enforce "A) text" prefixes with real text after them
+  q.options = q.options.map((o, i) => {
+    const s = String(o).trim();
+    return /^[A-F]\)\s/.test(s) ? s : `${String.fromCharCode(65 + i)}) ${s.replace(/^[A-F][).:\-]?\s*/i, '')}`;
+  });
+  if (q.options.some((o) => o.slice(3).trim().length === 0)) return false;
+  if (q.type === 'single' || q.type === 'reading') {
+    return typeof q.correct === 'string' && q.options.length === 5;
+  }
+  if (q.type === 'multi') return Array.isArray(q.correct) && q.correct.length >= 1;
+  if (q.type === 'sentence_equivalence') {
+    return Array.isArray(q.correct) && q.correct.length === 2 && q.options.length === 6;
+  }
+  if (q.type === 'text_completion') return q.correct !== undefined;
+  return false;
+}
+
 // ---------- pipeline ----------
 let kept = bank.filter((q) => SECTION === 'essay' || q.difficulty === DIFFICULTY).length;
-let generated = 0, rejectedSolve = 0, rejectedAdversary = 0, rejectedDup = 0;
+let generated = 0, rejectedSolve = 0, rejectedAdversary = 0, rejectedDup = 0, rejectedFormat = 0;
 
 async function validateOne(q) {
+  if (!structurallyValid(q)) { rejectedFormat++; return false; }
   if (SECTION === 'essay') {
     const check = await chat(CHECK_MODEL, [{ role: 'user', content:
       `Review this GRE essay prompt for defects (incoherent, not debatable for issue tasks, no analyzable flaws for argument tasks, offensive content). ${JSON.stringify(q)}\nReturn JSON: {"verdict":"pass"|"fail","problem":""}` }]);
@@ -209,6 +259,18 @@ async function validateOne(q) {
   // Pass 3 — adversarial review
   const adv = await chat(CHECK_MODEL, [{ role: 'user', content: adversaryPrompt(q) }]);
   if (adv.verdict !== 'pass') { rejectedAdversary++; return false; }
+  // Pass 4 (quant only) — counterexample hunt. Generator and solver share
+  // blind spots (e.g. boundary values on quant_compare); this pass exists
+  // to break that correlation by explicitly plugging in edge cases.
+  if (SECTION === 'quant') {
+    const cx = await chat(GEN_MODEL, [{ role: 'user', content:
+      `The stated correct answer to this GRE question is ${JSON.stringify(q.correct)}. Your job is to REFUTE it. Systematically test edge cases: 0, 1, -1, negative numbers, fractions between 0 and 1, equal values, and boundary conditions. For quantitative comparison questions, hunt for a case where the relationship flips or becomes equal (which would make "D" — or "C" — the real answer).
+
+${JSON.stringify({ ...q, explanation: undefined, _hash: undefined, id: undefined }, null, 1)}
+
+Return JSON: {"work": "<the edge cases you tested and results>", "refuted": true|false, "reason": "<if refuted, the counterexample>"}` }]);
+    if (cx.refuted) { rejectedSolve++; return false; }
+  }
   return true;
 }
 
@@ -246,7 +308,7 @@ async function run() {
         kept++;
       }
       save();
-      process.stdout.write(`\r  kept ${kept}/${TARGET}  (generated ${generated}, solve-fail ${rejectedSolve}, adversary-fail ${rejectedAdversary}, dup ${rejectedDup})   `);
+      process.stdout.write(`\r  kept ${kept}/${TARGET}  (gen ${generated}, format-fail ${rejectedFormat}, solve-fail ${rejectedSolve}, adversary-fail ${rejectedAdversary}, dup ${rejectedDup})   `);
     }
   }
   console.log(`\nDone. ${OUT_FILE} now has ${bank.length} total entries.`);

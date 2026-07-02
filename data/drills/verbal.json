@@ -1,0 +1,2847 @@
+[
+ {
+  "id": "dv-27595c647443",
+  "type": "sentence_equivalence",
+  "stimulus": "The scientist's approach to problem-solving was both ______ and methodical, ensuring that no detail was overlooked.",
+  "question": "Choose the two words that best complete the sentence.",
+  "options": [
+   "A) innovative",
+   "B) haphazard",
+   "C) systematic",
+   "D) erratic",
+   "E) structured",
+   "F) reckless"
+  ],
+  "correct": [
+   "C",
+   "E"
+  ],
+  "difficulty": "easy",
+  "explanation": "The sentence indicates a careful and organized approach, so 'systematic' and 'structured' both fit the context of being methodical.",
+  "_hash": "27595c647443"
+ },
+ {
+  "id": "dv-f672ee02dede",
+  "type": "text_completion",
+  "stimulus": "The comedian's jokes were so ______ that the audience couldn't help but laugh hysterically.",
+  "question": "Choose the correct word to fill in the blank.",
+  "options": [
+   "A) dull",
+   "B) hilarious",
+   "C) somber",
+   "D) grim",
+   "E) tedious"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "easy",
+  "explanation": "The result of the jokes was that the audience laughed hysterically, so 'hilarious' is the most appropriate word to describe the jokes.",
+  "_hash": "f672ee02dede"
+ },
+ {
+  "id": "dv-769a5095020e",
+  "type": "text_completion",
+  "stimulus": "The artist was known for his ______ use of colors, which gave his paintings a unique vibrancy.",
+  "question": "Choose the correct word to fill in the blank.",
+  "options": [
+   "A) timid",
+   "B) bold",
+   "C) cautious",
+   "D) reserved",
+   "E) subdued"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "easy",
+  "explanation": "The word 'unique vibrancy' suggests bright and daring use of colors, which aligns with 'bold'.",
+  "_hash": "769a5095020e"
+ },
+ {
+  "id": "dv-fe0e6f12ffe9",
+  "type": "text_completion",
+  "stimulus": "Unlike John, who was quite reserved, his brother was extremely ______ at social events, often engaging everyone in lively conversation.",
+  "question": "Choose the correct word to fill in the blank.",
+  "options": [
+   "A) withdrawn",
+   "B) reticent",
+   "C) gregarious",
+   "D) shy",
+   "E) bashful"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "The contrast with 'reserved' and the context of engaging in lively conversation suggest that 'gregarious' is the best fit, as it means sociable and outgoing.",
+  "_hash": "fe0e6f12ffe9"
+ },
+ {
+  "id": "dv-afe9d4182596",
+  "type": "text_completion",
+  "stimulus": "With a _______ demeanor, the teacher calmly addressed the concerns of worried parents during the school meeting.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) frantic",
+   "B) composed",
+   "C) agitated",
+   "D) irritable",
+   "E) perturbed"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "easy",
+  "explanation": "The context of the teacher addressing concerns calmly suggests a 'composed' demeanor.",
+  "_hash": "afe9d4182596"
+ },
+ {
+  "id": "dv-9e29be40c667",
+  "type": "text_completion",
+  "stimulus": "The artist's latest work was _______ as it departed significantly from her usual style, surprising many of her followers.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) innovative",
+   "B) conventional",
+   "C) predictable",
+   "D) derivative",
+   "E) monotonous"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "easy",
+  "explanation": "The departure from her usual style suggests that the work was 'innovative'.",
+  "_hash": "9e29be40c667"
+ },
+ {
+  "id": "dv-b75c24457eec",
+  "type": "text_completion",
+  "stimulus": "The committee's decision was both unanimous and ________, leaving no room for interpretation.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) equivocal",
+   "B) ambiguous",
+   "C) clear",
+   "D) vague",
+   "E) obscure"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "The phrase 'leaving no room for interpretation' indicates that the decision was 'clear'.",
+  "_hash": "b75c24457eec"
+ },
+ {
+  "id": "dv-b40e17b48101",
+  "type": "sentence_equivalence",
+  "stimulus": "Her ability to effortlessly balance multiple tasks made her _______ to her team, who frequently relied on her for support.",
+  "question": "Select the two options that best fit the meaning of the sentence as a whole.",
+  "options": [
+   "A) indispensable",
+   "B) dispensable",
+   "C) crucial",
+   "D) irrelevant",
+   "E) unimportant",
+   "F) vital"
+  ],
+  "correct": [
+   "A",
+   "F"
+  ],
+  "difficulty": "easy",
+  "explanation": "Both 'indispensable' and 'vital' mean essential, aligning with the team's dependence on her.",
+  "_hash": "b40e17b48101"
+ },
+ {
+  "id": "dv-7d37ea2372bf",
+  "type": "text_completion",
+  "stimulus": "The library's new digital catalog system has _____ the process of finding books, making it much more efficient for users.",
+  "question": "Choose the best word to fill the blank.",
+  "options": [
+   "A) complicated",
+   "B) hindered",
+   "C) streamlined",
+   "D) obscured",
+   "E) abandoned"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "The context suggests that the digital catalog system improved efficiency, so 'streamlined' is the correct choice.",
+  "_hash": "7d37ea2372bf"
+ },
+ {
+  "id": "dv-cd6ec35c30dd",
+  "type": "sentence_equivalence",
+  "stimulus": "The film’s plot was so ________ that even the most attentive viewers had difficulty following it.",
+  "question": "Which two words best complete the sentence?",
+  "options": [
+   "A) intricate",
+   "B) simple",
+   "C) convoluted",
+   "D) tedious",
+   "E) clear",
+   "F) straightforward"
+  ],
+  "correct": [
+   "A",
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "'Intricate' and 'convoluted' both describe a plot that is complex and difficult to follow, fitting the context of the sentence.",
+  "_hash": "cd6ec35c30dd"
+ },
+ {
+  "id": "dv-22388bb3cfc2",
+  "type": "text_completion",
+  "stimulus": "Although the new policy was introduced to improve workflow efficiency, it was met with ________ from some employees who were accustomed to the older system.",
+  "question": "Select the word that best completes the text.",
+  "options": [
+   "A) enthusiasm",
+   "B) resistance",
+   "C) indifference",
+   "D) excitement",
+   "E) joy"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "The use of 'although' indicates a contrast, so 'resistance' fits as it contrasts with the purpose of the policy to improve efficiency.",
+  "_hash": "22388bb3cfc2"
+ },
+ {
+  "id": "dv-0e9bab3cb34c",
+  "type": "text_completion",
+  "stimulus": "The new assistant quickly became an _______ part of the team, often suggesting innovative solutions to complex problems.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) essential",
+   "B) inconsequential",
+   "C) reluctant",
+   "D) trivial",
+   "E) passive"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "easy",
+  "explanation": "The context suggests the assistant is integral to the team, making 'essential' the correct choice. Other options imply a lack of importance.",
+  "_hash": "0e9bab3cb34c"
+ },
+ {
+  "id": "dv-6bee3ecc4992",
+  "type": "sentence_equivalence",
+  "stimulus": "Although the movie received mixed reviews, it was generally agreed that the cinematography was ________.",
+  "question": "Select the two words that, when used to complete the sentence, fit the meaning.",
+  "options": [
+   "A) mediocre",
+   "B) stunning",
+   "C) impressive",
+   "D) unremarkable",
+   "E) lackluster",
+   "F) beautiful"
+  ],
+  "correct": [
+   "B",
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "Both 'stunning' and 'impressive' suggest that the cinematography was well-regarded, fitting the context of general agreement on its quality.",
+  "_hash": "6bee3ecc4992"
+ },
+ {
+  "id": "dv-bdcd766d7b77",
+  "type": "text_completion",
+  "stimulus": "Despite the team's best efforts, the project was ultimately _______ due to unforeseen financial difficulties.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) completed",
+   "B) abandoned",
+   "C) prolonged",
+   "D) simplified",
+   "E) enriched"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "easy",
+  "explanation": "The phrase 'unforeseen financial difficulties' suggests a negative outcome, making 'abandoned' the correct choice as it indicates the project was stopped.",
+  "_hash": "bdcd766d7b77"
+ },
+ {
+  "id": "dv-1e921d84f474",
+  "type": "text_completion",
+  "stimulus": "Her meticulous attention to detail was her greatest _______ as an editor, ensuring that every manuscript was error-free before publication.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) flaw",
+   "B) burden",
+   "C) asset",
+   "D) liability",
+   "E) nuisance"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "The context suggests that attention to detail is positive for ensuring quality, making 'asset' the fitting word to describe something beneficial.",
+  "_hash": "1e921d84f474"
+ },
+ {
+  "id": "dv-4a3df63ae9ae",
+  "type": "single",
+  "stimulus": "The new intern quickly gained a reputation for being __________, always eager to learn and take on new challenges.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) lazy",
+   "B) apathetic",
+   "C) enthusiastic",
+   "D) passive",
+   "E) indifferent"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "An intern eager to learn and take on challenges would be described as 'enthusiastic.'",
+  "_hash": "4a3df63ae9ae"
+ },
+ {
+  "id": "dv-ec4e388cfd6f",
+  "type": "text_completion",
+  "stimulus": "The novelist's latest book was (i) _______ for its intricate plot but (ii) _______ for its lack of character development.",
+  "question": "Fill in both blanks.",
+  "options": [
+   "A) lauded",
+   "B) critiqued",
+   "C) lambasted",
+   "D) praised",
+   "E) celebrated",
+   "F) criticized"
+  ],
+  "correct": [
+   "A",
+   "F"
+  ],
+  "difficulty": "easy",
+  "explanation": "The plot was praised ('lauded'), while the lack of character development was criticized ('criticized').",
+  "_hash": "ec4e388cfd6f"
+ },
+ {
+  "id": "dv-627d8e57f514",
+  "type": "single",
+  "stimulus": "The ancient artifact was surprisingly __________, allowing researchers to glean significant insights from it.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) unimportant",
+   "B) informative",
+   "C) useless",
+   "D) opaque",
+   "E) misleading"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "An artifact that allows researchers to glean insights would be described as 'informative.'",
+  "_hash": "627d8e57f514"
+ },
+ {
+  "id": "dv-9861febd9f83",
+  "type": "text_completion",
+  "stimulus": "The event was (i) ________ to celebrate the community's achievements, yet it (ii) ________ a deep sense of unity among the attendees.",
+  "question": "Fill in both blanks.",
+  "options": [
+   "A) organized",
+   "B) neglected",
+   "C) ignored",
+   "D) fostered",
+   "E) disrupted",
+   "F) diminished"
+  ],
+  "correct": [
+   "A",
+   "D"
+  ],
+  "difficulty": "easy",
+  "explanation": "The event was 'organized' to celebrate, and it 'fostered' unity, indicating positive outcomes.",
+  "_hash": "9861febd9f83"
+ },
+ {
+  "id": "dv-03623aee6aac",
+  "type": "text_completion",
+  "stimulus": "The scientist's theory was initially _______ by many of his peers, but later it gained wide acceptance after further evidence was provided.",
+  "question": "Choose the most appropriate word to complete the sentence.",
+  "options": [
+   "A) dismissed",
+   "B) embraced",
+   "C) celebrated",
+   "D) renowned",
+   "E) revered"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "easy",
+  "explanation": "'Dismissed' means rejected or set aside, which fits the context of initial skepticism before acceptance.",
+  "_hash": "03623aee6aac"
+ },
+ {
+  "id": "dv-cf6a18f48799",
+  "type": "sentence_equivalence",
+  "stimulus": "Although the movie was heavily promoted, it turned out to be _____ and failed to impress both critics and audiences alike.",
+  "question": "Select the two choices that best complete the sentence.",
+  "options": [
+   "A) captivating",
+   "B) bland",
+   "C) thrilling",
+   "D) dull",
+   "E) engaging",
+   "F) tedious"
+  ],
+  "correct": [
+   "B",
+   "D"
+  ],
+  "difficulty": "easy",
+  "explanation": "'Bland' and 'dull' both describe something uninteresting, which is consistent with the movie failing to impress.",
+  "_hash": "cf6a18f48799"
+ },
+ {
+  "id": "dv-09795e183989",
+  "type": "text_completion",
+  "stimulus": "With each passing year, the ancient manuscript became more _______ as its pages started to disintegrate.",
+  "question": "Choose the most appropriate word to complete the sentence.",
+  "options": [
+   "A) robust",
+   "B) fragile",
+   "C) preserved",
+   "D) durable",
+   "E) resilient"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "easy",
+  "explanation": "'Fragile' indicates something delicate and easily damaged, fitting well with the description of the manuscript's pages disintegrating.",
+  "_hash": "09795e183989"
+ },
+ {
+  "id": "dv-3c1917e73ff9",
+  "type": "reading",
+  "stimulus": "The development of renewable energy technologies has seen significant advances in recent years. Solar and wind power, in particular, have become more efficient and affordable, leading to increased adoption worldwide. Governments are also providing incentives to encourage the transition from fossil fuels to cleaner energy sources.",
+  "question": "What is the passage mainly about?",
+  "options": [
+   "A) The disadvantages of renewable energy",
+   "B) Advances in renewable energy technologies",
+   "C) The cost of solar power compared to wind power",
+   "D) Government incentives for fossil fuel use",
+   "E) The decline of renewable energy technology"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "The passage focuses on the advances in renewable energy technologies, specifically solar and wind, and the resulting increased adoption.",
+  "_hash": "3c1917e73ff9"
+ },
+ {
+  "id": "dv-7e33307bae04",
+  "type": "sentence_equivalence",
+  "stimulus": "Despite the complexity of the subject, the professor's explanation was remarkably ______, making the difficult concepts accessible to all students.",
+  "question": "Choose two words that complete the sentence in a similar way.",
+  "options": [
+   "A) obscure",
+   "B) lucid",
+   "C) transparent",
+   "D) perplexing",
+   "E) bewildering",
+   "F) clear"
+  ],
+  "correct": [
+   "B",
+   "F"
+  ],
+  "difficulty": "easy",
+  "explanation": "Both 'lucid' (B) and 'clear' (F) suggest that the professor's explanation was easy to understand, matching the context of the sentence.",
+  "_hash": "7e33307bae04"
+ },
+ {
+  "id": "dv-9ec3e40cffe7",
+  "type": "text_completion",
+  "stimulus": "John's approach to problem-solving is often quite ________; rather than thinking outside the box, he prefers traditional methods that have reliably worked in the past.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) innovative",
+   "B) conventional",
+   "C) avant-garde",
+   "D) unorthodox",
+   "E) inventive"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "The sentence indicates that John prefers traditional methods, so 'conventional' (B) is the word that best completes the sentence.",
+  "_hash": "9ec3e40cffe7"
+ },
+ {
+  "id": "dv-508af08f7074",
+  "type": "reading",
+  "stimulus": "The invention of the printing press in the 15th century by Johannes Gutenberg had a monumental impact on the dissemination of knowledge. It allowed books to be produced in large quantities, making them more accessible to the general public and fostering an increase in literacy rates.",
+  "question": "What significant impact did the invention of the printing press have, according to the passage?",
+  "options": [
+   "A) It restricted access to knowledge.",
+   "B) It significantly increased the price of books.",
+   "C) It increased accessibility to books and boosted literacy rates.",
+   "D) It halted the spread of new ideas.",
+   "E) It decreased the demand for scribes."
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "The passage highlights that the printing press made books more accessible and increased literacy rates, thus making C the best choice.",
+  "_hash": "508af08f7074"
+ },
+ {
+  "id": "dv-d51e424e48f0",
+  "type": "text_completion",
+  "stimulus": "A good teacher must be able to ______ complex ideas so that even young students can grasp them.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) obscure",
+   "B) simplify",
+   "C) complicate",
+   "D) mystify",
+   "E) confound"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "A good teacher needs to make complex ideas easier to understand, so 'simplify' (B) is the appropriate word to complete the sentence.",
+  "_hash": "d51e424e48f0"
+ },
+ {
+  "id": "dv-6e8b3cf1b929",
+  "type": "text_completion",
+  "stimulus": "Despite their initial skepticism, the board members were ultimately _______ by the compelling arguments presented in favor of the new policy.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) convinced",
+   "B) confused",
+   "C) irritated",
+   "D) undermined",
+   "E) distracted"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "easy",
+  "explanation": "The word 'convinced' fits the context as the arguments were compelling, leading to the board members' change of opinion.",
+  "_hash": "6e8b3cf1b929"
+ },
+ {
+  "id": "dv-c7fbfe90565a",
+  "type": "sentence_equivalence",
+  "stimulus": "The professor's lecture was so _______ that many students found themselves drifting off before it was over.",
+  "options": [
+   "A) engaging",
+   "B) fascinating",
+   "C) tedious",
+   "D) invigorating",
+   "E) boring",
+   "F) inspiring"
+  ],
+  "correct": [
+   "C",
+   "E"
+  ],
+  "difficulty": "easy",
+  "explanation": "Both 'tedious' and 'boring' describe a lecture that could cause students to drift off, aligning with the negative connotation of the situation.",
+  "_hash": "c7fbfe90565a"
+ },
+ {
+  "id": "dv-93d8ec9ea359",
+  "type": "text_completion",
+  "stimulus": "As the deadline approached, the team's efforts to complete the project became increasingly _______.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) intermittent",
+   "B) frantic",
+   "C) relaxed",
+   "D) indifferent",
+   "E) slow"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "easy",
+  "explanation": "As the deadline neared, it is likely the team worked harder and more energetically, making 'frantic' the correct choice.",
+  "_hash": "93d8ec9ea359"
+ },
+ {
+  "id": "dv-0d92e414048d",
+  "type": "text_completion",
+  "stimulus": "The art exhibit was praised for its ________ mix of modern and classical elements.",
+  "question": "Select the best word to complete the sentence.",
+  "options": [
+   "A) harmonious",
+   "B) discordant",
+   "C) haphazard",
+   "D) chaotic",
+   "E) insipid"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "easy",
+  "explanation": "'Harmonious' indicates a pleasing and appropriate mixture, fitting the context of praise for the exhibit's blend of elements.",
+  "_hash": "0d92e414048d"
+ },
+ {
+  "id": "dv-61c3261583d0",
+  "type": "sentence_equivalence",
+  "stimulus": "Although the novel was intended to be _______, many readers found its plot predictable.",
+  "question": "Choose the two words that complete the sentence with similar meanings.",
+  "options": [
+   "A) thrilling",
+   "B) tedious",
+   "C) suspenseful",
+   "D) exhilarating",
+   "E) humdrum",
+   "F) captivating"
+  ],
+  "correct": [
+   "A",
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "'Thrilling' and 'suspenseful' both convey a sense of excitement, which contrasts with the reception that the plot was predictable.",
+  "_hash": "61c3261583d0"
+ },
+ {
+  "id": "dv-51f3105ad548",
+  "type": "text_completion",
+  "stimulus": "The athlete's performance was __________, earning her a standing ovation from the audience.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) lackluster",
+   "B) mediocre",
+   "C) astonishing",
+   "D) ordinary",
+   "E) unimpressive"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "'Astonishing' means extremely impressive or surprising, which logically leads to a standing ovation.",
+  "_hash": "51f3105ad548"
+ },
+ {
+  "id": "dv-a3b5866d0a7a",
+  "type": "sentence_equivalence",
+  "stimulus": "Despite the complexity of the subject, the professor's lecture was _______ and easy to understand.",
+  "question": "Choose the two words that complete the sentence with similar meanings.",
+  "options": [
+   "A) convoluted",
+   "B) lucid",
+   "C) abstruse",
+   "D) clear",
+   "E) puzzling",
+   "F) transparent"
+  ],
+  "correct": [
+   "B",
+   "D"
+  ],
+  "difficulty": "easy",
+  "explanation": "'Lucid' and 'clear' both suggest that the lecture was expressed in a way that was easy to understand.",
+  "_hash": "a3b5866d0a7a"
+ },
+ {
+  "id": "dv-7d6fdcf7230d",
+  "type": "sentence_equivalence",
+  "stimulus": "Despite the project's initial setbacks, the team remained _______ in their mission, undeterred by challenges.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) resolute",
+   "B) wavering",
+   "C) steadfast",
+   "D) hesitant",
+   "E) indecisive",
+   "F) vacillating"
+  ],
+  "correct": [
+   "A",
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "The sentence describes the team as undeterred, indicating strong determination. 'Resolute' and 'steadfast' both capture this sense of firmness and determination, which fits the context.",
+  "_hash": "7d6fdcf7230d"
+ },
+ {
+  "id": "dv-fbaaeb930733",
+  "type": "text_completion",
+  "stimulus": "The book was so _______ that even those who typically shy away from reading could not put it down.",
+  "question": "Select the word that best fits the blank.",
+  "options": [
+   "A) tedious",
+   "B) captivating",
+   "C) obscure",
+   "D) mundane",
+   "E) perplexing"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "easy",
+  "explanation": "The context indicates that the book was highly engaging, making 'captivating' the best choice to describe a book that even non-readers enjoyed.",
+  "_hash": "fbaaeb930733"
+ },
+ {
+  "id": "dv-372920269cfa",
+  "type": "reading",
+  "stimulus": "The recent study highlights the importance of hydration for maintaining cognitive function, particularly among older adults. Proper hydration can improve memory and attention, whereas dehydration can lead to confusion and fatigue.",
+  "question": "According to the passage, what is one benefit of proper hydration?",
+  "options": [
+   "A) It reduces the risk of heart disease.",
+   "B) It improves memory and attention.",
+   "C) It increases muscle strength.",
+   "D) It boosts immune function.",
+   "E) It enhances digestive health."
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "The passage explicitly states that proper hydration improves memory and attention, especially among older adults.",
+  "_hash": "372920269cfa"
+ },
+ {
+  "id": "dv-abfe3873c28f",
+  "type": "sentence_equivalence",
+  "stimulus": "The scientist's enthusiasm was _______ when she discovered the unexpected results in her experiment, which opened new areas of inquiry.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) palpable",
+   "B) subdued",
+   "C) negligible",
+   "D) tangible",
+   "E) inconspicuous",
+   "F) muted"
+  ],
+  "correct": [
+   "A",
+   "D"
+  ],
+  "difficulty": "easy",
+  "explanation": "The sentence implies a strong, noticeable enthusiasm from the scientist. 'Palpable' and 'tangible' both mean easily perceptible or noticeable, which fits the context of enthusiasm.",
+  "_hash": "abfe3873c28f"
+ },
+ {
+  "id": "dv-4a5f28372c90",
+  "type": "text_completion",
+  "stimulus": "During the meeting, the manager praised the team's _______ efforts in completing the project ahead of schedule.",
+  "question": "Select the word that best fits the blank.",
+  "options": [
+   "A) lackluster",
+   "B) diligent",
+   "C) apathetic",
+   "D) sluggish",
+   "E) halfhearted"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "easy",
+  "explanation": "The manager's praise is aligned with positive attributes, making 'diligent', which means showing care and conscientiousness in one's work, the best choice for the team's efforts.",
+  "_hash": "4a5f28372c90"
+ },
+ {
+  "id": "dv-50cc97dd4e13",
+  "type": "text_completion",
+  "stimulus": "Even though the artist was well-known for his large canvases, his most recent work was surprisingly __________.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) intricate",
+   "B) minuscule",
+   "C) vibrant",
+   "D) chaotic",
+   "E) expensive"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "easy",
+  "explanation": "The sentence contrasts with the artist's known tendency to use large canvases, so a word that denotes small size, like 'minuscule,' is needed.",
+  "_hash": "50cc97dd4e13"
+ },
+ {
+  "id": "dv-017bdeb82a67",
+  "type": "text_completion",
+  "stimulus": "Despite initial concerns about the feasibility of the plan, it was finally executed with __________ success.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) limited",
+   "B) marginal",
+   "C) overwhelming",
+   "D) questionable",
+   "E) sporadic"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "The word 'finally' implies that the concerns were overcome, suggesting a significant level of success. 'Overwhelming' appropriately conveys this outcome.",
+  "_hash": "017bdeb82a67"
+ },
+ {
+  "id": "dv-17e35d9ccacd",
+  "type": "text_completion",
+  "stimulus": "The scientist's findings were quite __________, challenging long-held beliefs in the field.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) conventional",
+   "B) groundbreaking",
+   "C) obscure",
+   "D) erroneous",
+   "E) misunderstood"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "easy",
+  "explanation": "The word 'challenging' implies that the findings were new and innovative, making 'groundbreaking' the appropriate choice.",
+  "_hash": "17e35d9ccacd"
+ },
+ {
+  "id": "dv-5efd0180bf0d",
+  "type": "text_completion",
+  "stimulus": "The scientist's theory was _______ by her colleagues, who praised its innovative approach and thorough methodology.",
+  "question": "Choose the best word.",
+  "options": [
+   "A) discredited",
+   "B) lauded",
+   "C) ignored",
+   "D) dismissed",
+   "E) critiqued"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "easy",
+  "explanation": "The word 'lauded' means praised or celebrated, which fits with the positive reception described by 'praised' in the sentence.",
+  "_hash": "5efd0180bf0d"
+ },
+ {
+  "id": "dv-abd37301024d",
+  "type": "text_completion",
+  "stimulus": "Despite being a novice at the game, she showed considerable _______ by defeating the seasoned champion.",
+  "question": "Choose the best word.",
+  "options": [
+   "A) reluctance",
+   "B) incompetence",
+   "C) naivety",
+   "D) skill",
+   "E) fear"
+  ],
+  "correct": [
+   "D"
+  ],
+  "difficulty": "easy",
+  "explanation": "The word 'skill' is appropriate as it indicates ability, fitting the context where she defeated a seasoned champion.",
+  "_hash": "abd37301024d"
+ },
+ {
+  "id": "dv-e03bc374e602",
+  "type": "multi",
+  "stimulus": "In recent years, green energy technologies such as solar and wind power have gained popularity due to their environmental benefits. Many experts argue these technologies also promote energy security by reducing reliance on fossil fuels.",
+  "question": "According to the passage, what are two benefits of green energy technologies?",
+  "options": [
+   "A) Increase in fossil fuel use",
+   "B) Environmental benefits",
+   "C) Promotion of energy security",
+   "D) Higher energy costs"
+  ],
+  "correct": [
+   "B",
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "The passage mentions environmental benefits and energy security as two advantages associated with green energy technologies.",
+  "_hash": "e03bc374e602"
+ },
+ {
+  "id": "dv-d4bed1511b25",
+  "type": "text_completion",
+  "stimulus": "Although the new policy was intended to be _______ , the lack of clear guidelines led to widespread confusion among the staff.",
+  "question": "Fill in the blank.",
+  "options": [
+   "A) confusing",
+   "B) seamless",
+   "C) transparent",
+   "D) detrimental",
+   "E) innovative"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "The use of 'although' implies a contrast; the policy was intended to be clear ('transparent'), but resulted in confusion.",
+  "_hash": "d4bed1511b25"
+ },
+ {
+  "id": "dv-d8f363419d27",
+  "type": "multi",
+  "stimulus": "Botanists have discovered that certain plant species can thrive in extreme temperatures and poor soil conditions, a discovery that may lead to breakthroughs in agriculture, especially in arid regions.",
+  "question": "According to the passage, what are two conditions under which certain plant species can thrive?",
+  "options": [
+   "A) Extreme temperatures",
+   "B) Abundant rainfall",
+   "C) Poor soil conditions",
+   "D) High nutrient levels"
+  ],
+  "correct": [
+   "A",
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "The passage specifies that certain plant species can thrive in conditions of extreme temperatures and poor soil.",
+  "_hash": "d8f363419d27"
+ },
+ {
+  "id": "dv-53ea7391b671",
+  "type": "text_completion",
+  "stimulus": "Because the instructions were so _____, everyone found it easy to follow the procedure.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) obscure",
+   "B) vague",
+   "C) clear",
+   "D) complex",
+   "E) misleading"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "The sentence states that everyone found it easy to follow the procedure. This suggests that the instructions must have been 'clear'.",
+  "_hash": "53ea7391b671"
+ },
+ {
+  "id": "dv-7423de12fce8",
+  "type": "sentence_equivalence",
+  "stimulus": "The movie was so ______ that I nearly fell asleep from boredom.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) captivating",
+   "B) tedious",
+   "C) dull",
+   "D) thrilling",
+   "E) exhilarating",
+   "F) monotonous"
+  ],
+  "correct": [
+   "B",
+   "C"
+  ],
+  "difficulty": "easy",
+  "explanation": "The phrase 'fell asleep from boredom' indicates that the movie was not exciting, making 'tedious' and 'dull' the best choices.",
+  "_hash": "7423de12fce8"
+ },
+ {
+  "id": "dv-5c4ad64cbce2",
+  "type": "text_completion",
+  "stimulus": "The architect's designs were noted for their _____, seamlessly blending modern aesthetics with functional practicality.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) inconsistency",
+   "B) elegance",
+   "C) opulence",
+   "D) fragility",
+   "E) complexity"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "easy",
+  "explanation": "The word 'elegance' best fits the context of designs that blend aesthetics with practicality.",
+  "_hash": "5c4ad64cbce2"
+ },
+ {
+  "id": "dv-09cb7e005c01",
+  "type": "text_completion",
+  "stimulus": "The professor's argument was so _______ that it left no room for debate, effectively silencing any potential dissenters.",
+  "question": "Choose the best word for the blank.",
+  "options": [
+   "A) ambiguous",
+   "B) convoluted",
+   "C) cogent",
+   "D) disorganized",
+   "E) irrelevant"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "medium",
+  "explanation": "The phrase 'left no room for debate' suggests a strong, compelling argument, which 'cogent' best describes. Other options imply ambiguity or weakness, which would not silence dissenters.",
+  "_hash": "09cb7e005c01"
+ },
+ {
+  "id": "dv-ea396c9bbb76",
+  "type": "reading",
+  "stimulus": "In recent years, there has been a significant shift in the technology industry towards developing more eco-friendly products. This movement is largely driven by consumer demand for sustainable solutions and stricter environmental regulations. Companies are investing heavily in research and development to create products that not only meet regulatory requirements but also appeal to environmentally conscious consumers.",
+  "question": "What is primarily driving the technology industry towards eco-friendly products?",
+  "options": [
+   "A) The need to reduce production costs.",
+   "B) An increase in fossil fuel prices.",
+   "C) Consumer demand and regulatory pressures.",
+   "D) Technological advancements in recycling methods.",
+   "E) The availability of sustainable raw materials."
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "The passage highlights 'consumer demand' and 'stricter environmental regulations' as key factors pushing the industry towards eco-friendly products, making option C the correct answer.",
+  "_hash": "ea396c9bbb76"
+ },
+ {
+  "id": "dv-8861bf6cc458",
+  "type": "sentence_equivalence",
+  "stimulus": "Despite her reputation as a competitive athlete, Maria's demeanor off the field was quite _______ , surprising many of her fierce competitors.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) aggressive",
+   "B) affable",
+   "C) irascible",
+   "D) amiable",
+   "E) combative",
+   "F) contentious"
+  ],
+  "correct": [
+   "B",
+   "D"
+  ],
+  "difficulty": "medium",
+  "explanation": "The contrast between her competitive reputation and off-field demeanor suggests she was unexpectedly pleasant, which 'affable' and 'amiable' describe. Other options imply aggression or irritability, inconsistent with the context.",
+  "_hash": "8861bf6cc458"
+ },
+ {
+  "id": "dv-f70bd6ecee6c",
+  "type": "text_completion",
+  "stimulus": "The author's writing is characterized by a unique blend of humor and insight, making even the most _______ observations feel profound and engaging.",
+  "question": "Choose the best word for the blank.",
+  "options": [
+   "A) mundane",
+   "B) intricate",
+   "C) obscure",
+   "D) profound",
+   "E) complex"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "medium",
+  "explanation": "The sentence describes the author's ability to make ordinary observations feel profound. 'Mundane' aligns with this notion of making common or dull observations engaging, which other options do not convey.",
+  "_hash": "f70bd6ecee6c"
+ },
+ {
+  "id": "dv-988ab6482e3c",
+  "type": "text_completion",
+  "stimulus": "The novel's protagonist is _____, often acting against his own interests due to his lack of foresight.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) prescient",
+   "B) impulsive",
+   "C) cautious",
+   "D) meticulous",
+   "E) deliberate"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "The context implies the character acts irresponsibly due to a lack of foresight, making 'impulsive' the correct choice.",
+  "_hash": "988ab6482e3c"
+ },
+ {
+  "id": "dv-b20f77b076f7",
+  "type": "text_completion",
+  "stimulus": "The project manager was praised for her _____ approach, which ensured that the team met all the critical deadlines without compromising quality.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) erratic",
+   "B) haphazard",
+   "C) methodical",
+   "D) lenient",
+   "E) spontaneous"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "medium",
+  "explanation": "A methodical approach is associated with organization and efficiency, which aligns with meeting deadlines and maintaining quality.",
+  "_hash": "b20f77b076f7"
+ },
+ {
+  "id": "dv-ba6faf21912b",
+  "type": "text_completion",
+  "stimulus": "The documentary was praised for its stunning visuals, but some critics argued that its narrative was overly _______ and failed to engage the audience.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) dynamic",
+   "B) meandering",
+   "C) concise",
+   "D) vivid",
+   "E) simplistic"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "While the visuals were praised, the narrative was criticized. 'Meandering' suggests a lack of focus and engagement, fitting the context.",
+  "_hash": "ba6faf21912b"
+ },
+ {
+  "id": "dv-7c0985649b7a",
+  "type": "sentence_equivalence",
+  "stimulus": "The once charming neighborhood had become _______ due to the influx of tourists, leading to a loss of its authentic character.",
+  "question": "Choose two answers that correctly fill the blank in this sentence.",
+  "options": [
+   "A) vibrant",
+   "B) commercialized",
+   "C) deserted",
+   "D) bustling",
+   "E) overdeveloped",
+   "F) quaint"
+  ],
+  "correct": [
+   "B",
+   "E"
+  ],
+  "difficulty": "medium",
+  "explanation": "The passage suggests a negative change due to tourists. Both 'commercialized' and 'overdeveloped' imply loss of authenticity, matching the context.",
+  "_hash": "7c0985649b7a"
+ },
+ {
+  "id": "dv-b4a34d4f785d",
+  "type": "text_completion",
+  "stimulus": "Given the professor's reputation for being _______ in his lectures, students were surprised by his surprisingly _______ remarks during the interview.",
+  "question": "Choose the pair of words that best complete the sentence.",
+  "options": [
+   "A) verbose, laconic",
+   "B) engaging, dull",
+   "C) indecisive, assertive",
+   "D) meticulous, careless",
+   "E) opinionated, neutral"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "medium",
+  "explanation": "The contrast between 'verbose' (wordy) lectures and 'laconic' (concise) remarks explains the students' surprise, highlighting the shift in his communication style.",
+  "_hash": "b4a34d4f785d"
+ },
+ {
+  "id": "dv-f6abb34bf16d",
+  "type": "text_completion",
+  "stimulus": "Although the scientist's theory was initially met with skepticism, it eventually gained acceptance due to its _____ foundations and innovative approach.",
+  "question": "Choose the word that best completes the text.",
+  "options": [
+   "A) dubious",
+   "B) speculative",
+   "C) robust",
+   "D) fortuitous",
+   "E) precarious"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "medium",
+  "explanation": "The theory eventually gains acceptance, which implies it is based on strong underpinnings; thus, 'robust' fits well.",
+  "_hash": "f6abb34bf16d"
+ },
+ {
+  "id": "dv-b74868e78567",
+  "type": "sentence_equivalence",
+  "stimulus": "The manager's decision to implement the new policy, though initially criticized, was later viewed as _____, showcasing remarkable foresight.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) prescient",
+   "B) obsolete",
+   "C) farsighted",
+   "D) imprudent",
+   "E) precipitous",
+   "F) visionary"
+  ],
+  "correct": [
+   "A",
+   "C"
+  ],
+  "difficulty": "medium",
+  "explanation": "Both 'prescient' and 'farsighted' imply that the manager demonstrated an ability to anticipate future benefits, aligning with the context of later recognition.",
+  "_hash": "b74868e78567"
+ },
+ {
+  "id": "dv-01fb003133a0",
+  "type": "text_completion",
+  "stimulus": "The author’s writing style is often described as ______; her sentences flow seamlessly, making the narrative both engaging and immersive.",
+  "question": "Choose the word that best completes the text.",
+  "options": [
+   "A) stilted",
+   "B) prosaic",
+   "C) fluent",
+   "D) erratic",
+   "E) pedantic"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "medium",
+  "explanation": "'Fluent' suggests smoothness and ease, which complements the description of engaging and immersive narratives.",
+  "_hash": "01fb003133a0"
+ },
+ {
+  "id": "dv-b97cb4c4dfe5",
+  "type": "text_completion",
+  "stimulus": "While the initial results of the study were ______, follow-up experiments substantiated the findings, leading to wide acceptance of the conclusions.",
+  "question": "Choose the word that best completes the text.",
+  "options": [
+   "A) astonishing",
+   "B) inconclusive",
+   "C) irrefutable",
+   "D) compelling",
+   "E) transformative"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "Initial results being 'inconclusive' fits with the subsequent experiments needed to substantiate the findings, leading to later acceptance.",
+  "_hash": "b97cb4c4dfe5"
+ },
+ {
+  "id": "dv-eaff8332d7e2",
+  "type": "reading",
+  "stimulus": "Despite the prevalence of digital communication, traditional letter writing retains its charm and personal touch. For some, the act of writing a letter evokes a sense of nostalgia, while for others, it is seen as a more thoughtful and deliberate form of communication.",
+  "question": "What is the primary focus of the passage?",
+  "options": [
+   "A) The advantages of digital communication.",
+   "B) The environmental impact of letter writing.",
+   "C) The decline of traditional letter writing.",
+   "D) The enduring appeal of traditional letter writing.",
+   "E) The economic cost of writing letters."
+  ],
+  "correct": "D",
+  "difficulty": "medium",
+  "explanation": "The passage discusses why traditional letter writing remains appealing, emphasizing its charm, personal touch, and ability to evoke nostalgia.",
+  "_hash": "eaff8332d7e2"
+ },
+ {
+  "id": "dv-66acdd916d6e",
+  "type": "text_completion",
+  "stimulus": "The archaeologist was excited to discover a site that might provide ______ into the rituals and daily life of an ancient civilization.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) insight",
+   "B) obscurity",
+   "C) refutation",
+   "D) enigma",
+   "E) suppression"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "medium",
+  "explanation": "The word 'insight' correctly completes the sentence, as the archaeologist is likely looking to gain understanding into the ancient civilization.",
+  "_hash": "66acdd916d6e"
+ },
+ {
+  "id": "dv-f4005b5b19dd",
+  "type": "reading",
+  "stimulus": "Some economists argue that the gig economy offers flexibility and autonomy for workers, while others contend it leads to job insecurity and inadequate benefits. As this sector grows, the debate over its impact on the traditional workforce intensifies.",
+  "question": "Which of the following best summarizes the passage?",
+  "options": [
+   "A) The gig economy is universally beneficial for workers.",
+   "B) Job insecurity is the main disadvantage of the gig economy.",
+   "C) Economists are divided on the effects of the gig economy.",
+   "D) The traditional workforce is unaffected by the gig economy.",
+   "E) The gig economy offers better benefits than traditional jobs."
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "The passage presents two opposing views on the gig economy, indicating that economists are divided on its effects.",
+  "_hash": "f4005b5b19dd"
+ },
+ {
+  "id": "dv-8161bca8ec17",
+  "type": "text_completion",
+  "stimulus": "While the new policy was designed to simplify procedures, it turned out to be ______, resulting in more confusion and delays than clarity.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) efficient",
+   "B) convoluted",
+   "C) streamlined",
+   "D) transparent",
+   "E) facilitative"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "The context suggests the policy did the opposite of clarifying, making 'convoluted' the best choice to describe an increase in confusion and delays.",
+  "_hash": "8161bca8ec17"
+ },
+ {
+  "id": "dv-1f5a5d46d201",
+  "type": "reading",
+  "stimulus": "In recent years, urban planners have increasingly prioritized sustainable public transportation projects. By integrating green technologies and improving accessibility, cities aim to reduce congestion and pollution, while enhancing quality of life for residents.",
+  "question": "What is the main goal of urban planners according to the passage?",
+  "options": [
+   "A) To increase the number of vehicles on the road",
+   "B) To promote the use of private transportation",
+   "C) To reduce congestion and pollution",
+   "D) To decrease the need for public transportation",
+   "E) To construct new highways and roads"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "The passage states that urban planners aim to reduce congestion and pollution through sustainable transportation, making (C) the correct choice.",
+  "_hash": "1f5a5d46d201"
+ },
+ {
+  "id": "dv-2238ba1edec8",
+  "type": "sentence_equivalence",
+  "stimulus": "The author's latest novel, while receiving critical acclaim, is more ______ than his previous works, challenging readers with its complexity and depth.",
+  "question": "Select the two words that complete the sentence.",
+  "options": [
+   "A) accessible",
+   "B) elaborate",
+   "C) straightforward",
+   "D) intricate",
+   "E) tedious",
+   "F) simplistic"
+  ],
+  "correct": [
+   "B",
+   "D"
+  ],
+  "difficulty": "medium",
+  "explanation": "'Elaborate' and 'intricate' both suggest complexity and depth, which are consistent with the rest of the sentence.",
+  "_hash": "2238ba1edec8"
+ },
+ {
+  "id": "dv-08a6499a82af",
+  "type": "text_completion",
+  "stimulus": "Although initially ______ to the idea of electric cars, her attitude changed once she learned about their environmental benefits.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) indifferent",
+   "B) hesitant",
+   "C) ignorant",
+   "D) supportive",
+   "E) receptive"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "'Hesitant' fits the context where her attitude changed after learning the benefits, implying initial doubt or reluctance.",
+  "_hash": "08a6499a82af"
+ },
+ {
+  "id": "dv-8507f986d75c",
+  "type": "reading",
+  "stimulus": "While the new policy aimed to improve productivity by reducing working hours, it inadvertently led to increased employee stress due to tighter deadlines, negating its intended effect.",
+  "question": "What unintended consequence did the new policy have?",
+  "options": [
+   "A) Reduced employee motivation",
+   "B) Increased employee stress",
+   "C) Enhanced work-life balance",
+   "D) Improved employee satisfaction",
+   "E) Lowered project completion rates"
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "The passage explains that the policy increased employee stress due to tighter deadlines, making (B) the correct consequence.",
+  "_hash": "8507f986d75c"
+ },
+ {
+  "id": "dv-e52dbd421679",
+  "type": "text_completion",
+  "stimulus": "His attempts at humor, often misunderstood in written form, are more _____ when delivered in person, where his tone and expressions help convey the intended meaning.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) opaque",
+   "B) effective",
+   "C) puzzling",
+   "D) redundant",
+   "E) obscure"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "'Effective' indicates that his humor achieves its purpose in person due to tone and expressions, aligning with the context.",
+  "_hash": "e52dbd421679"
+ },
+ {
+  "id": "dv-63470a36bc2e",
+  "type": "text_completion",
+  "stimulus": "Despite numerous setbacks in the initial stages, the new treatment eventually proved to be a(n) _______ success, significantly improving patient outcomes.",
+  "question": "Select the best word to complete the sentence.",
+  "options": [
+   "A) negligible",
+   "B) resounding",
+   "C) ambiguous",
+   "D) marginal",
+   "E) conditional"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "The context indicates that the treatment eventually improved outcomes, so 'resounding', which implies a complete success, fits best.",
+  "_hash": "63470a36bc2e"
+ },
+ {
+  "id": "dv-f03fa26211f4",
+  "type": "text_completion",
+  "stimulus": "Although her theories initially received much skepticism, they have since become the _______ for modern scientific research, providing a foundation for further studies.",
+  "question": "Choose the best word to fit the blank.",
+  "options": [
+   "A) apex",
+   "B) anomaly",
+   "C) linchpin",
+   "D) conundrum",
+   "E) aftermath"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "medium",
+  "explanation": "The word 'linchpin' refers to something essential or foundational, which aligns with the idea that her theories provide a foundation for modern research.",
+  "_hash": "f03fa26211f4"
+ },
+ {
+  "id": "dv-dcce365cd363",
+  "type": "text_completion",
+  "stimulus": "The scientist's theories were initially dismissed as _____, but over time, they were vindicated by further research.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) prescient",
+   "B) futile",
+   "C) groundbreaking",
+   "D) implausible",
+   "E) rigorous"
+  ],
+  "correct": [
+   "D"
+  ],
+  "difficulty": "medium",
+  "explanation": "The initial dismissal of the theories implies that they were considered doubtful or unlikely to be true at the time, aligning with the term 'implausible'. Later vindication shows their eventual acceptance and accuracy.",
+  "_hash": "dcce365cd363"
+ },
+ {
+  "id": "dv-b9fe22f00785",
+  "type": "reading",
+  "stimulus": "Although many believed the new policy would bolster economic growth, it inadvertently led to an increase in unemployment. The policy's attempt to reduce taxes for businesses was meant to encourage investment, but instead, it resulted in budget cuts and layoffs in public sectors.",
+  "question": "What was an unintended consequence of the new policy?",
+  "options": [
+   "A) Increased investment in businesses",
+   "B) Economic growth",
+   "C) Rise in unemployment",
+   "D) Increased taxes for individuals",
+   "E) Growth in the public sector"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "The passage explicitly mentions that the policy inadvertently led to an increase in unemployment, despite the intended goal of stimulating economic growth.",
+  "_hash": "b9fe22f00785"
+ },
+ {
+  "id": "dv-e2174b2b28a6",
+  "type": "sentence_equivalence",
+  "stimulus": "The committee's report was so _______ that it left room for numerous interpretations, causing further debate instead of resolution.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) ambiguous",
+   "B) lucid",
+   "C) straightforward",
+   "D) incisive",
+   "E) equivocal",
+   "F) exacting"
+  ],
+  "correct": [
+   "A",
+   "E"
+  ],
+  "difficulty": "medium",
+  "explanation": "Both 'ambiguous' and 'equivocal' convey a lack of clarity, which allows for multiple interpretations, consistent with the ensuing debate the report caused.",
+  "_hash": "e2174b2b28a6"
+ },
+ {
+  "id": "dv-57434a8137b8",
+  "type": "reading",
+  "stimulus": "The rise of social media platforms has significantly altered how information is disseminated and consumed. Traditional news outlets now compete with a multitude of independent content creators, leading to a more decentralized flow of information. This shift has democratized access to news but also posed challenges regarding the accuracy and reliability of information.",
+  "question": "What is one challenge mentioned in the passage that arises from the rise of social media platforms?",
+  "options": [
+   "A) Decreased competition among news outlets",
+   "B) Restricted access to information",
+   "C) Issues with information accuracy and reliability",
+   "D) Increased centralization of information flow",
+   "E) Limited diversity of content creators"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "The passage discusses how the decentralization of news through social media presents challenges related to the accuracy and reliability of information, which is the correct answer stated in option C.",
+  "_hash": "57434a8137b8"
+ },
+ {
+  "id": "dv-a71951ed272c",
+  "type": "text_completion",
+  "stimulus": "The artist's latest sculpture is an _______ blend of classical influences and modern innovation, establishing her reputation as a boundary-pushing visionary.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) incongruous",
+   "B) harmonious",
+   "C) antiquated",
+   "D) avant-garde",
+   "E) derivative"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "The sentence describes a successful combination of different artistic influences. 'Harmonious' fits the context as it implies a pleasing and consistent integration of classical and modern elements.",
+  "_hash": "a71951ed272c"
+ },
+ {
+  "id": "dv-2e780b4f1f26",
+  "type": "text_completion",
+  "stimulus": "The artist is known for her __________ ability to blend contrasting colors, which results in breathtaking compositions.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) novel",
+   "B) mediocre",
+   "C) pedestrian",
+   "D) unique",
+   "E) obscure"
+  ],
+  "correct": [
+   "D"
+  ],
+  "difficulty": "medium",
+  "explanation": "'Unique' appropriately describes a notable ability to achieve a particular creative effect, aligning with the positive tone regarding her compositions.",
+  "_hash": "2e780b4f1f26"
+ },
+ {
+  "id": "dv-37bb30544d10",
+  "type": "single",
+  "stimulus": "In recent years, the traditional approach to education has been considered __________ in light of innovative teaching methods.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) indispensable",
+   "B) archaic",
+   "C) progressive",
+   "D) enlightening",
+   "E) contemporary"
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "'Archaic' properly indicates that the traditional approach is viewed as outdated compared to 'innovative teaching methods'.",
+  "_hash": "37bb30544d10"
+ },
+ {
+  "id": "dv-d80aad23cc5a",
+  "type": "reading",
+  "stimulus": "Recent studies suggest that nocturnal animals adjust their activity patterns in response to both natural and artificial light. Such flexibility can be a key survival strategy, allowing these animals to avoid predators and maximize feeding opportunities. However, the increasing prevalence of artificial light poses a significant threat, potentially disrupting these carefully balanced behaviors.",
+  "question": "What is the primary concern raised in the passage regarding nocturnal animals?",
+  "options": [
+   "A) The scarcity of natural light during the night.",
+   "B) The adaptation of nocturnal animals to new environments.",
+   "C) The impact of artificial light on their survival strategies.",
+   "D) The increase in predator populations in urban areas.",
+   "E) The evolution of new feeding habits."
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "The passage highlights artificial light as a 'significant threat' to nocturnal animals' behaviors, making option C the primary concern.",
+  "_hash": "d80aad23cc5a"
+ },
+ {
+  "id": "dv-6b3544efaeac",
+  "type": "sentence_equivalence",
+  "stimulus": "The author's new book is both a __________ of her earlier works and a fresh look at her evolving literary style.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) departure",
+   "B) continuation",
+   "C) repudiation",
+   "D) recapitulation",
+   "E) critique",
+   "F) refinement"
+  ],
+  "correct": [
+   "B",
+   "D"
+  ],
+  "difficulty": "medium",
+  "explanation": "Both 'continuation' and 'recapitulation' suggest a link to her earlier works while allowing for a 'fresh look', making them appropriate equivalents in context.",
+  "_hash": "6b3544efaeac"
+ },
+ {
+  "id": "dv-3487c3733caa",
+  "type": "reading",
+  "stimulus": "Recent developments in renewable energy technology have significantly decreased production costs. As a result, solar and wind power have become more competitive with traditional energy sources. This shift is expected to further accelerate the adoption of clean energy solutions globally.",
+  "question": "What is the expected outcome of the decreased production costs in renewable energy technology?",
+  "options": [
+   "A) A decline in the adoption of clean energy solutions globally.",
+   "B) An increase in the competitiveness of traditional energy sources.",
+   "C) A reduction in the efficiency of solar and wind power.",
+   "D) An acceleration in the adoption of clean energy solutions globally.",
+   "E) A focus on non-renewable energy technology advancements."
+  ],
+  "correct": "D",
+  "difficulty": "medium",
+  "explanation": "The passage states that the decrease in production costs makes solar and wind power more competitive, leading to an expected increase in the adoption of clean energy solutions globally.",
+  "_hash": "3487c3733caa"
+ },
+ {
+  "id": "dv-2c4826cf6872",
+  "type": "text_completion",
+  "stimulus": "Although the new manager's approach was initially ________ by the employees, the increased efficiency and improved workplace morale eventually won them over.",
+  "question": "Choose the best word to complete the sentence.",
+  "options": [
+   "A) embraced",
+   "B) resisted",
+   "C) celebrated",
+   "D) anticipated",
+   "E) ignored"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "The sentence suggests a change in attitude over time, indicating initial resistance by employees before they became supportive, making 'resisted' the appropriate choice.",
+  "_hash": "2c4826cf6872"
+ },
+ {
+  "id": "dv-ab51d8756b47",
+  "type": "sentence_equivalence",
+  "stimulus": "The artist's style was initially seen as too _____ for mainstream galleries, but over time it came to be celebrated for its innovation.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) avant-garde",
+   "B) derivative",
+   "C) conventional",
+   "D) unorthodox",
+   "E) banal",
+   "F) mundane"
+  ],
+  "correct": [
+   "A",
+   "D"
+  ],
+  "difficulty": "medium",
+  "explanation": "The sentence suggests that the artist's style was not initially accepted by mainstream galleries, implying it was unconventional or ahead of its time. 'Avant-garde' and 'unorthodox' both fit this description.",
+  "_hash": "ab51d8756b47"
+ },
+ {
+  "id": "dv-a4eeae623f43",
+  "type": "reading",
+  "stimulus": "In the aftermath of the financial crisis, many experts emphasized the importance of regulatory reforms to prevent future collapses. However, despite this consensus, the implementation of these reforms has been uneven across different sectors.",
+  "question": "What challenge is highlighted in the passage regarding regulatory reforms?",
+  "options": [
+   "A) The complete eradication of financial collapses.",
+   "B) The uniform application of reforms across sectors.",
+   "C) The widespread disagreement among experts.",
+   "D) The elimination of all future financial risks.",
+   "E) The rapid implementation of new financial regulations."
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "The passage points out that while there is a consensus on the need for reforms, their implementation has been uneven across sectors, highlighting a challenge of uniform application.",
+  "_hash": "a4eeae623f43"
+ },
+ {
+  "id": "dv-48c28bae6389",
+  "type": "text_completion",
+  "stimulus": "The scientist's theory was initially met with _______ by the academic community, but subsequent research provided the evidence needed to gain widespread acceptance.",
+  "question": "Choose the best word to complete the sentence.",
+  "options": [
+   "A) skepticism",
+   "B) approval",
+   "C) indifference",
+   "D) enthusiasm",
+   "E) recognition"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "medium",
+  "explanation": "The sentence describes a shift in perception, from initial doubt to later acceptance, indicating that the theory was initially met with skepticism.",
+  "_hash": "48c28bae6389"
+ },
+ {
+  "id": "dv-fbef334e42fc",
+  "type": "text_completion",
+  "stimulus": "Although initially dismissed as a fad, the new technology has been _____ by experts for its potential to revolutionize the industry.",
+  "question": "Choose the best word for the blank.",
+  "options": [
+   "A) lauded",
+   "B) vilified",
+   "C) ignored",
+   "D) condemned",
+   "E) trivialized"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "medium",
+  "explanation": "The phrase 'potential to revolutionize the industry' implies a positive reception by experts, making 'lauded' the appropriate word.",
+  "_hash": "fbef334e42fc"
+ },
+ {
+  "id": "dv-8edd2987623f",
+  "type": "sentence_equivalence",
+  "stimulus": "The politician's speeches, although intended to be _____, often left audiences more confused than enlightened.",
+  "question": "Select the two words that could both complete the sentence correctly.",
+  "options": [
+   "A) elucidating",
+   "B) ambiguous",
+   "C) clarifying",
+   "D) obfuscating",
+   "E) informative",
+   "F) bewildering"
+  ],
+  "correct": [
+   "A",
+   "C"
+  ],
+  "difficulty": "medium",
+  "explanation": "The context of the sentence indicates a disconnect between intention and outcome. Choices 'elucidating' and 'clarifying' match the intended goal of the speeches yet contrast with the resulting confusion.",
+  "_hash": "8edd2987623f"
+ },
+ {
+  "id": "dv-2ffefe1c19bd",
+  "type": "text_completion",
+  "stimulus": "The engineer's approach was praised not only for its technical precision but also for its _____, ensuring that the project was completed ahead of schedule and under budget.",
+  "question": "Choose the best word for the blank.",
+  "options": [
+   "A) inefficiency",
+   "B) innovation",
+   "C) rigidity",
+   "D) adaptability",
+   "E) complexity"
+  ],
+  "correct": [
+   "D"
+  ],
+  "difficulty": "medium",
+  "explanation": "The results of the project being 'completed ahead of schedule and under budget' suggests a flexible and efficient approach, making 'adaptability' the correct choice.",
+  "_hash": "2ffefe1c19bd"
+ },
+ {
+  "id": "dv-f230f0b240cd",
+  "type": "sentence_equivalence",
+  "stimulus": "Although the issue at hand seemed trivial, upon closer examination it revealed (i) ______ ramifications that were not immediately apparent.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) significant",
+   "B) negligible",
+   "C) profound",
+   "D) minor",
+   "E) extensive",
+   "F) superficial"
+  ],
+  "correct": [
+   "A",
+   "C"
+  ],
+  "difficulty": "medium",
+  "explanation": "To contrast with 'trivial' and 'not immediately apparent,' the words 'significant' and 'profound' appropriately suggest that the issue had deeper, more important consequences.",
+  "_hash": "f230f0b240cd"
+ },
+ {
+  "id": "dv-79c6015a6f57",
+  "type": "text_completion",
+  "stimulus": "The musician's latest album is a departure from his usual style, characterized by a(n) (i) ______ use of electronic instruments that some critics found refreshing.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) conservative",
+   "B) innovative",
+   "C) redundant",
+   "D) intermittent",
+   "E) rudimentary"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "The word 'innovative' fits because it suggests a new and different approach to using electronic instruments, which aligns with the idea that critics found it 'refreshing.' Other options do not convey a sense of newness or creativity.",
+  "_hash": "79c6015a6f57"
+ },
+ {
+  "id": "dv-f3cc6d6f5fb5",
+  "type": "reading",
+  "stimulus": "Although the artist's early work was dismissed as simplistic, recent exhibitions have highlighted the ___ complexity of his techniques and the depth of his thematic explorations.",
+  "question": "What change in perception regarding the artist's work is indicated in the passage?",
+  "options": [
+   "A) His work was initially seen as complex but is now considered simplistic.",
+   "B) Critics continue to view his work as lacking depth.",
+   "C) His methods are now recognized as sophisticated.",
+   "D) There has been no change in the perception of his techniques.",
+   "E) Only his thematic explorations are now seen as deep."
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "The passage indicates that the artist's work was initially dismissed but is now recognized for its 'complexity' and 'depth', pointing to option C as the correct answer.",
+  "_hash": "f3cc6d6f5fb5"
+ },
+ {
+  "id": "dv-ab66af0b21f2",
+  "type": "reading",
+  "stimulus": "Recent discoveries in paleontology have challenged some established timelines of species evolution. Fossil evidence suggests that certain species existed much earlier than previously thought, prompting scientists to reconsider traditional evolutionary models.",
+  "question": "What impact have recent discoveries had on scientists' understanding of species evolution?",
+  "options": [
+   "A) They confirmed traditional evolutionary models.",
+   "B) They suggested species evolved in different regions.",
+   "C) They indicated that some species are more recent than thought.",
+   "D) They prompted a revision of established timelines.",
+   "E) They reinforced the current evolutionary timeline."
+  ],
+  "correct": "D",
+  "difficulty": "medium",
+  "explanation": "The passage states that recent fossil evidence has led scientists to 'reconsider traditional evolutionary models,' indicating a revision of existing timelines, which is option D.",
+  "_hash": "ab66af0b21f2"
+ },
+ {
+  "id": "dv-48e00f258ace",
+  "type": "sentence_equivalence",
+  "stimulus": "The CEO’s statement was so _____ that employees began to question the direction of the company.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) equivocal",
+   "B) inspiring",
+   "C) transparent",
+   "D) ambiguous",
+   "E) lucid",
+   "F) motivational"
+  ],
+  "correct": [
+   "A",
+   "D"
+  ],
+  "difficulty": "medium",
+  "explanation": "'Equivocal' and 'ambiguous' both suggest a lack of clarity, which is consistent with the employees' questioning of the company’s direction.",
+  "_hash": "48e00f258ace"
+ },
+ {
+  "id": "dv-1aef1903ccc9",
+  "type": "text_completion",
+  "stimulus": "Despite the mayor's _____ attempts to address the issue, the community felt that more decisive action was necessary to resolve the ongoing crisis.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) feeble",
+   "B) robust",
+   "C) innovative",
+   "D) relentless",
+   "E) comprehensive"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "medium",
+  "explanation": "The sentence implies the mayor's attempts were insufficient, making 'feeble' the correct choice as it suggests weakness or inadequacy.",
+  "_hash": "1aef1903ccc9"
+ },
+ {
+  "id": "dv-8c9c8fbf3fab",
+  "type": "sentence_equivalence",
+  "stimulus": "The artist’s newly released series is characterized by an _____ style that deviates from her previous, more conventional works.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) innovative",
+   "B) orthodox",
+   "C) groundbreaking",
+   "D) traditional",
+   "E) avant-garde",
+   "F) conventional"
+  ],
+  "correct": [
+   "A",
+   "E"
+  ],
+  "difficulty": "medium",
+  "explanation": "'Innovative' and 'avant-garde' both suggest a forward-thinking style, contrasting with her previous, more conventional works.",
+  "_hash": "8c9c8fbf3fab"
+ },
+ {
+  "id": "dv-309228a7e698",
+  "type": "text_completion",
+  "stimulus": "The scientist’s hypothesis was initially met with skepticism, but after rigorous testing, it was _____ as a significant breakthrough in the field.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) debunked",
+   "B) verified",
+   "C) ignored",
+   "D) dismissed",
+   "E) refuted"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "The sentence indicates a change from skepticism to acceptance, making 'verified' the correct choice as it implies confirmation through testing.",
+  "_hash": "309228a7e698"
+ },
+ {
+  "id": "dv-4777f435502a",
+  "type": "sentence_equivalence",
+  "stimulus": "The scientist's theory was considered _______; it challenged the prevailing paradigms and offered new perspectives.",
+  "question": "Select the two choices that best complete the sentence.",
+  "options": [
+   "A) radical",
+   "B) mundane",
+   "C) innovative",
+   "D) derivative",
+   "E) trivial",
+   "F) revolutionary"
+  ],
+  "correct": [
+   "A",
+   "F"
+  ],
+  "difficulty": "medium",
+  "explanation": "Both 'radical' and 'revolutionary' imply significant change, aligning with 'challenged the prevailing paradigms.'",
+  "_hash": "4777f435502a"
+ },
+ {
+  "id": "dv-34f6207a3956",
+  "type": "reading",
+  "stimulus": "In recent years, cities around the world have implemented various 'green' policies aimed at reducing carbon emissions. The effectiveness of these policies depends not only on technological advancements but also significantly on public compliance and adaptation to new regulations. While some cities have reported a drop in emissions, others have seen little impact, suggesting that factors such as local industry composition and public behavior play crucial roles.",
+  "question": "What is implied about the effectiveness of 'green' policies in the passage?",
+  "options": [
+   "A) They are universally effective regardless of location.",
+   "B) Technological advancements alone can ensure their success.",
+   "C) Public behavior is a crucial factor in their effectiveness.",
+   "D) All cities reported significant drops in carbon emissions.",
+   "E) Green policies inevitably lead to economic decline."
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The passage emphasizes that while technological advancements are important, public compliance and behavior significantly impact the success of 'green' policies, highlighting that public behavior is crucial.",
+  "_hash": "34f6207a3956"
+ },
+ {
+  "id": "dv-eac443d74e25",
+  "type": "reading",
+  "stimulus": "The latest environmental report highlights a paradox in global carbon emissions: while developed countries have successfully reduced their emissions through technological innovations, developing nations have increased their emissions due to industrialization. The report suggests a need for cooperative international efforts that recognize the differing economic contexts to devise effective reductions globally.",
+  "question": "What does the passage suggest about global efforts to reduce emissions?",
+  "options": [
+   "A) They are successfully reducing emissions in developing nations.",
+   "B) Developed countries do not need to change their current strategies.",
+   "C) A one-size-fits-all approach is ineffective due to varying national contexts.",
+   "D) Technological innovations are universally accessible.",
+   "E) Industrialization universally decreases emissions."
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The passage stresses the need for international efforts that respect different economic contexts, implying that a standardized approach is ineffective across all nations.",
+  "_hash": "eac443d74e25"
+ },
+ {
+  "id": "dv-43dff4333849",
+  "type": "reading",
+  "stimulus": "In an attempt to address the soaring housing costs in the metropolitan area, the city council introduced policies encouraging the construction of multi-family units. However, some critics argue that these measures have merely led to an oversupply of luxury apartments rather than affordable housing, thus exacerbating the very issue they were meant to resolve.",
+  "question": "What criticism is leveled against the city council’s housing policies?",
+  "options": [
+   "A) They have successfully reduced housing costs.",
+   "B) They favored multi-family units over single-family homes.",
+   "C) They resulted in too many luxury apartments being built.",
+   "D) They ignored the need for more green spaces in urban areas.",
+   "E) They promote urban sprawl into rural areas."
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The passage specifies that the policies have led to an oversupply of luxury apartments instead of affordable housing, making option C the correct answer. The other options do not directly address this criticism.",
+  "_hash": "43dff4333849"
+ },
+ {
+  "id": "dv-814b888816b5",
+  "type": "sentence_equivalence",
+  "stimulus": "The architect's designs were often praised for their aesthetic appeal, but they were also criticized for their _____ practicality, which sometimes made them difficult to implement.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) conventional",
+   "B) minimal",
+   "C) insufficient",
+   "D) ostentatious",
+   "E) impeccable",
+   "F) questionable"
+  ],
+  "correct": [
+   "C",
+   "F"
+  ],
+  "difficulty": "hard",
+  "explanation": "The key contrast is between aesthetic appeal and practicality. 'Insufficient' and 'questionable' are both consistent with a criticism regarding practicality, in contrast to their aesthetic merits.",
+  "_hash": "814b888816b5"
+ },
+ {
+  "id": "dv-17a6a654147e",
+  "type": "reading",
+  "stimulus": "Recent studies on the migratory patterns of birds suggest a shift due to climate change. While some species have managed to adapt by adjusting their routes and timing, others face increased risks of extinction because of the rapid environmental changes that have outpaced their adaptability.",
+  "question": "What is an implication of the studies mentioned in the passage regarding bird species affected by climate change?",
+  "options": [
+   "A) All bird species are capable of adapting to climate change.",
+   "B) Only a few bird species are affected by climate change.",
+   "C) Some bird species' inability to adapt may lead to extinction.",
+   "D) Climate change has no significant effect on migratory patterns.",
+   "E) Most bird species are unaffected by environmental changes."
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The passage indicates that some bird species face increased extinction risk because the environmental changes have outpaced their adaptability, making C the correct implication.",
+  "_hash": "17a6a654147e"
+ },
+ {
+  "id": "dv-98b1a6c1bb8c",
+  "type": "text_completion",
+  "stimulus": "Though she was a celebrated scientist, her approach was often criticized for being overly ________, with detractors arguing that it sacrificed depth for ________.",
+  "question": "Choose the best words to complete the sentence.",
+  "options": [
+   "A) theoretical",
+   "B) pragmatic",
+   "C) superficial",
+   "D) clarity",
+   "E) breadth"
+  ],
+  "correct": [
+   "C",
+   "E"
+  ],
+  "difficulty": "hard",
+  "explanation": "The criticism suggests a lack of depth, which aligns with 'superficial' and the idea of sacrificing depth implies an emphasis on 'breadth' rather than concentrating on specific details.",
+  "_hash": "98b1a6c1bb8c"
+ },
+ {
+  "id": "dv-247cdb60d6a7",
+  "type": "reading",
+  "stimulus": "In recent years, bioinformatics has emerged as a pivotal field in biological research, integrating computational techniques with experimental data to draw meaningful inferences. This interdisciplinary domain offers unprecedented insights into complex biological systems, yet it requires a precise balance between computational power and biological validation, which has proven challenging. Critics point out that the reliance on computational models can lead to ______ if not corroborated by empirical data.",
+  "question": "Which of the following best completes the sentence?",
+  "options": [
+   "A) breakthroughs",
+   "B) inaccuracies",
+   "C) simplifications",
+   "D) efficiencies",
+   "E) innovations"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "The passage highlights the need for balance between computational models and empirical data. If the computational models aren't matched with empirical evidence, this could result in 'inaccuracies.'",
+  "_hash": "247cdb60d6a7"
+ },
+ {
+  "id": "dv-dad503bd70ad",
+  "type": "reading",
+  "stimulus": "The phenomenon of synesthesia, where one sensory experience involuntarily leads to another distinct sensory experience, has puzzled researchers for decades. Although the exact mechanism is unknown, studies have shown that synesthetes often exhibit enhanced memory and creativity. Interestingly, not all researchers agree on whether these cognitive benefits arise directly from synesthetic experiences or merely correlate with them. Some suggest that the neural connections that give rise to synesthesia may also contribute to better memory and creativity.",
+  "question": "What is the main point of contention among researchers regarding synesthesia?",
+  "options": [
+   "A) Whether synesthesia is caused by genetic or environmental factors",
+   "B) The precise neural mechanisms that underlie synesthesia",
+   "C) Whether the cognitive benefits are directly caused by synesthesia or are merely correlated",
+   "D) The prevalence of synesthesia in the general population",
+   "E) The historical accounts of synesthesia"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The passage highlights a debate among researchers about whether the enhanced memory and creativity seen in synesthetes are directly caused by synesthetic experiences or if they simply correlate with them. This is the primary contention discussed.",
+  "_hash": "dad503bd70ad"
+ },
+ {
+  "id": "dv-0ac382d330c0",
+  "type": "sentence_equivalence",
+  "stimulus": "Although initially dismissed by critics, the artist’s work eventually gained traction, largely because it was considered _______ by art collectors who appreciated its raw originality.",
+  "question": "Choose the two options that best complete the sentence.",
+  "options": [
+   "A) avant-garde",
+   "B) provincial",
+   "C) derivative",
+   "D) groundbreaking",
+   "E) unorthodox",
+   "F) pedestrian"
+  ],
+  "correct": [
+   "A",
+   "D"
+  ],
+  "difficulty": "hard",
+  "explanation": "Both 'avant-garde' and 'groundbreaking' suggest innovation and raw originality, which aligns with the context that art collectors appreciated the work’s uniqueness, enabling it to gain traction.",
+  "_hash": "0ac382d330c0"
+ },
+ {
+  "id": "dv-f7b1319893e8",
+  "type": "text_completion",
+  "stimulus": "The professor's lecture on quantum mechanics was so _______ that students who had previously struggled with the topic found themselves not only understanding the complex material but also appreciating its conceptual beauty.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) arcane",
+   "B) convoluted",
+   "C) lucid",
+   "D) terse",
+   "E) enigmatic"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "hard",
+  "explanation": "'Lucid', meaning clear and easy to understand, is the appropriate choice as it explains why students went from struggling with the topic to both understanding and appreciating it. Other options suggest complexity or obscurity, which would not help in comprehension.",
+  "_hash": "f7b1319893e8"
+ },
+ {
+  "id": "dv-609cd17ec4cd",
+  "type": "text_completion",
+  "stimulus": "The architect's new design was a(n) _______ blend of modern and classical elements, creating a structure that was both innovative and reminiscent of traditional forms.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) inelegant",
+   "B) harmonious",
+   "C) dissonant",
+   "D) ordinary",
+   "E) discordant"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "hard",
+  "explanation": "'Harmonious' appropriately describes a design that successfully blends different styles, whereas other options suggest lack of unity or originality.",
+  "_hash": "609cd17ec4cd"
+ },
+ {
+  "id": "dv-5e7f692d6e61",
+  "type": "reading",
+  "stimulus": "In recent years, researchers have emphasized the importance of microbiomes in human health. Studies indicate that a diverse microbiome can enhance immune function and even impact mood and behavior. However, the mechanisms by which microbiomes exert these effects are not yet fully understood, making this an active area of scientific investigation.",
+  "question": "What does the passage suggest about the current scientific understanding of microbiomes?",
+  "options": [
+   "A) Microbiomes are irrelevant to mood and behavior.",
+   "B) The diversity of microbiomes is detrimental to health.",
+   "C) Microbiomes are well understood in terms of their mechanisms.",
+   "D) The study of microbiomes is an ongoing field with much still to be discovered.",
+   "E) There is little evidence connecting microbiomes to immune function."
+  ],
+  "correct": "D",
+  "difficulty": "hard",
+  "explanation": "The passage indicates that the effects of microbiomes are acknowledged but their mechanisms remain largely unexplained, suggesting active ongoing research.",
+  "_hash": "5e7f692d6e61"
+ },
+ {
+  "id": "dv-e0611b1276b3",
+  "type": "sentence_equivalence",
+  "stimulus": "Although the athlete was celebrated for her unparalleled prowess on the field, her public statements were often _______, leaving her supporters and critics alike unsure of her true opinions.",
+  "question": "Choose the two words that complete the sentence in a meaningfully similar way.",
+  "options": [
+   "A) forthright",
+   "B) enigmatic",
+   "C) candid",
+   "D) unfathomable",
+   "E) straightforward",
+   "F) cryptic"
+  ],
+  "correct": [
+   "B",
+   "F"
+  ],
+  "difficulty": "hard",
+  "explanation": "'Enigmatic' and 'cryptic' both suggest that her statements were puzzling or difficult to interpret, consistent with being unclear about her true opinions.",
+  "_hash": "e0611b1276b3"
+ },
+ {
+  "id": "dv-d42aae9a3b3e",
+  "type": "text_completion",
+  "stimulus": "The new policy, intended to streamline operations, instead caused a(n) _______ in some departments, exacerbating existing delays rather than alleviating them.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) acceleration",
+   "B) catastrophe",
+   "C) impediment",
+   "D) breakthrough",
+   "E) stagnation"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "hard",
+  "explanation": "The sentence implies that the policy did not improve operations but worsened delays; thus, 'impediment' accurately describes something that causes obstruction or hindrance.",
+  "_hash": "d42aae9a3b3e"
+ },
+ {
+  "id": "dv-e7bf563d36d8",
+  "type": "sentence_equivalence",
+  "stimulus": "Her manner of speaking was so ________ that many found it difficult to determine whether she was being serious or sarcastic.",
+  "question": "Select the two words that best complete this sentence.",
+  "options": [
+   "A) ambiguous",
+   "B) lucid",
+   "C) coherent",
+   "D) enigmatic",
+   "E) transparent",
+   "F) equivocal"
+  ],
+  "correct": [
+   "A",
+   "F"
+  ],
+  "difficulty": "hard",
+  "explanation": "Both 'ambiguous' and 'equivocal' suggest a lack of clarity in her speech, making it hard for others to discern her true intent.",
+  "_hash": "e7bf563d36d8"
+ },
+ {
+  "id": "dv-26b10176deaa",
+  "type": "text_completion",
+  "stimulus": "Several historians have argued that the cultural ________ evidenced during the Renaissance was not entirely unprecedented, pointing to the earlier intellectual movements that laid the groundwork for such an explosion of creativity.",
+  "question": "Choose the best word to complete the sentence.",
+  "options": [
+   "A) stagnation",
+   "B) interplay",
+   "C) resurgence",
+   "D) phenomenon",
+   "E) lethargy"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "hard",
+  "explanation": "The passage describes a historical 'resurgence,' a return or revival of cultural activity, consistent with the idea of previously laid groundwork.",
+  "_hash": "26b10176deaa"
+ },
+ {
+  "id": "dv-a241dd54f2ba",
+  "type": "reading",
+  "stimulus": "The advent of digital media has dramatically altered the landscape of journalism. Traditional print media, struggling to keep up with the instantaneous nature of online news, have increasingly adopted digital platforms. However, this shift has not erased the challenges of maintaining journalistic integrity amid the pressures for speed and sensationalism.",
+  "question": "What is a primary concern mentioned regarding the shift to digital media in journalism?",
+  "options": [
+   "A) The decline of journalistic integrity",
+   "B) The increase in global readership",
+   "C) The simplification of news narratives",
+   "D) The financial profitability of digital formats",
+   "E) The rise of citizen journalism"
+  ],
+  "correct": "A",
+  "difficulty": "hard",
+  "explanation": "The passage highlights maintaining integrity as a central issue amidst pressures for speed and sensationalism in digital journalism.",
+  "_hash": "a241dd54f2ba"
+ },
+ {
+  "id": "dv-a3bdb2fa80f0",
+  "type": "reading",
+  "stimulus": "The philosopher's works, replete with dense theoretical constructs, are often considered difficult to penetrate. This complexity is attributed not only to the abstract nature of his ideas but also to his unique stylistic approach, which eschews traditional modes of exposition in favor of a more discursive, exploratory method.",
+  "question": "According to the passage, what is one reason for the perceived difficulty of the philosopher's works?",
+  "options": [
+   "A) The philosopher's disregard for traditional structure",
+   "B) The use of overly simplistic language",
+   "C) The lack of original ideas",
+   "D) The philosopher's reliance on empirical data",
+   "E) The reliance on commonly accepted theories"
+  ],
+  "correct": "A",
+  "difficulty": "hard",
+  "explanation": "The passage attributes the difficulty to both the complex ideas and the philosopher's unconventional stylistic approach, particularly his avoidance of traditional exposition.",
+  "_hash": "a3bdb2fa80f0"
+ },
+ {
+  "id": "dv-167d15d63943",
+  "type": "sentence_equivalence",
+  "stimulus": "Despite his general reputation for being ill-tempered, his coworkers knew him to be _____ at heart, often surprising them with unexpected acts of kindness.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) benevolent",
+   "B) irascible",
+   "C) congenial",
+   "D) cantankerous",
+   "E) charitable",
+   "F) surly"
+  ],
+  "correct": [
+   "A",
+   "E"
+  ],
+  "difficulty": "hard",
+  "explanation": "The sentence points out a dichotomy between outward appearance and inner nature. 'Benevolent' and 'charitable' both indicate a kind disposition, aligning with 'unexpected acts of kindness'.",
+  "_hash": "167d15d63943"
+ },
+ {
+  "id": "dv-dd244e5fdfcd",
+  "type": "sentence_equivalence",
+  "stimulus": "The meeting was postponed due to the director's unforeseen _____, causing all plans to be put on hold indefinitely.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) absence",
+   "B) reappearance",
+   "C) convalescence",
+   "D) presence",
+   "E) incapacity",
+   "F) emergence"
+  ],
+  "correct": [
+   "A",
+   "E"
+  ],
+  "difficulty": "hard",
+  "explanation": "The sentence suggests the meeting was postponed due to the director not being able to attend. Both 'absence' and 'incapacity' align with this meaning, indicating why plans were put on hold.",
+  "_hash": "dd244e5fdfcd"
+ },
+ {
+  "id": "dv-c97e840b3363",
+  "type": "text_completion",
+  "stimulus": "Although the initial sales figures were disappointing, the CEO remained ______, confident that the company's innovative approach would eventually yield results.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) steadfast",
+   "B) pessimistic",
+   "C) indifferent",
+   "D) remorseful",
+   "E) circumspect"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "hard",
+  "explanation": "Since the CEO is described as 'confident that the company's innovative approach would eventually yield results', 'steadfast' aligns with maintaining confidence despite setbacks, contrasting with disappointing figures.",
+  "_hash": "c97e840b3363"
+ },
+ {
+  "id": "dv-b0c1fcd4bfbf",
+  "type": "reading",
+  "stimulus": "In many competitive industries, companies adopt aggressive strategies to outperform rivals. These can include heavy price cutting, increased advertising, and strategic partnerships. However, such strategies often lead to a 'race to the bottom,' where companies' profits suffer due to unsustainable cost reductions. An alternative approach gaining traction is 'co-opetition,' where companies collaborate to improve market conditions while continuing to compete in other areas. This approach has shown potential in stabilizing markets and ensuring long-term profitability, as observed in the technology sector.",
+  "question": "What can be inferred about the effect of 'co-opetition' in the context discussed in the passage?",
+  "options": [
+   "A) It leads to immediate profit increases for all companies involved.",
+   "B) It creates monopolies in competitive industries.",
+   "C) It allows companies to maintain profits while fostering sustainable market conditions.",
+   "D) It is only applicable to the technology sector.",
+   "E) It eliminates competition entirely."
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The passage suggests that 'co-opetition' stabilizes markets and ensures long-term profitability, implying that it fosters sustainable market conditions while allowing companies to maintain profits. Thus, option C is the correct inference.",
+  "_hash": "b0c1fcd4bfbf"
+ },
+ {
+  "id": "dv-3265a438af26",
+  "type": "text_completion",
+  "stimulus": "As the debate over climate change intensified, the scientist’s views became increasingly _______. While initially advocating for radical environmental reform, he began to emphasize more moderate, practical approaches, aiming to bridge the gap between policy makers and environmentalists.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) polarizing",
+   "B) extreme",
+   "C) conciliatory",
+   "D) intransigent",
+   "E) volatile"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "hard",
+  "explanation": "The context of the sentence shows a shift from radical to moderate, suggesting a move towards reconciliation and compromise. Thus, 'conciliatory' (option C) fits the narrative of aiming to bridge gaps.",
+  "_hash": "3265a438af26"
+ },
+ {
+  "id": "dv-d95e3e38d316",
+  "type": "reading",
+  "stimulus": "Recent archaeological findings suggest that the ancient civilization of Mesopotamia had a complex and nuanced approach to governance. Unlike the hierarchical and autocratic systems of other early civilizations, Mesopotamian city-states operated through a blend of centralized authority and local autonomy. This allowed for flexibility in administration, adapting to the diverse needs of its population. Moreover, evidence of extensive trade with neighboring regions indicates that their political systems facilitated not only internal growth but also external economic interactions.",
+  "question": "What does the passage imply about Mesopotamia's governance system?",
+  "options": [
+   "A) It was purely hierarchical and centralized.",
+   "B) It was completely decentralized with no central authority.",
+   "C) It allowed for both local autonomy and centralized control.",
+   "D) It hindered trade with external regions.",
+   "E) It was similar to those of other early civilizations."
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The passage highlights the blend of centralized authority and local autonomy in Mesopotamian governance, contrasting it with other hierarchical systems. This duality is captured in option C.",
+  "_hash": "d95e3e38d316"
+ },
+ {
+  "id": "dv-eeac64583c0c",
+  "type": "text_completion",
+  "stimulus": "The novel's protagonist is portrayed as a __________ philosopher; his theories are at once groundbreaking and bewildering, challenging the status quo while defying easy comprehension. This complexity tends to alienate more conventional thinkers, yet it captivates those who value intellectual rigor and innovation.",
+  "question": "Select the word that best completes the sentence.",
+  "options": [
+   "A) conventional",
+   "B) enigmatic",
+   "C) predictable",
+   "D) superficial",
+   "E) transparent"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "hard",
+  "explanation": "The sentence describes the philosopher's theories as 'groundbreaking and bewildering,' indicating a complexity that fits with 'enigmatic' rather than straightforward or easy to grasp options like 'transparent' or 'predictable.' Thus, 'enigmatic' is correct.",
+  "_hash": "eeac64583c0c"
+ },
+ {
+  "id": "dv-679c837ab1d2",
+  "type": "text_completion",
+  "stimulus": "The researcher's groundbreaking study was initially met with skepticism, but eventually it was ______ as a turning point in the field, fundamentally altering the prevailing theoretical framework.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) dismissed",
+   "B) ignored",
+   "C) lauded",
+   "D) deprecated",
+   "E) trivialized"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "hard",
+  "explanation": "The sentence describes a progression from skepticism to acceptance and recognition, suggesting that the study was eventually 'lauded' as a significant change in the field.",
+  "_hash": "679c837ab1d2"
+ },
+ {
+  "id": "dv-72ea323822d7",
+  "type": "sentence_equivalence",
+  "stimulus": "While the new policy was ________ for its ambition, critics argued that it was unrealistic given the current economic constraints.",
+  "question": "Choose the two options that best complete the sentence.",
+  "options": [
+   "A) admonished",
+   "B) praised",
+   "C) celebrated",
+   "D) derided",
+   "E) vilified",
+   "F) lauded"
+  ],
+  "correct": [
+   "B",
+   "F"
+  ],
+  "difficulty": "hard",
+  "explanation": "Both 'praised' and 'lauded' convey positive recognition of ambition, contrasting with criticism due to economic constraints.",
+  "_hash": "72ea323822d7"
+ },
+ {
+  "id": "dv-172ab40e9167",
+  "type": "text_completion",
+  "stimulus": "Although the novel was praised for its intricate plot and profound themes, its ________ prose style ultimately left many readers struggling to appreciate these elements fully.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) verbose",
+   "B) elegant",
+   "C) pellucid",
+   "D) succinct",
+   "E) abstruse"
+  ],
+  "correct": [
+   "E"
+  ],
+  "difficulty": "hard",
+  "explanation": "The difficult or 'abstruse' prose style would challenge readers, aligning with the idea of readers struggling to appreciate the novel's plot and themes.",
+  "_hash": "172ab40e9167"
+ },
+ {
+  "id": "dv-46c1ad87126c",
+  "type": "sentence_equivalence",
+  "stimulus": "Despite its apparent simplicity, the mathematical proof was so ________ that only a few experts in the field could fully grasp its implications.",
+  "question": "Choose the two options that best complete the sentence.",
+  "options": [
+   "A) arcane",
+   "B) straightforward",
+   "C) convoluted",
+   "D) rudimentary",
+   "E) esoteric",
+   "F) transparent"
+  ],
+  "correct": [
+   "A",
+   "E"
+  ],
+  "difficulty": "hard",
+  "explanation": "'Arcane' and 'esoteric' both suggest that the proof was complex and understood by few, fitting the context of only experts understanding its implications.",
+  "_hash": "46c1ad87126c"
+ },
+ {
+  "id": "dv-fdcf8f621e94",
+  "type": "text_completion",
+  "stimulus": "The artist's latest work, characterized by its _______ use of color and form, defied categorization, challenging viewers' preconceived notions of traditional art forms.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) conventional",
+   "B) restrained",
+   "C) innovative",
+   "D) predictable",
+   "E) orthodox"
+  ],
+  "correct": [
+   "C"
+  ],
+  "difficulty": "hard",
+  "explanation": "The sentence suggests the work 'defied categorization' and 'challenged preconceived notions,' indicating that 'innovative' is the correct choice to reflect its groundbreaking nature.",
+  "_hash": "fdcf8f621e94"
+ },
+ {
+  "id": "dv-fb66e05ce4f5",
+  "type": "reading",
+  "stimulus": "While ancient philosophers often focused on metaphysics and the nature of existence, modern philosophers have shifted towards the analysis of language and its impact on human cognition. This shift is due in part to the growing recognition that language shapes our understanding of reality. Consequently, the study of philosophy now frequently intersects with linguistics, illustrating the fluid boundaries between disciplines.",
+  "question": "What is the primary focus of modern philosophy as described in the passage?",
+  "options": [
+   "A) The exploration of metaphysical issues.",
+   "B) The analysis of language and its effect on human thought.",
+   "C) The study of ancient philosophical texts.",
+   "D) The examination of human existence and reality.",
+   "E) The interdisciplinary nature of philosophical studies."
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "The passage emphasizes the shift in modern philosophy towards the analysis of language and its impact on cognition, contrasting it with the ancient focus on metaphysics.",
+  "_hash": "fb66e05ce4f5"
+ },
+ {
+  "id": "dv-5b6f66b296ae",
+  "type": "text_completion",
+  "stimulus": "Although the initial reception of the novel was lukewarm, its _______ narrative structure later gained critical acclaim, appealing to a more discerning audience.",
+  "question": "Choose the best word to complete the sentence.",
+  "options": [
+   "A) convoluted",
+   "B) traditional",
+   "C) linear",
+   "D) unorthodox",
+   "E) derivative"
+  ],
+  "correct": [
+   "D"
+  ],
+  "difficulty": "hard",
+  "explanation": "The context suggests a narrative structure that gained acclaim over time, implying that 'unorthodox' fits well as it would appeal to a discerning audience due to its novelty. 'Convoluted' might be tempting, but it usually carries a negative connotation.",
+  "_hash": "5b6f66b296ae"
+ },
+ {
+  "id": "dv-bdf78dd059e6",
+  "type": "reading",
+  "stimulus": "In recent years, the study of genetics has revealed that certain behavioral traits, once thought to be solely the result of environmental factors, may have a significant hereditary component. This paradigm shift has sparked debate as researchers now grapple with the implications of genetic determinism. Some argue that recognizing a genetic basis for behavior could lead to less stigma, while others worry it may reduce personal accountability.",
+  "question": "What is one potential positive outcome of the paradigm shift in genetics research, according to the passage?",
+  "options": [
+   "A) An increase in the stigmatization of behavioral traits.",
+   "B) The reduction of personal accountability for behaviors.",
+   "C) Less stigma associated with certain behavioral traits.",
+   "D) A comprehensive understanding of environmental impacts.",
+   "E) More reliance on genetic determinism in research."
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The passage mentions the possibility that recognizing genetic bases for behavior could lead to less stigma, which is a potential positive outcome amidst ongoing debates.",
+  "_hash": "bdf78dd059e6"
+ },
+ {
+  "id": "dv-f74ce3249ddf",
+  "type": "text_completion",
+  "stimulus": "The editor's _______ approach to the article lent it an air of credibility, even though some critics argued that it lacked a distinctive voice.",
+  "question": "Choose the best word to complete the sentence.",
+  "options": [
+   "A) dispassionate",
+   "B) flamboyant",
+   "C) colloquial",
+   "D) partisan",
+   "E) biased"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "hard",
+  "explanation": "The editor's 'dispassionate' approach would make the article appear credible due to its neutrality, despite lacking a distinctive voice, which goes against options suggesting partiality or bias.",
+  "_hash": "f74ce3249ddf"
+ },
+ {
+  "id": "dv-947f842ba99a",
+  "type": "reading",
+  "stimulus": "Although scientists have long believed that the universe is expanding at a steady rate, recent observations suggest that this expansion is accelerating. The discovery has led to the hypothesis of dark energy, a mysterious force purportedly driving the increased rate of expansion. This finding has profound implications for cosmology, potentially altering our understanding of the universe's fate.",
+  "question": "What is the primary implication of the passage's findings?",
+  "options": [
+   "A) The universe is shrinking rather than expanding.",
+   "B) Dark energy might slow down the expansion of the universe.",
+   "C) The discovery challenges previous models of the universe's expansion.",
+   "D) Cosmology will remain unchanged by these findings.",
+   "E) The universe will eventually stop expanding."
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The passage discusses the shift from a steady expansion to an accelerating one, introducing the concept of dark energy. This challenges previous models, aligning with option C.",
+  "_hash": "947f842ba99a"
+ },
+ {
+  "id": "dv-a5c3ba5e5a9c",
+  "type": "text_completion",
+  "stimulus": "While the detective's methods were often _______, they were undeniably effective, leading to the resolution of numerous complex cases.",
+  "question": "Choose the word that best fits the blank.",
+  "options": [
+   "A) conventional",
+   "B) unorthodox",
+   "C) predictable",
+   "D) meticulous",
+   "E) covert"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "hard",
+  "explanation": "The sentence contrasts the method's nature with their effectiveness, suggesting a contrast between 'unorthodox' methods and successful outcomes.",
+  "_hash": "a5c3ba5e5a9c"
+ },
+ {
+  "id": "dv-131a4bff7e36",
+  "type": "reading",
+  "stimulus": "Recent studies indicate a rising trend in the consumption of plant-based diets, primarily due to their reported health benefits and lesser environmental impact. However, critics argue that such diets may not provide sufficient nutritional diversity if not carefully managed, pointing out potential deficiencies in certain vitamins and minerals.",
+  "question": "What is the main concern raised by critics regarding plant-based diets?",
+  "options": [
+   "A) They are environmentally unsustainable",
+   "B) They lack nutritional diversity",
+   "C) They are more expensive than regular diets",
+   "D) They are unpopular among the general public",
+   "E) They lead to increased caloric intake"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "The passage states that critics are concerned about plant-based diets not providing sufficient nutritional diversity unless managed carefully, pointing to potential deficiencies.",
+  "_hash": "131a4bff7e36"
+ },
+ {
+  "id": "dv-88089c12813e",
+  "type": "reading",
+  "stimulus": "The introduction of self-driving vehicles is expected to drastically reduce traffic accidents caused by human error. However, the transition poses challenges such as ethical dilemmas in programming decision-making algorithms and potential job losses in driving industries.",
+  "question": "What are the concerns associated with the transition to self-driving vehicles?",
+  "options": [
+   "A) Increased traffic congestion",
+   "B) Higher maintenance costs",
+   "C) Ethical programming issues and job losses",
+   "D) Lower public transportation usage",
+   "E) Reduced carbon emissions"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The passage highlights ethical dilemmas in programming and potential job losses as concerns, making option C the correct answer.",
+  "_hash": "88089c12813e"
+ },
+ {
+  "id": "dv-64456b3cd3b4",
+  "type": "text_completion",
+  "stimulus": "The new policy, though aimed at fostering economic growth, inadvertently led to a(n) _____ market environment that confounded both investors and regulators alike.",
+  "question": "Choose the word that best completes the sentence.",
+  "options": [
+   "A) volatile",
+   "B) predictable",
+   "C) stable",
+   "D) regulated",
+   "E) transparent"
+  ],
+  "correct": [
+   "A"
+  ],
+  "difficulty": "hard",
+  "explanation": "The context of the policy 'inadvertently' leading to investor and regulator confusion suggests a 'volatile' market environment, as volatility would create uncertainty and surprise.",
+  "_hash": "64456b3cd3b4"
+ },
+ {
+  "id": "dv-f576278cefcc",
+  "type": "reading",
+  "stimulus": "Though initially hailed as a revolutionary advancement in technology, the implementation of artificial intelligence in healthcare has encountered significant challenges. Chief among these is the issue of privacy, a concern that was largely underestimated. Consequently, developers have had to pivot their strategies, focusing more on ensuring data protection rather than solely on innovative capabilities.",
+  "question": "What is the main issue faced by the implementation of artificial intelligence in healthcare according to the passage?",
+  "options": [
+   "A) Insufficient innovative capabilities.",
+   "B) Underestimated privacy concerns.",
+   "C) Lack of developer interest.",
+   "D) Resistance from healthcare professionals.",
+   "E) High implementation costs."
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "The passage specifically identifies privacy concerns as the significant challenge faced, which required a strategic pivot from developers, making option B the correct answer.",
+  "_hash": "f576278cefcc"
+ },
+ {
+  "id": "dv-92097c373e96",
+  "type": "text_completion",
+  "stimulus": "The new policy, intended to streamline processes by reducing unnecessary procedures, ironically (i) _______ bureaucracy, creating a (ii) _______ that led to even more delays.",
+  "question": "Fill in the blanks.",
+  "options": [
+   "A) curtailed",
+   "B) aggravated",
+   "C) dissolved",
+   "D) quagmire",
+   "E) solution",
+   "F) breakthrough"
+  ],
+  "correct": [
+   "B",
+   "D"
+  ],
+  "difficulty": "hard",
+  "explanation": "Blank (i): 'aggravated' fits the irony of increasing bureaucracy rather than reducing it; Blank (ii): 'quagmire' fits the result of leading to more delays.",
+  "_hash": "92097c373e96"
+ },
+ {
+  "id": "dv-85d9727c1c11",
+  "type": "sentence_equivalence",
+  "stimulus": "Despite initial skepticism, the new evidence was so _______ that even the most fervent critics were compelled to acknowledge its validity.",
+  "options": [
+   "A) incontrovertible",
+   "B) dubious",
+   "C) speculative",
+   "D) compelling",
+   "E) tenuous",
+   "F) irrefutable"
+  ],
+  "correct": [
+   "A",
+   "F"
+  ],
+  "difficulty": "hard",
+  "explanation": "Both 'incontrovertible' and 'irrefutable' suggest evidence that cannot be questioned, fitting the context that critics had to acknowledge its validity, making them the correct choices.",
+  "_hash": "85d9727c1c11"
+ },
+ {
+  "id": "dv-388ebd361cd1",
+  "type": "reading",
+  "stimulus": "In analyzing historical events, some historians argue that the 'great man' theory—which emphasizes the impact of highly influential individuals—fails to consider the broader socio-economic contexts that shape these events. Instead, these historians propose that individual actions are often the product, not the cause, of larger societal trends.",
+  "question": "What criticism of the 'great man' theory is presented in the passage?",
+  "options": [
+   "A) It overestimates the impact of minor historical figures.",
+   "B) It ignores socio-economic contexts driving events.",
+   "C) It accurately accounts for societal trends and changes.",
+   "D) It focuses too heavily on economic influences.",
+   "E) It primarily attributes changes to collective movements."
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "The passage criticizes the 'great man' theory for not taking into account broader socio-economic contexts, suggesting individual actions are products of societal trends, making option B correct.",
+  "_hash": "388ebd361cd1"
+ },
+ {
+  "id": "dv-11ff856ad4a8",
+  "type": "text_completion",
+  "stimulus": "While the artist's early work was dismissed as (i) _______ due to its unconventional techniques, it was eventually celebrated for its originality, as it (ii) _______ traditional boundaries and conventions.",
+  "question": "Fill in the blanks.",
+  "options": [
+   "A) derivative",
+   "B) amorphous",
+   "C) amateurish",
+   "D) blurred",
+   "E) preserved",
+   "F) transgressed"
+  ],
+  "correct": [
+   "C",
+   "F"
+  ],
+  "difficulty": "hard",
+  "explanation": "Blank (i): 'amateurish' explains why unconventional techniques led to initial dismissal; Blank (ii): 'transgressed' correctly describes the eventual appreciation due to crossing traditional boundaries.",
+  "_hash": "11ff856ad4a8"
+ },
+ {
+  "id": "dv-63923e899c0d",
+  "type": "reading",
+  "stimulus": "In an unexpected move, the city council decreed that all public parks would be repurposed to build affordable housing. This decision stems from the urgent need to address the growing homeless population and the scarcity of affordable housing options. While some residents support the initiative, arguing that housing is an immediate necessity, others lament the loss of green spaces and the effect on community well-being.",
+  "question": "What is the main reason the city council decided to repurpose public parks?",
+  "options": [
+   "A) To create new recreational facilities",
+   "B) To address the scarcity of affordable housing",
+   "C) To increase the city's revenue",
+   "D) To respond to residents' demands for more green spaces",
+   "E) To improve the city's aesthetic appeal"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "The passage clearly states that the decision was made 'to address the growing homeless population and the scarcity of affordable housing options,' which directly correlates with option B.",
+  "_hash": "63923e899c0d"
+ },
+ {
+  "id": "dv-1d6fedc02f37",
+  "type": "sentence_equivalence",
+  "stimulus": "Though initially criticized for its seemingly _______ plot, the film captivated audiences with its unexpected depth and brilliant character portrayals.",
+  "question": "Select the two words that best complete the sentence.",
+  "options": [
+   "A) complicated",
+   "B) trite",
+   "C) intricate",
+   "D) predictable",
+   "E) original",
+   "F) hackneyed"
+  ],
+  "correct": [
+   "B",
+   "F"
+  ],
+  "difficulty": "hard",
+  "explanation": "The sentence contrasts criticism with praise, suggesting the plot was perceived as unoriginal or clichéd, which 'trite' and 'hackneyed' both convey.",
+  "_hash": "1d6fedc02f37"
+ },
+ {
+  "id": "dv-1d2bee4018fe",
+  "type": "reading",
+  "stimulus": "Recent studies on consumer behavior have shown that while most people claim to value sustainability, their purchasing patterns do not reflect this priority. This discrepancy between stated values and actual behavior is often attributed to the higher cost of sustainable products and the perception that they are less effective. As a result, companies face significant challenges in convincing consumers to make environmentally friendly purchases.",
+  "question": "What challenge do companies face according to the passage?",
+  "options": [
+   "A) Developing cost-effective sustainable products",
+   "B) Increasing the effectiveness of sustainable products",
+   "C) Convincing consumers to purchase environmentally friendly products",
+   "D) Marketing products to environmentally conscious consumers",
+   "E) Reducing production costs to remain competitive"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The passage highlights the challenge of aligning consumer purchasing behavior with their stated values, indicating that convincing consumers to buy sustainable products is the main challenge faced by companies.",
+  "_hash": "1d2bee4018fe"
+ },
+ {
+  "id": "dv-faa9fe2c55bd",
+  "type": "text_completion",
+  "stimulus": "The scientist's theory was initially met with (i) _______; however, as more evidence emerged supporting her assumptions, even her most vehement critics began to (ii) _______ the validity of her work.",
+  "question": "Select one entry for each blank.",
+  "options": [
+   "A) skepticism",
+   "B) indifference",
+   "C) acclaim",
+   "D) dispute",
+   "E) acknowledge",
+   "F) dismiss"
+  ],
+  "correct": [
+   "A",
+   "E"
+  ],
+  "difficulty": "hard",
+  "explanation": "The first blank needs a word that reflects doubt or disbelief, which 'skepticism' aptly describes. The second blank requires a word showing acceptance, making 'acknowledge' the appropriate choice as it contrasts with the initial skepticism described.",
+  "_hash": "faa9fe2c55bd"
+ },
+ {
+  "id": "dv-7e3519108bf8",
+  "type": "reading",
+  "stimulus": "Historians have long debated the motivations behind the emperor's decision to abdicate. Some argue it was due to political pressure, while others believe it was a voluntary act to embrace a life of philosophical reflection. Recently discovered letters suggest that the emperor was indeed driven by a personal desire for intellectual pursuits, contradicting the previously dominant theory of coercion.",
+  "question": "What do the newly discovered letters suggest about the emperor's abdication?",
+  "options": [
+   "A) It was influenced mainly by political pressure.",
+   "B) It was driven by a desire to pursue intellectual interests.",
+   "C) It was a response to threats from rival factions.",
+   "D) It was intended to strengthen his political influence in a different way.",
+   "E) It was a spontaneous decision made in haste."
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "The letters reveal that the emperor abdicated due to personal intellectual desires, which contrasts with the previous idea of political coercion.",
+  "_hash": "7e3519108bf8"
+ },
+ {
+  "id": "dv-540bb84d32d1",
+  "type": "sentence_equivalence",
+  "stimulus": "Despite the company's extensive preparations for the product launch, the event was ______, failing to attract the anticipated attention and achieving none of its expected outcomes.",
+  "question": "Choose the two words that best complete the sentence.",
+  "options": [
+   "A) anticlimactic",
+   "B) triumphant",
+   "C) disastrous",
+   "D) exhilarating",
+   "E) disappointing",
+   "F) resplendent"
+  ],
+  "correct": [
+   "A",
+   "E"
+  ],
+  "difficulty": "hard",
+  "explanation": "Both 'anticlimactic' and 'disappointing' imply that the event did not meet expectations or garner the significant attention anticipated, consistent with the sentence context.",
+  "_hash": "540bb84d32d1"
+ }
+]

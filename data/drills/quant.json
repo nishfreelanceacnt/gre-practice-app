@@ -1,0 +1,2378 @@
+[
+ {
+  "id": "dq-8d25132af2f0",
+  "type": "single",
+  "stimulus": "If a number is multiplied by 3, the result is 18.",
+  "question": "What is the original number?",
+  "options": [
+   "A) 3",
+   "B) 6",
+   "C) 9",
+   "D) 12",
+   "E) 15"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "Let the original number be x. Then, 3x = 18. Solving for x, we divide both sides by 3 to get x = 6.",
+  "_hash": "8d25132af2f0"
+ },
+ {
+  "id": "dq-e2c7450af859",
+  "type": "single",
+  "stimulus": "A rectangle has a length of 10 and a width of 5.",
+  "question": "What is the perimeter of the rectangle?",
+  "options": [
+   "A) 30",
+   "B) 25",
+   "C) 50",
+   "D) 20",
+   "E) 15"
+  ],
+  "correct": "A",
+  "difficulty": "easy",
+  "explanation": "The perimeter of a rectangle is calculated as 2(l + w). Substituting the given values: 2(10 + 5) = 2(15) = 30.",
+  "_hash": "e2c7450af859"
+ },
+ {
+  "id": "dq-ddd48057970c",
+  "type": "numeric",
+  "stimulus": "A car travels at a constant speed of 60 miles per hour. How far will it travel in 3 hours?",
+  "question": "",
+  "correct": 180,
+  "difficulty": "easy",
+  "explanation": "Distance is calculated as speed multiplied by time. With a speed of 60 mph and time of 3 hours, the distance is 60 * 3 = 180 miles.",
+  "_hash": "ddd48057970c"
+ },
+ {
+  "id": "dq-017909a32ac5",
+  "type": "single",
+  "stimulus": "The product of a number and 4 is 24.",
+  "question": "What is the number?",
+  "options": [
+   "A) 4",
+   "B) 5",
+   "C) 6",
+   "D) 8",
+   "E) 10"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "Let the number be x. Then, 4x = 24. Solving for x, we divide both sides by 4 to get x = 6.",
+  "_hash": "017909a32ac5"
+ },
+ {
+  "id": "dq-b8da786d559a",
+  "type": "single",
+  "stimulus": "The sum of a number and 10 is 25.",
+  "question": "What is the number?",
+  "options": [
+   "A) 10",
+   "B) 15",
+   "C) 20",
+   "D) 25",
+   "E) 35"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "Let the number be x. Then, x + 10 = 25. Solving for x, we subtract 10 from both sides to get x = 15.",
+  "_hash": "b8da786d559a"
+ },
+ {
+  "id": "dq-973fc65edd63",
+  "type": "numeric",
+  "stimulus": "What is the perimeter of a rectangle with length 8 units and width 3 units?",
+  "question": "Enter your answer as a number.",
+  "correct": 22,
+  "difficulty": "easy",
+  "explanation": "Perimeter of a rectangle = 2(length + width) = 2(8 + 3) = 2 × 11 = 22 units.",
+  "_hash": "973fc65edd63"
+ },
+ {
+  "id": "dq-58bbc0b3d2e6",
+  "type": "quant_compare",
+  "stimulus": null,
+  "question": "Quantity A: 7 × 3\nQuantity B: 21",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "7 × 3 = 21; so both quantities are equal.",
+  "_hash": "58bbc0b3d2e6"
+ },
+ {
+  "id": "dq-1d56427ac2a4",
+  "type": "single",
+  "stimulus": "The sum of a number and 9 is 15. What is the number?",
+  "question": "Select the correct option.",
+  "options": [
+   "A) 5",
+   "B) 6",
+   "C) 7",
+   "D) 8",
+   "E) 9"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "Let the number be x. Then, x + 9 = 15. Solve for x: x = 15 - 9 = 6.",
+  "_hash": "1d56427ac2a4"
+ },
+ {
+  "id": "dq-54ef63f47a7b",
+  "type": "single",
+  "stimulus": "A rectangle has a length of 10 units and a width of 4 units.",
+  "question": "What is the area of the rectangle?",
+  "options": [
+   "A) 14",
+   "B) 24",
+   "C) 28",
+   "D) 40",
+   "E) 44"
+  ],
+  "correct": "D",
+  "difficulty": "easy",
+  "explanation": "The area of a rectangle is found by multiplying its length by its width. So, 10 * 4 = 40.",
+  "_hash": "54ef63f47a7b"
+ },
+ {
+  "id": "dq-3dfab19a29de",
+  "type": "quant_compare",
+  "stimulus": "Let x be a positive integer equal to 5.",
+  "question": "Quantity A: 3x\nQuantity B: 15",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "Substitute x with 5, so Quantity A becomes 3 * 5 = 15, which is equal to Quantity B.",
+  "_hash": "3dfab19a29de"
+ },
+ {
+  "id": "dq-bb2201cf397d",
+  "type": "single",
+  "stimulus": "Solve for y in the equation 4y = 20.",
+  "question": "What is the value of y?",
+  "options": [
+   "A) 4",
+   "B) 5",
+   "C) 6",
+   "D) 8",
+   "E) 10"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "Divide both sides of the equation 4y = 20 by 4 to find y = 20 / 4 = 5.",
+  "_hash": "bb2201cf397d"
+ },
+ {
+  "id": "dq-1173eab7e3a8",
+  "type": "single",
+  "stimulus": "The sum of two numbers is 12. One of the numbers is 7.",
+  "question": "What is the other number?",
+  "options": [
+   "A) 3",
+   "B) 4",
+   "C) 5",
+   "D) 6",
+   "E) 7"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "Subtract the given number from the sum: 12 - 7 = 5.",
+  "_hash": "1173eab7e3a8"
+ },
+ {
+  "id": "dq-350d0f8f1b13",
+  "type": "single",
+  "stimulus": "A store is selling apples at $2 per apple.",
+  "question": "How much would 6 apples cost?",
+  "options": [
+   "A) $10",
+   "B) $11",
+   "C) $12",
+   "D) $13",
+   "E) $14"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "Multiply the number of apples by the cost per apple: 6 * $2 = $12.",
+  "_hash": "350d0f8f1b13"
+ },
+ {
+  "id": "dq-2cb6c0ce615d",
+  "type": "single",
+  "stimulus": null,
+  "question": "What is the product of 4 and 6?",
+  "options": [
+   "A) 20",
+   "B) 24",
+   "C) 28",
+   "D) 30",
+   "E) 36"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "The product of 4 and 6 is 4 × 6 = 24.",
+  "_hash": "2cb6c0ce615d"
+ },
+ {
+  "id": "dq-534a0e7d60dc",
+  "type": "multi",
+  "stimulus": "Consider the following numbers: 5, 10, 15, 20, and 25.",
+  "question": "Select all numbers that are multiples of 5.",
+  "options": [
+   "A) 5",
+   "B) 10",
+   "C) 15",
+   "D) 20",
+   "E) 25"
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "difficulty": "easy",
+  "explanation": "All given numbers (5, 10, 15, 20, and 25) are multiples of 5.",
+  "_hash": "534a0e7d60dc"
+ },
+ {
+  "id": "dq-6687bad21f86",
+  "type": "numeric",
+  "stimulus": null,
+  "question": "What is 6 times 7?",
+  "correct": 42,
+  "difficulty": "easy",
+  "explanation": "6 multiplied by 7 is 42.",
+  "_hash": "6687bad21f86"
+ },
+ {
+  "id": "dq-fbb393bfdcde",
+  "type": "quant_compare",
+  "stimulus": "Quantity A: 2^3\nQuantity B: 8",
+  "question": "Compare the two quantities given.",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "2^3 = 8, so Quantity A equals Quantity B.",
+  "_hash": "fbb393bfdcde"
+ },
+ {
+  "id": "dq-c74434f69e5d",
+  "type": "single",
+  "stimulus": "The sum of two numbers is 20. If one of the numbers is 15,",
+  "question": "What is the other number?",
+  "options": [
+   "A) 3",
+   "B) 4",
+   "C) 5",
+   "D) 6",
+   "E) 7"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "If the sum is 20 and one of the numbers is 15, the other number is 20 - 15 = 5.",
+  "_hash": "c74434f69e5d"
+ },
+ {
+  "id": "dq-5e28403dcc5b",
+  "type": "numeric",
+  "stimulus": "If c = 7, what is the value of 4c - 2?",
+  "question": "Enter a number.",
+  "correct": 26,
+  "difficulty": "easy",
+  "explanation": "4*7 - 2 = 28 - 2 = 26.",
+  "_hash": "5e28403dcc5b"
+ },
+ {
+  "id": "dq-0eea90dae44e",
+  "type": "numeric",
+  "stimulus": "Determine the value of x if 6x = 30.",
+  "question": "Enter a number.",
+  "correct": 5,
+  "difficulty": "easy",
+  "explanation": "Divide both sides by 6: x = 30/6 = 5.",
+  "_hash": "0eea90dae44e"
+ },
+ {
+  "id": "dq-43cc9ce8ddb8",
+  "type": "single",
+  "stimulus": "A box contains 4 red balls and 6 blue balls.",
+  "question": "What is the probability of randomly selecting a red ball from the box?",
+  "options": [
+   "A) 0.2",
+   "B) 0.4",
+   "C) 0.5",
+   "D) 0.6",
+   "E) 0.8"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "The probability is the number of red balls divided by the total number of balls: 4/(4+6) = 0.4.",
+  "_hash": "43cc9ce8ddb8"
+ },
+ {
+  "id": "dq-f48e1309e29e",
+  "type": "numeric",
+  "stimulus": "A rectangle has a width of 5 units and a length of 7 units.",
+  "question": "What is the area of the rectangle?",
+  "correct": 35,
+  "difficulty": "easy",
+  "explanation": "Area of a rectangle is width times length: 5 × 7 = 35.",
+  "_hash": "f48e1309e29e"
+ },
+ {
+  "id": "dq-9f45724a0e0a",
+  "type": "multi",
+  "stimulus": "A set contains the numbers {2, 4, 12, 16, 18, 21}.",
+  "question": "Select all the even numbers in the set.",
+  "options": [
+   "A) 2",
+   "B) 4",
+   "C) 12",
+   "D) 16",
+   "E) 18",
+   "F) 21"
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "difficulty": "easy",
+  "explanation": "Even numbers are those divisible by 2: 2, 4, 12, 16, and 18 are all even.",
+  "_hash": "9f45724a0e0a"
+ },
+ {
+  "id": "dq-af9bf3e8ef25",
+  "type": "quant_compare",
+  "stimulus": "x = 3",
+  "question": "Quantity A: 2x + 1\n\nQuantity B: 7",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "Substitute x = 3 into Quantity A: 2(3) + 1 = 6 + 1 = 7. Therefore, the quantities are equal.",
+  "_hash": "af9bf3e8ef25"
+ },
+ {
+  "id": "dq-747c2d0bbe0a",
+  "type": "numeric",
+  "stimulus": "Calculate the sum of the first four positive even numbers.",
+  "question": "Enter the sum.",
+  "correct": 20,
+  "difficulty": "easy",
+  "explanation": "The first four positive even numbers are 2, 4, 6, 8. Sum = 2 + 4 + 6 + 8 = 20.",
+  "_hash": "747c2d0bbe0a"
+ },
+ {
+  "id": "dq-bb3982cbc560",
+  "type": "quant_compare",
+  "stimulus": "",
+  "question": "Quantity A: The mode of {2, 4, 4, 6, 8}. Quantity B: 4",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "The mode is the most frequent number in the set. Here, 4 occurs twice, more than any other number, so Mode = 4; thus, A = B.",
+  "_hash": "bb3982cbc560"
+ },
+ {
+  "id": "dq-83e0b1265533",
+  "type": "multi",
+  "stimulus": "Consider the numbers 8, 12, 16, 20. Which of these are divisible by 4?",
+  "question": "Select all that apply.",
+  "options": [
+   "A) 8",
+   "B) 12",
+   "C) 16",
+   "D) 20"
+  ],
+  "correct": [
+   "A) 8",
+   "B) 12",
+   "C) 16",
+   "D) 20"
+  ],
+  "difficulty": "easy",
+  "explanation": "All four numbers are divisible by 4: 8/4 = 2, 12/4 = 3, 16/4 = 4, 20/4 = 5.",
+  "_hash": "83e0b1265533"
+ },
+ {
+  "id": "dq-659a162801c0",
+  "type": "single",
+  "stimulus": "A store is selling apples for $2 each.",
+  "question": "How much will it cost to buy 5 apples?",
+  "options": [
+   "A) $8",
+   "B) $10",
+   "C) $12",
+   "D) $14",
+   "E) $16"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "The cost to buy one apple is $2. Therefore, the cost to buy 5 apples is \\(5 \\times 2 = $10\\).",
+  "_hash": "659a162801c0"
+ },
+ {
+  "id": "dq-b502851983a3",
+  "type": "single",
+  "stimulus": "A car travels at a speed of 60 miles per hour.",
+  "question": "How far can it travel in 3 hours?",
+  "options": [
+   "A) 120 miles",
+   "B) 150 miles",
+   "C) 180 miles",
+   "D) 200 miles",
+   "E) 220 miles"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "The distance traveled is speed multiplied by time. Therefore, \\(60 \\times 3 = 180\\) miles.",
+  "_hash": "b502851983a3"
+ },
+ {
+  "id": "dq-f95cd2249dc0",
+  "type": "single",
+  "stimulus": "A store sells pencils for $0.25 each.",
+  "question": "How much would it cost to buy 10 pencils?",
+  "options": [
+   "A) $1.50",
+   "B) $2.00",
+   "C) $2.50",
+   "D) $3.00",
+   "E) $3.50"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "The cost for one pencil is $0.25. Therefore, the cost for 10 pencils is 10 * $0.25 = $2.50.",
+  "_hash": "f95cd2249dc0"
+ },
+ {
+  "id": "dq-b58dca9cc9bc",
+  "type": "single",
+  "stimulus": "A train travels 60 miles in one hour.",
+  "question": "At this rate, how far will the train travel in 3 hours?",
+  "options": [
+   "A) 120 miles",
+   "B) 150 miles",
+   "C) 180 miles",
+   "D) 200 miles",
+   "E) 210 miles"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "The train travels 60 miles each hour. In 3 hours, the train will travel 60 * 3 = 180 miles.",
+  "_hash": "b58dca9cc9bc"
+ },
+ {
+  "id": "dq-9197a46b439f",
+  "type": "single",
+  "stimulus": "",
+  "question": "Simplify the expression: 6(a - 3) + 2a.",
+  "options": [
+   "A) 8a - 18",
+   "B) 8a - 3",
+   "C) 4a - 18",
+   "D) 6a",
+   "E) 8a - 6"
+  ],
+  "correct": "A",
+  "difficulty": "easy",
+  "explanation": "Distribute 6 into (a - 3) to get 6a - 18. Then add 2a to get 8a - 18.",
+  "_hash": "9197a46b439f"
+ },
+ {
+  "id": "dq-3eb65d806184",
+  "type": "single",
+  "stimulus": "",
+  "question": "If 5x = 35, what is the value of x?",
+  "options": [
+   "A) 5",
+   "B) 6",
+   "C) 7",
+   "D) 8",
+   "E) 9"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "Divide both sides by 5 to solve for x, yielding x = 35 / 5 = 7.",
+  "_hash": "3eb65d806184"
+ },
+ {
+  "id": "dq-e8d926e9fabb",
+  "type": "single",
+  "stimulus": "The sum of 5 consecutive integers is 75. What is the first integer?",
+  "question": "Find the first integer",
+  "options": [
+   "A) 12",
+   "B) 13",
+   "C) 14",
+   "D) 15",
+   "E) 16"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "Let the first integer be x. Then the integers are x, x+1, x+2, x+3, and x+4. Their sum is 5x + 10 = 75. Solving the equation 5x + 10 = 75, we find 5x = 65, so x = 13.",
+  "_hash": "e8d926e9fabb"
+ },
+ {
+  "id": "dq-e6419cba84d9",
+  "type": "single",
+  "stimulus": "A number, when increased by 10, equals 25.",
+  "question": "What is the number?",
+  "options": [
+   "A) 10",
+   "B) 15",
+   "C) 5",
+   "D) 20",
+   "E) 25"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "Let the number be x. If x + 10 = 25, then by subtracting 10 from both sides, we find x = 15.",
+  "_hash": "e6419cba84d9"
+ },
+ {
+  "id": "dq-4c8318311016",
+  "type": "single",
+  "stimulus": "If a car travels at a speed of 60 miles per hour, how long will it take to travel 180 miles?",
+  "question": "Calculate the time in hours.",
+  "options": [
+   "A) 1 hour",
+   "B) 2 hours",
+   "C) 3 hours",
+   "D) 4 hours",
+   "E) 5 hours"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "Time is calculated by dividing the distance by the speed. Therefore, the time taken is 180 miles / 60 miles per hour = 3 hours.",
+  "_hash": "4c8318311016"
+ },
+ {
+  "id": "dq-dfd15c4ff9c4",
+  "type": "single",
+  "stimulus": "If a rectangle has a length of 8 units and a width of 5 units,",
+  "question": "what is the area of the rectangle?",
+  "options": [
+   "A) 13 square units",
+   "B) 20 square units",
+   "C) 40 square units",
+   "D) 64 square units",
+   "E) 80 square units"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "The area of a rectangle is found by multiplying length by width. Thus, the area is 8 x 5 = 40 square units.",
+  "_hash": "dfd15c4ff9c4"
+ },
+ {
+  "id": "dq-bbe047959597",
+  "type": "single",
+  "stimulus": "Let f(x) = 3x + 5.",
+  "question": "What is f(2)?",
+  "options": [
+   "A) 9",
+   "B) 11",
+   "C) 13",
+   "D) 15",
+   "E) 17"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "Substitute x with 2: f(2) = 3(2) + 5 = 6 + 5 = 11.",
+  "_hash": "bbe047959597"
+ },
+ {
+  "id": "dq-73dd04dd8fbe",
+  "type": "single",
+  "stimulus": "A basket contains 6 red apples and 4 green apples.",
+  "question": "What is the total number of apples in the basket?",
+  "options": [
+   "A) 6",
+   "B) 8",
+   "C) 10",
+   "D) 12",
+   "E) 14"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "The total number of apples is the sum of red and green apples: 6 + 4 = 10 apples.",
+  "_hash": "73dd04dd8fbe"
+ },
+ {
+  "id": "dq-a2c440d47892",
+  "type": "numeric",
+  "stimulus": "",
+  "question": "What is 20% of 150?",
+  "correct": 30,
+  "difficulty": "easy",
+  "explanation": "To find 20% of 150, compute (0.20) * 150 = 30.",
+  "_hash": "a2c440d47892"
+ },
+ {
+  "id": "dq-3b7a7c143e0f",
+  "type": "single",
+  "stimulus": null,
+  "question": "The perimeter of a square is 40 units. What is the length of one side?",
+  "options": [
+   "A) 5",
+   "B) 8",
+   "C) 10",
+   "D) 15",
+   "E) 20"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "A square has 4 equal sides. If the perimeter is 40, each side is 40 / 4 = 10.",
+  "_hash": "3b7a7c143e0f"
+ },
+ {
+  "id": "dq-364c9dd84af9",
+  "type": "single",
+  "stimulus": null,
+  "question": "If a = 7, what is the value of 5a?",
+  "options": [
+   "A) 35",
+   "B) 40",
+   "C) 45",
+   "D) 48",
+   "E) 50"
+  ],
+  "correct": "A",
+  "difficulty": "easy",
+  "explanation": "Substitute a = 7 into the expression: 5a = 5 * 7 = 35.",
+  "_hash": "364c9dd84af9"
+ },
+ {
+  "id": "dq-1d9bb2a29199",
+  "type": "numeric",
+  "stimulus": "A rectangle has a length of 8 units and a width of 3 units.",
+  "question": "What is the area of the rectangle?",
+  "correct": 24,
+  "difficulty": "easy",
+  "explanation": "The area of a rectangle is given by length × width. So, 8 × 3 = 24.",
+  "_hash": "1d9bb2a29199"
+ },
+ {
+  "id": "dq-7a1d3776ac3d",
+  "type": "single",
+  "stimulus": null,
+  "question": "What is the sum of the angles in a triangle?",
+  "options": [
+   "A) 90 degrees",
+   "B) 180 degrees",
+   "C) 270 degrees",
+   "D) 360 degrees",
+   "E) 450 degrees"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "The sum of the internal angles of a triangle is always 180 degrees.",
+  "_hash": "7a1d3776ac3d"
+ },
+ {
+  "id": "dq-5e3f5e0b69be",
+  "type": "single",
+  "stimulus": null,
+  "question": "What is the value of 5 * 6?",
+  "options": [
+   "A) 11",
+   "B) 15",
+   "C) 25",
+   "D) 30",
+   "E) 35"
+  ],
+  "correct": "D",
+  "difficulty": "easy",
+  "explanation": "5 multiplied by 6 equals 30.",
+  "_hash": "5e3f5e0b69be"
+ },
+ {
+  "id": "dq-834cfde8f073",
+  "type": "quant_compare",
+  "stimulus": "Let y = 3",
+  "question": "Compare: y^2, 9",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "y^2 = 3^2 = 9, so the quantities are equal.",
+  "_hash": "834cfde8f073"
+ },
+ {
+  "id": "dq-95744bfd04b0",
+  "type": "single",
+  "stimulus": "A rectangle has a length of 10 cm and a width of 5 cm.",
+  "question": "What is the area of the rectangle?",
+  "options": [
+   "A) 15 cm²",
+   "B) 25 cm²",
+   "C) 50 cm²",
+   "D) 75 cm²",
+   "E) 100 cm²"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "The area of a rectangle is calculated by multiplying its length by its width. Therefore, the area is 10 cm × 5 cm = 50 cm².",
+  "_hash": "95744bfd04b0"
+ },
+ {
+  "id": "dq-734ca34c4705",
+  "type": "quant_compare",
+  "stimulus": "",
+  "question": "Quantity A: The sum of 3 and 4 \nQuantity B: 7",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "easy",
+  "explanation": "The sum of 3 and 4 is 7, which is equal to Quantity B.",
+  "_hash": "734ca34c4705"
+ },
+ {
+  "id": "dq-cd99f3867247",
+  "type": "single",
+  "stimulus": "",
+  "question": "What is 10% of 200?",
+  "options": [
+   "A) 10",
+   "B) 20",
+   "C) 30",
+   "D) 40",
+   "E) 50"
+  ],
+  "correct": "B",
+  "difficulty": "easy",
+  "explanation": "10% of 200 is 0.10 × 200 = 20.",
+  "_hash": "cd99f3867247"
+ },
+ {
+  "id": "dq-ff16dfcfc5aa",
+  "type": "multi",
+  "stimulus": "",
+  "question": "Which of the following numbers are even? Select all that apply.",
+  "options": [
+   "A) 3",
+   "B) 4",
+   "C) 7",
+   "D) 10",
+   "E) 13"
+  ],
+  "correct": [
+   "B",
+   "D"
+  ],
+  "difficulty": "easy",
+  "explanation": "Even numbers are divisible by 2. Among the options, 4 and 10 are even numbers.",
+  "_hash": "ff16dfcfc5aa"
+ },
+ {
+  "id": "dq-2e13481ddc3a",
+  "type": "single",
+  "stimulus": "A rectangle has a length that is 3 times its width. If the perimeter of the rectangle is 48 centimeters, what is the width of the rectangle?",
+  "question": "Choose the correct value for the width.",
+  "options": [
+   "A) 4 cm",
+   "B) 6 cm",
+   "C) 8 cm",
+   "D) 10 cm",
+   "E) 12 cm"
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "Let the width be w cm. Then the length is 3w cm. The perimeter P is given by P = 2(length + width) = 2(3w + w) = 8w. So 8w = 48 cm, solving for w gives w = 6 cm.",
+  "_hash": "2e13481ddc3a"
+ },
+ {
+  "id": "dq-01c761247fb7",
+  "type": "quant_compare",
+  "stimulus": "Consider two quantities: Quantity A is the sum of the interior angles of a pentagon. Quantity B is 540 degrees.",
+  "question": "",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "The sum of the interior angles of a polygon with n sides is given by (n-2)*180 degrees. For a pentagon, n = 5, so the sum is (5-2)*180 = 540 degrees. Therefore, Quantity A equals Quantity B.",
+  "_hash": "01c761247fb7"
+ },
+ {
+  "id": "dq-cda0e26d1a41",
+  "type": "numeric",
+  "stimulus": "A sequence is defined recursively by a_1 = 3 and a_{n+1} = 2 * a_n + 1 for n ≥ 1. What is the value of a_3?",
+  "question": "Calculate the value of a_3.",
+  "correct": 15,
+  "difficulty": "medium",
+  "explanation": "We have a_1 = 3. Then, a_2 = 2 * a_1 + 1 = 2 * 3 + 1 = 7. Next, a_3 = 2 * a_2 + 1 = 2 * 7 + 1 = 15.",
+  "_hash": "cda0e26d1a41"
+ },
+ {
+  "id": "dq-789be9f1821c",
+  "type": "quant_compare",
+  "stimulus": "Let k be the sum of all even integers between 1 and 10, inclusive.",
+  "question": "Quantity A: k; Quantity B: 30",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "The even integers between 1 and 10 are 2, 4, 6, 8, 10. The sum of these numbers is 2 + 4 + 6 + 8 + 10 = 30. Thus, Quantity A = Quantity B.",
+  "_hash": "789be9f1821c"
+ },
+ {
+  "id": "dq-b70e014f2b42",
+  "type": "numeric",
+  "stimulus": "A car travels 60 miles at a speed of 30 miles per hour, then 90 miles at a speed of 45 miles per hour.",
+  "question": "What is the total time taken for the trip in hours?",
+  "correct": 4,
+  "difficulty": "medium",
+  "explanation": "The time for the first part is distance/speed = 60/30 = 2 hours. The time for the second part is 90/45 = 2 hours. Total time = 2 + 2 = 4 hours.",
+  "_hash": "b70e014f2b42"
+ },
+ {
+  "id": "dq-b12b766007fb",
+  "type": "single",
+  "stimulus": "A cylinder has a radius of 3 units and a height of 4 units. If a cone has the same radius and height, what is the volume of the cone?",
+  "question": "",
+  "options": [
+   "A) 12π",
+   "B) 18π",
+   "C) 24π",
+   "D) 36π",
+   "E) 48π"
+  ],
+  "correct": "A",
+  "difficulty": "medium",
+  "explanation": "The volume of a cone is (1/3)πr²h, with r = 3 and h = 4. Volume = (1/3)π(3)²(4) = (1/3)×36π = 12π.",
+  "_hash": "b12b766007fb"
+ },
+ {
+  "id": "dq-d913e1a466dd",
+  "type": "multi",
+  "stimulus": "Consider the function g(y) = y^2 - 5y + 6.",
+  "question": "Which of the following values of y make g(y) zero? Choose all that apply.",
+  "options": [
+   "A) 3",
+   "B) 2",
+   "C) 6",
+   "D) 1",
+   "E) -1"
+  ],
+  "correct": [
+   "A",
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "The roots of y^2 - 5y + 6 are found by factoring: (y - 3)(y - 2) = 0, so y = 3 and y = 2.",
+  "_hash": "d913e1a466dd"
+ },
+ {
+  "id": "dq-ae605d924443",
+  "type": "numeric",
+  "stimulus": "A circular garden has a diameter of 10 meters. Calculate the circumference of the garden.",
+  "question": "What is the circumference?",
+  "correct": 31.4,
+  "difficulty": "medium",
+  "explanation": "Circumference (C) of a circle is given by the formula C = πd. Here d = 10; thus, C = π × 10 = 31.4 (using π ≈ 3.14).",
+  "_hash": "ae605d924443"
+ },
+ {
+  "id": "dq-b8063e707789",
+  "type": "single",
+  "stimulus": "Two trains are 300 miles apart and are moving towards each other on parallel tracks. Train A travels at 40 miles per hour and Train B at 60 miles per hour. How many hours will it take for the two trains to meet?",
+  "question": "Select the amount of time it will take for the trains to meet.",
+  "options": [
+   "A) 3.5 hours",
+   "B) 2 hours",
+   "C) 2.5 hours",
+   "D) 3 hours",
+   "E) 4 hours"
+  ],
+  "correct": "D",
+  "difficulty": "medium",
+  "explanation": "The relative speed of the trains is (40 + 60) miles per hour = 100 miles per hour. Time = Distance / Speed = 300 miles / 100 mph = 3 hours.",
+  "_hash": "b8063e707789"
+ },
+ {
+  "id": "dq-d8e493908c9c",
+  "type": "single",
+  "stimulus": "Sara has a rectangular garden that is twice as long as it is wide. If the perimeter of the garden is 60 meters, what is the length of the garden?",
+  "question": "What is the length of the garden?",
+  "options": [
+   "A) 10 meters",
+   "B) 15 meters",
+   "C) 20 meters",
+   "D) 24 meters",
+   "E) 30 meters"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "Let the width be x meters. Then the length is 2x. The perimeter is given by 2(x + 2x) = 60, which simplifies to 6x = 60. Solving for x gives x = 10. Therefore, the length is 2x = 20 meters.",
+  "_hash": "d8e493908c9c"
+ },
+ {
+  "id": "dq-95be7773122a",
+  "type": "numeric",
+  "stimulus": "A machine produces 120 widgets per hour. Due to a power cut, the machine operates at 80% efficiency for 3 hours. How many widgets are produced during this time?",
+  "question": "How many widgets are produced during the power cut?",
+  "correct": 288,
+  "difficulty": "medium",
+  "explanation": "At 80% efficiency, the machine produces \\( 120 \\times 0.8 = 96 \\) widgets per hour. Over 3 hours, it produces \\( 96 \\times 3 = 288 \\) widgets.",
+  "_hash": "95be7773122a"
+ },
+ {
+  "id": "dq-6e7500fb299e",
+  "type": "single",
+  "stimulus": "A rectangle has a length that is 3 times its width. If the perimeter of the rectangle is 48 units, what is the width of the rectangle?",
+  "question": "What is the width of the rectangle?",
+  "options": [
+   "A) 4",
+   "B) 6",
+   "C) 8",
+   "D) 9",
+   "E) 12"
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "Let the width be w. Then the length is 3w. The perimeter is given by 2(w + 3w) = 48. Solving gives 8w = 48, so w = 6.",
+  "_hash": "6e7500fb299e"
+ },
+ {
+  "id": "dq-247063e647fd",
+  "type": "quant_compare",
+  "stimulus": "",
+  "question": "Quantity A: The sum of the interior angles of a triangle\nQuantity B: The sum of the interior angles of a pentagon",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "The sum of angles in a triangle is 180 degrees, while a pentagon has a sum of 540 degrees (since a polygon with n sides has an interior angle sum of (n-2)×180). Thus, Quantity B is greater.",
+  "_hash": "247063e647fd"
+ },
+ {
+  "id": "dq-95e2255e0962",
+  "type": "single",
+  "stimulus": "A rectangular garden has a length that is twice its width. If the perimeter of the garden is 36 meters, what is the width of the garden?",
+  "question": "Calculate the width of the garden.",
+  "options": [
+   "A) 4 meters",
+   "B) 6 meters",
+   "C) 8 meters",
+   "D) 9 meters",
+   "E) 12 meters"
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "Let the width be w meters. Then the length is 2w meters. The perimeter is 2(w + 2w) = 36, so 6w = 36, thus w = 6.",
+  "_hash": "95e2255e0962"
+ },
+ {
+  "id": "dq-0ec832d32319",
+  "type": "quant_compare",
+  "stimulus": "Quantity A: 5^3 - 5^2\nQuantity B: 5^2",
+  "question": "Compare the two quantities.",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "A",
+  "difficulty": "medium",
+  "explanation": "5^3 = 125 and 5^2 = 25. Quantity A: 5^3 - 5^2 = 100. Quantity B: 5^2 = 25. Therefore, Quantity A is greater.",
+  "_hash": "0ec832d32319"
+ },
+ {
+  "id": "dq-09919e8f5dab",
+  "type": "multi",
+  "stimulus": "A company produces five types of widgets: A, B, C, D, and E. The production costs are $15, $25, $35, $45, and $55, respectively.",
+  "question": "Select all widgets that have a production cost of more than $30.",
+  "options": [
+   "A) Widget A",
+   "B) Widget B",
+   "C) Widget C",
+   "D) Widget D",
+   "E) Widget E"
+  ],
+  "correct": [
+   "C",
+   "D",
+   "E"
+  ],
+  "difficulty": "medium",
+  "explanation": "Widgets C, D, and E have production costs of $35, $45, and $55, respectively, which are all more than $30.",
+  "_hash": "09919e8f5dab"
+ },
+ {
+  "id": "dq-9e2118478bcb",
+  "type": "single",
+  "stimulus": "If 40% of a number is 80, what is the number?",
+  "question": "Find the number.",
+  "options": [
+   "A) 100",
+   "B) 150",
+   "C) 180",
+   "D) 200",
+   "E) 220"
+  ],
+  "correct": "D",
+  "difficulty": "medium",
+  "explanation": "Let the number be x. Then 0.40x = 80; therefore, x = 80 / 0.40 = 200.",
+  "_hash": "9e2118478bcb"
+ },
+ {
+  "id": "dq-fb0941e149e6",
+  "type": "numeric",
+  "stimulus": "If 2^(x+2) = 32, find x.",
+  "question": "Input your answer.",
+  "correct": 3,
+  "difficulty": "medium",
+  "explanation": "2^(x+2) = 2^5, since 32 = 2^5. Thus, x+2 = 5, giving x = 3.",
+  "_hash": "fb0941e149e6"
+ },
+ {
+  "id": "dq-6d8b0ff3316d",
+  "type": "numeric",
+  "stimulus": "In a sequence of numbers, each term is 5 more than the previous term, and the first term is 10. If the sequence has 6 terms, what is the last term in the sequence?",
+  "question": "Find the sixth term.",
+  "correct": 35,
+  "difficulty": "medium",
+  "explanation": "The sequence is 10, 15, 20, 25, 30, 35. Each term increases by 5; thus, the sixth term is 10 + 5 x (6-1) = 35.",
+  "_hash": "6d8b0ff3316d"
+ },
+ {
+  "id": "dq-c5d2cd598d37",
+  "type": "single",
+  "stimulus": "A mixture contains 30% sugar and 70% water. If there are 120 grams of sugar in the mixture, how much does the entire mixture weigh?",
+  "question": "Find the weight of the mixture.",
+  "options": [
+   "A) 300 grams",
+   "B) 350 grams",
+   "C) 400 grams",
+   "D) 450 grams",
+   "E) 500 grams"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "Let the total weight of the mixture be x grams. Since sugar makes up 30% of the mixture, 0.3x = 120 grams, solving gives x = 400 grams.",
+  "_hash": "c5d2cd598d37"
+ },
+ {
+  "id": "dq-7a56a0356225",
+  "type": "quant_compare",
+  "stimulus": "x and y are positive integers where x is twice y.",
+  "question": "Quantity A: 3x + 4y\nQuantity B: 10y",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "Given x = 2y, substitute into Quantity A: 3(2y) + 4y = 6y + 4y = 10y. Both quantities equal 10y.",
+  "_hash": "7a56a0356225"
+ },
+ {
+  "id": "dq-d85e3dc17665",
+  "type": "numeric",
+  "question": "Calculate the average (arithmetic mean) of the set {10, 15, 22, 13, 11, 19}.",
+  "correct": 15,
+  "difficulty": "medium",
+  "explanation": "Sum of the set is 90. Average = 90/6 = 15.",
+  "_hash": "d85e3dc17665"
+ },
+ {
+  "id": "dq-28354ad05d0e",
+  "type": "multi",
+  "stimulus": "Consider the quadratic equation: x^2 - 5x + 6 = 0.",
+  "question": "Which of the following are solutions to the quadratic equation? Select all that apply.",
+  "options": [
+   "A) x = 2",
+   "B) x = 3",
+   "C) x = 4",
+   "D) x = 5",
+   "E) x = 6",
+   "F) x = 1"
+  ],
+  "correct": [
+   "A",
+   "B"
+  ],
+  "difficulty": "medium",
+  "explanation": "Factoring gives (x - 2)(x - 3) = 0, so solutions are x = 2 and x = 3.",
+  "_hash": "28354ad05d0e"
+ },
+ {
+  "id": "dq-83ccb2a661f1",
+  "type": "single",
+  "stimulus": "The ratio of boys to girls in a class is 3:4, and the total number of students is 28.",
+  "question": "How many boys are in the class?",
+  "options": [
+   "A) 12",
+   "B) 14",
+   "C) 16",
+   "D) 18",
+   "E) 20"
+  ],
+  "correct": "A",
+  "difficulty": "medium",
+  "explanation": "If boys: girls = 3:4, total parts = 3+4 = 7. Boys = (3/7)x28 = 12.",
+  "_hash": "83ccb2a661f1"
+ },
+ {
+  "id": "dq-e9407783da5d",
+  "type": "numeric",
+  "question": "If a rectangle has a length of 10 units and a width of 4 units, what is its perimeter?",
+  "correct": 28,
+  "difficulty": "medium",
+  "explanation": "Perimeter of a rectangle = 2(length + width) = 2(10 + 4) = 28.",
+  "_hash": "e9407783da5d"
+ },
+ {
+  "id": "dq-aa7ed8258fd0",
+  "type": "multi",
+  "stimulus": "Which of the following numbers is divisible by 4?",
+  "question": "Select ALL that apply.",
+  "options": [
+   "A) 16",
+   "B) 22",
+   "C) 28",
+   "D) 33",
+   "E) 48",
+   "F) 81"
+  ],
+  "correct": [
+   "A",
+   "C",
+   "E"
+  ],
+  "difficulty": "medium",
+  "explanation": "A number is divisible by 4 if the last two digits form a number divisible by 4. Choices A (16), C (28), and E (48) satisfy this condition.",
+  "_hash": "aa7ed8258fd0"
+ },
+ {
+  "id": "dq-e3faaed378fa",
+  "type": "single",
+  "stimulus": "A rectangle has a length that is twice its width. If the perimeter of the rectangle is 36 cm, what is the length of the rectangle?",
+  "question": "What is the length of the rectangle?",
+  "options": [
+   "A) 6 cm",
+   "B) 9 cm",
+   "C) 12 cm",
+   "D) 15 cm",
+   "E) 18 cm"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "Let the width of the rectangle be w cm. Then the length is 2w cm. The perimeter is 2(w + 2w) = 6w. Setting that equal to 36 cm, we find w = 6 cm. Therefore, the length is 2w = 12 cm.",
+  "_hash": "e3faaed378fa"
+ },
+ {
+  "id": "dq-9f6f78547b08",
+  "type": "quant_compare",
+  "stimulus": "Let x be a positive integer such that x^2 - x - 6 = 0.",
+  "question": "Quantity A: x \nQuantity B: 3",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "The equation can be factored as (x - 3)(x + 2) = 0, giving solutions x = 3 or x = -2. Since x must be positive, x = 3, so Quantity A equals Quantity B.",
+  "_hash": "9f6f78547b08"
+ },
+ {
+  "id": "dq-43f17ddbf9d0",
+  "type": "single",
+  "stimulus": "A rectangle has a length of 10 units and a width of 5 units.",
+  "question": "What is the perimeter of the rectangle?",
+  "options": [
+   "A) 15 units",
+   "B) 30 units",
+   "C) 25 units",
+   "D) 50 units",
+   "E) 20 units"
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "Perimeter = 2(length + width) = 2(10 + 5) = 30 units.",
+  "_hash": "43f17ddbf9d0"
+ },
+ {
+  "id": "dq-7fd239e042c3",
+  "type": "single",
+  "stimulus": "A car travels 240 miles in 4 hours.",
+  "question": "What is the average speed of the car in miles per hour?",
+  "options": [
+   "A) 40 mph",
+   "B) 50 mph",
+   "C) 60 mph",
+   "D) 70 mph",
+   "E) 80 mph"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "Average speed = total distance / total time = 240 miles / 4 hours = 60 mph.",
+  "_hash": "7fd239e042c3"
+ },
+ {
+  "id": "dq-4b5cb6e3d2d3",
+  "type": "quant_compare",
+  "stimulus": "Let x be a positive number such that x^3 = 64.",
+  "question": "Quantity A: x\nQuantity B: 4",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "x^3 = 64 → x = 4, so the two quantities are equal.",
+  "_hash": "4b5cb6e3d2d3"
+ },
+ {
+  "id": "dq-3bc0fd1154e3",
+  "type": "single",
+  "stimulus": "A train travels 60 miles per hour. If the train travels for 2 hours and 45 minutes without stopping, how many miles does it travel?",
+  "question": "What is the total distance traveled by the train?",
+  "options": [
+   "A) 150 miles",
+   "B) 160 miles",
+   "C) 165 miles",
+   "D) 170 miles",
+   "E) 180 miles"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "2 hours and 45 minutes is 2.75 hours. Distance = Speed × Time = 60 × 2.75 = 165 miles.",
+  "_hash": "3bc0fd1154e3"
+ },
+ {
+  "id": "dq-c9e58a9e3e3d",
+  "type": "numeric",
+  "stimulus": "",
+  "question": "If the area of a square is 64 square units, what is the length of one side of the square?",
+  "correct": 8,
+  "difficulty": "medium",
+  "explanation": "The area of a square is given by side². If the area is 64, then side² = 64, so side = √64 = 8 units.",
+  "_hash": "c9e58a9e3e3d"
+ },
+ {
+  "id": "dq-ebb99606f605",
+  "type": "quant_compare",
+  "stimulus": "",
+  "question": "Quantity A: The number of positive divisors of 36\nQuantity B: The number of positive divisors of 42",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "A",
+  "difficulty": "medium",
+  "explanation": "36 = 2² * 3² → (2+1)(2+1) = 9 divisors; 42 = 2 * 3 * 7 → (1+1)(1+1)(1+1) = 8 divisors. Thus, Quantity A is greater.",
+  "_hash": "ebb99606f605"
+ },
+ {
+  "id": "dq-455845bbdd0f",
+  "type": "single",
+  "stimulus": "A rectangle has twice the length of its width. If the perimeter of the rectangle is 48 units, what is the length of the rectangle?",
+  "question": "What is the length of the rectangle?",
+  "options": [
+   "A) 12 units",
+   "B) 16 units",
+   "C) 18 units",
+   "D) 20 units",
+   "E) 24 units"
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "Let width = x, then length = 2x. Perimeter = 2(width + length) = 48, so 2(x + 2x) = 48 → 6x = 48 → x = 8. Thus, length = 2x = 16 units.",
+  "_hash": "455845bbdd0f"
+ },
+ {
+  "id": "dq-aa4df51e8347",
+  "type": "quant_compare",
+  "stimulus": "Quantity A: The area of a triangle with base 10 and height 6\nQuantity B: 30",
+  "question": "Compare the two quantities.",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "Area of a triangle = 0.5 × base × height = 0.5 × 10 × 6 = 30, so the two quantities are equal.",
+  "_hash": "aa4df51e8347"
+ },
+ {
+  "id": "dq-c5a21c6ac6d1",
+  "type": "single",
+  "stimulus": "The sum of two numbers is 20, and their difference is 4.",
+  "question": "What is the product of these two numbers?",
+  "options": [
+   "A) 80",
+   "B) 96",
+   "C) 104",
+   "D) 112",
+   "E) 120"
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "Let the numbers be x and y. x + y = 20 and x - y = 4. Solving these, we get x = 12, y = 8. Product = 12 × 8 = 96.",
+  "_hash": "c5a21c6ac6d1"
+ },
+ {
+  "id": "dq-0d0d3d246f9d",
+  "type": "quant_compare",
+  "stimulus": null,
+  "question": "Compare Quantity A and Quantity B.\nQuantity A: The square of the sum of 3 and 4\nQuantity B: The sum of the squares of 3 and 4",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "A",
+  "difficulty": "medium",
+  "explanation": "Quantity A: (3 + 4)^2 = 7^2 = 49. Quantity B: 3^2 + 4^2 = 9 + 16 = 25. Thus, Quantity A is greater.",
+  "_hash": "0d0d3d246f9d"
+ },
+ {
+  "id": "dq-21b110fe06d6",
+  "type": "quant_compare",
+  "stimulus": "In a sequence, each term is the sum of the two preceding terms. The first two terms are 2 and 3.",
+  "question": "Quantity A: The 5th term of the sequence\nQuantity B: 18",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "The sequence begins 2, 3, 5, 8, 13, 21... The 5th term is 13, which is less than 18. Thus, Quantity B is greater.",
+  "_hash": "21b110fe06d6"
+ },
+ {
+  "id": "dq-37a9c4f8d877",
+  "type": "single",
+  "stimulus": "A bag contains 4 red balls, 5 blue balls, and 6 green balls. If one ball is chosen at random, what is the probability that the ball is either red or green?",
+  "question": "Find the probability.",
+  "options": [
+   "A) 1/3",
+   "B) 5/8",
+   "C) 2/3",
+   "D) 4/5",
+   "E) 11/15"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "There are a total of 15 balls (4 red + 5 blue + 6 green). The favorable cases for drawing a red or green ball are 4 (red) + 6 (green) = 10. Thus, the probability is 10/15 = 2/3.",
+  "_hash": "37a9c4f8d877"
+ },
+ {
+  "id": "dq-2c761d8adf9a",
+  "type": "quant_compare",
+  "stimulus": "The function f(x) is defined as f(x) = 2x^2 - 3x + 5.",
+  "question": "Compare: Quantity A: f(3), Quantity B: f(4)",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "Calculate f(3) = 2(3)^2 - 3(3) + 5 = 18 - 9 + 5 = 14 and f(4) = 2(4)^2 - 3(4) + 5 = 32 - 12 + 5 = 25. Hence, f(3) < f(4).",
+  "_hash": "2c761d8adf9a"
+ },
+ {
+  "id": "dq-871e497963fa",
+  "type": "numeric",
+  "stimulus": "A mixture of two solutions contains 30% of substance A and the rest substance B. If the total weight of the mixture is 200g,",
+  "question": "what is the weight of substance B in the mixture in grams?",
+  "correct": 140,
+  "difficulty": "medium",
+  "explanation": "If 30% of the mixture is substance A, then 70% is substance B. Thus, the weight of substance B = 0.7 * 200 = 140 grams.",
+  "_hash": "871e497963fa"
+ },
+ {
+  "id": "dq-ea39ddb966b4",
+  "type": "single",
+  "stimulus": "The ratio of the ages of Alice to Bob is 5:3.",
+  "question": "If the sum of their ages is 64, what is Bob's age?",
+  "options": [
+   "A) 16",
+   "B) 18",
+   "C) 24",
+   "D) 36",
+   "E) 40"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "Let Alice's age be 5x and Bob's age be 3x. Then, 5x + 3x = 64. Solving gives 8x = 64, so x = 8. Bob's age is 3x = 3*8 = 24.",
+  "_hash": "ea39ddb966b4"
+ },
+ {
+  "id": "dq-d7e23cdfa3e1",
+  "type": "quant_compare",
+  "stimulus": "Let n be a positive integer.",
+  "question": "Quantity A: 2^(n+1)\nQuantity B: n^2 + n + 1",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "A",
+  "difficulty": "medium",
+  "explanation": "For small values of n, calculate and compare: n=1, Quantity A = 4, Quantity B = 3; n=2, Quantity A = 8, Quantity B = 7; for n=3, Quantity A = 16, Quantity B = 13; clear that with increasing n, 2^(n+1) grows faster than n^2 + n + 1. A is greater.",
+  "_hash": "d7e23cdfa3e1"
+ },
+ {
+  "id": "dq-510a1e7dc497",
+  "type": "numeric",
+  "stimulus": "If the sum of three consecutive even integers is 54, what is the smallest of the three integers?",
+  "question": "Enter a number.",
+  "correct": 16,
+  "difficulty": "medium",
+  "explanation": "Let the integers be x, x+2, and x+4. Their sum is x + (x+2) + (x+4) = 3x + 6 = 54. Solving for x gives 3x = 48, so x = 16.",
+  "_hash": "510a1e7dc497"
+ },
+ {
+  "id": "dq-5ce699f49867",
+  "type": "numeric",
+  "stimulus": "A right triangle has legs of length 5 and 12.",
+  "question": "What is the hypotenuse of the triangle?",
+  "correct": 13,
+  "difficulty": "medium",
+  "explanation": "By the Pythagorean theorem, hypotenuse = sqrt(5^2 + 12^2) = sqrt(25 + 144) = sqrt(169) = 13.",
+  "_hash": "5ce699f49867"
+ },
+ {
+  "id": "dq-9b2ae8be9468",
+  "type": "quant_compare",
+  "stimulus": "Let a and b be consecutive positive integers, and b > a.",
+  "question": "Quantity A: a + b\nQuantity B: 2b - 1",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "medium",
+  "explanation": "Since a and b are consecutive integers, b = a + 1. Quantity A = a + (a + 1) = 2a + 1. Quantity B is 2b - 1 = 2(a + 1) - 1 = 2a + 2 - 1 = 2a + 1. Therefore, the two quantities are equal.",
+  "_hash": "9b2ae8be9468"
+ },
+ {
+  "id": "dq-5aece8672b13",
+  "type": "quant_compare",
+  "stimulus": "Let w and z be real numbers such that w > 0 and z > 1.",
+  "question": "Quantity A: w^z\nQuantity B: w^2",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "D",
+  "difficulty": "medium",
+  "explanation": "If z = 2, then w^z = w^2, and the quantities are equal. If z < 2, w^z < w^2. If z > 2, w^z > w^2. Without specific values for w and z, the relationship cannot be determined.",
+  "_hash": "5aece8672b13"
+ },
+ {
+  "id": "dq-fea82ca85c05",
+  "type": "quant_compare",
+  "stimulus": "Quantity A: The number of prime numbers between 10 and 20\nQuantity B: The difference between 20 and 10",
+  "question": "",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "B",
+  "difficulty": "medium",
+  "explanation": "Prime numbers between 10 and 20 are 11, 13, 17, 19, totaling 4. The difference between 20 and 10 is 10. Therefore, Quantity B is greater.",
+  "_hash": "fea82ca85c05"
+ },
+ {
+  "id": "dq-2e4169953b1e",
+  "type": "single",
+  "stimulus": "The average (arithmetic mean) of five consecutive even integers is 20.",
+  "question": "What is the smallest of these integers?",
+  "options": [
+   "A) 16",
+   "B) 18",
+   "C) 20",
+   "D) 22",
+   "E) 24"
+  ],
+  "correct": "A",
+  "difficulty": "medium",
+  "explanation": "Let the integers be x, x+2, x+4, x+6, x+8. Their sum is 5x + 20 = 100, so 5x = 80 and x = 16. The smallest integer is 16.",
+  "_hash": "2e4169953b1e"
+ },
+ {
+  "id": "dq-7019ea7a38a5",
+  "type": "single",
+  "stimulus": "The sum of the ages of Alan, Bob, and Charlie is 75 years. If Alan is twice as old as Bob and Bob is 5 years older than Charlie, what is Charlie's age?",
+  "question": "Choose the correct answer.",
+  "options": [
+   "A) 15",
+   "B) 20",
+   "C) 25",
+   "D) 30",
+   "E) 35"
+  ],
+  "correct": "A",
+  "difficulty": "hard",
+  "explanation": "Let C be Charlie's age. Then Bob is C + 5, and Alan is 2(C + 5). The equation becomes C + (C + 5) + 2(C + 5) = 75, which simplifies to 4C + 15 = 75. Solving for C yields C = 15. The correct answer is A.",
+  "_hash": "7019ea7a38a5"
+ },
+ {
+  "id": "dq-aa10df6374a5",
+  "type": "quant_compare",
+  "stimulus": "Let x be a real number such that x^3 + 8 = 0.",
+  "question": "Quantity A: x  \nQuantity B: -2",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "Solving the equation x^3 + 8 = 0 gives x = -2. Thus, Quantity A equals Quantity B. The correct answer is C.",
+  "_hash": "aa10df6374a5"
+ },
+ {
+  "id": "dq-ec3175a0693c",
+  "type": "single",
+  "stimulus": "In a group of students, 50% are male, and 70% of the males play a sport. If there are 40 females in the group and 40% of the females play a sport, how many students do not play a sport?",
+  "question": "Select the number of students who do not play any sport.",
+  "options": [
+   "A) 32",
+   "B) 24",
+   "C) 28",
+   "D) 36",
+   "E) 40"
+  ],
+  "correct": "D",
+  "difficulty": "hard",
+  "explanation": "Let the total number of students be T. Then the number of males is 0.5T and females are 40. Thus, 0.5T = 40, so T = 80. Males who play sport: 0.7 * 40 = 28. Females who play sport: 0.4 * 40 = 16. Total students playing sport = 28 + 16 = 44. Thus, students not playing sport: 80 - 44 = 36.",
+  "_hash": "ec3175a0693c"
+ },
+ {
+  "id": "dq-fd38a107231d",
+  "type": "quant_compare",
+  "stimulus": "Quantity A: The number of distinct prime factors of 200\nQuantity B: The sum of the digits of 64",
+  "question": "",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "Factor 200: 2^3 * 5^2; distinct primes are 2 and 5, so Quantity A = 2. Sum of digits of 64 = 6 + 4 = 10; Quantity B = 10. Therefore, Quantity B is greater.",
+  "_hash": "fd38a107231d"
+ },
+ {
+  "id": "dq-97d4f6833db2",
+  "type": "single",
+  "stimulus": "Consider an overlapping set problem where 50 students take mathematics, 40 take English, and 10 take both subjects.",
+  "question": "How many students are there in total, assuming every student takes at least one of the two subjects?",
+  "options": [
+   "A) 70",
+   "B) 80",
+   "C) 90",
+   "D) 100",
+   "E) 110"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "Use the formula for overlapping sets: Total = (students in Math) + (students in English) - (students in both) ⇒ Total = 50 + 40 - 10 = 80.",
+  "_hash": "97d4f6833db2"
+ },
+ {
+  "id": "dq-47141cb4d8b9",
+  "type": "numeric",
+  "stimulus": "A rectangle has length L and width W, where L > W. A square is inscribed in the rectangle such that one of its sides coincides with one of the rectangle's width, and the other sides intersect the length.",
+  "question": "If the area of the rectangle is 72 square units and the area of the square is 36 square units, what is the length of the rectangle?",
+  "correct": 12,
+  "difficulty": "hard",
+  "explanation": "Let the side of the square be S. Given S = W and area of square S^2 = 36, so S = 6. The area of the rectangle is L*W = 72. So L*6 = 72, which implies L = 12.",
+  "_hash": "47141cb4d8b9"
+ },
+ {
+  "id": "dq-2926b318043b",
+  "type": "quant_compare",
+  "stimulus": "Let n be an integer such that 4n + 3 is divisible by 5.",
+  "question": "Quantity A: n^2 - 2n; Quantity B: 3",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "D",
+  "difficulty": "hard",
+  "explanation": "4n + 3 ≡ 0 (mod 5) means 4n ≡ -3 ≡ 2 (mod 5), so n ≡ 3 (mod 5). n can be 3, 8, 13, etc. For n = 3, Quantity A = 3; for n = 8, Quantity A = 40. The results vary, so the relationship cannot be determined.",
+  "_hash": "2926b318043b"
+ },
+ {
+  "id": "dq-3dad40a76667",
+  "type": "multi",
+  "stimulus": "Consider the polynomial f(x) = x(x - 1)(x - 2)(x - 3).",
+  "question": "Which of the following are roots of f(x)?",
+  "options": [
+   "A) 0",
+   "B) 1",
+   "C) 2",
+   "D) 3",
+   "E) 4",
+   "F) 5"
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "difficulty": "hard",
+  "explanation": "The roots of the polynomial occur where f(x) = 0. The expression x(x - 1)(x - 2)(x - 3) is zero when x = 0, 1, 2, or 3.",
+  "_hash": "3dad40a76667"
+ },
+ {
+  "id": "dq-280dffdcefc9",
+  "type": "multi",
+  "stimulus": "Which of the following sets of numbers can form the sides of a triangle?",
+  "question": "Select all that apply.",
+  "options": [
+   "A) 3, 4, 5",
+   "B) 1, 2, 3",
+   "C) 5, 7, 10",
+   "D) 6, 8, 15",
+   "E) 7, 24, 25",
+   "F) 9, 12, 15"
+  ],
+  "correct": [
+   "A",
+   "C",
+   "E",
+   "F"
+  ],
+  "difficulty": "hard",
+  "explanation": "The triangle inequality theorem states that the sum of the lengths of any two sides of a triangle must be greater than the length of the third side. A) 3, 4, 5: 3 + 4 > 5, 4 + 5 > 3, 3 + 5 > 4. B) 1, 2, 3: 1 + 2 = 3 (not greater). C) 5, 7, 10: 5 + 7 > 10, 7 + 10 > 5, 5 + 10 > 7. D) 6, 8, 15: 6 + 8 = 14 (not greater than 15). E) 7, 24, 25: 7 + 24 > 25, 24 + 25 > 7, 7 + 25 > 24. F) 9, 12, 15: 9 + 12 > 15, 12 + 15 > 9, 9 + 15 > 12.",
+  "_hash": "280dffdcefc9"
+ },
+ {
+  "id": "dq-df3d2544b41c",
+  "type": "single",
+  "stimulus": "A certain event can occur in two different ways: way A and way B. The probability of occurrence through way A is twice the probability of occurrence through way B. If the probability that the event occurs at all is 0.6, what is the probability that it occurs through way A?",
+  "question": "",
+  "options": [
+   "A) 0.2",
+   "B) 0.3",
+   "C) 0.4",
+   "D) 0.5",
+   "E) 0.6"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "Let the probability of way B be x. Then the probability of way A is 2x. Hence, x + 2x = 0.6, leading to 3x = 0.6, so x = 0.2. The probability through way A is 2x = 2*0.2 = 0.4.",
+  "_hash": "df3d2544b41c"
+ },
+ {
+  "id": "dq-1b67ef368eec",
+  "type": "quant_compare",
+  "stimulus": "Let x and y be positive integers such that 2x + 3y = 19.",
+  "question": "Quantity A: x\n\nQuantity B: 5",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "D",
+  "difficulty": "hard",
+  "explanation": "Possible solutions for (x, y) include (1, 5), (4, 3), (7, 1). x can be less than, equal to, or greater than 5, so the relationship cannot be determined.",
+  "_hash": "1b67ef368eec"
+ },
+ {
+  "id": "dq-92d35f649610",
+  "type": "quant_compare",
+  "stimulus": "Set A = {x | x is an integer, 1 ≤ x ≤ 100, and x is divisible by both 2 and 3}\nSet B = {y | y is an integer, 1 ≤ y ≤ 100, and y is divisible by both 3 and 5}",
+  "question": "Compare the number of elements in Set A and Set B.",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "A",
+  "difficulty": "hard",
+  "explanation": "Set A: Numbers divisible by 6. Sequence: 6, 12, ..., 96 (16 terms).\nSet B: Numbers divisible by 15. Sequence: 15, 30, ..., 90 (7 terms). Set A has more elements.",
+  "_hash": "92d35f649610"
+ },
+ {
+  "id": "dq-82aaa90a9058",
+  "type": "quant_compare",
+  "stimulus": "A rectangle has a perimeter of 30 cm. The length is twice the width.",
+  "question": "Quantity A: Area of the rectangle. Quantity B: 50 cm^2",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "Let width = w and length = 2w. Perimeter = 2(l + w) = 2(2w + w) = 6w = 30. Thus, w = 5, and length = 10. Area = length * width = 10 * 5 = 50 cm^2. Therefore, the two quantities are equal.",
+  "_hash": "82aaa90a9058"
+ },
+ {
+  "id": "dq-eeb70381ae0e",
+  "type": "single",
+  "stimulus": "A tank contains a mixture of 40% oil and 60% water by volume. If 30 liters of oil are added to the tank, the mixture becomes 50% oil. What is the initial volume of the mixture in the tank?",
+  "question": "How many liters was the initial volume of the mixture in the tank?",
+  "options": [
+   "A) 60",
+   "B) 90",
+   "C) 120",
+   "D) 150",
+   "E) 180"
+  ],
+  "correct": "D",
+  "difficulty": "hard",
+  "explanation": "Let V be the initial volume of the mixture. The initial oil volume is 0.4V. After adding 30 liters of oil, the oil volume is 0.4V + 30. The final mixture is 50% oil: 0.4V + 30 = 0.5(V + 30). Solving gives 0.4V + 30 = 0.5V + 15, so 0.1V = 15. Therefore, V = 150 liters.",
+  "_hash": "eeb70381ae0e"
+ },
+ {
+  "id": "dq-da6b22cdde02",
+  "type": "quant_compare",
+  "stimulus": "Consider two sequences: Sequence A: a_n = 2^n + n and Sequence B: b_n = 3^n - n.",
+  "question": "Compare the following quantities for n = 3.\nQuantity A: a_n\nQuantity B: b_n",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "For n = 3, Sequence A: a_3 = 2^3 + 3 = 8 + 3 = 11. Sequence B: b_3 = 3^3 - 3 = 27 - 3 = 24. Thus, for n = 3, Quantity B (= 24) is greater than Quantity A (= 11), making B the correct answer.",
+  "_hash": "da6b22cdde02"
+ },
+ {
+  "id": "dq-c4e95107680a",
+  "type": "quant_compare",
+  "stimulus": "Quantity A: The product of all even integers from 1 to 20\nQuantity B: 2^10 × 10!",
+  "question": "Compare the two quantities.",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "Even integers from 1 to 20 are 2, 4, 6, ..., 20. Their product is 2 × 4 × 6 × ... × 20 = 2^10 × (1 × 2 × 3 × ... × 10) = 2^10 × 10! which matches Quantity B.",
+  "_hash": "c4e95107680a"
+ },
+ {
+  "id": "dq-0dd65e1bfad2",
+  "type": "multi",
+  "stimulus": "A box contains 5 red balls, 4 blue balls, and 3 green balls.",
+  "question": "Which of the following represents the probability that a ball drawn at random is either red or green? Select all that apply.",
+  "options": [
+   "A) 8/12",
+   "B) 2/3",
+   "C) 1/4",
+   "D) 2/4",
+   "E) 1/2"
+  ],
+  "correct": [
+   "A",
+   "B"
+  ],
+  "difficulty": "hard",
+  "explanation": "The total number of balls is 5 + 4 + 3 = 12. The number of favorable outcomes (red or green) is 5 (red) + 3 (green) = 8. Thus, the probability is 8/12, which simplifies to 2/3. Thus, A and B are correct.",
+  "_hash": "0dd65e1bfad2"
+ },
+ {
+  "id": "dq-cadb6e6f7343",
+  "type": "quant_compare",
+  "stimulus": "Let n be the number of ways to arrange the letters in the word 'BANANA'.",
+  "question": "Quantity A: n Quantity B: The number of ways to arrange the letters in 'ORANGE'",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "For 'BANANA', there are 6 letters with 3 A's, so the arrangement count is 6! / (3!) = 120. For 'ORANGE', since all letters are distinct, it is 6! = 720. Hence, Quantity B is greater.",
+  "_hash": "cadb6e6f7343"
+ },
+ {
+  "id": "dq-73a0cc3715f4",
+  "type": "quant_compare",
+  "stimulus": "The function g(x) is defined as g(x) = 2^x for integer x.\nQuantity A: g(a + b)\nQuantity B: g(a) * g(b)",
+  "question": "Compare the quantities.",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "Since g(x) = 2^x, g(a + b) = 2^(a+b) = 2^a * 2^b. Therefore, g(a + b) = g(a)*g(b). Thus, the quantities are equal.",
+  "_hash": "73a0cc3715f4"
+ },
+ {
+  "id": "dq-4f4c021ca296",
+  "type": "multi",
+  "stimulus": "You have a jar containing 5 blue marbles and 3 red marbles. You randomly draw 2 marbles from the jar, without replacement.",
+  "question": "Select all the combinations where both marbles are of the same color.",
+  "options": [
+   "A) Blue and Blue",
+   "B) Red and Red",
+   "C) Blue and Red",
+   "D) Red and Blue"
+  ],
+  "correct": [
+   "A",
+   "B"
+  ],
+  "difficulty": "hard",
+  "explanation": "The combination 'Blue and Blue' occurs with probability (5/8)*(4/7) since you draw two blues from five. 'Red and Red' occurs with probability (3/8)*(2/7) since you draw two reds from three. The combinations 'Blue and Red' and 'Red and Blue' each involve drawing one marble of each color, which doesn’t satisfy drawing marbles of the same color.",
+  "_hash": "4f4c021ca296"
+ },
+ {
+  "id": "dq-382d06db46c3",
+  "type": "quant_compare",
+  "stimulus": "A circle is inscribed in a square of side length s, and another circle circumscribes the square.",
+  "question": "Quantity A: The area of the inscribed circle\nQuantity B: The area of the circumscribed circle",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "Area of inscribed circle = π*(s/2)^2 = πs^2/4. Diameter of circumscribed circle = diagonal of square = s√2, radius = s√2/2, Area = π*(s√2/2)^2 = πs^2/2. πs^2/2 > πs^2/4, hence Quantity B is greater.",
+  "_hash": "382d06db46c3"
+ },
+ {
+  "id": "dq-bd02f8b6f89a",
+  "type": "single",
+  "stimulus": "A square and a circle have the same perimeter. What is the radius of the circle if the side of the square is 6?",
+  "question": "",
+  "options": [
+   "A) 3/pi",
+   "B) 6/pi",
+   "C) 12/pi",
+   "D) 24/pi",
+   "E) 48/pi"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The perimeter of the square is 4 * 6 = 24. The perimeter (circumference) of the circle is 2πr. Equating gives 2πr = 24, so r = 12/π.",
+  "_hash": "bd02f8b6f89a"
+ },
+ {
+  "id": "dq-6b1c7071bce6",
+  "type": "single",
+  "stimulus": null,
+  "question": "If a regular hexagon has a perimeter of 36 units, what is the radius of the circle that circumscribes the hexagon?",
+  "options": [
+   "A) 3",
+   "B) 5",
+   "C) 6",
+   "D) 9",
+   "E) 12"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "A regular hexagon divides into 6 equilateral triangles. Each side of the hexagon is 36/6 = 6 units. The radius of the circumscribed circle of an equilateral triangle is the same as its side, hence 6 units.",
+  "_hash": "6b1c7071bce6"
+ },
+ {
+  "id": "dq-0e05b75dc7a9",
+  "type": "numeric",
+  "stimulus": "A square and an equilateral triangle have the same perimeter. Each side of the square is 6 cm.",
+  "question": "What is the side length of the equilateral triangle, in cm?",
+  "correct": 8,
+  "difficulty": "hard",
+  "explanation": "Perimeter of the square = 4*6 = 24 cm. Since the perimeter of the equilateral triangle is also 24 cm, each side of the triangle is 24/3 = 8 cm.",
+  "_hash": "0e05b75dc7a9"
+ },
+ {
+  "id": "dq-b5746eef0a80",
+  "type": "quant_compare",
+  "stimulus": null,
+  "question": "Quantity A: The sum of the first 100 positive even numbers \nQuantity B: 10100",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The nth positive even number is 2n. The sum S of the first 100 even numbers is given by S = 2 + 4 + 6 + ... + 200 = 2(1 + 2 + 3 + ... + 100). The sum of the first 100 numbers can be calculated using the formula n(n+1)/2, which is 100 × 101/2 = 5050. Therefore, S = 2 × 5050 = 10100, making the quantities equal.",
+  "_hash": "b5746eef0a80"
+ },
+ {
+  "id": "dq-567c56d38b0a",
+  "type": "quant_compare",
+  "stimulus": "Let x be a positive integer.",
+  "question": "Quantity A: The number of divisors of x^2\nQuantity B: The number of divisors of x",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "A",
+  "difficulty": "hard",
+  "explanation": "If x = p1^a * p2^b * ... * pk^k, then x^2 = p1^(2a) * p2^(2b) * ... * pk^(2k). The number of divisors of x is (a+1)(b+1)...(k+1), while the number of divisors of x^2 is (2a+1)(2b+1)...(2k+1). Since (2a+1) > (a+1) and similarly for other terms, Quantity A is greater.",
+  "_hash": "567c56d38b0a"
+ },
+ {
+  "id": "dq-675de17cc2f6",
+  "type": "quant_compare",
+  "stimulus": "Let f(x) = ax^2 + bx + c, where a, b, and c are real numbers.",
+  "question": "Quantity A: The minimum value of f(x) when a > 0\nQuantity B: c - b^2/4a",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The minimum value of a quadratic function ax^2 + bx + c (where a > 0) occurs at x = -b/2a and is given by f(-b/2a) = c - b^2/4a. Thus, the two quantities are equal.",
+  "_hash": "675de17cc2f6"
+ },
+ {
+  "id": "dq-6d0d126733e0",
+  "type": "quant_compare",
+  "stimulus": "The function f(x) is defined as f(x) = ax^2 + bx + c where a, b, and c are constants. Assume f(x) has two distinct real roots.",
+  "question": "Let m be the larger root and n the smaller root. Compare Quantity A: m + n and Quantity B: -b/a.",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "By Vieta's formulas, the sum of the roots m+n of the quadratic equation ax^2 + bx + c = 0 is equal to -b/a. Thus, Quantity A equals Quantity B.",
+  "_hash": "6d0d126733e0"
+ },
+ {
+  "id": "dq-05dc34bdbfef",
+  "type": "single",
+  "stimulus": "For what value of n will 2^n + 2^(n+1) + 2^(n+2) equal 112?",
+  "question": "Find the value of n.",
+  "options": [
+   "A) 3",
+   "B) 4",
+   "C) 5",
+   "D) 6",
+   "E) 7"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "Factor: 2^n(1 + 2 + 4) = 2^n * 7 = 112. Therefore, 2^n = 16, implying n = 4. Substituting back confirms that 16*7 = 112.",
+  "_hash": "05dc34bdbfef"
+ },
+ {
+  "id": "dq-4d20ca61f3fe",
+  "type": "quant_compare",
+  "stimulus": "The function f(x) = x^3 - 6x^2 + 11x - 6 has roots at x = 1, 2, and 3.",
+  "question": "Compare the sum of squares of the roots to the sum of the roots.",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "A",
+  "difficulty": "hard",
+  "explanation": "The roots are 1, 2, 3. The sum of the roots is 6. The sum of the squares of the roots is 1² + 2² + 3² = 14. Thus, Quantity A (sum of squares) is greater than Quantity B (sum of roots).",
+  "_hash": "4d20ca61f3fe"
+ },
+ {
+  "id": "dq-f4e659abd749",
+  "type": "quant_compare",
+  "stimulus": "Quantity A: The number of positive divisors of 72\nQuantity B: The number of positive divisors of 64",
+  "question": "Compare the two quantities given.",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "A",
+  "difficulty": "hard",
+  "explanation": "The prime factorization of 72 is 2^3 × 3^2, leading to (3+1)(2+1) = 12 divisors. The prime factorization of 64 is 2^6, leading to (6+1) = 7 divisors. Therefore, Quantity A is greater.",
+  "_hash": "f4e659abd749"
+ },
+ {
+  "id": "dq-24393307b8a8",
+  "type": "multi",
+  "stimulus": "Consider the polynomial function f(x) = x^3 - 6x^2 + 11x - 6. Which of the following values are roots of this polynomial?",
+  "question": "Select all that apply.",
+  "options": [
+   "A) 1",
+   "B) 2",
+   "C) 3",
+   "D) -1",
+   "E) 6"
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C"
+  ],
+  "difficulty": "hard",
+  "explanation": "Using the Factor Theorem, test the roots by setting f(x) = 0. The polynomial factors to (x-1)(x-2)(x-3). Setting each factor to zero gives roots at x = 1, x = 2, and x = 3. Testing values A, B, and C, f(1)=0, f(2)=0, f(3)=0, while others do not result in zero.",
+  "_hash": "24393307b8a8"
+ },
+ {
+  "id": "dq-23d93fa237e9",
+  "type": "single",
+  "stimulus": null,
+  "question": "In a right circular cone, the radius of the base is doubled, and the height is halved. How does the volume change?",
+  "options": [
+   "A) Remains the same",
+   "B) Doubles",
+   "C) Quadruples",
+   "D) Halves",
+   "E) Triples"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "The volume of a cone is (1/3)πr²h. If r is doubled and h is halved, the new volume V' = (1/3)π(2r)²(h/2) = (1/3)π(4r²)(h/2) = 2*(1/3)πr²h = 2V. So, the volume doubles.",
+  "_hash": "23d93fa237e9"
+ },
+ {
+  "id": "dq-0974637f9165",
+  "type": "single",
+  "stimulus": "The lengths of the sides of a triangle are in the ratio 3:4:5. If the area of the triangle is 54 square units, find the length of the longest side.",
+  "question": "What is the length of the longest side?",
+  "options": [
+   "A) 9",
+   "B) 12",
+   "C) 15",
+   "D) 18",
+   "E) 20"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "The triangle is a right triangle because of the 3:4:5 ratio. Let the sides be 3k, 4k, and 5k. The area of a right triangle is (1/2)*base*height = 54, so (1/2)*(3k)*(4k) = 54. Solving gives 6k^2 = 54, thus k^2 = 9, and k = 3. Therefore, the longest side is 5k = 15.",
+  "_hash": "0974637f9165"
+ },
+ {
+  "id": "dq-68585c2ae934",
+  "type": "single",
+  "stimulus": "A box contains 8 red, 5 blue, and 7 green marbles. If two marbles are drawn from the box at random without replacement, what is the probability that both are red?",
+  "question": "Calculate the probability.",
+  "options": [
+   "A) 1/12",
+   "B) 7/95",
+   "C) 2/45",
+   "D) 4/35",
+   "E) 3/31"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "Total marbles = 8 + 5 + 7 = 20. Probability first marble is red = 8/20. After drawing one red, 7 red remain out of 19 total marbles. Probability second marble is red = 7/19. So, probability both are red = (8/20)*(7/19) = 56/380 = 7/95.",
+  "_hash": "68585c2ae934"
+ },
+ {
+  "id": "dq-4c0be2483fd8",
+  "type": "numeric",
+  "stimulus": "A sequence is defined by a_1 = 1 and a_n = 2a_{n-1} + 1 for n ≥ 2. What is the value of a_4?",
+  "correct": 15,
+  "difficulty": "hard",
+  "explanation": "Using the recursion: a_2 = 2×1 + 1 = 3, a_3 = 2×3 + 1 = 7, a_4 = 2×7 + 1 = 15.",
+  "_hash": "4c0be2483fd8"
+ },
+ {
+  "id": "dq-e72516c83591",
+  "type": "multi",
+  "stimulus": "",
+  "question": "Which of the following numbers are irrational? Choose all that apply.",
+  "options": [
+   "A) \\( \\\\sqrt{2} \\\\)",
+   "B) \\( \\\\sqrt{4} - 1 \\\\)",
+   "C) \\( \\frac{22}{7} \\)",
+   "D) \\( \\\\pi \\\\)",
+   "E) \\( e \\\\)",
+   "F) \\( \\\\sqrt{9} \\\\)"
+  ],
+  "correct": [
+   "A",
+   "D",
+   "E"
+  ],
+  "difficulty": "hard",
+  "explanation": "An irrational number cannot be expressed as a ratio of two integers and has a non-repeating, non-terminating decimal expansion. \\( \\\\sqrt{2} \\\\) (A), \\( \\\\pi \\\\) (D), and \\( e \\\\) (E) are irrational. \\( \\\\sqrt{4} - 1 \\\\) (B) is 1, \\( \\frac{22}{7} \\) (C) is a rational approximation of \\( \\\\pi \\\\), and \\( \\\\sqrt{9} \\\\) (F) is 3, both of which are rational.",
+  "_hash": "e72516c83591"
+ },
+ {
+  "id": "dq-7f71f786553e",
+  "type": "quant_compare",
+  "stimulus": "Let f(x) be a piecewise function defined by f(x) = { x^2 for x ≤ 0; 3x for x > 0 }. Evaluate the function at different values of x to compare.",
+  "question": "Quantity A: f(-4)\nQuantity B: f(4)",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "A",
+  "difficulty": "hard",
+  "explanation": "For x = -4, f(x) = x^2 = (-4)^2 = 16. For x = 4, f(x) = 3x = 3*4 = 12. Therefore, 16 > 12.",
+  "_hash": "7f71f786553e"
+ },
+ {
+  "id": "dq-a6c732356378",
+  "type": "quant_compare",
+  "stimulus": "Quantity A: The number of positive divisors of 120, Quantity B: The number of positive divisors of 240",
+  "question": "",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "Factorize 120 = 2^3 * 3^1 * 5^1, giving (3+1)(1+1)(1+1) = 16 divisors. Factorize 240 = 2^4 * 3^1 * 5^1, giving (4+1)(1+1)(1+1) = 20 divisors.",
+  "_hash": "a6c732356378"
+ },
+ {
+  "id": "dq-cc264dbab3d5",
+  "type": "numeric",
+  "stimulus": "In a sequence where each term is the sum of the three preceding terms and the sequence starts with 1, 1, 2, find the 6th term.",
+  "question": "Enter your answer as a number.",
+  "correct": 13,
+  "difficulty": "hard",
+  "explanation": "The sequence begins with 1, 1, 2. The 4th term is 1 + 1 + 2 = 4. The 5th term is 1 + 2 + 4 = 7. The 6th term is 2 + 4 + 7 = 13. Therefore, the 6th term is 13.",
+  "_hash": "cc264dbab3d5"
+ },
+ {
+  "id": "dq-04f42715f189",
+  "type": "quant_compare",
+  "stimulus": "A box contains 6 red balls, 7 green balls, and 8 blue balls. One ball is drawn at random.",
+  "question": "Quantity A: Probability of drawing a red or green ball\nQuantity B: Probability of drawing a blue ball",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "A",
+  "difficulty": "hard",
+  "explanation": "The total number of balls is 6 + 7 + 8 = 21. \nProbability of red or green = (6 + 7)/21 = 13/21. \nProbability of blue = 8/21. \nSince 13/21 > 8/21, Quantity A is greater.",
+  "_hash": "04f42715f189"
+ },
+ {
+  "id": "dq-741d0436c22a",
+  "type": "single",
+  "stimulus": "An overlapping sets problem involves two clubs at a school. Club A has 40 members, Club B has 50 members, and 10 students are members of both clubs. If there are 100 students in total, how many students are in neither club?",
+  "question": "How many students are in neither club?",
+  "options": [
+   "A) 20",
+   "B) 30",
+   "C) 40",
+   "D) 50",
+   "E) 60"
+  ],
+  "correct": "A",
+  "difficulty": "hard",
+  "explanation": "Using the principle of inclusion and exclusion, the number of students in either club is 40 + 50 - 10 = 80. Therefore, the number of students in neither club is 100 - 80 = 20.",
+  "_hash": "741d0436c22a"
+ },
+ {
+  "id": "dq-1d05083f8eca",
+  "type": "quant_compare",
+  "stimulus": "Let x be a positive integer such that the sum of the digits of x is divisible by 9.",
+  "question": "Quantity A: The remainder when x is divided by 9\nQuantity B: 0",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "By the divisibility rule of 9, a number is divisible by 9 if the sum of its digits is divisible by 9. Therefore, x itself is exactly divisible by 9, meaning the remainder when x is divided by 9 is 0. Hence, the two quantities are equal.",
+  "_hash": "1d05083f8eca"
+ },
+ {
+  "id": "dq-71c5339f0fec",
+  "type": "quant_compare",
+  "stimulus": "Let n be a positive integer. Quantity A: The sum of the digits of 3^n. Quantity B: 27",
+  "question": "",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "D",
+  "difficulty": "hard",
+  "explanation": "For different values of n, the sum of the digits of 3^n can exceed 27, be less, or equal. Without a specific n, no definitive comparison can be made.",
+  "_hash": "71c5339f0fec"
+ },
+ {
+  "id": "dq-85983ba93e02",
+  "type": "numeric",
+  "stimulus": "A sequence is defined recursively by a_1 = 3, and a_{n+1} = 2a_n + 1 for n ≥ 1. Determine the value of a_5.",
+  "question": "Enter the value of a_5.",
+  "correct": 63,
+  "difficulty": "hard",
+  "explanation": "Calculate recursively: a_1 = 3, a_2 = 2(3) + 1 = 7, a_3 = 2(7) + 1 = 15, a_4 = 2(15) + 1 = 31, a_5 = 2(31) + 1 = 63.",
+  "_hash": "85983ba93e02"
+ },
+ {
+  "id": "dq-5744eed2aefb",
+  "type": "single",
+  "stimulus": "A train travels from city A to city B at a speed of 60 mph. On its return trip, it travels at a speed of 40 mph. If the round trip takes 5 hours, what is the distance between the two cities?",
+  "question": "Select the distance in miles.",
+  "options": [
+   "A) 100",
+   "B) 120",
+   "C) 150",
+   "D) 200",
+   "E) 240"
+  ],
+  "correct": "B",
+  "difficulty": "hard",
+  "explanation": "Let the distance be d. Time from A to B: d/60 hours; from B to A: d/40 hours. Total time: d/60 + d/40 = 5. LCD is 120: (2d + 3d)/120 = 5, 5d = 600, so d = 120. The distance is 120 miles.",
+  "_hash": "5744eed2aefb"
+ },
+ {
+  "id": "dq-5bd3c599f379",
+  "type": "quant_compare",
+  "stimulus": "Let a and b be integers such that a^2 - b^2 = 15 and a + b = 5.",
+  "question": "Quantity A: a - b, Quantity B: 3",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "C",
+  "difficulty": "hard",
+  "explanation": "We know a^2 - b^2 = (a+b)(a-b) = 15 and a+b = 5. Thus, 5(a-b) = 15, so a-b = 3. Therefore, Quantity A = 3 and Quantity B = 3, hence they are equal.",
+  "_hash": "5bd3c599f379"
+ },
+ {
+  "id": "dq-e1dc291a6627",
+  "type": "quant_compare",
+  "stimulus": "Quantity A: The number of different ways to arrange the letters in the word \"STATISTICS\"\nQuantity B: 50000",
+  "question": "",
+  "options": [
+   "A) Quantity A is greater",
+   "B) Quantity B is greater",
+   "C) The two quantities are equal",
+   "D) The relationship cannot be determined"
+  ],
+  "correct": "A",
+  "difficulty": "hard",
+  "explanation": "The word 'STATISTICS' has 10 letters with repetitions: S(3), T(3), A(1), I(2), C(1). Number of arrangements: 10! / (3! * 3! * 2!) = 50400. Therefore, Quantity A is greater than Quantity B.",
+  "_hash": "e1dc291a6627"
+ },
+ {
+  "id": "dq-b47c4b7e505e",
+  "type": "multi",
+  "stimulus": "A number is randomly chosen from the set of positive integers less than 20. Which of the following could be both prime and an even number?",
+  "question": "Select all that apply.",
+  "options": [
+   "A) 10",
+   "B) 2",
+   "C) 18",
+   "D) 12",
+   "E) 16",
+   "F) 14"
+  ],
+  "correct": [
+   "B"
+  ],
+  "difficulty": "hard",
+  "explanation": "2 is the only even prime number. All other options are even numbers but not prime, because they have divisors other than 1 and themselves.",
+  "_hash": "b47c4b7e505e"
+ },
+ {
+  "id": "dq-a77b80013250",
+  "type": "numeric",
+  "stimulus": "Define g(x, y) = (x^2 - y^2) / (x + y). If g(a, 3) = 1 and a > 3, what is the value of a?",
+  "question": "Calculate the value of a.",
+  "correct": 4,
+  "difficulty": "hard",
+  "explanation": "g(a, 3) = (a^2 - 9)/(a + 3). Since this equals 1, (a^2 - 9)/(a + 3) = 1 ⇒ a^2 - 9 = a + 3. Rearrange to a^2 - a - 12 = 0. Factoring gives (a - 4)(a + 3) = 0 ⇒ a = 4 or a = -3. Since a > 3, a = 4.",
+  "_hash": "a77b80013250"
+ }
+]
