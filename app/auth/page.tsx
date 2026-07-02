@@ -14,9 +14,10 @@ function AuthForm() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
+  const [notice, setNotice] = useState('');
   const [loading, setLoading] = useState(false);
 
-  const { user, signInWithGoogle, signInWithEmail, signUpWithEmail } = useAuth();
+  const { user, signInWithGoogle, signInWithEmail, signUpWithEmail, resetPassword } = useAuth();
   const router = useRouter();
 
   useEffect(() => {
@@ -39,6 +40,22 @@ function AuthForm() {
       setError(msg.replace('Firebase: ', '').replace(/\(auth\/.*\)\.?/, '').trim());
     } finally {
       setLoading(false);
+    }
+  }
+
+  async function handleForgotPassword() {
+    setError('');
+    setNotice('');
+    if (!email) {
+      setError('Enter your email above first, then click "Forgot password?"');
+      return;
+    }
+    try {
+      await resetPassword(email);
+      setNotice(`Password reset email sent to ${email}. Check your inbox (and spam folder).`);
+    } catch {
+      // Don't reveal whether the email exists
+      setNotice(`If an account exists for ${email}, a reset email has been sent.`);
     }
   }
 
@@ -116,7 +133,18 @@ function AuthForm() {
           />
         </div>
         <div>
-          <label className="block text-sm font-medium text-slate-700 mb-1">Password</label>
+          <div className="flex items-center justify-between mb-1">
+            <label className="block text-sm font-medium text-slate-700">Password</label>
+            {mode === 'signin' && (
+              <button
+                type="button"
+                onClick={handleForgotPassword}
+                className="text-xs text-indigo-600 hover:underline"
+              >
+                Forgot password?
+              </button>
+            )}
+          </div>
           <input
             type="password"
             value={password}
@@ -131,6 +159,12 @@ function AuthForm() {
         {error && (
           <div className="bg-red-50 border border-red-200 text-red-700 text-sm rounded-lg px-4 py-3">
             {error}
+          </div>
+        )}
+
+        {notice && (
+          <div className="bg-green-50 border border-green-200 text-green-700 text-sm rounded-lg px-4 py-3">
+            {notice}
           </div>
         )}
 

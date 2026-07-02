@@ -36,3 +36,26 @@ export function canAccessTest(id: number, tier: string): boolean {
   const limit = TIER_LIMITS[tier as keyof typeof TIER_LIMITS] ?? 0;
   return id <= limit;
 }
+
+// Strip answer keys and explanations before sending a test to the browser
+// for taking. The full test (with answers) is only returned alongside a
+// completed attempt via /api/attempts/[id].
+export function sanitizeTest(test: GRETest): GRETest {
+  const stripQ = <T extends { correct?: unknown; explanation?: string; type?: string }>(q: T) => {
+    const { correct, explanation: _explanation, ...rest } = q;
+    // Text completion needs the blank count to render, which normally comes
+    // from the shape of `correct` — pass the count without the answers.
+    if (q.type === 'text_completion') {
+      return { ...rest, blanks: Array.isArray(correct) ? correct.length : 1 };
+    }
+    return rest;
+  };
+  return {
+    ...test,
+    sections: {
+      verbal: { questions: test.sections.verbal.questions.map(stripQ) },
+      quant: { questions: test.sections.quant.questions.map(stripQ) },
+      writing: test.sections.writing,
+    },
+  } as GRETest;
+}

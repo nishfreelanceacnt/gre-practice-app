@@ -15,8 +15,10 @@ import {
   createUserWithEmailAndPassword,
   signOut as firebaseSignOut,
   updateProfile,
+  sendPasswordResetEmail,
 } from 'firebase/auth';
-import { doc, getDoc, setDoc, serverTimestamp } from 'firebase/firestore';
+import { doc, getDoc, setDoc } from 'firebase/firestore';
+import { sendGAEvent } from '@next/third-parties/google';
 import { auth, db, googleProvider } from './firebase-client';
 import type { UserRecord, UserTier } from './types';
 
@@ -29,6 +31,7 @@ type AuthContextType = {
   signUpWithEmail: (name: string, email: string, password: string) => Promise<void>;
   signOut: () => Promise<void>;
   refreshUserRecord: () => Promise<void>;
+  resetPassword: (email: string) => Promise<void>;
 };
 
 const AuthContext = createContext<AuthContextType | null>(null);
@@ -54,6 +57,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       };
       await setDoc(ref, newRecord);
       setUserRecord(newRecord);
+      sendGAEvent('event', 'sign_up', { method: 'firebase' });
     }
   }
 
@@ -77,10 +81,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   async function signInWithGoogle() {
     const result = await signInWithPopup(auth, googleProvider);
     await loadUserRecord(result.user);
+    sendGAEvent('event', 'login', { method: 'google' });
   }
 
   async function signInWithEmail(email: string, password: string) {
     await signInWithEmailAndPassword(auth, email, password);
+    sendGAEvent('event', 'login', { method: 'email' });
   }
 
   async function signUpWithEmail(name: string, email: string, password: string) {
@@ -94,6 +100,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     setUserRecord(null);
   }
 
+  async function resetPassword(email: string) {
+    await sendPasswordResetEmail(auth, email);
+  }
+
   return (
     <AuthContext.Provider
       value={{
@@ -105,6 +115,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         signUpWithEmail,
         signOut,
         refreshUserRecord,
+        resetPassword,
       }}
     >
       {children}

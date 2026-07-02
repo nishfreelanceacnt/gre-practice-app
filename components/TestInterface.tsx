@@ -1,7 +1,8 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
+import { sendGAEvent } from '@next/third-parties/google';
 import { useAuth } from '@/lib/auth-context';
 import type { GRETest, SectionAnswers } from '@/lib/types';
 import TestTimer from './TestTimer';
@@ -35,6 +36,10 @@ export default function TestInterface({ test, testId }: Props) {
   const [flagged, setFlagged] = useState<Set<string>>(new Set());
   const [submitting, setSubmitting] = useState(false);
   const [sectionComplete, setSectionComplete] = useState<Set<Section>>(new Set());
+
+  useEffect(() => {
+    sendGAEvent('event', 'test_started', { test_id: testId });
+  }, [testId]);
 
   const verbalQs = test.sections.verbal.questions;
   const quantQs = test.sections.quant.questions;
@@ -94,6 +99,7 @@ export default function TestInterface({ test, testId }: Props) {
       });
       if (!res.ok) throw new Error('Submit failed');
       const { attemptId } = await res.json();
+      sendGAEvent('event', 'test_completed', { test_id: testId });
       router.push(`/results/${attemptId}`);
     } catch {
       setSubmitting(false);

@@ -20,6 +20,9 @@ export type TextCompletionQuestion = {
   correct: string | string[];
   difficulty: Difficulty;
   explanation?: string;
+  // Set by the server on sanitized (in-progress) payloads so the UI can
+  // render the right number of blanks without seeing `correct`.
+  blanks?: number;
 };
 
 export type SentenceEquivalenceQuestion = {

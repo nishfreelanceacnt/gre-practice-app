@@ -10,10 +10,16 @@ type Props = {
 };
 
 export default function TextCompletionQuestion({ question, answer, onChange, showResult }: Props) {
-  const correctArr = Array.isArray(question.correct)
-    ? question.correct
-    : [question.correct];
-  const isMultiBlank = correctArr.length > 1;
+  const correctArr =
+    question.correct === undefined
+      ? []
+      : Array.isArray(question.correct)
+      ? question.correct
+      : [question.correct];
+  // While a test is in progress `correct` is stripped from the payload and
+  // the server provides `blanks` instead; results payloads have `correct`.
+  const blanksFromData = question.blanks ?? Math.max(correctArr.length, 1);
+  const isMultiBlank = blanksFromData > 1;
 
   function getAnswer(blankIndex: number): string {
     if (Array.isArray(answer)) return answer[blankIndex] ?? '';
@@ -31,7 +37,7 @@ export default function TextCompletionQuestion({ question, answer, onChange, sho
     }
   }
 
-  const blanksCount = isMultiBlank ? correctArr.length : 1;
+  const blanksCount = blanksFromData;
   const optionsPerBlank = Math.floor(question.options.length / blanksCount);
 
   return (

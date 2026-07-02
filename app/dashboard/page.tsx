@@ -3,6 +3,7 @@
 import { useEffect, useState, useRef, Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
+import { sendGAEvent } from '@next/third-parties/google';
 import { useAuth } from '@/lib/auth-context';
 import { TIER_LIMITS, TIER_LABELS } from '@/lib/types';
 import type { TestMeta, UserTier } from '@/lib/types';
@@ -16,12 +17,25 @@ const UPGRADE_TIERS: { tier: Exclude<UserTier, 'free'>; label: string; price: nu
 ];
 
 function DashboardContent() {
-  const { user, userRecord } = useAuth();
+  const { user, userRecord, refreshUserRecord } = useAuth();
   const searchParams = useSearchParams();
   const [tests, setTests] = useState<TestMeta[]>([]);
   const [loading, setLoading] = useState(true);
   const [checkoutLoading, setCheckoutLoading] = useState<string | null>(null);
   const autoUpgradeRan = useRef(false);
+  const purchaseTracked = useRef(false);
+
+  // Back from Stripe: track the purchase and refresh the tier
+  useEffect(() => {
+    if (searchParams.get('payment') !== 'success' || purchaseTracked.current) return;
+    purchaseTracked.current = true;
+    sendGAEvent('event', 'purchase', { tier: searchParams.get('tier') ?? 'unknown' });
+    // The webhook can lag the redirect by a moment — refresh again shortly after
+    refreshUserRecord();
+    const t = setTimeout(() => refreshUserRecord(), 3000);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [searchParams]);
 
   useEffect(() => {
     fetch('/api/tests')
@@ -40,6 +54,7 @@ function DashboardContent() {
 
   async function handleUpgrade(tier: string) {
     if (!user) return;
+    sendGAEvent('event', 'begin_checkout', { tier });
     setCheckoutLoading(tier);
     try {
       const token = await user.getIdToken();

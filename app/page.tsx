@@ -180,8 +180,13 @@ export default function Home() {
           <h2 className="text-3xl font-bold text-slate-900 text-center mb-4">
             Simple, one-time pricing
           </h2>
-          <p className="text-slate-500 text-center mb-12 max-w-xl mx-auto">
+          <p className="text-slate-500 text-center mb-3 max-w-xl mx-auto">
             No subscriptions. Pay once, use forever.
+          </p>
+          <p className="text-center mb-12">
+            <span className="inline-flex items-center gap-1.5 bg-green-50 text-green-700 text-sm font-medium px-3 py-1 rounded-full">
+              ✓ 7-day money-back guarantee
+            </span>
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {PLANS.map((plan) => (
@@ -258,7 +263,14 @@ export default function Home() {
               <a href="#pricing" className="text-sm text-slate-500 hover:text-indigo-600 transition-colors">Pricing</a>
             </div>
           </div>
-          <p className="text-sm text-slate-400">© 2025 GRE Practice. All rights reserved.</p>
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-2">
+            <p className="text-sm text-slate-400">© 2026 GRE Practice. All rights reserved.</p>
+            <div className="flex gap-4">
+              <Link href="/terms" className="text-xs text-slate-400 hover:text-slate-600 transition-colors">Terms</Link>
+              <Link href="/privacy" className="text-xs text-slate-400 hover:text-slate-600 transition-colors">Privacy</Link>
+              <Link href="/refund-policy" className="text-xs text-slate-400 hover:text-slate-600 transition-colors">Refunds</Link>
+            </div>
+          </div>
         </div>
       </footer>
     </div>

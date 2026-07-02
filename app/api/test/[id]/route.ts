@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { verifyIdToken, adminDb } from '@/lib/firebase-admin';
-import { getTest, getTestMeta } from '@/lib/test-data';
+import { getTest, sanitizeTest } from '@/lib/test-data';
 import { TIER_LIMITS } from '@/lib/types';
 import type { UserRecord } from '@/lib/types';
 
@@ -40,5 +40,6 @@ export async function GET(
   const test = getTest(testId);
   if (!test) return NextResponse.json({ error: 'Test not found' }, { status: 404 });
 
-  return NextResponse.json({ test });
+  // Never send answer keys to the browser while a test is in progress
+  return NextResponse.json({ test: sanitizeTest(test) });
 }

@@ -8,6 +8,9 @@ import type { UserRecord, SectionAnswers, TestAttempt } from '@/lib/types';
 import { randomUUID } from 'crypto';
 
 export const dynamic = 'force-dynamic';
+// Essay scoring calls OpenAI twice; allow time for slow responses so a
+// 90-minute test never fails at submission.
+export const maxDuration = 60;
 
 export async function POST(request: NextRequest) {
   const token = request.headers.get('authorization')?.replace('Bearer ', '');

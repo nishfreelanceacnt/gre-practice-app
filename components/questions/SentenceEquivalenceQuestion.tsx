@@ -36,7 +36,7 @@ export default function SentenceEquivalenceQuestion({ question, answer, onChange
         {question.options.map((opt) => {
           const letter = opt[0];
           const isSelected = selected.includes(letter);
-          const isCorrect = question.correct.includes(letter);
+          const isCorrect = (question.correct ?? []).includes(letter);
           let cls =
             'flex items-center gap-2 p-3 rounded-lg border cursor-pointer transition-colors text-left';
           if (showResult) {

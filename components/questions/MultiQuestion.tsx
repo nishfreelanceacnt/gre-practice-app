@@ -38,7 +38,7 @@ export default function MultiQuestion({ question, answer, onChange, showResult }
         {question.options.map((opt) => {
           const letter = opt[0];
           const isSelected = selected.includes(letter);
-          const isCorrect = question.correct.includes(letter);
+          const isCorrect = (question.correct ?? []).includes(letter);
           let cls =
             'flex items-start gap-3 p-3 rounded-lg border cursor-pointer transition-colors w-full text-left';
           if (showResult) {
