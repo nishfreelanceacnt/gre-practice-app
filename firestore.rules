@@ -16,5 +16,13 @@ service cloud.firestore {
       allow read: if request.auth != null && request.auth.uid == resource.data.uid;
       // All writes go through the server (admin SDK bypasses rules)
     }
+    match /drillProgress/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      // Writes are server-only
+    }
+    match /drillEssays/{essayId} {
+      allow read: if request.auth != null && request.auth.uid == resource.data.uid;
+      // Writes are server-only
+    }
   }
 }

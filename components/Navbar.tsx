@@ -38,7 +38,13 @@ export default function Navbar() {
                 href="/dashboard"
                 className="text-sm text-slate-600 hover:text-slate-900 transition-colors"
               >
-                Dashboard
+                Tests
+              </Link>
+              <Link
+                href="/drills"
+                className="text-sm text-slate-600 hover:text-slate-900 transition-colors"
+              >
+                Drills
               </Link>
               <button
                 onClick={handleSignOut}

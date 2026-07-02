@@ -176,6 +176,18 @@ function DashboardContent() {
 
           {/* Sidebar */}
           <div className="space-y-5">
+            <Link
+              href="/drills"
+              className="block bg-gradient-to-br from-emerald-50 to-teal-50 rounded-xl border border-emerald-200 p-5 hover:border-emerald-400 transition-colors"
+            >
+              <h3 className="font-semibold text-slate-900 mb-1 text-sm">✨ New: Drill Practice</h3>
+              <p className="text-xs text-slate-500 mb-2">
+                Practice Quant, Verbal, or Essays on their own — pick your difficulty, get instant
+                feedback and explanations.
+              </p>
+              <span className="text-xs font-semibold text-emerald-700">Try 10 free questions →</span>
+            </Link>
+
             <div className="bg-white rounded-xl border border-slate-200 p-5">
               <h3 className="font-semibold text-slate-900 mb-1 text-sm">Your progress</h3>
               <div className="flex items-end gap-2 mb-3">

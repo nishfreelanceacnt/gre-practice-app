@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getStripe } from '@/lib/stripe';
 import { adminDb } from '@/lib/firebase-admin';
+import { DRILL_PACKS, ESSAY_PACKS } from '@/lib/types';
+import { FieldValue } from 'firebase-admin/firestore';
 
 export const dynamic = 'force-dynamic';
 
@@ -20,9 +22,21 @@ export async function POST(request: NextRequest) {
 
   if (event.type === 'checkout.session.completed') {
     const session = event.data.object;
-    const { uid, tier } = session.metadata ?? {};
+    const { uid, tier, product } = session.metadata ?? {};
+    const users = adminDb().collection('users');
     if (uid && tier) {
-      await adminDb().collection('users').doc(uid).update({ tier });
+      await users.doc(uid).update({ tier });
+    } else if (uid && product) {
+      if (product in ESSAY_PACKS) {
+        await users.doc(uid).set(
+          { drills: { essayCredits: FieldValue.increment(ESSAY_PACKS[product].credits) } },
+          { merge: true },
+        );
+      } else if (product in DRILL_PACKS) {
+        const pack = DRILL_PACKS[product];
+        const field = pack.section === 'quant' ? 'quantLimit' : 'verbalLimit';
+        await users.doc(uid).set({ drills: { [field]: pack.limit } }, { merge: true });
+      }
     }
   }
 

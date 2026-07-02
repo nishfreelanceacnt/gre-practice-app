@@ -153,7 +153,45 @@ export type UserRecord = {
   completedTestIds: number[];
   stripeCustomerId?: string;
   createdAt: number;
+  drills?: DrillEntitlements;
 };
+
+// --- Drill practice ---
+export type DrillSection = 'quant' | 'verbal';
+
+export type DrillEntitlements = {
+  quantLimit?: number;   // distinct quant questions unlocked
+  verbalLimit?: number;  // distinct verbal questions unlocked
+  essayCredits?: number; // essay gradings purchased (lifetime total)
+  essayUsed?: number;    // essay gradings consumed
+};
+
+// Free allowance before any purchase
+export const DRILL_FREE_LIMIT = 10;   // per section (quant / verbal)
+export const ESSAY_FREE_CREDITS = 1;
+
+export const DRILL_PACKS: Record<string, { section: DrillSection; limit: number; price: number; label: string }> = {
+  quant_100:  { section: 'quant',  limit: 100, price: 5,  label: 'Quant Drills — 100 questions' },
+  quant_200:  { section: 'quant',  limit: 200, price: 7,  label: 'Quant Drills — 200 questions' },
+  quant_500:  { section: 'quant',  limit: 500, price: 10, label: 'Quant Drills — 500 questions' },
+  verbal_100: { section: 'verbal', limit: 100, price: 5,  label: 'Verbal Drills — 100 questions' },
+  verbal_200: { section: 'verbal', limit: 200, price: 7,  label: 'Verbal Drills — 200 questions' },
+  verbal_500: { section: 'verbal', limit: 500, price: 10, label: 'Verbal Drills — 500 questions' },
+};
+
+export const ESSAY_PACKS: Record<string, { credits: number; price: number; label: string }> = {
+  essay_10: { credits: 10, price: 5,  label: 'Essay Grading — 10 essays' },
+  essay_50: { credits: 50, price: 10, label: 'Essay Grading — 50 essays' },
+};
+
+export type DrillProgressEntry = {
+  answer: string | string[] | number;
+  correct: boolean;
+  attempts: number;
+  lastAt: number;
+};
+
+export type DifficultyMix = { easy: number; medium: number; hard: number }; // percentages
 
 // --- Test attempt ---
 export type SectionAnswers = Record<string, string | string[] | number>;
