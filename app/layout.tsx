@@ -14,11 +14,13 @@ export const metadata: Metadata = {
     template: '%s | GRE Practice',
   },
   description:
-    'Ace the GRE with 100 full-length practice tests covering Verbal Reasoning, Quantitative Reasoning, and Analytical Writing. Start free — no credit card required.',
+    'Ace the GRE with 100 full-length practice tests plus section drills for Quant, Verbal, and Essays — instant scoring, AI essay grading, and explanations. Start free.',
   keywords: [
     'GRE practice test', 'free GRE practice test', 'GRE mock test',
     'GRE verbal practice', 'GRE quantitative practice', 'GRE prep',
     'GRE analytical writing practice', 'GRE full length practice test',
+    'GRE practice questions', 'GRE essay grader', 'AI GRE essay scoring',
+    'GRE quant drills', 'GRE verbal drills',
   ],
   openGraph: {
     type: 'website',

@@ -155,6 +155,30 @@ export default function GREQuantPracticePage() {
           </div>
         </section>
 
+        {/* Drills callout */}
+        <section className="py-14 bg-white">
+          <div className="max-w-4xl mx-auto px-4">
+            <div className="bg-blue-50 border border-blue-200 rounded-2xl p-7 flex flex-col md:flex-row items-center justify-between gap-5">
+              <div>
+                <h2 className="text-xl font-bold text-slate-900 mb-1">
+                  Prefer bite-size practice? Try Quant drills.
+                </h2>
+                <p className="text-sm text-slate-600">
+                  Short sessions of 5–25 quant questions with an answer and explanation after
+                  every one — pick your difficulty, timed at GRE pace or untimed. First 10
+                  questions free.
+                </p>
+              </div>
+              <Link
+                href="/auth?mode=signup"
+                className="shrink-0 px-6 py-3 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-colors text-sm"
+              >
+                Try free drills →
+              </Link>
+            </div>
+          </div>
+        </section>
+
         {/* CTA */}
         <section className="py-16 bg-indigo-600">
           <div className="max-w-2xl mx-auto px-4 text-center">
